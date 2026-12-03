@@ -105,6 +105,12 @@
     }
 
     /* Native Modal Dialogs & Mobile Bottom Sheet */
+    .fixed-bottom-dock {
+      padding-bottom: calc(0.375rem + env(safe-area-inset-bottom, 0px));
+    }
+    .sticky-below-header {
+      top: var(--app-header-h, 134px);
+    }
     dialog:modal {
       overscroll-behavior: contain;
     }
@@ -274,7 +280,7 @@
 
   <div id="appRoot">
   <!-- Adaptive App Shell: Mobile Frame for Lessons, Full-Screen Desktop for Methods / Games / Tools -->
-  <div id="appShell" class="max-w-md mx-auto min-h-dvh bg-slate-50 dark:bg-slate-900 shadow-2xl relative flex flex-col overflow-x-hidden border-x border-slate-200/70 dark:border-slate-800 transition-all duration-200">
+  <div id="appShell" class="max-w-md mx-auto min-h-dvh bg-slate-50 dark:bg-slate-900 shadow-2xl relative flex flex-col overflow-x-clip border-x border-slate-200/70 dark:border-slate-800 transition-all duration-200">
 
     <!-- Sticky Gradient Header -->
     <header id="appHeader" class="sticky top-0 z-30 bg-gradient-to-br from-indigo-700 via-indigo-600 to-violet-700 text-white shadow-lg px-4 pt-4 pb-3.5">
@@ -332,7 +338,7 @@
     </header>
 
     <!-- Segmented Control Tabs (Lessons View) -->
-    <div id="lessonsSubHeader" class="sticky top-[134px] z-20 bg-slate-50/95 dark:bg-slate-900/95 backdrop-blur-md px-3.5 pt-3 pb-2 border-b border-slate-200/80 dark:border-slate-800">
+    <div id="lessonsSubHeader" class="sticky sticky-below-header z-20 bg-slate-50/95 dark:bg-slate-900/95 backdrop-blur-md px-3.5 pt-3 pb-2 border-b border-slate-200/80 dark:border-slate-800">
       <div role="tablist" aria-label="Chọn khối lớp" class="grid grid-cols-4 gap-1 p-1 rounded-2xl bg-slate-200/80 dark:bg-slate-800">
         <button type="button" data-tab="10" class="tab-btn py-2 px-1 rounded-xl text-xs font-bold transition flex items-center justify-center gap-1">
           <span>Toán 10</span>
@@ -371,13 +377,13 @@
     </div>
 
     <!-- Section Filter Bar (Methods / Games / Tools View) -->
-    <div id="sectionSubHeader" class="hidden sticky top-[134px] z-20 bg-slate-50/95 dark:bg-slate-900/95 backdrop-blur-md px-3.5 pt-2.5 pb-2.5 border-b border-slate-200/80 dark:border-slate-800"></div>
+    <div id="sectionSubHeader" class="hidden sticky sticky-below-header z-20 bg-slate-50/95 dark:bg-slate-900/95 backdrop-blur-md px-3.5 pt-2.5 pb-2.5 border-b border-slate-200/80 dark:border-slate-800"></div>
 
     <!-- Main Content List -->
     <main id="mainContent" class="flex-1 px-3.5 py-3.5 space-y-3 pb-10"></main>
 
-    <!-- Info & Backup Footer -->
-    <footer class="px-4 py-3.5 text-center text-[11px] text-slate-500 dark:text-slate-400 border-t border-slate-200/70 dark:border-slate-800 bg-white/60 dark:bg-slate-900/60">
+    <!-- Info & Backup Footer (extra pb-24 clearance for fixed bottom navigation bar) -->
+    <footer class="px-4 pt-3.5 pb-24 text-center text-[11px] text-slate-500 dark:text-slate-400 border-t border-slate-200/70 dark:border-slate-800 bg-white/60 dark:bg-slate-900/60">
       <div class="flex items-center justify-center gap-2.5 mb-1">
         <button id="btnFooterImport" type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 font-semibold active:scale-95 transition">
           <span>📥 Nhập JSON</span>
@@ -386,11 +392,11 @@
           <span>📤 Sao lưu JSON</span>
         </button>
       </div>
-      <p>79 Bài giảng & 79 Thẻ Ảnh Kiến Thức KNTT • 18 Phương pháp • 28 Trò chơi PDF • 36 Công cụ Quốc tế</p>
+      <p>79 Bài giảng & 79 Thẻ Ảnh KNTT • 18 Phương pháp • 28 Trò chơi PDF • 42 Công cụ Thế giới & GitHub 3D</p>
     </footer>
 
-    <!-- Sticky Bottom Navigation Bar -->
-    <nav aria-label="Điều hướng chính" class="sticky bottom-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-2 py-1.5 shadow-[0_-4px_16px_rgba(15,23,42,0.06)]">
+    <!-- Fixed Bottom Navigation Bar (Always visible when scrolling up/down on mobile & desktop) -->
+    <nav id="bottomNav" aria-label="Điều hướng chính" class="fixed-bottom-dock fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-x border-slate-200/90 dark:border-slate-800 px-2 pt-1.5 shadow-[0_-6px_24px_rgba(15,23,42,0.10)]">
       <div id="bottomNavInner" class="w-full grid grid-cols-5 gap-1">
       <button type="button" data-nav="lessons" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
         <i class="fa-solid fa-book-open text-sm"></i>
@@ -486,6 +492,31 @@
 
       <!-- Scrollable Lesson Hooks Body -->
       <div id="modalBody" class="flex-1 overflow-y-auto px-4 py-4 space-y-4"></div>
+      <!-- Mobile Persistent Quick-Switch Bottom Menu (Always visible while scrolling modal content) -->
+      <nav aria-label="Menu chuyển nhanh dưới đáy" class="modal-mobile-bottom-nav md:hidden fixed-bottom-dock shrink-0 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-2 pt-1.5 shadow-[0_-4px_16px_rgba(15,23,42,0.08)]">
+        <div class="w-full grid grid-cols-5 gap-1">
+          <button type="button" data-nav="lessons" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-book-open text-sm"></i>
+            <span class="text-[10px] font-bold">Bài giảng</span>
+          </button>
+          <button type="button" data-nav="methods" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-lightbulb text-sm"></i>
+            <span class="text-[10px] font-bold">Phương pháp</span>
+          </button>
+          <button type="button" data-nav="games" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-gamepad text-sm"></i>
+            <span class="text-[10px] font-bold">Trò chơi</span>
+          </button>
+          <button type="button" data-nav="ecosystem" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-earth-americas text-sm"></i>
+            <span class="text-[10px] font-bold">Kho Công Cụ</span>
+          </button>
+          <button type="button" data-nav="tools" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-chalkboard-user text-sm"></i>
+            <span class="text-[10px] font-bold">Đứng Lớp</span>
+          </button>
+        </div>
+      </nav>
     </div>
   </dialog>
 
@@ -508,6 +539,31 @@
         </form>
       </div>
       <div id="pedagogyModalBody" class="flex-1 overflow-y-auto px-4 py-4 space-y-4"></div>
+      <!-- Mobile Persistent Quick-Switch Bottom Menu (Always visible while scrolling modal content) -->
+      <nav aria-label="Menu chuyển nhanh dưới đáy" class="modal-mobile-bottom-nav md:hidden fixed-bottom-dock shrink-0 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-2 pt-1.5 shadow-[0_-4px_16px_rgba(15,23,42,0.08)]">
+        <div class="w-full grid grid-cols-5 gap-1">
+          <button type="button" data-nav="lessons" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-book-open text-sm"></i>
+            <span class="text-[10px] font-bold">Bài giảng</span>
+          </button>
+          <button type="button" data-nav="methods" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-lightbulb text-sm"></i>
+            <span class="text-[10px] font-bold">Phương pháp</span>
+          </button>
+          <button type="button" data-nav="games" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-gamepad text-sm"></i>
+            <span class="text-[10px] font-bold">Trò chơi</span>
+          </button>
+          <button type="button" data-nav="ecosystem" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-earth-americas text-sm"></i>
+            <span class="text-[10px] font-bold">Kho Công Cụ</span>
+          </button>
+          <button type="button" data-nav="tools" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-chalkboard-user text-sm"></i>
+            <span class="text-[10px] font-bold">Đứng Lớp</span>
+          </button>
+        </div>
+      </nav>
     </div>
   </dialog>
 
@@ -655,6 +711,31 @@
 
       <!-- Scrollable Studio Body -->
       <div id="gameStudioBody" class="flex-1 overflow-y-auto px-3.5 py-3.5 space-y-3.5"></div>
+      <!-- Mobile Persistent Quick-Switch Bottom Menu (Always visible while scrolling modal content) -->
+      <nav aria-label="Menu chuyển nhanh dưới đáy" class="modal-mobile-bottom-nav md:hidden fixed-bottom-dock shrink-0 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-2 pt-1.5 shadow-[0_-4px_16px_rgba(15,23,42,0.08)]">
+        <div class="w-full grid grid-cols-5 gap-1">
+          <button type="button" data-nav="lessons" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-book-open text-sm"></i>
+            <span class="text-[10px] font-bold">Bài giảng</span>
+          </button>
+          <button type="button" data-nav="methods" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-lightbulb text-sm"></i>
+            <span class="text-[10px] font-bold">Phương pháp</span>
+          </button>
+          <button type="button" data-nav="games" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-gamepad text-sm"></i>
+            <span class="text-[10px] font-bold">Trò chơi</span>
+          </button>
+          <button type="button" data-nav="ecosystem" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-earth-americas text-sm"></i>
+            <span class="text-[10px] font-bold">Kho Công Cụ</span>
+          </button>
+          <button type="button" data-nav="tools" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-chalkboard-user text-sm"></i>
+            <span class="text-[10px] font-bold">Đứng Lớp</span>
+          </button>
+        </div>
+      </nav>
     </div>
   </dialog>
 
@@ -681,6 +762,31 @@
         </form>
       </div>
       <div id="plan5512ModalBody" class="flex-1 overflow-y-auto px-4 py-4"></div>
+      <!-- Mobile Persistent Quick-Switch Bottom Menu (Always visible while scrolling modal content) -->
+      <nav aria-label="Menu chuyển nhanh dưới đáy" class="modal-mobile-bottom-nav md:hidden fixed-bottom-dock shrink-0 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-2 pt-1.5 shadow-[0_-4px_16px_rgba(15,23,42,0.08)]">
+        <div class="w-full grid grid-cols-5 gap-1">
+          <button type="button" data-nav="lessons" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-book-open text-sm"></i>
+            <span class="text-[10px] font-bold">Bài giảng</span>
+          </button>
+          <button type="button" data-nav="methods" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-lightbulb text-sm"></i>
+            <span class="text-[10px] font-bold">Phương pháp</span>
+          </button>
+          <button type="button" data-nav="games" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-gamepad text-sm"></i>
+            <span class="text-[10px] font-bold">Trò chơi</span>
+          </button>
+          <button type="button" data-nav="ecosystem" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-earth-americas text-sm"></i>
+            <span class="text-[10px] font-bold">Kho Công Cụ</span>
+          </button>
+          <button type="button" data-nav="tools" class="bottom-nav-btn py-1.5 px-0.5 rounded-xl flex flex-col items-center justify-center gap-0.5 transition">
+            <i class="fa-solid fa-chalkboard-user text-sm"></i>
+            <span class="text-[10px] font-bold">Đứng Lớp</span>
+          </button>
+        </div>
+      </nav>
     </div>
   </dialog>
 
@@ -17487,6 +17593,7 @@
       const appShell = document.getElementById("appShell");
       const appHeader = document.getElementById("appHeader");
       const appHeaderInner = document.getElementById("appHeaderInner");
+      const bottomNav = document.getElementById("bottomNav");
       const bottomNavInner = document.getElementById("bottomNavInner");
       const mainEl = document.getElementById("mainContent");
       const lessonsHeader = document.getElementById("lessonsSubHeader");
@@ -17495,22 +17602,28 @@
 
       if (state.navSection === "lessons") {
         // Chế độ Điện thoại (Mobile Frame) cho phần Sổ tay Mở đầu Bài giảng
-        appShell.className = "max-w-md mx-auto min-h-dvh bg-slate-50 dark:bg-slate-900 shadow-2xl relative flex flex-col overflow-x-hidden border-x border-slate-200/70 dark:border-slate-800 transition-all duration-200";
+        appShell.className = "max-w-md mx-auto min-h-dvh bg-slate-50 dark:bg-slate-900 shadow-2xl relative flex flex-col overflow-x-clip border-x border-slate-200/70 dark:border-slate-800 transition-all duration-200";
         appHeader.className = "sticky top-0 z-30 bg-gradient-to-br from-indigo-700 via-indigo-600 to-violet-700 text-white shadow-lg px-4 pt-4 pb-3.5";
         appHeaderInner.className = "w-full";
+        if (bottomNav) {
+          bottomNav.className = "fixed-bottom-dock fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-x border-slate-200/90 dark:border-slate-800 px-2 pt-1.5 shadow-[0_-6px_24px_rgba(15,23,42,0.10)]";
+        }
         bottomNavInner.className = "w-full grid grid-cols-5 gap-0.5";
-        mainEl.className = "flex-1 px-3.5 py-3.5 space-y-3 pb-10";
+        mainEl.className = "flex-1 px-3.5 py-3.5 space-y-3 pb-12";
         lessonsHeader.classList.remove("hidden");
         sectionHeader.classList.add("hidden");
         searchInput.placeholder = "Tìm nhanh bài học, chương, từ khóa (VD: Bayes, Đạo hàm)...";
       } else {
         // Chế độ Full Màn Hình Máy Tính cho các menu Phương pháp, Trò chơi & Công cụ Lớp
-        appShell.className = "w-full max-w-none min-h-dvh bg-slate-100 dark:bg-slate-950 relative flex flex-col overflow-x-hidden transition-all duration-200";
+        appShell.className = "w-full max-w-none min-h-dvh bg-slate-100 dark:bg-slate-950 relative flex flex-col overflow-x-clip transition-all duration-200";
         appHeader.className = "sticky top-0 z-30 bg-gradient-to-br from-indigo-700 via-indigo-600 to-violet-700 text-white shadow-lg px-4 md:px-8 pt-4 pb-3.5";
         appHeaderInner.className = "w-full max-w-[1600px] mx-auto";
+        if (bottomNav) {
+          bottomNav.className = "fixed-bottom-dock fixed bottom-0 inset-x-0 w-full z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-2 pt-1.5 shadow-[0_-6px_24px_rgba(15,23,42,0.10)]";
+        }
         bottomNavInner.className = "w-full max-w-3xl mx-auto grid grid-cols-5 gap-1 md:gap-2";
-        sectionHeader.className = "sticky top-[134px] z-20 bg-slate-50/95 dark:bg-slate-900/95 backdrop-blur-md px-4 md:px-8 pt-2.5 pb-2.5 border-b border-slate-200/80 dark:border-slate-800";
-        mainEl.className = "flex-1 w-full max-w-[1600px] mx-auto px-4 md:px-8 py-5 pb-12";
+        sectionHeader.className = "sticky sticky-below-header z-20 bg-slate-50/95 dark:bg-slate-900/95 backdrop-blur-md px-4 md:px-8 pt-2.5 pb-2.5 border-b border-slate-200/80 dark:border-slate-800";
+        mainEl.className = "flex-1 w-full max-w-[1600px] mx-auto px-4 md:px-8 py-5 pb-14";
         lessonsHeader.classList.add("hidden");
         sectionHeader.classList.remove("hidden");
         if (state.navSection === "methods") {
@@ -17523,6 +17636,12 @@
           searchInput.placeholder = "Công cụ điều hành lớp học trực tiếp trên màn hình máy tính / máy chiếu...";
         }
       }
+      requestAnimationFrame(() => {
+        const hdr = document.getElementById("appHeader");
+        if (hdr && hdr.offsetHeight > 40) {
+          document.documentElement.style.setProperty("--app-header-h", hdr.offsetHeight + "px");
+        }
+      });
     }
 
     function renderMethodsSection() {
@@ -19807,12 +19926,38 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
       setupDialogLightDismissFallback();
       renderMainList();
 
-      // Điều hướng Thanh Bottom Navigation (Bài giảng | Phương pháp | Trò chơi | Công cụ Lớp)
+      // Theo dõi chiều cao thực tế của #appHeader trên mọi kích cỡ điện thoại để cố định thanh lọc mượt mà
+      const headerEl = document.getElementById("appHeader");
+      if (headerEl && "ResizeObserver" in window) {
+        new ResizeObserver(() => {
+          if (headerEl.offsetHeight > 40) {
+            document.documentElement.style.setProperty("--app-header-h", headerEl.offsetHeight + "px");
+          }
+        }).observe(headerEl);
+      }
+
+      // Điều hướng Thanh Bottom Navigation cố định (hoạt động cả khi đang cuộn danh sách lẫn khi đang đọc trong hộp thoại chi tiết)
       document.querySelectorAll(".bottom-nav-btn").forEach((btn) => {
         btn.addEventListener("click", () => {
-          state.navSection = btn.dataset.nav;
+          const targetNav = btn.dataset.nav;
+          const sheetIds = ["lessonModal", "pedagogyModal", "gameStudioModal", "lessonPlan5512Modal", "dataModal", "classManagerModal"];
+          let closedAnySheet = false;
+          sheetIds.forEach((id) => {
+            const dlg = document.getElementById(id);
+            if (dlg && dlg.open) {
+              dlg.close();
+              closedAnySheet = true;
+            }
+          });
+
+          const navChanged = state.navSection !== targetNav;
+          state.navSection = targetNav;
           renderMainList();
-          window.scrollTo({ top: 0, behavior: "smooth" });
+
+          // Nếu đang đọc dở 1 bài giảng/phương pháp/trò chơi mà bấm lại đúng mục đó trên menu dưới -> đóng nhanh về đúng vị trí cuộn cũ!
+          if (navChanged || !closedAnySheet) {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }
         });
       });
 
