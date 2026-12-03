@@ -1,0 +1,122 @@
+[
+  {
+    "lessonId": "11-31",
+    "grade": "Toán 11",
+    "chapter": "Chương IX. Đạo hàm",
+    "lessonTitle": "Bài 31: Định nghĩa và ý nghĩa của đạo hàm",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Cây thước xoay trên đường cong: Khoảnh khắc dây cung hóa thân thành tiếp tuyến!",
+        "duration": "4 phút",
+        "props": "Vẽ một đường cong mượt $y = f(x)$ lên bảng, đánh dấu điểm cố định $M_0$ và dùng thước dài $50\\text{ cm}$ làm cát tuyến.",
+        "script": "Ở lớp 9, khi học về đường tròn, các em định nghĩa tiếp tuyến rất dễ: *\"Đường thẳng chỉ có đúng $1$ điểm chung với đường tròn\"*. Nhưng lên lớp 11 với một đường cong uốn lượn bất kỳ như đồ thị $y = f(x)$ trên bảng thầy đây, một đường thẳng cắt ngang vẫn có thể chỉ có $1$ điểm chung mà chẳng hề \"tiếp xúc\" chút nào! Vậy làm sao định nghĩa chuẩn xác tiếp tuyến tại điểm $M_0$? Cả lớp nhìn kỹ cây thước trên tay thầy nhé: thầy ghim một đầu thước tại điểm cố định $M_0(x_0; f(x_0))$, đầu kia đi qua điểm $M(x; f(x))$ trên đường cong tạo thành cát tuyến $M_0M$. Bây giờ thầy cho điểm $M$ trượt dọc theo đường cong tiến sát dần, sát dần về $M_0$... $x \\to x_0$! Cây thước xoay nhẹ dần và dừng lại ở một vị trí giới hạn \"ôm sát\" lấy độ dốc đường cong ngay tại $M_0$! Độ dốc giới hạn ấy được tính bằng công thức nào?",
+        "tip": "Giữ cây thước đứng yên tại vị trí tiếp tuyến cuối cùng và ghi tỉ số $\\frac{f(x) - f(x_0)}{x - x_0}$ lên bảng để nối trực tiếp hình học với giải tích, rồi dẫn vào Mục 1 SGK: *\"Giới hạn đặc biệt đo tốc độ thay đổi và độ dốc ngay tại một điểm ấy chính là Đạo hàm — cánh cửa vĩ đại nhất của Giải tích lớp 11!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Mũi tên bất động của Zeno và Cuộc giải cứu phép chia $\\frac{0}{0}$ sau $2.000$ năm!",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh mũi tên đang bay giữa không trung kèm ký hiệu $\\Delta t = 0 \\Rightarrow \\frac{\\Delta s}{\\Delta t} = \\frac{0}{0}?$ trên bảng.",
+        "script": "Thế kỷ thứ 5 trước Công nguyên, triết gia Hy Lạp Zeno đã tung ra một nghịch lý làm đau đầu nhân loại suốt $2.000$ năm: Hãy chụp ảnh đóng băng một mũi tên đang lao vút trên không trung tại đúng một khoảnh khắc tức thời $t_0$! Trong khoảnh khắc thời gian trôi qua bằng $\\Delta t = 0$ ấy, quãng đường mũi tên nhích thêm cũng bằng $\\Delta s = 0$ — hệt như một mũi tên đang nằm im trên mặt đất! Nếu muốn tính vận tốc ngay lúc đó bằng quãng đường chia thời gian, ta đâm sầm vào phép chia vô nghĩa $\\frac{0}{0}$! Vậy cái gì phân biệt mũi tên đang lao $200\\text{ km/h}$ với mũi tên đứng yên? Mãi đến cuối thế kỷ 17, hai bộ óc khổng lồ Isaac Newton và Gottfried Leibniz mới đồng thời bẻ khóa bí ẩn này: đừng cho $\\Delta t = 0$ chết cứng, hãy cho $\\Delta t \\to 0$ nhờ phép tính **Giới hạn**! Từ đống tro tàn của $\\frac{0}{0}$, **Đạo hàm** chính thức ra đời!",
+        "tip": "Câu chuyện nghịch lý Zeno giúp học sinh hiểu sâu sắc tại sao định nghĩa đạo hàm bắt buộc phải dùng $\\lim_{x \\to x_0}$ chứ không thể thay trực tiếp $x = x_0$, rồi chuyển mượt: *\"Hôm nay thầy trò mình sẽ đi lại đúng con đường thiên tài của Newton qua Bài 31: Định nghĩa và ý nghĩa của đạo hàm!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Màn cãi lý trên cao tốc: \"Tôi chạy trung bình có $50\\text{ km/h}$, sao phạt tôi lỗi $130\\text{ km/h}$?!\"",
+        "duration": "4 phút",
+        "props": "Vẽ sơ đồ tuyến cao tốc dài $100\\text{ km}$, trạm đầu $7\\text{h}00$, trạm cuối $9\\text{h}00$, camera bắn tốc độ ở km $45$.",
+        "script": "Một bác tài xế lái ô tô trên tuyến cao tốc dài đúng $100\\text{ km}$ giới hạn tốc độ tối đa $100\\text{ km/h}$. Bác qua trạm thu phí đầu lúc $7\\text{ giờ}$ sáng, ghé trạm dừng nghỉ uống trà phở nhẩn nha một lúc rồi ung dung qua trạm thu phí cuối lúc đúng $9\\text{ giờ}$ sáng! Vừa ra khỏi trạm, Cảnh sát giao thông tuýt còi xuất trình ảnh phạt nguội: tại km số $45$, xe bác phóng tới $130\\text{ km/h}$! Bác tài vỗ ngực cãi lý: *\"Các anh tính nhầm rồi! Quãng đường $100\\text{ km}$ tôi đi mất tròn $2$ tiếng đồng hồ, lấy $100$ chia $2$ thì vận tốc của tôi chỉ có $50\\text{ km/h}$ thôi mà!\"*. Cả lớp làm trọng tài phân xử giúp thầy xem bác tài đang đánh tráo hai khái niệm vật lý nào? Và làm sao khẩu súng bắn tốc độ Laser của CSGT biết ngay tại giây phút $t_0$ ấy xe đang chạy $130\\text{ km/h}$?",
+        "tip": "Khắc họa cực rõ sự đối lập giữa \"Vận tốc trung bình trên khoảng dài $\\frac{\\Delta s}{\\Delta t}$\" và \"Vận tốc tức thời trong $0,001$ giây khi $\\Delta t \\to 0$\", rồi chốt thẳng vào bài toán mở đầu SGK: *\"Chính bài toán tìm vận tốc tức thời từ quãng đường $s(t)$ là chiếc chìa khóa mở ra Mục 1 Bài 31 hôm nay!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Súng bắn tốc độ Laser & Cảm biến đường huyết thông minh dự báo nguy hiểm sớm",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ hai đường biểu diễn đường huyết cùng ở mức $140\\text{ mg/dL}$: một đường đi ngang, một đường đang dốc đứng vọt lên.",
+        "script": "Các em biết không, chiếc súng bắn tốc độ Laser của Cảnh sát giao thông thực chất là một \"máy tính đạo hàm\" cầm tay! Nó phóng hai xung ánh sáng cách nhau chỉ $\\Delta t = 0,001$ giây vào đầu xe ô tô, đo độ lệch quãng đường $\\Delta s$ rồi tính thương số xấp xỉ đạo hàm $s'(t_0)$ hiện ngay lên màn hình! Hay ấn tượng hơn nữa là miếng dán theo dõi đường huyết liên tục **CGM** kết nối đồng hồ thông minh cho bệnh nhân tiểu đường: hai bệnh nhân hiện cùng có chỉ số đường huyết $f(t_0) = 140\\text{ mg/dL}$ (mức an toàn). Nhưng máy của người thứ nhất im lặng, còn máy của người thứ hai hú còi cảnh báo đỏ! Vì sao? Vì chip AI không chỉ đọc giá trị $f(t_0)$, mà nó tính **đạo hàm** $f'(t_0) = +4\\text{ mg/dL}$ mỗi phút — phát hiện đường huyết đang lao dốc đứng lên vùng hôn mê chỉ sau $15$ phút nữa để tiêm Insulin kịp thời!",
+        "tip": "Cho học sinh thấy trong công nghệ hiện đại, biết \"xu hướng biến thiên tức thời $f'(x_0)$\" còn quý giá hơn biết giá trị hiện tại $f(x_0)$, rồi dẫn mượt vào bài: *\"Vậy con số $f'(x_0)$ quyền năng ấy được Toán học định nghĩa chính xác như thế nào? Chúng ta bắt đầu Bài 31!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-32",
+    "grade": "Toán 11",
+    "chapter": "Chương IX. Đạo hàm",
+    "lessonTitle": "Bài 32: Các quy tắc tính đạo hàm",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Tấm bìa hình chữ nhật nở rộng hai chiều: Tận mắt thấy vì sao $(uv)' = u'v + uv'$!",
+        "duration": "4 - 5 phút",
+        "props": "Vẽ trên bảng hình chữ nhật cạnh $u, v$ bằng phấn trắng, nối thêm hai dải mở rộng $\\Delta u$ và $\\Delta v$ bằng phấn vàng và xanh.",
+        "script": "Ở Bài 31, mỗi lần tính đạo hàm bằng định nghĩa giới hạn $\\lim$ ta mất gần nửa trang giấy — nếu gặp hàm phức tạp như $y = (x^5 - 3x)\\sin x$ mà tính $\\lim$ chắc hết cả giờ kiểm tra! Hôm nay thầy trò mình sẽ chế tạo \"dây chuyền tính nhẩm siêu tốc\", nhưng trước hết hãy nhìn hình chữ nhật trên bảng có chiều dài $u(t)$ và chiều rộng $v(t)$ cùng lớn lên theo thời gian $t$, diện tích là $S = u \\cdot v$. Sau một khoảnh khắc nhỏ $\\Delta t$, cạnh $u$ dài thêm mẩu $\\Delta u$, cạnh $v$ dài thêm mẩu $\\Delta v$. Cả lớp đếm xem phần diện tích mới nở thêm $\\Delta S$ gồm mấy mảnh? Gồm **dải màu vàng** bên phải rộng $\\Delta u \\cdot v$, cộng **dải màu xanh** phía trên rộng $u \\cdot \\Delta v$, và một ô vuông bé xíu ở góc $\\Delta u \\cdot \\Delta v$! Khi chia cho $\\Delta t$ rồi cho $\\Delta t \\to 0$, ô vuông góc bé bậc hai tiêu biến về $0$, chỉ còn lại đúng hai dải $u'v + uv'$!",
+        "tip": "Hình vẽ diện tích hình chữ nhật nở rộng là minh chứng trực quan kinh điển nhất giúp học sinh nhớ trọn đời công thức $(uv)' = u'v + uv'$ không bao giờ nhầm, rồi chuyển mượt: *\"Để có nguyên liệu lắp vào những quy tắc kỳ diệu ấy, trước tiên ta lập bảng đạo hàm các hàm sơ cấp ở Mục 1 Bài 32!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Ba bánh răng đồng hồ cơ của Leibniz và Quy tắc dây chuyền hàm hợp",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh $3$ bánh răng ăn khớp nhau đánh dấu trục $x \\to u \\to y$ trên bảng.",
+        "script": "Thế kỷ 17, Gottfried Wilhelm Leibniz không chỉ là nhà toán học thiên tài mà còn là một nhà chế tạo máy tính cơ khí bậc thầy với hệ thống bánh răng ăn khớp tuyệt mỹ! Các em hãy nhìn $3$ bánh răng truyền động trên bảng của thầy: khi thầy quay bánh răng đầu vào $x$ đi $1$ vòng, nó kéo bánh răng trung gian $u$ quay nhanh gấp $3$ lần (tức tốc độ $u'_x = 3$); đến lượt bánh răng $u$ quay $1$ vòng lại kéo kim đồng hồ $y$ quay nhanh gấp $4$ lần (tức tốc độ $y'_u = 4$). Không cần đặt bút giải phương trình, cả lớp trả lời ngay trong $3$ giây: kim $y$ đang quay nhanh gấp mấy lần trục đầu vào $x$? Quá dễ — gấp $4 \\times 3 = 12$ lần! Leibniz đã ký hiệu đạo hàm dưới dạng phân thức vi phân $\\frac{dy}{dx} = \\frac{dy}{du} \\cdot \\frac{du}{dx}$ chính để lột tả hiệu ứng nhân tốc độ dây chuyền tuyệt đẹp này của **hàm số hợp**!",
+        "tip": "Ẩn dụ \"hệ bánh răng truyền động nhân tốc độ\" giúp khái niệm đạo hàm hàm hợp $y'_x = y'_u \\cdot u'_x$ vốn trừu tượng trở nên dễ hiểu như trò chơi cơ khí, rồi dẫn vào bài: *\"Hành trình làm chủ mọi quy tắc từ hàm lũy thừa, lượng giác, mũ, lôgarit tới hàm hợp bắt đầu ngay tại Bài 32: Các quy tắc tính đạo hàm!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Vụ án Toán học sụp đổ trên bảng: Chứng minh \"$2x = 1$ với mọi $x$\" từ bẫy đạo hàm tích!",
+        "duration": "3 - 4 phút",
+        "props": "Viết to hai dòng biến đổi ngụy biện $(x^2)' = (x \\cdot x)' = (x)' \\cdot (x)' = 1 \\cdot 1 = 1$ lên giữa bảng.",
+        "script": "Cả lớp tập trung bắt lỗi một \"màn ảo thuật đen\" ngay trên bảng của thầy nhé! Ở tiết trước, bằng định nghĩa giới hạn chúng ta đã tự tay tính được đạo hàm của hàm số $y = x^2$ là $(x^2)' = 2x$, và đạo hàm của $y = x$ là $(x)' = 1$ — hai kết quả này đúng tuyệt đối $100\\%$! Hôm nay, ở chương Giới hạn ta từng quen tay tách *\"giới hạn của tích bằng tích các giới hạn\"*, nên một bạn học sinh suy luận tương tự cho đạo hàm: *\"Đạo hàm của tích chắc chắn bằng tích hai đạo hàm $(u \\cdot v)' = u' \\cdot v'$!\"*. Áp dụng thử ngay nhé: viết $x^2 = x \\cdot x$, suy ra $(x^2)' = (x)' \\cdot (x)' = 1 \\cdot 1 = 1$! Kết hợp hai vế ta thu được chân lý động trời: **$2x = 1$ đúng với mọi số thực $x$**, thay $x = 5$ vào hóa ra $10 = 1$?! Cả tòa lâu đài Toán học vừa sụp đổ chỉ vì một ngộ nhận quy tắc!",
+        "tip": "Dùng dấu gạch chéo phấn đỏ gạch bỏ dòng $(u \\cdot v)' = u' \\cdot v'$ để đóng đinh cảnh báo chống sai lầm phổ biến nhất chương Đạo hàm, rồi chốt vào đầu bài: *\"Vậy đạo hàm của tổng, hiệu, tích, thương và các hàm sơ cấp tuân theo những quy tắc nghiêm ngặt nào? Ta mở ngay Bài 32!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Thuật toán Backpropagation: Phép đạo hàm hàm hợp nuôi sống bộ não AI ChatGPT!",
+        "duration": "4 phút",
+        "props": "Vẽ sơ đồ mạng nơ-ron sâu gồm $3$ lớp nối tiếp nhau: Đầu vào $x \\to$ Lớp ẩn $u \\to$ Đầu ra sai số $L$.",
+        "script": "Các em có bao giờ thắc mắc làm thế nào những siêu trí tuệ nhân tạo như ChatGPT, Gemini hay hệ thống tự lái xe Tesla có thể \"tự học\" từ hàng tỷ bức ảnh và văn bản không? Nhiều người tưởng bên trong AI là phép thuật cao siêu nào đó, nhưng sự thật đáng kinh ngạc là trái tim huấn luyện mọi mạng nơ-ron sâu (Deep Learning) trên thế giới lại chạy bằng đúng một công thức trong Bài 32 Toán 11 hôm nay: **Quy tắc đạo hàm của hàm hợp**! Một mạng AI thực chất là hàng trăm lớp hàm số lồng vào nhau $y = f_{100}(f_{99}(\\dots f_1(x)))$. Mỗi khi AI đoán sai hình con mèo thành con chó, thuật toán **Lan truyền ngược (Backpropagation)** trên siêu chip NVIDIA sẽ nhân ngược chuỗi đạo hàm dây chuyền $y'_x = y'_u \\cdot u'_x$ xuyên qua hàng trăm lớp để chỉnh từng tham số giảm sai số! Học tốt bài hôm nay là các em đang chạm tay vào cốt lõi của kỷ nguyên AI đấy!",
+        "tip": "Kết nối trực tiếp quy tắc đạo hàm hàm hợp lớp 11 với thuật toán tỷ đô Backpropagation của AI tạo cảm hứng học tập bùng nổ cho học sinh, rồi dẫn vào Mục 1: *\"Để đủ sức giải mã những chuỗi hàm lồng nhau ấy, thầy trò mình khởi động từ bảng đạo hàm các hàm số sơ cấp đầu tiên!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-33",
+    "grade": "Toán 11",
+    "chapter": "Chương IX. Đạo hàm",
+    "lessonTitle": "Bài 33: Đạo hàm cấp hai",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thí nghiệm cốc nước trên lòng bàn tay: Đi nhanh phẳng lặng, giật nhẹ tràn ngay!",
+        "duration": "4 phút",
+        "props": "Một cốc nhựa trong suốt đựng khoảng $\\frac{2}{3}$ nước lọc đặt trên lòng bàn tay giáo viên.",
+        "script": "Các em quan sát thật kỹ mặt nước trong chiếc cốc thầy đang đặt trên lòng bàn tay nhé! Lần thứ nhất: thầy bước đi đều với tốc độ khá nhanh dọc suốt chiều dài bục giảng — vận tốc $v = s'(t)$ của cốc nước lúc này khác $0$ rõ rệt, nhưng các em nhìn mặt nước xem: phẳng lặng như tờ, không sánh ra ngoài một giọt! Lần thứ hai: thầy đang đi rất chậm thôi, nhưng bất ngờ thầy thúc tay tăng tốc vọt lên phía trước rồi phanh khựng lại! Ái chà — mặt nước lập tức chao nghiêng vọt thẳng lên mép cốc! Tại sao cốc nước hoàn toàn \"dửng dưng\" khi đi nhanh đều, nhưng lại phản ứng dữ dội ngay khoảnh khắc vận tốc **bị thay đổi đột ngột**? Nếu đạo hàm cấp một $s'(t)$ đo tốc độ thay đổi của quãng đường, thì công cụ toán học nào đo **tốc độ thay đổi của chính vận tốc**?",
+        "tip": "Thí nghiệm cốc nước cực kỳ an toàn, dễ làm ngay tại lớp và khắc họa trực diện bản chất vật lý của gia tốc $a(t) = v'(t)$, từ đó chốt mượt vào Mục 1 SGK: *\"Lấy đạo hàm thêm một lần nữa của hàm vận tốc $s'(t)$, ta bước sang khái niệm khép lại chương Giải tích 11 — Bài 33: Đạo hàm cấp hai!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Cú lật đổ trực giác $2.000$ năm của Newton: Lực sinh ra $s'(t)$ hay sinh ra $s''(t)$?",
+        "duration": "4 phút",
+        "props": "Viết công thức bất hủ $F = m \\cdot a = m \\cdot s''(t)$ đóng khung trang trọng trên bảng.",
+        "script": "Suốt gần hai thiên niên kỷ từ thời triết gia Aristotle, cả nhân loại đinh ninh một niềm tin nghe rất thuận tai: *\"Phải có lực đẩy liên tục thì vật mới giữ được vận tốc $v = s'(t)$; hết lực đẩy là vật dừng lại ngay!\"*. Nhưng khi Galileo cho hòn bi lăn trên máng nhẵn và Isaac Newton ngước nhìn các hành tinh bay vĩnh cửu trong chân không vũ trụ không cần ai đẩy, một cuộc cách mạng vĩ đại bậc nhất lịch sử khoa học đã nổ ra! Năm $1687$, trong kiệt tác *Principia*, Newton tuyên bố định luật II chấn động thế giới: lực tác dụng $F$ hoàn toàn không tỷ lệ với quãng đường $s(t)$, cũng chẳng tỷ lệ với vận tốc $s'(t)$, mà tỷ lệ thuận với **đạo hàm của đạo hàm** quãng đường theo thời gian — tức gia tốc $s''(t)$! Hóa ra mọi định luật điều khiển quỹ đạo tên lửa, vệ tinh và các thiên hà đều được viết bằng ngôn ngữ **Đạo hàm cấp hai**!",
+        "tip": "Liên môn Toán – Lý đầy tự hào giúp học sinh thấy công thức $F = ma$ học ở Vật lý lớp 10 nay lộ diện trọn vẹn bản chất Giải tích $F = m \\cdot s''(t)$, rồi dẫn vào đầu bài: *\"Vậy đạo hàm cấp hai được định nghĩa và ký hiệu chính thức ra sao trong Toán học? Thầy trò mình mở Mục 1 Bài 33!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Nghịch lý $900\\text{ km/h}$ êm ru vs $60\\text{ km/h}$ dính lưng ghế & Bản tin \"Tốc độ tăng giá đang giảm\"!",
+        "duration": "4 - 5 phút",
+        "props": "Ghi lên bảng hai câu đố nhanh: (1) Máy bay $900\\text{ km/h}$ vs Xe điện đề-pa $60\\text{ km/h}$; (2) \"Tốc độ tăng giá đang giảm\".",
+        "script": "Thầy có hai cái bẫy ngôn ngữ và cảm giác cực thú vị đố cả lớp! Câu một: Khi các em ngồi trên máy bay thương mại đang bay ổn định ở vận tốc khủng khiếp $900\\text{ km/h}$, các em rót ly nước uống êm ru không hề thấy gió giật hay ép ngực; nhưng ngồi trên chiếc xe điện VinFast vừa đạp thốc ga từ $0$ lên $60\\text{ km/h}$ trong $2$ giây, cả người các em lập tức bị ép dính chặt lưng vào ghế! Tại sao chạy $60\\text{ km/h}$ lại ép lưng mạnh hơn bay $900\\text{ km/h}$? Vì cơ thể con người hoàn toàn \"mù\" trước đạo hàm cấp một $s'(t)$, ta chỉ cảm nhận được $s''(t)$! Câu hai trên bản tin tài chính tối qua: *\"Tin vui: Tốc độ tăng giá thực phẩm tháng này đang giảm!\"* — nhiều người mừng rỡ tưởng giá rau thịt đã rẻ đi! Thật sự giá đang rẻ đi hay vẫn đang đắt thêm hả các em?",
+        "tip": "Giải mã nhanh câu bản tin kinh tế bằng dấu đạo hàm ($f'(t) > 0$ nên giá vẫn đắt thêm, nhưng $f''(t) < 0$ nên mức tăng dịu bớt) khiến cả lớp tâm phục khẩu phục độ sắc bén của Giải tích, rồi chốt: *\"Muốn đọc vị cả chuyển động lẫn xu hướng kinh tế ở tầng sâu thứ hai ấy, ta vào ngay Định nghĩa Đạo hàm cấp hai!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Túi khí ô tô bung trong $0,03$ giây và Cảnh báo té ngã trên Apple Watch",
+        "duration": "3 - 4 phút",
+        "props": "Chiếc điện thoại thông minh trên tay giáo viên và phác nhanh xung nhọn đồ thị $s''(t)$ khi va chạm.",
+        "script": "Ngay bên trong chiếc điện thoại thông minh trên tay thầy hay chiếc đồng hồ đeo tay thông minh đều gắn một con chip vi cơ điện tử bé bằng hạt gạo gọi là **Cảm biến gia tốc kế (MEMS Accelerometer)** — một cỗ máy đo đạo hàm cấp hai $s''(t)$ theo thời gian thực! Trên ô tô hiện đại, làm sao túi khí phân biệt được lúc tài xế đạp phanh gấp bình thường ở tốc độ $80\\text{ km/h}$ với lúc xe đâm va chạm ở tốc độ $50\\text{ km/h}$ để quyết định kích nổ túi khí chỉ trong $0,03$ giây cứu mạng người lái? Bộ vi xử lý hoàn toàn không nhìn vào vận tốc $s'(t)$ lớn hay nhỏ, mà liên tục lấy đạo hàm bậc hai $a(t) = s''(t)$! Khi phanh gấp, $|s''(t)|$ chỉ khoảng $8\\text{ m/s}^2$; nhưng khi va chạm cứng, vận tốc tụt về $0$ trong vài phần nghìn giây làm $|s''(t)|$ vọt lên hàng trăm $\\text{m/s}^2$ — tín hiệu kích nổ lập tức được phát đi!",
+        "tip": "Liên hệ trực tiếp với cảm biến trong smartphone và túi khí an toàn ô tô tạo điểm nhấn công nghệ hiện đại, rồi dẫn thẳng vào bài học: *\"Để tự tay tính toán những đại lượng đạo hàm bậc cao quyết định sự an toàn ấy, thầy trò mình cùng khám phá Bài 33: Đạo hàm cấp hai!\"*"
+      }
+    ]
+  }
+]

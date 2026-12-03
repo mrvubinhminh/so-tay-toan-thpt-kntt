@@ -1,0 +1,82 @@
+[
+  {
+    "lessonId": "10-26",
+    "grade": "Toán 10",
+    "chapter": "Chương IX. Tính xác suất theo định nghĩa cổ điển",
+    "lessonTitle": "Bài 26: Biến cố và định nghĩa cổ điển của xác suất",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Chiếc hộp bí ẩn 5 viên phấn màu và thước đo của sự tình cờ",
+        "duration": "4 phút",
+        "props": "Một hộp giấy kín đựng 4 viên phấn vàng và 1 viên phấn đỏ cùng kích thước, kèm 1 viên xúc xắc cân đối",
+        "script": "Trên tay thầy là chiếc hộp kín chứa $4$ viên phấn vàng và $1$ viên phấn đỏ giống hệt nhau về kích thước. Thầy lắc đều hộp rồi mời một bạn nhắm mắt lấy ngẫu nhiên $1$ viên phấn. Trước khi bạn mở tay, thầy hỏi cả lớp: Có ai dám cam đoan chắc chắn $100\\%$ bạn đang nắm phấn vàng không? Không thể chắc chắn được, vì hoàn toàn có thể bốc trúng viên phấn đỏ duy nhất kia! Đó là đặc trưng của phép thử ngẫu nhiên. Thế nhưng nếu phải dự đoán màu phấn để nhận thưởng, các em chọn màu vàng hay màu đỏ? Chắc chắn cả lớp đều chọn màu vàng! Vì sao trước sự việc ngẫu nhiên chưa ngã ngũ, lý trí lại đo được cơ hội màu vàng cao gấp $4$ lần màu đỏ ($\\frac{4}{5}$ so với $\\frac{1}{5}$)? Toán học đã thuần hóa sự ngẫu nhiên như thế đấy!",
+        "tip": "Cho học sinh mở tay kiểm chứng viên phấn vừa rút tạo sự hào hứng, rồi chỉ ra $5$ viên phấn đều có cơ hội được rút như nhau. Chốt chuyển tiếp: \"Để đo lường chính xác khả năng xảy ra của mọi hiện tượng ngẫu nhiên, trước hết ta cần trang bị bộ từ vựng cốt lõi mở đầu Chương IX — Bài 26: Phép thử ngẫu nhiên, không gian mẫu và biến cố!\""
+      },
+      {
+        "type": "story",
+        "title": "Mùa hè năm 1654: Ván cược dang dở khai sinh ra ngành Toán học của tương lai",
+        "duration": "4 phút",
+        "props": "Sơ đồ tỉ số ván đấu trên bảng: Kỳ thủ A ($2$ ván thắng) — Kỳ thủ B ($1$ ván thắng), chạm $3$ ăn trọn $64$ đồng vàng",
+        "script": "Các em có tin rằng nhánh Toán học làm trụ cột cho AI hôm nay lại chào đời từ một ván chơi dang dở mùa hè năm $1654$ không? Khi đó, Chevalier de Méré mang tới hỏi Blaise Pascal bài toán 'Chia tiền cược': Hai kỳ thủ ngang sức mỗi người góp $32$ đồng vàng vào quỹ thưởng $64$ đồng, giao kèo ai thắng trước $3$ ván sẽ ẵm trọn giải. Đang lúc A dẫn $2 - 1$ thì xảy ra việc khẩn cấp buộc phải dừng cuộc đấu! Chia $64$ đồng vàng sao cho công bằng đây? Chia đôi $32 - 32$ thì thiệt người đang dẫn, chia theo tỉ số $2 : 1$ cũng bất hợp lý vì A chỉ cần thắng $1$ ván nữa là dứt điểm! Loạt thư từ giữa Pascal và Pierre de Fermat phân tích các kịch bản tương lai (chia tỉ lệ $3 : 1$) đã khai sinh Lý thuyết Xác suất!",
+        "tip": "Vẽ nhanh 2 nhánh kịch bản tối đa 2 ván tiếp theo để học sinh thấy chỉ có 1 trường hợp B thắng liên tiếp 2 ván mới lật ngược thế cờ ($\\frac{1}{4}$). Chốt chuyển tiếp: \"Ý tưởng đếm mọi kịch bản đồng khả năng của tương lai mà Pascal và Fermat khởi xướng chính là Không gian mẫu $\\Omega$ và Định nghĩa cổ điển của xác suất trong Bài 26!\""
+      },
+      {
+        "type": "trap",
+        "title": "Ảo giác '50 - 50' và sai lầm lịch sử khi tung đồng thời hai đồng xu!",
+        "duration": "4 - 5 phút",
+        "props": "Hai đồng xu phân biệt (Xu 1 và Xu 2 khác màu) thực hành tung trực tiếp trên bàn giáo viên",
+        "script": "Các em hẳn từng nghe câu nói vui: 'Sáng mai ra đường xác suất gặp khủng long là $50\\%$, vì chỉ có hai khả năng: gặp hoặc không gặp!'. Nghe hài hước thế nhưng ngay cả nhà toán học danh tiếng thế kỷ XVIII D'Alembert cũng từng vấp phải bẫy tương tự khi xét phép thử tung đồng thời hai đồng xu cân đối! Ông đếm thấy $3$ trạng thái: hai mặt ngửa, hai mặt sấp, hoặc một sấp một ngửa — rồi kết luận xác suất cả hai cùng ngửa là $\\frac{1}{3}$! Lập luận này sai ở đâu các em? Hãy nhìn hai đồng xu khác màu trên tay thầy: trạng thái 'một sấp một ngửa' thực ra gộp tới $2$ kết quả rời nhau là $(S, N)$ và $(N, S)$, nên không gian mẫu $\\Omega$ có $4$ phần tử đồng khả năng chứ không phải $3$, và xác suất đúng phải là $\\frac{1}{4}$!",
+        "tip": "Tung thử hoặc xếp 4 trường hợp $(N, N), (N, S), (S, N), (S, S)$ ngay trên bàn để khắc sâu điều kiện tiên quyết: mọi kết quả trong $\\Omega$ phải 'đồng khả năng'. Chốt chuyển tiếp: \"Vậy làm sao xác định đúng không gian mẫu $\\Omega$, biến cố $A$, biến cố đối $\\overline{A}$ và điều kiện áp dụng công thức $P(A) = \\frac{n(A)}{n(\\Omega)}$? Ta vào ngay Bài 26!\""
+      },
+      {
+        "type": "tech",
+        "title": "Bản tin 'Xác suất mưa 80%' trên điện thoại và bài toán định phí Bảo hiểm, AI",
+        "duration": "4 phút",
+        "props": "Hình phác giao diện ứng dụng thời tiết báo 'Khả năng mưa 80%' và cơ chế dự đoán từ của AI",
+        "script": "Sáng nay mở ứng dụng thời tiết trên điện thoại, em thấy dòng chữ: 'Chiều nay tại khu vực trường học xác suất mưa là $80\\%$'. Nhiều người hiểu lầm rằng trời sẽ mưa suốt $80\\%$ thời gian buổi chiều, hoặc $80\\%$ sân trường bị mưa ướt còn $20\\%$ sân trường khô ráo! Thực chất trong khí tượng học, con số $80\\%$ (tức $P(A) = 0{,}8$) cho biết trong các kịch bản khí quyển tương đồng mà siêu máy tính mô phỏng, có $80\\%$ kịch bản xảy ra biến cố mưa tại điểm đo đó! Xa hơn nữa, ngành Bảo hiểm dùng xác suất rủi ro để tính phí bảo hiểm y tế; nhà máy bán dẫn dùng xác suất kiểm định lô chip; và ngay cả các mô hình AI như ChatGPT khi viết câu trả lời cũng đang tính xác suất chọn từ tiếp theo hợp ngữ cảnh nhất!",
+        "tip": "Cách giải nghĩa hóm hỉnh về '80% sân trường bị ướt' luôn giúp lớp học hào hứng và hiểu sâu bản chất xác suất của một biến cố. Chốt chuyển tiếp: \"Hành trình chinh phục ngôn ngữ của dữ liệu, tài chính và AI bắt đầu ngay từ những viên gạch đầu tiên hôm nay — Bài 26: Biến cố và định nghĩa cổ điển của xác suất!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-27",
+    "grade": "Toán 10",
+    "chapter": "Chương IX. Tính xác suất theo định nghĩa cổ điển",
+    "lessonTitle": "Bài 27: Thực hành tính xác suất theo định nghĩa cổ điển",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thương vụ khảo sát trực tiếp: Có cặp đôi nào trùng ngày sinh trong lớp mình?",
+        "duration": "4 - 5 phút",
+        "props": "Kẻ nhanh 12 cột từ Tháng 1 đến Tháng 12 trên bảng để học sinh đọc ngày sinh kiểm chứng tại chỗ",
+        "script": "Một năm thường có $365$ ngày, trong khi lớp chúng ta chỉ khoảng $40$ đến $45$ bạn — chưa bằng một phần tám số ngày trong năm. Trước khi khảo sát thật, thầy hỏi trực giác cả lớp nhé: Theo các em, xác suất trong phòng này có ít nhất hai bạn trùng cả ngày sinh lẫn tháng sinh liệu có vượt nổi $50\\%$ không? Đa số đều đoán chỉ tầm $15\\%$ thôi đúng không? Thế nhưng bằng công cụ của bài hôm nay, thầy khẳng định khả năng đó vượt trên $89\\%$! Kiểm chứng ngay nhé: các bạn sinh tháng $1$ đọc to ngày sinh, tiếp đến tháng $2$, tháng $3$... Đấy, mới dò vài tháng đã lộ diện cặp đôi trùng sinh nhật rồi! Vì sao đếm trực tiếp các cặp trùng thì rối như tơ vò, mà lật ngược sang đếm biến cố đối 'không ai trùng ai' lại ra ngay?",
+        "tip": "Thực hiện khảo sát ngày sinh thật của học sinh theo từng tháng (với lớp trên $40$ em, gần như $90\\%$ tiết dạy đều bắt gặp cặp trùng ngày sinh gây tiếng reo kinh ngạc!). Chốt chuyển tiếp: \"Chiến thuật 'đi đường vòng' qua công thức biến cố đối $P(\\overline{A}) = 1 - P(A)$ kết hợp sơ đồ hình cây và tổ hợp sẽ được thầy trò mình rèn luyện sắc bén trong Bài 27: Thực hành tính xác suất theo định nghĩa cổ điển!\""
+      },
+      {
+        "type": "story",
+        "title": "Canh bạc thua lỗ khó hiểu của Chevalier de Méré và sức mạnh của biến cố đối",
+        "duration": "4 phút",
+        "props": "Bảng so sánh hai trò chơi xúc xắc lịch sử: Trò 1 ($4$ lần gieo $1$ xúc xắc) và Trò 2 ($24$ lần gieo $2$ xúc xắc)",
+        "script": "Trở lại câu chuyện của hiệp sĩ Chevalier de Méré thế kỷ XVII: ông thắng lớn khi đặt cược 'Gieo $1$ xúc xắc $4$ lần liên tiếp sẽ xuất hiện ít nhất một lần mặt $6$ chấm'. Thừa thắng xông lên, ông suy luận theo tỉ lệ: một xúc xắc $6$ mặt cần $4$ lần gieo, vậy hai xúc xắc có $36$ kết quả thì gieo $24$ lần (do $\\frac{4}{6} = \\frac{24}{36}$) ắt hẳn cơ hội ra 'ít nhất một lần đôi $6$ chấm' phải y hệt nhau! Nào ngờ càng chơi trò thứ hai ông càng lỗ nặng, đành viết thư hỏi Blaise Pascal. Dùng biến cố đối $P(A) = 1 - P(\\overline{A})$, Pascal chỉ ra ngay: ở trò đầu xác suất thắng là $1 - (\\frac{5}{6})^4 \\approx 51{,}8\\%$ (trên $50\\%$), còn trò sau chỉ đạt $1 - (\\frac{35}{36})^{24} \\approx 49{,}1\\%$ (dưới $50\\%$)! Khoảng lệch nhỏ ấy đã đảo ngược thắng bại!",
+        "tip": "Cho học sinh thấy nếu đếm trực tiếp số lần xuất hiện đôi $6$ chấm trong $24$ lần gieo thì gần như bất khả thi bằng tay, nhưng dùng biến cố đối 'cả $24$ lần đều không ra đôi $6$' thì chỉ tốn một phép lũy thừa. Chốt chuyển tiếp: \"Đó chính là uy lực của phương pháp sử dụng biến cố đối và quy tắc đếm mà chúng ta sẽ thực hành chuyên sâu trong Bài 27!\""
+      },
+      {
+        "type": "trap",
+        "title": "Cái bẫy chữ 'Ít nhất một' và lỗi đếm chồng chéo làm xác suất vượt quá $1$!",
+        "duration": "4 phút",
+        "props": "Viết đề bài ngắn lên bảng: Hộp có 5 bi đỏ, 4 bi xanh; lấy ngẫu nhiên cùng lúc 3 viên. Tính xác suất có ít nhất 1 bi đỏ",
+        "script": "Trên bảng là bài toán kinh điển từng làm 'ngã ngựa' nhiều học sinh giỏi: Hộp gồm $5$ bi đỏ và $4$ bi xanh, lấy ngẫu nhiên đồng thời $3$ viên; tính xác suất lấy được ít nhất $1$ bi đỏ. Một bạn xung phong giải cực nhanh: 'Không gian mẫu $n(\\Omega) = C_9^3 = 84$. Để chắc chắn có ít nhất $1$ bi đỏ, bước một em chọn $1$ viên đỏ có $5$ cách, bước hai chọn $2$ viên tùy ý trong $8$ viên còn lại có $C_8^2 = 28$ cách; nhân lại tử số bằng $5 \\times 28 = 140$, suy ra xác suất $P = \\frac{140}{84} > 1$!'. Cả lớp bắt bệnh xem bạn sai ở đâu mà xác suất vượt cả $100\\%$ thế kia? Tách hai bước như vậy đã đếm lặp thứ tự giữa các viên bi đỏ trong khi mẫu số $C_9^3$ là tổ hợp không thứ tự!",
+        "tip": "Viết minh họa bộ $3$ viên gồm $2$ đỏ $1$ xanh $\\{R_1, R_2, B_1\\}$ bị đếm hai lần ở $(R_1; \\{R_2, B_1\\})$ và $(R_2; \\{R_1, B_1\\})$ để học sinh thấy rõ lỗi trùng lặp. Chốt chuyển tiếp: \"Để không bao giờ đếm trùng hay bỏ sót các trường hợp $1$ đỏ, $2$ đỏ, $3$ đỏ, chúng ta cùng nắm vững hai quy trình chuẩn mực trong Bài 27: dùng sơ đồ hình cây và dùng biến cố đối!\""
+      },
+      {
+        "type": "tech",
+        "title": "Kỹ thuật dự phòng an toàn máy bay thương mại: Con số $99{,}9999999\\%$ đến từ đâu?",
+        "duration": "4 phút",
+        "props": "Sơ đồ khối 3 máy tính điều khiển bay hoạt động song song độc lập $C_1, C_2, C_3$ trên máy bay hiện đại",
+        "script": "Vì sao máy bay thương mại là phương tiện giao thông an toàn bậc nhất thế giới dù mọi vi mạch điện tử đều có xác suất hỏng nhất định? Giả sử trên một chuyến bay, xác suất một máy tính điều khiển bay gặp sự cố là $0{,}001$ (cứ $1000$ chuyến có $1$ lần lỗi — vẫn quá nguy hiểm!). Thay vì chế tạo cỗ máy không bao giờ hỏng vốn bất khả thi, các kỹ sư hàng không lắp đặt $3$ hệ thống máy tính độc lập chạy song song dự phòng cho nhau: chuyến bay vẫn an toàn tuyệt đối chừng nào còn ít nhất $1$ trong $3$ hệ thống hoạt động bình thường! Nhờ biến cố đối 'cả $3$ máy tính đồng loạt hỏng cùng lúc' có xác suất $(0{,}001)^3 = 10^{-9}$, độ tin cậy an toàn vọt lên $1 - 10^{-9} = 99{,}9999999\\%$! Toán xác suất bảo vệ sinh mạng con người kỳ diệu thế đấy!",
+        "tip": "Vẽ nhanh sơ đồ hình cây nhánh 'Hoạt động tốt / Gặp lỗi' của 3 hệ thống độc lập để kết nối hai công cụ chủ đạo của bài học. Chốt chuyển tiếp: \"Từ sơ đồ hình cây trực quan đến công thức biến cố đối sắc sảo, thầy trò mình cùng bắt tay giải quyết trọn vẹn các bài toán thực hành trong Bài 27!\""
+      }
+    ]
+  }
+]

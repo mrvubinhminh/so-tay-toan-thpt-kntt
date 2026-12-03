@@ -1,0 +1,122 @@
+[
+  {
+    "lessonId": "12-11",
+    "grade": "Toán 12",
+    "chapter": "Chương IV. Nguyên hàm và tích phân",
+    "lessonTitle": "Bài 11: Nguyên hàm",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách \"Chiếc công-tơ-mét bị dán kín ODO\": Biết vận tốc tức thời, khôi phục quãng đường thế nào?",
+        "duration": "4 phút",
+        "props": "Vẽ mặt đồng hồ xe máy trên bảng: kim tốc độ chỉ $v(t) = 2t\\text{ (m/s)}$, còn ô hiển thị vị trí $s(t)$ bị dán giấy nhớ che kín.",
+        "script": "Các em nhìn lên mặt đồng hồ xe máy đặc biệt trên bảng: ô báo vị trí $s(t)$ đã bị thầy dán giấy che kín, chỉ còn kim vận tốc hoạt động và cho biết tại mỗi thời điểm $t$ giây, vận tốc tức thời là $v(t) = 2t\\text{ (m/s)}$. Năm lớp 11, bài toán đi xuôi quá quen thuộc: biết vị trí $s(t)$, lấy đạo hàm $s'(t)$ là ra vận tốc $v(t)$. Hôm nay thầy lật ngược bài toán lại: Biết $s'(t) = 2t$, đố cả lớp lột miếng giấy che ra để khôi phục hàm vị trí $s(t)$! Bạn bàn đầu đoán $s(t) = t^2$; bạn bàn cuối bảo xe xuất phát cách cổng trường $5\\text{ m}$ nên $s(t) = t^2 + 5$; bạn khác bảo $t^2 + 100$! Kiểm tra đạo hàm thì tất cả đều ra đúng $2t$! Tại sao đi xuôi chỉ có một đạo hàm, mà đi ngược lại mọc ra cả một \"đại gia đình\" hàm số?",
+        "tip": "Ghi dọc ba đáp án $t^2$, $t^2 + 5$, $t^2 + 100$ trên bảng rồi lấy đạo hàm mũi tên chụm về chung $2t$ để học sinh tự ngộ ra vai trò của hằng số $C$, rồi chuyển mượt: *\"Phép toán lội ngược dòng đạo hàm để tìm lại cả họ hàm số gốc kèm hằng số $C$ ấy mang tên Nguyên hàm — ta mở Mục 1: Nguyên hàm của một hàm số!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Dấu chân trên tuyết, cuộc chiến Newton – Leibniz và bí ẩn ký hiệu chữ $S$ kéo dài $\\int$",
+        "duration": "4 phút",
+        "props": "Viết ký hiệu cổ $\\int f(x)\\,\\mathrm{d}x$ thật lớn, nghệ thuật như nét bút lông thế kỷ XVII ở chính giữa bảng.",
+        "script": "Hãy tưởng tượng sáng mùa đông thức dậy, thám tử Sherlock Holmes thấy hàng dấu chân in trên tuyết. Nhìn độ sải bước và độ lún tại mỗi thời điểm, ông tính được ngay vận tốc chạy của kẻ trộm — đó là phép **vi phân** (đạo hàm). Nhưng muốn dựng lại toàn bộ hành trình kẻ trộm đi từ đâu tới đâu dựa trên vận tốc ấy, nhân loại đã phải chờ tới cuối thế kỷ XVII với hai bộ óc vĩ đại độc lập nhau: Isaac Newton ở Anh và Gottfried Leibniz ở Đức! Ngày $29/10/1675$, trong bản thảo viết tay dưới ánh nến, Leibniz lần đầu tiên kéo dài chữ cái $S$ đầu của từ Latinh *Summa* thành ký hiệu thanh mảnh $\\int$ ghép với vi phân $\\mathrm{d}x$ để chỉ phép toán ngược của đạo hàm! Ký hiệu $\\int f(x)\\,\\mathrm{d}x$ các em viết hôm nay chính là di sản $350$ năm tuổi mở ra kỷ nguyên Giải tích hiện đại!",
+        "tip": "Vừa kể vừa tô đậm nét uốn chữ $S$ thành dấu $\\int$ để học sinh không còn thấy ký hiệu mới xa lạ mà hiểu rõ nguồn gốc lịch sử của nó, rồi dẫn vào bài: *\"Hàm số $F(x)$ tìm được từ bài toán ngược của Newton và Leibniz được định nghĩa chặt chẽ ra sao? Thầy trò ta vào ngay Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Màn ảo thuật chứng minh \"$0 = 1$\" làm cả lớp sững sờ và cú bẫy kinh điển bỏ quên hằng số $+C$!",
+        "duration": "4 phút",
+        "props": "Viết song song hai hàm số $F_1(x) = \\sin^2 x$ và $F_2(x) = -\\cos^2 x$ lên bảng để gài bẫy tranh luận.",
+        "script": "Cả lớp nhìn kĩ màn \"ảo thuật Toán học\" trên bảng xem thầy đánh tráo ở dòng nào nhé! Xét hai hàm số $F_1(x) = \\sin^2 x$ và $F_2(x) = -\\cos^2 x$. Ta lấy đạo hàm kiểm tra nào: $(\\sin^2 x)' = 2\\sin x \\cos x = \\sin 2x$; còn $(-\\cos^2 x)' = -2\\cos x(-\\sin x) = \\sin 2x$! Cả hai cùng có đạo hàm bằng đúng $\\sin 2x$. Một bạn lập luận rất \"hợp lý\": Vì cả $F_1(x)$ và $F_2(x)$ đều là kết quả đi ngược đạo hàm của $\\sin 2x$, nên chắc chắn chúng phải bằng nhau: $\\sin^2 x = -\\cos^2 x \\Leftrightarrow \\sin^2 x + \\cos^2 x = 0 \\Leftrightarrow 1 = 0$! Ơ kìa, hằng đẳng thức lượng giác sụp đổ sao?! Ai phát hiện ra \"kẻ tàng hình\" đã bị phép đạo hàm xóa sạch dấu vết khiến $1$ biến thành $0$? Chính việc quên hằng số $+C$ sẽ khiến các em mất điểm oan đấy!",
+        "tip": "Để học sinh reo lên khi phát hiện $\\sin^2 x - (-\\cos^2 x) = 1$ chính là hằng số $C = 1$ bị đạo hàm biến thành $0$, khắc sâu phản xạ \"họ nguyên hàm phải có $+C$\", rồi chốt vào Mục 1 SGK: *\"Tại sao hai nguyên hàm bất kỳ của cùng một hàm số trên khoảng $K$ chỉ sai khác nhau một hằng số $C$? Ta vào Định nghĩa và Định lí 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Tàu ngầm hạt nhân dưới đáy đại dương & Xe tự hành trong hầm núi định vị thế nào khi mất sạch GPS?",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ sơ đồ chuỗi chip dẫn đường quán tính: Cảm biến gia tốc $a(t) \\to v(t) \\to s(t)$ bằng hai lần lấy nguyên hàm trên bảng.",
+        "script": "Khi tàu ngầm lặn sâu $300\\text{ m}$ dưới mặt biển hay xe ô tô tự hành lao vào hầm Hải Vân dài hơn $6\\text{ km}$, toàn bộ tín hiệu vệ tinh GPS lập tức tắt ngúm! Vậy máy tính trên tàu làm cách nào vẫn biết chính xác mình đang ở tọa độ nào từng giây một? Bí mật nằm ở **Hệ thống dẫn đường quán tính INS** (*Inertial Navigation System*): bên trong con chip có cảm biến gia tốc kế liên tục đo gia tốc $a(t)$. Vì $a(t) = v'(t)$ và $v(t) = s'(t)$, vi xử lý phải thực hiện liên tiếp hai phép **nguyên hàm**: từ $a(t)$ khôi phục vận tốc $v(t)$, rồi từ $v(t)$ khôi phục vị trí $s(t)$! Đặc biệt, nếu trước khi lặn tàu không nạp chuẩn tọa độ xuất phát ban đầu để khóa chặt hằng số $+C$, tàu ngầm sẽ trôi lệch hàng chục kilômét và đâm vào núi ngầm ngay!",
+        "tip": "Liên hệ chuỗi $s(t) \\to v(t) \\to a(t)$ bằng đạo hàm của Vật lý với chuỗi ngược lại bằng nguyên hàm kèm điều kiện đầu tìm $C$, rồi dẫn thẳng vào đầu Bài 11: *\"Chìa khóa toán học đứng sau mọi hệ thống dẫn đường quán tính ấy chính là khái niệm Nguyên hàm — chúng ta bắt đầu Mục 1!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-12",
+    "grade": "Toán 12",
+    "chapter": "Chương IV. Nguyên hàm và tích phân",
+    "lessonTitle": "Bài 12: Tích phân",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thí nghiệm xấp thẻ giấy trên bảng: Đo diện tích mảnh đất ven sông uốn lượn chỉ bằng các hình chữ nhật!",
+        "duration": "4 phút",
+        "props": "Một tấm bìa cắt hình thang cong dưới parabol gắn nam châm lên bảng và các dải bìa hình chữ nhật rộng bằng nhau.",
+        "script": "Trên bảng thầy gắn một mô hình mảnh đất ven sông: ba cạnh là đoạn thẳng vuông góc rất đẹp, nhưng cạnh bờ sông phía trên lại uốn cong mềm mại theo hàm số $y = f(x)$ từ mốc $x = a$ đến $x = b$. Mọi công thức diện tích tam giác, hình thang thời cấp hai đều bó tay vì cạnh trên bị cong! Thầy đố cả lớp dùng chính những dải giấy hình chữ nhật phẳng phiu trên tay thầy để đo diện tích mảnh đất này. Nếu thầy chia đáy $[a; b]$ thành $4$ phần và ghép $4$ cột chữ nhật lên, phần mép trên vẫn lồi lõm hình bậc thang sai số khá lớn. Vậy nếu thầy chẻ nhỏ thành $20$ cột, $1.000$ cột, rồi cho số cột $n \\to +\\infty$ mảnh như sợi tơ thì sao? Những bậc thang răng cưa biến mất, ôm khít lấy đường cong một cách hoàn hảo!",
+        "tip": "Đặt trực tiếp $4$ dải chữ nhật lên hình thang cong rồi vẽ thêm vạch chia đôi liên tiếp để học sinh thấy trực quan giới hạn diện tích $S$, sau đó chuyển thẳng vào Mục 1a SGK: *\"Hình phẳng đặc biệt vừa xuất hiện gọi là hình thang cong, và giới hạn tổng diện tích các dải chữ nhật ấy dẫn ta tới Khái niệm tích phân — mời cả lớp mở Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Cây cầu thế kỷ Newton – Leibniz: Biến phép cộng vô hạn lát cắt thành phép trừ vỏn vẹn hai con số $F(b) - F(a)$!",
+        "duration": "4 - 5 phút",
+        "props": "Vẽ đối xứng hai bên bảng: Bên trái là Archimedes cộng hàng trăm mảnh nhỏ; bên phải là biểu thức gọn ghẽ $F(b) - F(a)$.",
+        "script": "Hơn $2.200$ năm trước, thiên tài Archimedes xứ Syracuse đã dùng \"phương pháp vét cạn\" chia nhỏ hình parabol thành vô hạn mảnh để tính diện tích — một kỳ công tốn hàng tuần lễ tính toán cực nhọc cho mỗi hình riêng lẻ! Suốt gần hai thiên niên kỷ, nhân loại tin rằng bài toán vẽ tiếp tuyến (đạo hàm) và bài toán tính diện tích hình cong là hai ốc đảo xa lạ chẳng hề liên quan. Cho đến cuối thế kỷ XVII, Isaac Newton và Gottfried Leibniz đã bắc một cây cầu kỳ diệu chấn động lịch sử Toán học: Thay vì phải cộng giới hạn hàng triệu hình chữ nhật hẹp, ta chỉ cần tìm một nguyên hàm $F(x)$ của $f(x)$ rồi lấy giá trị đầu mút cuối trừ đầu mút đầu $F(b) - F(a)$! Đáng kinh ngạc hơn, mọi hằng số $+C$ đều tự động triệt tiêu sạch: $(F(b) + C) - (F(a) + C) = F(b) - F(a)$!",
+        "tip": "Viết rõ phép trừ $(F(b) + C) - (F(a) + C)$ rồi gạch chéo hai chữ $C$ trên bảng để học sinh vỡ òa vì sao tích phân không phụ thuộc cách chọn nguyên hàm, rồi dẫn vào bài: *\"Định lí cơ bản nối liền diện tích hình thang cong với nguyên hàm ấy được xây dựng như thế nào? Ta vào Mục 1: Khái niệm tích phân!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Chiếc drone bay suốt $4$ giây mà tích phân vận tốc bằng $0$?! Cú lừa \"Tích phân lúc nào cũng dương\"",
+        "duration": "4 phút",
+        "props": "Vẽ trục tọa độ thẳng đứng và đồ thị vận tốc $v(t) = 4 - 2t$ cắt trục hoành tại $t = 2$ trên đoạn $[0; 4]$.",
+        "script": "Nhiều bạn vừa nghe tích phân xuất phát từ bài toán diện tích hình thang cong liền đinh ninh trong đầu: *\"Đã là diện tích thì tích phân $\\int_a^b f(x)\\,\\mathrm{d}x$ lúc nào cũng phải ra số dương!\"* Cẩn thận sập bẫy lớn nhé! Hãy xét một chiếc flycam bay thẳng đứng theo vận tốc $v(t) = 4 - 2t\\text{ (m/s)}$ từ $t = 0$ đến $t = 4$ giây. Một nguyên hàm của $4 - 2t$ là $F(t) = 4t - t^2$. Khi lấy $F(4) - F(0)$, kết quả ra tròn trĩnh số $0$! Thậm chí xét từ $t = 2$ đến $t = 4$, kết quả còn ra $-4$ âm hẳn hoi! Ủa, chiếc flycam quay cánh quạt vù vù suốt $4$ giây, rõ ràng đi lên $4\\text{ m}$ rồi lùi xuống $4\\text{ m}$ tổng quãng đường $8\\text{ m}$, sao tích phân lại báo bằng $0$? Sự khác biệt sinh tử giữa **độ dịch chuyển** và **quãng đường** nằm ở đâu?",
+        "tip": "Tô phấn xanh tam giác phía trên trục hoành ($+4$) và phấn đỏ tam giác phía dưới trục hoành ($-4$) để học sinh phân biệt rạch ròi tích phân có dấu với diện tích/quãng đường có trị tuyệt đối, rồi chốt vào bài: *\"Để nắm thật chắc bản chất định nghĩa $\\int_a^b f(x)\\,\\mathrm{d}x$ với hàm $f(x)$ bất kỳ âm hay dương, thầy trò ta vào ngay Mục 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Từ công tơ điện tử EVN trong nhà bạn đến chỉ số sống còn $\\text{AUC}$ định liều thuốc kháng sinh trong Y học",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh đường cong nồng độ thuốc trong máu $C(t)$ tăng vọt sau khi tiêm rồi giảm dần trong $24$ giờ.",
+        "script": "Tích phân không hề nằm yên trong sách vở mà đang âm thầm vận hành ngay trong ngôi nhà và cơ thể các em! Mỗi tối gia đình em bật điều hòa, bếp từ, bình nóng lạnh làm công suất tiêu thụ điện $P(t)$ nhảy múa liên tục từng giây; chiếc công tơ điện tử thông minh đầu ngõ chính là một máy tính **tích phân** $\\int_{t_1}^{t_2} P(t)\\,\\mathrm{d}t$ để chốt ra số chữ điện $\\text{kWh}$ cuối tháng! Trong Y học lâm sàng còn gay cấn hơn: khi tiêm thuốc đặc trị cho bệnh nhân, nồng độ thuốc trong máu $C(t)$ tăng lên đỉnh rồi đào thải dần. Các bác sĩ dược động học bắt buộc phải tính tích phân $\\int_0^{24} C(t)\\,\\mathrm{d}t$ — gọi là chỉ số **$\\text{AUC}$** (*Area Under the Curve*) — để đảm bảo tổng lượng thuốc tiếp xúc đủ tiêu diệt vi khuẩn mà không vượt ngưỡng gây suy thận!",
+        "tip": "Nhấn mạnh quy luật vàng của khoa học \"khi đại lượng thay đổi liên tục theo thời gian, phép nhân thông thường phải nhường chỗ cho phép tích phân\", rồi chuyển mượt: *\"Công cụ toán học vạn năng tính tổng tích lũy liên tục ấy bắt đầu từ bài toán diện tích hình thang cong — ta mở Bài 12: Tích phân!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-13",
+    "grade": "Toán 12",
+    "chapter": "Chương IV. Nguyên hàm và tích phân",
+    "lessonTitle": "Bài 13: Ứng dụng hình học của tích phân",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Màn biến hóa $360^\\circ$ trên bục giảng: Từ mảnh bìa phẳng xoay vút thành chiếc bình gốm Bát Tràng!",
+        "duration": "4 phút",
+        "props": "Một mảnh bìa cứng cắt theo đường cong dáng bình gốm dán cố định vào thân cây bút bi (hoặc chiếc đèn lồng giấy xếp mở tròn $360^\\circ$).",
+        "script": "Cả lớp hướng mắt lên đạo cụ nhỏ trên tay thầy nhé! Lúc đứng yên, mảnh bìa gắn dọc thân cây bút này chỉ là một hình phẳng hai chiều giới hạn bởi đường cong $y = f(x)$ và trục bút $Ox$. Nhưng bây giờ thầy đặt thân bút giữa hai lòng bàn tay và vê tròn thật nhanh $360^\\circ$ — nhìn kìa, trước mắt chúng ta vừa hiện lên không ảnh của một chiếc **bình gốm Bát Tràng** tròn xoay ba chiều tuyệt đẹp! Nếu tưởng tượng chiếc bình đặc này được ghép từ hàng trăm lát cắt đĩa tròn mỏng dính xếp chồng lên nhau dọc theo trục bút, mỗi lát cắt tại hoành độ $x$ là một hình tròn có bán kính chính bằng tung độ $|f(x)|$! Từ diện tích hình phẳng hai chiều đến thể tích chiếc bình ba chiều, tích phân sẽ giải quyết gọn đẹp chỉ trong một dòng công thức như thế nào?",
+        "tip": "Xoay nhanh cây bút gắn bìa cong (hoặc mở bung đèn lồng giấy xếp $360^\\circ$) tạo hiệu ứng thị giác ấn tượng về mặt cắt và khối tròn xoay, rồi dẫn thẳng vào Mục 1 SGK: *\"Hành trình chinh phục hình học bằng tích phân của Bài 13 bắt đầu từ viên gạch đầu tiên — Mục 1: Ứng dụng tích phân để tính diện tích hình phẳng!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Đám cưới nhà thiên văn Johannes Kepler năm $1613$ và vụ tranh cãi thùng rượu vang khai sinh hình học tích phân!",
+        "duration": "4 phút",
+        "props": "Phác nhanh chiếc thùng gỗ ủ rượu vang bụng phình cong ở Áo và cây thước sắt cắm xiên qua lỗ rót giữa thùng.",
+        "script": "Tháng $10$ năm $1613$ tại thành phố Linz nước Áo, nhà thiên văn học lừng danh **Johannes Kepler** đặt mua mấy thùng rượu vang cho lễ cưới của mình. Khi tính tiền, tay lái buôn làm một động tác khiến Kepler sững sờ: ông ta chẳng đo chiều cao hay độ phình của thùng gỗ, mà chỉ thọc xiên một thanh sắt qua lỗ rót rượu giữa bụng thùng chạm tới góc đáy, nhìn vạch ướt rồi phán số lít rượu như nhau cho mọi kiểu thùng! Nghi ngờ cách đo gian lận trực giác ấy, ngay sau tuần trăng mật, Kepler lao vào mổ xẻ toán học: ông tưởng tượng cắt dọc thùng rượu thành vô số lát tròn mỏng để cộng thể tích, và năm $1615$ xuất bản kiệt tác *Hình học không gian mới về các thùng rượu vang*! Từ một đám cưới và thùng rượu gỗ, phép tính thể tích khối tròn xoay bằng tích phân đã chào đời!",
+        "tip": "Gợi học sinh mỉm cười trước óc quan sát thực tiễn sắc sảo của Kepler ngay trong đám cưới của mình, rồi kết nối mạch bài học: *\"Ngày nay với công thức tích phân trong tay, bài toán khiến Kepler trăn trở suốt hai năm sẽ được giải trong $2$ phút — trước hết ta vào Mục 1: Tính diện tích hình phẳng!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "\"Hai cánh bướm rõ mồn một mà diện tích bằng $0$\" & Cái giá đắt của việc quên trị tuyệt đối hay quên chữ $\\pi$!",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ đồ thị hàm bậc ba $y = x^3 - x$ cắt trục $Ox$ tại $-1; 0; 1$ tạo thành hai miền gạch chéo cân xứng như hai cánh bướm.",
+        "script": "Nhìn lên hình vẽ \"đôi cánh bướm\" giới hạn bởi đường cong $y = x^3 - x$ và trục hoành từ $x = -1$ đến $x = 1$ trên bảng: diện tích phần gạch chéo này hiển nhiên lớn hơn $0$ đúng không các em? Ấy thế mà trong đề thi thử năm ngoái, gần một phần ba phòng thi hồn nhiên bấm máy $\\int_{-1}^1 (x^3 - x)\\,\\mathrm{d}x$ và khoanh đáp án... bằng $0$! Tại sao một miền hình học hiện hữu sờ sờ trên mặt giấy lại bị máy tính phán diện tích bằng $0$? Chưa hết, sang phần thể tích khối tròn xoay, hai lỗi \"tử huyệt\" khác lại rình rập: quên nhân hằng số $\\pi$ ở đầu công thức, hoặc lấy nhầm $\\pi\\int_a^b [f(x) - g(x)]^2\\,\\mathrm{d}x$ thay vì hiệu hai bình phương! Ai chỉ ra ngay thủ phạm làm diện tích cánh bướm triệt tiêu về $0$ nào?",
+        "tip": "Dùng phấn vàng viết thật to cặp dấu giá trị tuyệt đối $|f(x)|$ bao lấy biểu thức dưới dấu tích phân ngay khi học sinh phát hiện nhánh âm bù trừ nhánh dương, rồi chốt vào Mục 1 SGK: *\"Chính dấu giá trị tuyệt đối là lá chắn bảo vệ diện tích hình phẳng luôn dương — ta ghi ngay công thức tổng quát ở Mục 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Kiến trúc Cổng Parabol Đại học Bách khoa Hà Nội & Thuật toán dựng thể tích khối u $3\\text{D}$ trên máy CT-Scan",
+        "duration": "4 phút",
+        "props": "Vẽ phác dáng vòm Cổng Parabol ĐH Bách khoa Hà Nội và lát cắt ngang $S(x)$ của máy chụp cắt lớp vi tính CT-Scan.",
+        "script": "Đi dọc đường Giải Phóng (Hà Nội), hẳn nhiều em từng trầm trồ trước biểu tượng kiến trúc **Cổng Parabol Đại học Bách khoa** uốn cong thanh thoát giữa bầu trời! Khi thiết kế công trình năm $1969$, để tính chính xác diện tích vòm mặt tiền và khối lượng bê tông cốt thép cho hai dải parabol lồng nhau, các kỹ sư không thể dùng thước dây đo thủ công mà phải dùng **ứng dụng hình học của tích phân** $\\int_a^b |f(x) - g(x)|\\,\\mathrm{d}x$! Bước vào bệnh viện hiện đại, công nghệ chụp cắt lớp **CT-Scan** còn kỳ diệu hơn: chùm tia X quét qua cơ thể bệnh nhân thu về hàng trăm bức ảnh lát cắt tiết diện $S(x)$ cách nhau từng milimét của một khối u hình thù bất kỳ; phần mềm AI lập tức tính tích phân $\\int_a^b S(x)\\,\\mathrm{d}x$ để báo cho bác sĩ xạ trị chính xác thể tích khối u tới từng $\\text{mm}^3$!",
+        "tip": "Cho học sinh thấy sức mạnh thực tiễn của tích phân từ kiến trúc biểu tượng Việt Nam đến chẩn đoán hình ảnh y khoa, rồi dẫn thẳng vào bài: *\"Để tự tay giải được bài toán Cổng Parabol và lát cắt vật thể ấy, thầy trò ta bước ngay vào Bài 13 — Mục 1: Tính diện tích hình phẳng!\"*"
+      }
+    ]
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "lessonId": "11-10",
+    "grade": "Toán 11",
+    "chapter": "Chương IV. Quan hệ song song trong không gian",
+    "lessonTitle": "Bài 10: Đường thẳng và mặt phẳng trong không gian",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Bí ẩn chiếc ghế $4$ chân cập kênh và Chân máy ảnh Tripod $3$ chân bất bại",
+        "duration": "4 phút",
+        "props": "Một chiếc ghế đẩu $4$ chân (hoặc hộp phấn kê lệch), một giá đỡ điện thoại $3$ chân Tripod (hoặc $3$ đầu ngón tay chạm bìa cứng).",
+        "script": "Các em quan sát nhanh trên bục giảng nhé! Ngồi quán vỉa hè hay ngay trong lớp, hẳn ai cũng từng bực mình vì chiếc bàn, chiếc ghế $4$ chân cứ cập kênh lọc cọc, phải gấp mảnh giấy chèn dưới $1$ chân mới êm. Thế nhưng tại sao ông cha ta đúc **kiềng $3$ chân** nấu bếp trên nền đất lồi lõm, hay các nhiếp ảnh gia dựng chân máy **Tripod $3$ chân** trên sỏi đá gồ ghề lại luôn đứng vững chãi tuyệt đối mà chẳng bao giờ cập kênh? Thầy thử đặt giá đỡ $3$ chân lên chồng sách lệch cao thấp — cả $3$ đầu chân $A, B, C$ vẫn chạm khít mặt đỡ! Vì sao $3$ chân luôn đồng phẳng, còn thêm chân thứ $4$ là điểm $D$ lại dễ bị hổng khỏi mặt sàn? Bí mật nằm trọn ở những viên gạch đầu tiên của **Hình học không gian** hôm nay!",
+        "tip": "Gõ nhẹ vào chiếc ghế cập kênh rồi đặt Tripod vững chãi để tạo tương phản trực quan mạnh mẽ, sau đó chốt mượt vào Mục 1 & Mục 2 SGK: *\"Mặt sàn chứa $3$ đầu chân Tripod $A, B, C$ không thẳng hàng chính là hình ảnh của Mặt phẳng $(P)$ cùng tính chất thừa nhận cốt lõi — ta mở Bài 10: Đường thẳng và mặt phẳng trong không gian!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Cây thước thẳng của thợ đá Kim tự tháp và Bước nhảy sang chiều không gian thứ ba",
+        "duration": "4 phút",
+        "props": "Một cây thước thẳng dài áp thử theo nhiều hướng khác nhau lên mặt bàn giáo viên hoặc mặt bảng.",
+        "script": "Hơn $4.000$ năm trước, khi chưa hề có máy đo laser, làm thế nào những người thợ điêu khắc Ai Cập và Hy Lạp cổ đại mài được những phiến đá hoa cương phẳng lì như gương để xây Kim tự tháp và đền thờ? Họ chỉ dùng duy nhất một **thanh gỗ thật thẳng**: áp thanh gỗ lên mặt đá rồi xoay đi mọi hướng. Nếu ở mọi vị trí, giữa thanh gỗ và mặt đá không lọt qua khe sáng nào, phiến đá đã đạt độ phẳng hoàn hảo! Hơn $2.300$ năm trước, Euclid trong bộ *Cơ sở* đã đúc kết kinh nghiệm ấy thành mệnh đề nền tảng: nếu một đường thẳng có $2$ điểm phân biệt thuộc mặt phẳng thì toàn bộ đường thẳng nằm gọn trong mặt phẳng đó. Hôm nay, thầy trò mình chính thức rời khỏi trang giấy $2$ chiều cấp $2$ để bước vào thế giới $3$ chiều kỳ vĩ ấy!",
+        "tip": "Cầm cây thước áp sát mặt bảng xoay thành hình nan quạt để học sinh \"nhìn tận mắt\" đường thẳng nằm trong mặt phẳng ($d \\subset (P)$), rồi chuyển tiếp: *\"Trước khi khám phá các tính chất thừa nhận sắc bén đó, ta cùng làm quen khái niệm Mặt phẳng và cách biểu diễn hình không gian ở Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú lừa thị giác trên mặt bảng: \"Hai vạch phấn đè lên nhau chắc chắn cắt nhau!\"",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ nhanh hình chóp $S.ABCD$ trên bảng (có nét liền, nét đứt) và cầm $2$ chiếc bút màu khác nhau giơ trước mặt lớp.",
+        "script": "Thầy đố cả lớp một câu nhìn tưởng dễ như ăn kẹo nhé! Trên bảng là hình biểu diễn của hình chóp $S.ABCD$. Nhìn vào hình vẽ, ta thấy cạnh bên $SB$ và cạnh đáy $AD$ (vẽ nét đứt) giao nhau rành rành tại một điểm chấm phấn $I$ giữa hình. Hỏi thật: trong không gian thực tế, hai đường thẳng $SB$ và $AD$ có cắt nhau tại $I$ không? Bạn nào nhìn vạch phấn bảo *\"Có cắt\"* là sập bẫy ngay! Hãy nhìn hai chiếc bút trên tay thầy: từ dưới lớp nhìn lên, bút xanh và bút đỏ đang chéo đè lên nhau đúng một điểm. Nhưng khi thầy xoay ngang $90^\\circ$... ồ, hai chiếc bút cách xa nhau cả $20\\text{ cm}$! Trên mặt bảng $2\\text{D}$, mắt ta đã bị đánh lừa độ sâu! Vậy vẽ hình không gian bằng nét liền, nét đứt theo quy tắc nào để không nhận nhầm giao điểm giả?",
+        "tip": "Màn xoay tay $90^\\circ$ với hai cây bút luôn khiến cả lớp bật cười vì nhận ra lỗi ngộ nhận phổ biến nhất khi mới học Hình không gian; chốt ngay: *\"Để đôi mắt xuyên thấu từ bản vẽ $2\\text{D}$ sang không gian $3\\text{D}$ chuẩn xác, chúng ta bước vào Mục 1: Khái niệm mở đầu và Hình biểu diễn của một hình không gian!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Đồ họa Game $3\\text{D}$ Unreal Engine: Vì sao vạn vật ảo đều ghép từ lưới Tam giác?",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ phác mô hình khối mặt người hoặc quả cầu $3\\text{D}$ được chia nhỏ bằng lưới các hình tam giác (Polygon Mesh) trên bảng.",
+        "script": "Bạn nào từng chơi game $3\\text{D}$ hay xem hậu trường kỹ xảo phim *Avatar* sẽ thấy một sự thật cực lạ: mọi nhân vật, siêu xe hay ngọn núi trong máy tính đều được dệt từ hàng triệu **mảnh tam giác nhỏ xíu** gọi là *Triangle Mesh*, chứ kỹ sư đồ họa không dùng lưới tứ giác! Tại sao card đồ họa GPU trị giá hàng chục triệu đồng lại \"sợ\" hình tứ giác đến vậy? Hãy nghĩ bằng Toán học nhé: trong không gian $3$ chiều, $3$ đỉnh không thẳng hàng $A, B, C$ luôn xác định **duy nhất một mặt phẳng** $(ABC)$ phẳng tuyệt đối $100\\%$, giúp chip đồ họa tính góc phản xạ ánh sáng cực chuẩn. Ngược lại, nếu dùng $4$ đỉnh $A, B, C, D$, chỉ cần nhân vật cử động làm đỉnh $D$ lệch $0,001\\text{ mm}$ rời khỏi mặt phẳng $(ABC)$ là mặt tứ giác bị vênh ngay, gây lỗi vỡ hình đen màn hình!",
+        "tip": "Kết nối trực tiếp công nghệ đồ họa $3\\text{D}$ hiện đại với ký hiệu $D \\notin (ABC)$ giúp học sinh khắc sâu bản chất xác định mặt phẳng, rồi dẫn vào bài: *\"Quy tắc vàng vận hành mọi thế giới ảo $3\\text{D}$ ấy bắt nguồn từ chính Khái niệm mặt phẳng và Các tính chất thừa nhận mà ta học ngay bây giờ!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-11",
+    "grade": "Toán 11",
+    "chapter": "Chương IV. Quan hệ song song trong không gian",
+    "lessonTitle": "Bài 11: Hai đường thẳng song song",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Hai cây thước lơ lửng và Bí mật ba mép trang sách giáo khoa",
+        "duration": "4 phút",
+        "props": "Hai cây thước thẳng dài (hoặc $2$ cây bút) và một cuốn SGK Toán 11 mở hé $3$ trang giấy đứng trên bàn.",
+        "script": "Cả lớp làm thí nghiệm không gian $30$ giây với thầy nhé! Đầu tiên, thầy đặt hai cây thước $a$ và $b$ ngay ngắn trên mặt bàn sao cho không chạm nhau — ở cấp $2$, ta gọi ngay $a \\parallel b$. Bây giờ thầy giữ nguyên thước $b$ dưới bàn, nhấc bổng thước $a$ lên không trung rồi xoay ngang góc $90^\\circ$! Quan sát kỹ nào: kéo dài mãi hai cây thước này về hai đầu, chúng có gặp nhau tại điểm chung nào không? **Hoàn toàn không!** Nhưng bảo chúng song song nhau thì ai đồng ý không? **Cũng không luôn!** Chưa hết, thầy dựng đứng cuốn sách giáo khoa mở hé $3$ tờ bìa đôi một cắt nhau — các em nhìn đường gáy sách và các mép giao nhau xem, chúng thẳng tắp và song song kỳ lạ chưa? Không gian $3$ chiều vừa mở ra những vị trí tương đối hoàn toàn mới cho các đường thẳng!",
+        "tip": "Giữ nguyên tư thế hai cây thước vuông góc lệch tầng trong $5$ giây để học sinh tự bật ra từ \"chéo nhau\", rồi chốt mượt mà vào Mục 1 SGK: *\"Hai đường thẳng không cắt nhau trong không gian nay tách thành hai ngả hoàn toàn khác biệt: song song hay chéo nhau? Ta vào ngay Mục 1: Vị trí tương đối của hai đường thẳng trong không gian!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Cuộc đào thoát khỏi \"Vương quốc Phẳng Flatland\" và Cú sốc chiều thứ ba",
+        "duration": "4 phút",
+        "props": "Vẽ hai đường thẳng không cắt nhau trong khung chữ nhật trên bảng và phác thêm một mũi tên vọt thẳng ra ngoài mặt bảng.",
+        "script": "Năm $1884$, học giả người Anh Edwin Abbott viết tiểu thuyết toán học nổi tiếng *Flatland — Vương quốc Phẳng*, kể về những cư dân hình học cả đời chỉ sống dán chặt trên mặt bàn $2$ chiều. Với cư dân xứ Phẳng suốt từ thời Euclid, có một chân lý bất di bất dịch: hai đường thẳng phân biệt nếu không cắt nhau thì **bắt buộc phải song song**! Một ngày kia, khối cầu từ không gian $3$ chiều ghé thăm và nhấc bổng cư dân hình vuông lên không trung. Cậu bàng hoàng phát hiện ra: khi thoát khỏi sự giam cầm của một mặt phẳng duy nhất, hai đường thẳng có thể lướt qua trên đầu nhau ở hai tầng độ cao khác nhau — suốt đời không có điểm chung nào, nhưng cũng chẳng hề song song! Cú sốc tư duy ấy chính là ranh giới giữa người học Hình phẳng với bậc thầy Hình không gian!",
+        "tip": "Câu chuyện *Flatland* khơi gợi trí tưởng tượng không gian rất mạnh, giúp học sinh tự giác phá bỏ lối mòn tư duy $2\\text{D}$; chuyển ngay vào định nghĩa đầu bài: *\"Để phân định rạch ròi khi nào hai đường thẳng thực sự song song và khi nào chúng chéo nhau, ta mở Bài 11: Hai đường thẳng song song!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Bẫy trắc nghiệm hạ gục $80\\%$ học sinh: \"Không có điểm chung ắt phải song song!\"",
+        "duration": "3 - 4 phút",
+        "props": "Ghi to mệnh đề lên bảng: \"Trong không gian, hai đường thẳng phân biệt không có điểm chung thì song song với nhau — ĐÚNG hay SAI?\".",
+        "script": "Thầy mở cuộc bình chọn chớp nhoáng trước khi vào bài! Trên bảng là mệnh đề quen thuộc từ lớp $7$: *\"Hai đường thẳng phân biệt không có điểm chung thì song song với nhau\"*. Trong không gian, câu này **Đúng** hay **Sai**? Ai chọn Đúng giơ tay nào! Ồ, hơn nửa lớp giơ tay rất tự tin! Mời các bạn chọn Đúng nhìn lên đường mép trên của chiếc bảng đen nằm ngang trước mặt, rồi nhìn sang đường gờ cột tường thẳng đứng ở góc cuối lớp kia! Giả sử kéo dài vô tận mép bảng sang hai bên và kéo dài cột tường lên trời xuống đất, hai đường đó có chạm nhau không? Không hề có điểm chung! Thế chẳng lẽ mép bảng nằm ngang lại **song song** với cột tường thẳng đứng ư? Vô lý chưa! Chỉ thiếu đúng một cụm từ sinh tử gồm $5$ chữ thôi là cả mệnh đề sụp đổ hoàn toàn!",
+        "tip": "Viết phấn màu vàng rực cụm từ **\"cùng nằm trong một mặt phẳng\"** chèn vào mệnh đề trên bảng để học sinh nhớ suốt cấp $3$ không bao giờ quên điều kiện đồng phẳng, rồi dẫn thẳng: *\"Định nghĩa chính xác hai đường thẳng song song trong không gian đòi hỏi điều kiện gì, ta vào ngay Mục 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Nút giao cầu vượt cao tốc $4$ tầng & Hành lang độ cao hàng không quốc tế",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh sơ đồ cầu vượt khác mức: đường cao tốc tầng trên bắc ngang qua quốc lộ tầng dưới và hai làn xe chạy cùng chiều.",
+        "script": "Các em hãy hình dung nút giao cầu vượt cao tốc giờ cao điểm: hàng nghìn ô tô lao đi ở vận tốc $100\\text{ km/h}$ hướng Bắc – Nam ngay phía trên dòng xe hướng Đông – Tây bên dưới mà không cần cột đèn đỏ nào, vẫn chẳng bao giờ va chạm! Trên bầu trời đêm cũng vậy, đài không lưu cho phép máy bay Hà Nội – TP.HCM ở độ cao $35.000\\text{ feet}$ bay ngang qua tọa độ của máy bay Bangkok – Đà Nẵng ở độ cao $33.000\\text{ feet}$ hoàn toàn an toàn. Trong ngôn ngữ Toán học, quỹ đạo hai dòng xe khác tầng hay hai đường bay lệch độ cao ấy là những cặp đường thẳng **chéo nhau**; còn hai làn xe sát vách nhau trên cùng một mặt cầu vượt mới là hai đường thẳng **song song** ($a \\parallel b$)! Thiết kế cầu đường và hàng không hiện đại sống còn nhờ sự phân biệt này đấy!",
+        "tip": "Hình ảnh \"hai làn xe cùng mặt cầu\" (đồng phẳng, không điểm chung $\\Rightarrow$ song song) và \"cầu vượt trên – đường hầm dưới\" (không đồng phẳng $\\Rightarrow$ chéo nhau) cực kỳ dễ nhớ; chốt vào bài: *\"Ta cùng định nghĩa chuẩn xác các vị trí tương đối ấy ngay tại Mục 1 Bài 11!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-12",
+    "grade": "Toán 11",
+    "chapter": "Chương IV. Quan hệ song song trong không gian",
+    "lessonTitle": "Bài 12: Đường thẳng và mặt phẳng song song",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách căn thanh thước lơ lửng song song mặt bàn không cần thước đo độ cao",
+        "duration": "4 phút",
+        "props": "Một cây thước dài $d$ cầm trên tay, một cây bút hoặc thước thứ hai $d'$ đặt nằm hẳn trên mặt bàn giáo viên $(P)$.",
+        "script": "Thầy có một bài toán thực hành ngay tại bục giảng: tay thầy đang cầm lơ lửng cây thước gỗ $d$ phía trên mặt bàn giáo viên — coi mặt bàn mở rộng vô tận là mặt phẳng $(P)$. Nếu thầy giữ thước chúc đầu xuống, kéo dài ra nó sẽ đâm xuyên mặt bàn tại $1$ điểm; nếu đặt thước áp khít mặt bàn tại $2$ điểm, cả thước nằm gọn trong $(P)$. Nhưng nếu thầy muốn căn cho thước $d$ trên không **song song tuyệt đối** với mặt bàn $(P)$, tức không có điểm chung nào với $(P)$ dù kéo dài vô tận, làm sao kiểm chứng khi không thể đi tới vô cực? Rất thông minh: thầy chỉ cần đặt một cây bút $d'$ nằm sẵn trên mặt bàn $(P)$, rồi căn cho thước $d$ ở ngoài $(P)$ song song với cây bút $d'$ ấy! Một đường thẳng đã cứu nguy cho cả mặt phẳng!",
+        "tip": "Thao tác $3$ tư thế của cây thước (chúc cắt mặt bàn, nằm sát mặt bàn, song song cây bút trên bàn) diễn tả trọn vẹn $3$ vị trí tương đối và Định lí nhận biết; chuyển mượt vào bài: *\"Ba trạng thái các em vừa thấy chính là nội dung mở đầu của Bài 12: Đường thẳng và mặt phẳng song song!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Cầu dẫn nước La Mã cổ đại và Tuyệt chiêu \"Mượn một đường chuẩn trên mặt phẳng\"",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh những nhịp vòm cầu dẫn nước La Mã cổ đại chạy ngang trên cao song song với mặt nước chuẩn bên dưới.",
+        "script": "Hai thiên niên kỷ trước, các kỹ sư La Mã như Vitruvius đã dựng nên những cầu dẫn nước *Aqueduct* bằng đá dài hàng chục kilômét băng qua thung lũng sâu. Để kiểm soát dòng chảy êm ả, những thanh đà đá $d$ trên đỉnh cầu cao hàng chục mét phải chạy song song chuẩn xác với mặt phẳng ngang chuẩn $(P)$ bên dưới. Làm sao người xưa biết một đường thẳng $d$ trên cao không hề sà xuống cắt mặt phẳng ngang $(P)$ ở cách đó vài dặm đường? Họ tạo một máng nước phẳng lặng bên dưới làm đường mép nước chuẩn $d' \\subset (P)$, rồi dùng dây dọi và thước ngắm sao cho thanh đà $d$ ngoài $(P)$ luôn song song với đường chuẩn $d'$. Tư tưởng *\"chuyển bài toán đường – mặt về bài toán đường – đường quen thuộc\"* ấy chính là chìa khóa vàng giải Hình không gian lớp 11 hôm nay!",
+        "tip": "Nhấn mạnh câu khẩu quyết tư duy *\"muốn chứng minh đường song song mặt, hãy tìm một đường đồng minh nằm sẵn trong mặt\"* để tạo ấn tượng sâu sắc, rồi dẫn vào Mục 1: *\"Trước hết, ta cùng định nghĩa chính xác khi nào đường thẳng song song với mặt phẳng ở đầu Bài 12!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú lừa kép gây mất điểm nhiều nhất chương IV: \"Song song với mặt là song song với mọi đường!\"",
+        "duration": "4 phút",
+        "props": "Chỉ tay vào đường mép trần nhà $d$ và các đường mạch gạch lát nền lớp học $(P)$; ghi $2$ câu hỏi bẫy ngắn gọn lên bảng.",
+        "script": "Cả lớp cẩn thận kẻo sập \"cú lừa kép\" từng lấy đi điểm số của biết bao anh chị khóa trên nhé! Hãy nhìn đường gờ mép trần nhà $d$ trên đầu chúng ta — rõ ràng $d$ đang song song với mặt sàn lớp học $(P)$ đúng không? **Bẫy số $1$:** Có bạn khẳng định *\"Vì $d \\parallel (P)$ nên $d$ song song với MỌI đường thẳng nằm dưới mặt sàn $(P)$!\"*. Đúng hay Sai? Nhìn xuống đường mạch gạch chạy chéo góc sàn hay vuông góc bức tường kìa — nó nằm trong sàn $(P)$ đấy, nhưng nó **chéo nhau** với mép trần $d$ chứ làm sao song song được! **Bẫy số $2$:** Ngược lại, có bạn viết *\"Chỉ cần $d \\parallel d'$ và $d' \\subset (P)$ thì suy ra ngay $d \\parallel (P)$\"*. Quên mất chi tiết chí mạng: nhỡ chính đường $d$ cũng đang nằm ngay dưới sàn $(P)$ luôn ($d \\subset (P)$) thì sao?",
+        "tip": "Cho học sinh tự chỉ tay từ mép trần xuống các vạch gạch lát sàn theo nhiều hướng khác nhau để tỉnh táo hoàn toàn trước hai chiều suy luận, rồi chốt: *\"Để không bao giờ rơi vào hai cái bẫy tinh vi này, thầy trò mình phải nắm thật chắc vị trí tương đối và điều kiện $d \\not\\subset (P)$ ngay từ Mục 1 Bài 12!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Máy bắn cốt Laser xanh công trường & Hệ thống trượt tia hạ cánh máy bay ILS",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ nhanh chiếc máy cân bằng tia Laser đặt trên sàn chiếu vệt sáng xanh lên tường để căn thanh khung trần thạch cao.",
+        "script": "Khi các kỹ sư xây dựng thi công trần thạch cao hay lắp đặt ray thang máy trong tòa nhà cao tầng, các em sẽ thấy họ đặt giữa phòng một thiết bị nhỏ phát ra chùm **tia Laser màu xanh lá** sắc nét gọi là *máy cân bằng Laser*. Bên trong máy có con lắc tự cân bằng tạo ra mặt phẳng ngang chuẩn $(P)$ hoàn hảo cùng tia chiếu chuẩn $d' \\subset (P)$. Khi người thợ nâng thanh khung thép $d$ ở trên trần (tức $d \\not\\subset (P)$) sao cho thanh thép chạy song song khít theo phương tia chuẩn $d'$, lập tức cả hệ thanh đà dài hàng chục mét đảm bảo $d \\parallel (P)$ với sai số chưa tới $0,5\\text{ mm}$! Ngay cả công nghệ dẫn đường hàng không hay máy phay cơ khí CNC cũng dựa vào định lí gọn nhẹ này để căn trục chuyển động không chạm mặt phôi!",
+        "tip": "Liên hệ thực tế nghề kỹ thuật xây dựng và tự động hóa giúp học sinh thấy định lí hình học cực kỳ hữu dụng ngoài đời thực; chuyển ngay: *\"Nguyên lý toán học đứng sau chùm tia laser chuẩn xác ấy được phát biểu chặt chẽ thế nào, ta bước vào Mục 1: Đường thẳng song song với mặt phẳng!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-13",
+    "grade": "Toán 11",
+    "chapter": "Chương IV. Quan hệ song song trong không gian",
+    "lessonTitle": "Bài 13: Hai mặt phẳng song song",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thí nghiệm \"Khóa cứng độ nghiêng\" tấm bìa cứng bằng hai cây bút cắt nhau",
+        "duration": "4 phút",
+        "props": "Một tấm bìa cứng A4 đóng vai mặt phẳng $(P)$, mặt bàn giáo viên $(Q)$ và $2$ chiếc bút màu gắn lên mặt bìa.",
+        "script": "Thầy cầm tấm bìa cứng $(P)$ phía trên mặt bàn $(Q)$ để thử thách cả lớp tìm cách \"khóa cứng\" cho $(P) \\parallel (Q)$ nhé! Lần $1$: thầy gắn **một chiếc bút** $a$ lên tấm bìa rồi giữ bút $a$ luôn song song mặt bàn $(Q)$. Ơ kìa, thầy vẫn xoay nghiêng tấm bìa quanh trục bút $a$ khiến mép bìa chúi xuống cắt mặt bàn cái rụp! Lần $2$: thầy gắn thêm bút $b$ **song song** với bút $a$ trên bìa, giữ cả hai bút song song mặt bàn — tấm bìa vẫn xoay nghiêng cắt mặt bàn như thường! Nhưng lần $3$: thầy xoay bút $b$ để hai bút **cắt nhau** tại $I$ trên bìa ($a \\cap b = \\{I\\}$), rồi giữ cả $a$ và $b$ cùng song song mặt bàn $(Q)$. Kỳ diệu chưa: tấm bìa lập tức bị khóa cứng hoàn toàn, không thể nghiêng đi đâu nữa, song song tuyệt đối với mặt bàn!",
+        "tip": "Động tác xoay nghiêng tấm bìa quanh $1$ bút (hoặc $2$ bút song song) rồi \"khóa cứng\" khi $2$ bút cắt nhau là màn trình diễn trực quan kinh điển giúp học sinh nhớ trọn đời điều kiện $a \\cap b = \\{I\\}$; chốt vào bài: *\"Vì sao phải là hai đường cắt nhau? Ta khám phá ngay Bài 13: Hai mặt phẳng song song!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Thalès xứ Miletus du hành vào không gian $3\\text{D}$ và Tỉ lệ vàng của những tòa tháp tầng",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh $3$ mặt phẳng song song $(P), (Q), (R)$ như $3$ sàn lầu cắt hai đường thẳng chéo nhau $d$ và $d'$ trong không gian.",
+        "script": "Ở lớp $8$, các em từng thán phục nhà hiền triết Hy Lạp Thalès xứ Miletus với định lí mang tên ông trên mặt phẳng: các đường thẳng song song chắn trên hai cát tuyến những đoạn thẳng tương ứng tỉ lệ. Thế nhưng nhiều thế kỷ sau, khi các kiến trúc sư dựng nên những tòa tháp nhiều tầng với các sàn đá song song và những hệ cột xiên không đồng phẳng, một câu hỏi lớn nảy sinh: nếu hai đường thẳng $d$ và $d'$ trong không gian **chéo nhau** — chẳng hề nằm chung trên tờ giấy phẳng nào cả — bị cắt bởi ba mặt phẳng đôi một song song $(P) \\parallel (Q) \\parallel (R)$ tại $A, B, C$ và $A', B', C'$, liệu tỉ số kỳ diệu $\\frac{AB}{BC} = \\frac{A'B'}{B'C'}$ của Thalès có còn sống sót không? Câu trả lời của Hình học không gian đã khiến giới kiến trúc vỡ òa kinh ngạc!",
+        "tip": "Khơi gợi sự tò mò từ kiến thức Thalès lớp $8$ quen thuộc nâng cấp lên không gian $3$ chiều đầy bất ngờ, sau đó dẫn dắt: *\"Để chinh phục Định lí Thalès không gian và khối lăng trụ, hình hộp tuyệt đẹp ấy, trước tiên ta vào Mục 1: Định nghĩa hai mặt phẳng song song!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cái bẫy \"Vô số đường thẳng song song\" vẫn không cứu nổi hai mặt phẳng cắt nhau!",
+        "duration": "3 - 4 phút",
+        "props": "Dựng nghiêng một cuốn vở có dòng kẻ ngang trên mặt bàn giáo viên; ghi câu hỏi Đúng/Sai lên bảng.",
+        "script": "Thầy có một mệnh đề nghe cực thuyết phục, đố bạn nào bắt được lỗi sai: *\"Nếu trong mặt phẳng $(P)$ chứa **vô số** đường thẳng cùng song song với mặt phẳng $(Q)$ thì chắc chắn $(P)$ song song với $(Q)$!\"*. Nghe chữ **\"vô số đường thẳng\"** uy tín quá đúng không? Một đường chưa đủ, đằng này có tới... vô số đường cơ mà! Khoan vội gật đầu, hãy nhìn cuốn vở kẻ ngang trên tay thầy! Thầy mở trang bìa $(P)$ dựng nghiêng $45^\\circ$ chạm hẳn xuống mặt bàn $(Q)$ theo đường mép gáy sách $d$. Các em nhìn các dòng kẻ ngang trên trang giấy nghiêng $(P)$ xem: chúng đều song song với mép gáy $d$, nên tất cả đều song song với mặt bàn $(Q)$! Giữa các dòng kẻ còn kẻ thêm được **vô số** đường ngang như thế nữa, nhưng trang vở $(P)$ vẫn đâm sầm cắt mặt bàn $(Q)$ đấy thôi!",
+        "tip": "Cuốn vở kẻ ngang nghiêng $45^\\circ$ trên bàn sẽ dập tắt ngay ngộ nhận \"nhiều đường là đủ\", khắc sâu rằng $1.000$ đường song song nhau không giá trị bằng đúng **$2$ đường cắt nhau**; chốt ngay: *\"Sự chặt chẽ tuyệt đối của Toán học nằm ở đâu, thầy trò mình mở Mục 1 Bài 13: Hai mặt phẳng song song!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Máy chụp cắt lớp CT/MRI Y khoa, Công nghệ in $3\\text{D}$ & Kết cấu sàn tháp Landmark $81$",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh mô hình lát cắt song song của máy chụp MRI qua khối cầu hoặc các tầng sàn bê tông song song của tòa cao ốc.",
+        "script": "Làm thế nào các bác sĩ thần kinh \"nhìn xuyên\" vào bên trong sọ não bệnh nhân mà không cần phẫu thuật? Khi bệnh nhân nằm vào máy chụp **CT Scanner** hay cộng hưởng từ **MRI**, cỗ máy dùng từ trường quét hàng trăm mặt phẳng cắt lớp $(P_1), (P_2), \\dots, (P_n)$ cách đều nhau từng milimét. Điều kiện sống còn của thuật toán tái tạo ảnh y khoa là các mặt phẳng lát cắt này phải **đôi một song song** tuyệt đối — không bao giờ giao nhau gây chồng chéo sai lệch vị trí khối u! Quy trình ngược lại chính là công nghệ **in $3\\text{D}$** (*Slicing*): phần mềm chia vật thể thành hàng nghìn lớp mặt phẳng song song để đầu phun đắp từng lớp nhựa chồng lên nhau; hay các sàn bê tông song song của tòa tháp $81$ tầng chia đều mọi trục kỹ thuật xiên theo đúng tỉ lệ Thalès không gian!",
+        "tip": "Kết nối hai chiều cực hay giữa Y học hiện đại (cắt khối $3\\text{D}$ thành lát $2\\text{D}$ song song) và In $3\\text{D}$ / Kiến trúc (ghép lát $2\\text{D}$ song song thành khối $3\\text{D}$); chuyển mượt vào bài: *\"Ta bắt đầu tìm hiểu bản chất toán học của hệ các mặt phẳng không điểm chung ấy tại Mục 1 Bài 13!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-14",
+    "grade": "Toán 11",
+    "chapter": "Chương IV. Quan hệ song song trong không gian",
+    "lessonTitle": "Bài 14: Phép chiếu song song",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Ảo thuật với bóng nắng: Biến khung hình vuông thành hình bình hành ngay trên bục giảng",
+        "duration": "4 phút",
+        "props": "Một khung bìa hình vuông (có đánh dấu trung điểm $I$ trên một cạnh) và bóng nắng cửa sổ (hoặc đèn chiếu từ xa lên bảng phẳng $(P)$).",
+        "script": "Trên tay thầy là khung bìa **hình vuông** $ABCD$ chuẩn $4$ góc vuông $90^\\circ$, trên cạnh $AB$ thầy dán một chấm đỏ đúng tại **trung điểm** $I$. Bây giờ thầy nghiêng khung bìa hứng chùm tia nắng Mặt Trời chiếu xiên qua cửa sổ xuống mặt sàn phẳng $(P)$ — vì Mặt Trời cách Trái Đất gần $150$ triệu $\\text{km}$, mọi tia nắng chiếu tới lớp học ta thực chất là những đường thẳng song song cùng theo một phương $l$! Cả lớp nhìn cái bóng $A'B'C'D'$ dưới sàn kìa: $4$ góc vuông $90^\\circ$ đã biến mất, hình vuông biến thành **hình bình hành** lệch hẳn đi! Nhưng hãy đo thử bóng của chấm đỏ $I'$ trên cạnh bóng $A'B'$ xem: thật bất ngờ, dù hình bị kéo xiên méo xệch, $I'$ vẫn nằm **chính giữa** làm trung điểm của $A'B'$! Cái gì đã thay đổi và cái gì bất tử qua chiếc bóng nắng kỳ diệu này?",
+        "tip": "Cho một học sinh ngồi bàn đầu lấy thước đo trực tiếp hai đoạn $A'I'$ và $I'B'$ của vệt bóng để cả lớp trầm trồ xác nhận tính bảo toàn trung điểm, rồi dẫn thẳng vào Mục 1 SGK: *\"Mỗi vệt bóng nắng Mặt Trời vừa rồi chính là một Phép chiếu song song — ta vào ngay Khái niệm phép chiếu song song!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Bí mật quân sự $15$ năm của Gaspard Monge và Lời giải oan cho hình vẽ trong vở học sinh",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh một khối lập phương trên bảng (mặt đáy hình vuông được vẽ bằng hình bình hành) kèm phương tia chiếu song song $l$.",
+        "script": "Từ đầu chương IV đến nay, có bạn nào âm thầm thắc mắc: *\"Thầy ơi, đề bài cho đáy hình chóp hay đáy hình lập phương là **hình vuông**, sao thầy trò mình vẽ vào vở toàn vẽ thành **hình bình hành** góc nhọn góc tù thế kia mà chứng minh vẫn không sai?\"*. Câu hỏi ấy từng làm đau đầu các họa sĩ và kỹ sư suốt nhiều thế kỷ! Cuối thế kỷ $18$, nhà toán học lỗi lạc người Pháp Gaspard Monge đã sáng lập bộ môn Hình học họa hình dựa trên lý thuyết các phép chiếu để biểu diễn chuẩn xác pháo đài $3\\text{D}$ lên bản vẽ phẳng $2\\text{D}$. Công trình này lợi hại đến mức chính phủ Pháp từng đóng dấu **\"Bí mật quân sự quốc gia\"** suốt $15$ năm không cho nước ngoài biết! Hôm nay, bí mật ấy sẽ giải oan trọn vẹn cho mọi hình vẽ không gian trong vở các em!",
+        "tip": "Giải đáp thắc mắc rất thực tế mà học sinh nào học Hình không gian cũng từng tự hỏi (\"tại sao hình vuông lại vẽ thành hình bình hành?\"), sau đó chốt mượt vào đầu bài: *\"Cơ sở toán học chặt chẽ cho phép vẽ hình biểu diễn ấy chính là Bài 14: Phép chiếu song song — ta vào Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cái bẫy tam giác đều chiếu xiên: Đường cao biến mất, liệu Trung tuyến có \"bay màu\" theo?",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ trên bảng tam giác đều $ABC$ có đường cao kiêm trung tuyến $AM$ chiếu song song xuống $(P)$ thành tam giác thường $A'B'C'$.",
+        "script": "Thầy thử thách độ tỉnh táo của cả lớp bằng một pha suy luận cực gắt! Trong không gian, thầy có **tam giác đều** $ABC$ với đoạn $AM$ vừa là đường cao ($AM \\perp BC$), vừa là đường trung tuyến ($MB = MC$). Qua phép chiếu song song theo phương $l$ xuống mặt phẳng $(P)$, tam giác đều $ABC$ biến thành một tam giác thường $A'B'C'$ lệch hẳn đi, còn $M$ biến thành $M'$. Thầy hỏi hai câu liên hoàn: **Câu $1$:** $A'M'$ có còn vuông góc với $B'C'$ làm đường cao nữa không? Nhìn hình thấy góc lệch hẳn khỏi $90^\\circ$ — chắc chắn **Không**! **Câu $2$:** Đã mất góc vuông rồi, lại thêm các cạnh co giãn dài ngắn khác nhau, vậy $A'M'$ chắc cũng... mất luôn tư cách đường trung tuyến của tam giác $A'B'C'$ nhỉ? Ai đồng ý giơ tay! Bất ngờ chưa: góc vuông thì tan biến, nhưng $M'$ vẫn là trung điểm $B'C'$ chuẩn $100\\%$!",
+        "tip": "Sự đối lập sắc nét giữa \"góc vuông KHÔNG bảo toàn\" và \"trung điểm, trọng tâm, tỉ số đoạn thẳng cùng phương LUÔN bảo toàn\" giúp học sinh không bao giờ vẽ sai hình biểu diễn; dẫn ngay vào bài: *\"Tại sao tỉ số ấy lại bất biến kỳ diệu đến vậy? Ta mở Mục 1: Khái niệm phép chiếu song song!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Camera Orthographic trong bản vẽ cơ khí AutoCAD & Thuật toán đổ bóng Game $2.5\\text{D}$",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ so sánh nhanh trên bảng hai khối hộp: một khối có các cạnh song song tụ về $1$ điểm (phối cảnh) và một khối giữ nguyên các cạnh song song (Orthographic).",
+        "script": "Nếu các em chụp ảnh hai đường ray tàu hỏa bằng camera điện thoại, càng ra xa hai đường ray càng chụm lại cắt nhau ở chân trời — đó là phép chiếu phối cảnh mắt người. Nhưng nếu một kỹ sư cơ khí thiết kế động cơ ô tô trên phần mềm **AutoCAD**, **SolidWorks**, hay các nhà làm game dựng bản đồ chiến thuật $2.5\\text{D}$ như *Monument Valley* và *Minecraft* kỹ thuật, họ bắt buộc phải bật chế độ **Camera Orthographic** — tức là **Phép chiếu song song**! Vì sao vậy? Bởi với phép chiếu song song theo phương $l$, hai chi tiết máy song song ngoài đời thực sẽ luôn song song trên bản vẽ, và hai thanh thép cùng phương dài gấp đôi nhau ở đầu gần hay đầu xa màn hình vẫn giữ nguyên tỉ số độ dài đúng gấp $2$ lần mà không bị biến dạng co nhỏ theo khoảng cách!",
+        "tip": "Phân biệt nhanh camera điện thoại (chiếu xuyên tâm) với bản vẽ kỹ thuật CAD / đổ bóng Directional Light (chiếu song song) giúp học sinh nắm trọn ứng dụng liên môn Công nghệ – Tin học, rồi chuyển mượt: *\"Để làm chủ phép biến hình nền tảng của kỹ thuật và đồ họa ấy, ta vào ngay Mục 1 Bài 14!\"*"
+      }
+    ]
+  }
+]

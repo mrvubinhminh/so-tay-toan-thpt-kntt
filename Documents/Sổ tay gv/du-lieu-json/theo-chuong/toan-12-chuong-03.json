@@ -1,0 +1,82 @@
+[
+  {
+    "lessonId": "12-09",
+    "grade": "Toán 12",
+    "chapter": "Chương III. Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm",
+    "lessonTitle": "Bài 9: Khoảng biến thiên và khoảng tứ phân vị",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Tình huống \"Xách vali đi du lịch nhầm\": Hai thành phố cùng nhiệt độ trung bình $24^\\circ\\text{C}$ nhưng một nơi đóng băng!",
+        "duration": "4 phút",
+        "props": "Kẻ nhanh bảng tần số ghép nhóm nhiệt độ $365$ ngày của hai thành phố $A$ (tập trung ở $[20; 28)$) và $B$ (trải rộng từ $[0; 10)$ đến $[38; 48)$).",
+        "script": "Giả sử kỳ nghỉ tới cả lớp chọn đi du lịch ở thành phố $A$ hoặc $B$. Cẩm nang du lịch chỉ ghi đúng một dòng: *\"Nhiệt độ trung bình năm của cả hai nơi đều lý tưởng: $\\overline{x} = 24^\\circ\\text{C}$!\"*. Tin lời số trung bình, một bạn chỉ mang áo sơ mi mỏng bay tới thành phố $B$ — và lập tức run cầm cập giữa trời tuyết $2^\\circ\\text{C}$ mùa đông, hoặc cháy nắng $45^\\circ\\text{C}$ mùa hè! Nhìn bảng ghép nhóm nhiệt độ trên bảng kìa: thành phố $A$ ôn hòa nằm gọn trong $[20; 24)$ và $[24; 28)$, còn thành phố $B$ giằng xé dữ dội từ nhóm $[0; 10)$ tới tận $[38; 48)$! Giống câu chuyện *\"chết đuối ở con sông có độ sâu trung bình $1\\text{ m}$\"*, rõ ràng số trung bình là chưa đủ! Ta cần thước đo nào để định lượng **độ phân tán** của bảng số liệu ghép nhóm?",
+        "tip": "Đối chiếu trực diện hai bảng ghép nhóm có cùng trung bình $\\overline{x}$ nhưng biên độ trải rộng hoàn toàn trái ngược để học sinh thấy nhu cầu tất yếu của Chương III, rồi dẫn thẳng vào Mục 1 SGK: *\"Hai thước đo độ phân tán đầu tiên cho bảng ghép nhóm sẽ xuất hiện hôm nay — mở đầu là Mục 1: Khoảng biến thiên!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Phát kiến \"Tứ phân vị\" năm $1882$ của Francis Galton: Chặt bỏ hai rìa nhiễu loạn để bảo vệ vùng lõi $50\\%$!",
+        "duration": "4 phút",
+        "props": "Vẽ một dải băng dữ liệu từ $0\\%$ đến $100\\%$, tô màu nổi bật khúc giữa từ $Q_1$ ($25\\%$) đến $Q_3$ ($75\\%$) trên bảng.",
+        "script": "Cuối thế kỷ $\\text{XIX}$, nhà bác học Anh Francis Galton khảo sát chiều cao của hơn $9.000$ người tại triển lãm London dưới dạng bảng tần số ghép nhóm. Ban đầu, để đo độ chênh lệch của đám đông, người ta chỉ lấy cực đại trừ cực tiểu — tức **khoảng biến thiên** $R$. Nhưng Galton sớm nhận ra một tử huyệt: chỉ cần trong $9.000$ người tình cờ xuất hiện $1$ diễn viên xiếc khổng lồ cao $2,35\\text{ m}$ hoặc $1$ dòng ghi chép nhầm, chỉ số $R$ lập tức phình to méo mó dù $8.999$ người còn lại hoàn toàn bình thường! Năm $1882$, Galton nảy ra ý tưởng thiên tài: cắt bỏ $25\\%$ đuôi thấp nhất và $25\\%$ đuôi cao nhất chứa đầy nhiễu loạn, chỉ đo độ rộng **vùng lõi $50\\%$ trung tâm** từ $Q_1$ đến $Q_3$! Đó chính là sự khai sinh của **Khoảng tứ phân vị** $\\Delta_Q = Q_3 - Q_1$!",
+        "tip": "Hình ảnh \"cắt hai rìa cực đoan $25\\%$ để giữ trái tim dữ liệu $50\\%$ ở giữa\" giúp học sinh hiểu ngay bản chất ưu việt của $\\Delta_Q$ so với $R$ mà không cần học vẹt lý thuyết, sau đó chốt vào đầu bài: *\"Ta sẽ lần lượt làm chủ cả hai thước đo lịch sử ấy cho mẫu ghép nhóm — bắt đầu từ Mục 1: Khoảng biến thiên!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú lừa \"Biên độ lương $190\\text{ triệu}$\" khi xin việc & Bẫy tính $R$ khi không biết số lớn nhất thật sự trong nhóm!",
+        "duration": "4 phút",
+        "props": "Ghi bảng ghép nhóm lương của $100$ nhân viên: $99$ người ở nhóm $[10; 15), [15; 20)$ và đúng $1$ Sếp tổng ở nhóm $[195; 200)$ (triệu đồng).",
+        "script": "Cả lớp tỉnh táo bắt bài mẩu tin tuyển dụng \"hào nhoáng\" này nhé! Một công ty quảng cáo: *\"Thu nhập nhân viên trải rộng từ $10$ đến $200\\text{ triệu đồng/tháng}$, khoảng biến thiên đạt $R = 190\\text{ triệu}$!\"*. Nhưng khi mở bảng tần số ghép nhóm của $100$ nhân sự ra xem: có tới $99$ người nằm chụm ở hai nhóm đầu $[10; 15)$ và $[15; 20)$, các nhóm giữa bằng $0$, và có duy nhất **$1$ Tổng giám đốc** ở nhóm $[195; 200)$! Một giá trị ngoại lai duy nhất đã thổi phồng khoảng biến thiên $R$ gấp gần $20$ lần thực tế số đông! Kèm thêm một bẫy kỹ thuật: nếu bảng ghép nhóm chỉ ghi nhóm đầu $[10; 15)$ và nhóm cuối $[25; 30)$ mà không có danh sách lẻ từng người, ta lấy đâu ra $x_{\\max}, x_{\\min}$ để trừ nhau? Toán học quy ước xử lý thế nào?",
+        "tip": "Chỉ rõ cách quy ước lấy đầu mút phải nhóm cuối trừ đầu mút trái nhóm đầu $R = a_{k+1} - a_1$ cho bảng ghép nhóm và vì sao phải dùng thêm $\\Delta_Q$ để trị \"sếp tổng ngoại lai\", rồi dẫn thẳng vào bài: *\"Câu trả lời chuẩn xác nằm ngay tại Chương III - Bài 9, Mục 1: Khoảng biến thiên!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Phân tích phổ điểm thi Tốt nghiệp THPT của $1\\text{ triệu}$ thí sinh & Thuật toán lọc nhiễu cảm biến xe tự lái",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ nhanh biểu đồ cột phổ điểm môn Toán ghép theo các nửa khoảng $[0; 1), [1; 2), \\dots, [9; 10]$ trên bảng.",
+        "script": "Chỉ vài tháng nữa thôi, chính các em sẽ bước vào kỳ thi Tốt nghiệp THPT cùng hơn **$1\\text{ triệu}$ thí sinh**! Đêm công bố điểm, Bộ Giáo dục và báo chí đều xuất bản bảng ghép nhóm điểm Toán theo các nửa khoảng $[0; 1), [1; 2), \\dots, [9; 10]$. Các chuyên gia khảo thí đánh giá đề thi phân hóa tốt hay chụm điểm bằng cách nào? Họ không thể nhìn khoảng biến thiên $R = 10 - 0 = 10$ — vì năm nào giữa triệu bài thi chẳng có bài điểm $0$ và bài điểm $10$! Thay vào đó, máy tính nội suy ngay $Q_1, Q_3$ trên bảng ghép nhóm để tính **khoảng tứ phân vị** $\\Delta_Q = Q_3 - Q_1$, đo chính xác độ trải điểm của $500.000$ thí sinh tốp giữa! Thậm chí cảm biến LiDAR trên xe tự lái cũng dùng đúng $\\Delta_Q$ này để lọc bỏ tia phản xạ nhiễu do hạt mưa!",
+        "tip": "Gắn bài học với chính phổ điểm thi Tốt nghiệp THPT sắp tới của học sinh lớp $12$ luôn tạo sự tập trung tuyệt đối; từ đó giáo viên mở bài đầy hứng khởi: *\"Hôm nay chính các em sẽ tự tay đọc vị bảng số liệu ghép nhóm như một chuyên gia dữ liệu thực thụ — ta vào Mục 1: Khoảng biến thiên!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-10",
+    "grade": "Toán 12",
+    "chapter": "Chương III. Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm",
+    "lessonTitle": "Bài 10: Phương sai và độ lệch chuẩn",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách hai dây chuyền đóng gói cà phê: Trung bình bằng nhau nhưng bạn chọn mua lô hàng nào?",
+        "duration": "4 phút",
+        "props": "Bảng phụ (hoặc kẻ nhanh trên bảng) khối lượng $50$ gói cà phê ghép thành $5$ nhóm từ $[195; 197)$ đến $[203; 205)$ của hai dây chuyền $A$ và $B$.",
+        "script": "Giả sử các em là Giám đốc chất lượng của nhà máy cà phê xuất khẩu loại $200\\text{ g}$ mỗi gói. Trên bảng thầy có bảng thống kê ghép nhóm khối lượng $50$ gói lấy ngẫu nhiên từ hai dây chuyền $A$ và $B$ theo $5$ khoảng từ $[195; 197)$ đến $[203; 205)$. Điều thú vị là cả hai dây chuyền đều có khối lượng trung bình bằng đúng $\\bar{x} = 200\\text{ g}$, thậm chí khoảng biến thiên đều từ $195\\text{ g}$ đến $205\\text{ g}$! Nhưng nhìn kĩ tần số nhé: ở dây chuyền $A$, tới $40$ gói tụ tập sát nhóm giữa $[199; 201)$; còn ở dây chuyền $B$, các gói lại dạt mạnh ra hai đầu $[195; 197)$ và $[203; 205)$. Theo các em, dây chuyền nào hoạt động phập phù hơn? Và khi dữ liệu đã ghép thành từng khoảng, không còn số liệu lẻ, ta lấy giá trị nào đại diện cho mỗi nhóm để đo độ phân tán quanh $\\bar{x}$?",
+        "tip": "Khoanh phấn màu vào tần số tập trung ở giữa của dây chuyền $A$ đối lập với hai rìa của dây chuyền $B$ để học sinh nảy ra ý tưởng dùng trung điểm $c_i$ của mỗi nhóm, rồi dẫn thẳng vào Mục 1 SGK: *\"Cách chọn giá trị đại diện $c_i$ để định lượng độ lệch quanh số trung bình chính là Phương sai và độ lệch chuẩn của mẫu số liệu ghép nhóm — ta vào Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Nghịch lý dòng sông sâu trung bình $1,2\\text{ m}$ và cuộc cách mạng \"Độ lệch chuẩn\" của Karl Pearson",
+        "duration": "4 phút",
+        "props": "Phác nhanh mặt cắt lòng sông chỗ nông $0,4\\text{ m}$ nhưng giữa sông hõm sâu $2,4\\text{ m}$ cùng mốc chiều cao người $1,7\\text{ m}$.",
+        "script": "Trong lịch sử thống kê có một giai thoại kinh điển: Một nhà thống kê cao $1,70\\text{ m}$ tự tin lội qua con sông có biển báo \"độ sâu trung bình $\\bar{x} = 1,20\\text{ m}$\" và... suýt chết đuối ở hố trũng sâu $2,40\\text{ m}$ giữa dòng! Con số trung bình rõ ràng đã che giấu sự biến động nguy hiểm của dữ liệu. Cuối thế kỷ XIX, khi nghiên cứu sinh trắc học hàng nghìn cá thể ghép theo nhóm kích thước, nhà toán học Anh Karl Pearson muốn tính độ lệch trung bình khỏi $\\bar{x}$. Nhưng nếu cộng trực tiếp các độ lệch $(c_i - \\bar{x})$ thì phần dương và phần âm luôn tự triệt tiêu sạch về $0$! Năm $1894$, Pearson giải quyết triệt để bằng cách bình phương mọi độ lệch để khử dấu âm, rồi khai căn bậc hai trả lại đúng đơn vị gốc — khai sinh thuật ngữ **Độ lệch chuẩn** (*Standard Deviation*) nổi tiếng toàn cầu!",
+        "tip": "Nhấn mạnh chi tiết lịch sử \"bình phương để khử dấu âm rồi khai căn để trả lại đơn vị gốc\" giúp học sinh hiểu tận gốc cấu trúc công thức, sau đó chuyển mượt: *\"Để xem ý tưởng của Karl Pearson được viết thành công thức toán học cho mẫu số liệu ghép nhóm như thế nào, thầy trò ta mở ngay Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Ba cú bẫy chết người khi tính phương sai ghép nhóm: Chia cho số nhóm $k$, đơn vị \"$\\text{s}^2$\" và ngộ nhận giá trị đúng!",
+        "duration": "3 - 4 phút",
+        "props": "Viết to lên bảng câu hỏi tranh luận: \"Có $100$ học sinh chia làm $5$ nhóm thời gian tự học, tính phương sai $s^2$ ta chia cho $5$ hay chia cho $100$?\".",
+        "script": "Trước khi chạm vào công thức mới, thầy thả ba chiếc \"bẫy ngầm\" xem tổ nào tỉnh táo nhất nhé! Khảo sát thời gian chạy cự ly ngắn (đơn vị: giây, ký hiệu $\\text{s}$) của $100$ vận động viên được ghép thành $5$ nhóm. Bẫy thứ nhất: Khi tính trung bình các bình phương độ lệch để tìm phương sai $s^2$, một bạn thấy bảng có $5$ cột nhóm liền đem chia cho $5$ thay vì chia cho $100$ — đúng hay sai? Bẫy thứ hai: Giả sử tính ra phương sai $s^2 = 4$, đơn vị của $s^2$ lúc này là \"$4\\text{ s}$\" hay \"$4\\text{ s}^2$\" (giây bình phương) nghe cực kỳ lạ lẫm ngoài đời thực? Và bẫy thứ ba: Phương sai tính từ bảng ghép nhóm có bằng **chính xác tuyệt đối** phương sai của $100$ số liệu gốc ban đầu không, hay chỉ là xấp xỉ? Cả lớp thảo luận nhanh $30$ giây rồi phản biện nào!",
+        "tip": "Gỡ nhanh từng bẫy: phải chia cho cỡ mẫu $n = 100$, đơn vị bình phương buộc ta phải lấy căn $s = \\sqrt{s^2}$, và dùng giá trị đại diện $c_i$ nên $s^2, s$ là giá trị xấp xỉ; rồi chốt vào bài: *\"Để không bao giờ sập ba cái bẫy này trong phòng thi, ta xây dựng chuẩn xác định nghĩa và công thức tại Mục 1: Phương sai và độ lệch chuẩn!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Từ dây chuyền pin xe điện đến Phố Wall: Đo lường rủi ro cổ phiếu và kiểm soát chất lượng công nghiệp",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh biểu đồ hai mã cổ phiếu có cùng kỳ vọng lãi $12\\%$ mỗi năm: mã $X$ đi êm đềm, mã $Y$ giật sóng dữ dội.",
+        "script": "Các em có biết trên thị trường chứng khoán hiện đại, hai mã cổ phiếu $X$ và $Y$ cùng mang lại mức sinh lời trung bình $12\\%$ một năm nhưng các quỹ đầu tư AI lại định giá rủi ro của chúng khác một trời một vực không? Bí quyết đoạt giải Nobel Kinh tế của Harry Markowitz nằm ở chỗ: trong tài chính định lượng, **rủi ro** không phải cảm tính mà được đo trực tiếp bằng **độ lệch chuẩn** $s$ của biên độ lợi nhuận ghép nhóm! Cùng nguyên lý đó, trong nhà máy sản xuất pin Lithium-ion cho xe điện, hàng vạn viên pin thành phẩm được phân nhóm theo dung lượng. Nếu độ lệch chuẩn $s$ vượt ngưỡng cho phép, chỉ vài viên pin lệch chuẩn cũng khiến cả khối pin nóng bất thường và giảm tuổi thọ! Hôm nay, chúng ta sẽ làm chủ chính công cụ thống kê quyền năng ấy!",
+        "tip": "Kết nối ý nghĩa thực tế \"độ lệch chuẩn $s$ càng nhỏ thì dây chuyền càng đồng đều, đầu tư càng ít rủi ro\" với câu hỏi mở đầu SGK, rồi dẫn vào bài: *\"Vậy công thức tính $s^2$ và $s$ cho bảng tần số ghép nhóm vận hành cụ thể ra sao? Thầy trò mình vào ngay Bài 10!\"*"
+      }
+    ]
+  }
+]

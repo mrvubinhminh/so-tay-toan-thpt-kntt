@@ -1,0 +1,130 @@
+[
+  {
+    "lessonId": "11-15",
+    "grade": "Toán 11",
+    "chapter": "Chương V. Giới hạn. Hàm số liên tục",
+    "lessonTitle": "Bài 15: Giới hạn của dãy số",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thực hành xé tờ giấy A4: Chạm tay vào 'vô cực' ngay tại bàn học",
+        "duration": "4 phút",
+        "props": "1 tờ giấy A4 trắng (hoặc giấy màu nổi bật) cầm giơ cao trên bục giảng.",
+        "script": "Cả lớp nhìn tờ giấy A4 trên tay thầy nhé, ta quy ước diện tích ban đầu của nó bằng $1$. Lần thứ nhất, thầy gấp đôi và xé làm hai: mảnh trên tay phải thầy có diện tích $u_1 = \\frac{1}{2}$, thầy đặt xuống mặt bàn. Mảnh còn lại, thầy tiếp tục xé đôi: đặt xuống bàn thêm mảnh $u_2 = \\frac{1}{4}$. Lần 3 xé tiếp: mảnh $u_3 = \\frac{1}{8}$; lần 4: $u_4 = \\frac{1}{16}$... Giả sử thầy có một chiếc kéo laser siêu vi xé mãi đến lần thứ $n$ ($n = 100, 1000, \\dots$), hãy quan sát **hai điều kỳ diệu** cùng lúc xảy ra: Thứ nhất, mảnh giấy trên tay thầy $u_n = \\frac{1}{2^n}$ có bao giờ biến mất thành số $0$ tuyệt đối sau hữu hạn lần xé không? Không! Nhưng nó nhỏ đến mức sát sạt số $0$ bao nhiêu cũng được ($\\lim u_n = 0$). Thứ hai, tổng các mảnh giấy xếp trên bàn $\\frac{1}{2} + \\frac{1}{4} + \\frac{1}{8} + \\dots$ dù cộng **vô hạn số hạng** lại không hề nổ tung ra vô cùng, mà khít dần đúng bằng tờ giấy A4 ban đầu bằng $1$! Chào mừng các em bước vào cánh cửa Giải tích: **Giới hạn của dãy số**!",
+        "tip": "Một tờ giấy A4 dạy trọn vẹn cả 2 khái niệm khó nhất bài: dãy số có giới hạn $0$ ($u_n = \\frac{1}{2^n} \\to 0$) VÀ tổng của cấp số nhân lùi vô hạn ($S = 1$)!"
+      },
+      {
+        "type": "story",
+        "title": "Nghịch lý Zeno: Dũng sĩ Asin (Achilles) chạy đua không bao giờ đuổi kịp Rùa?",
+        "duration": "4 phút",
+        "props": "Vẽ trục tia số đánh dấu vị trí xuất phát của Asin ($0\\text{ m}$) và Rùa ($100\\text{ m}$).",
+        "script": "Cách đây gần $2.500$ năm tại Hy Lạp cổ đại, triết gia Zeno đã thách đố toàn bộ giới thông thái bằng một nghịch lý làm đau đầu nhân loại suốt hai thiên niên kỷ: Dũng sĩ chân chạy nhanh nhất thế giới **Asin** chạy nhanh gấp $10$ lần một chú **Rùa**, nên Asin chấp Rùa xuất phát trước $100\\text{ m}$. Zeno lập luận: Khi Asin chạy hết $100\\text{ m}$ đến chỗ Rùa đứng ban đầu, Rùa đã kịp bò thêm $10\\text{ m}$. Asin chạy hết $10\\text{ m}$ đó, Rùa lại nhích thêm $1\\text{ m}$. Asin chạy tiếp $1\\text{ m}$, Rùa lại nhích thêm $0,1\\text{ m}$, rồi $0,01\\text{ m}$... Quá trình cập nhật khoảng cách này lặp lại **vô hạn bước**, mỗi bước đều tốn một khoảng thời gian dương, vậy Zeno kết luận: **Asin vĩnh viễn không bao giờ vượt qua được Rùa!** Cả lớp thấy vô lý không? Ngoài đời Asin vượt Rùa cái vèo, nhưng lập luận của Zeno sai ở đâu? Phải mất $2.000$ năm sau, nhờ công cụ **Giới hạn của dãy số**, Toán học mới giải cứu thành công Asin: tổng của vô hạn khoảng thời gian $T = t_1 + \\frac{t_1}{10} + \\frac{t_1}{100} + \\dots$ thực chất là một con số **hữu hạn**!",
+        "tip": "Câu chuyện kinh điển kết nối trực tiếp với phần Tổng cấp số nhân lùi vô hạn trong SGK Toán 11 Kết nối tri thức."
+      },
+      {
+        "type": "trap",
+        "title": "Cuộc bỏ phiếu chấn động lớp học: $0,999\\ldots$ nhỏ hơn $1$ hay bằng $1$?",
+        "duration": "3 - 4 phút",
+        "props": "Viết thật to lên bảng: $0,99999\\ldots \\; [\\; ? \\;] \\; 1$ (điền dấu $<$, $>$ hay $=$).",
+        "script": "Trước khi vào bài, thầy khảo sát trực giác cả lớp trong $10$ giây — ai cũng phải giơ tay chọn phe nhé! Trên bảng là số thập phân vô hạn tuần hoàn $0,999\\ldots$ với vô số chữ số $9$ kéo dài mãi mãi không bao giờ dứt. Theo các em: $0,999\\ldots < 1$ hay $0,999\\ldots = 1$? *(Đợi học sinh giơ tay — thường 80% chọn $< 1$)*. Rất nhiều bạn chọn nhỏ hơn $1$ vì cảm giác 'nó vẫn thiếu một chút xíu bụi ti ti nữa mới tới $1$' đúng không? Bây giờ nhìn lên bảng nhé: Ta đã biết $\\frac{1}{3} = 0,333\\ldots$. Nhân cả hai vế với $3$: vế trái $\\frac{1}{3} \\times 3 = 1$; vế phải $0,333\\ldots \\times 3 = 0,999\\ldots$! Ơ kìa! Nếu chưa tin, hỏi ngược lại: hai số thực khác nhau thì ở giữa chúng phải nhét vừa ít nhất một số khác — đố ai tìm nổi số nào nằm chen giữa $0,999\\ldots$ và $1$ đấy! Thực chất $0,999\\ldots = \\frac{9}{10} + \\frac{9}{100} + \\frac{9}{1000} + \\dots$ và **chính xác bằng $1$**! Trực giác đời thường vừa bị đánh lừa ở chữ 'vô hạn' như thế nào, ta vào ngay **Bài 15: Giới hạn của dãy số**!",
+        "tip": "Đây là 'cú sốc nhận thức' mạnh nhất chương Giới hạn; nhớ giải thích rõ ở cuối tiết rằng ký hiệu $0,999\\ldots$ chính là giới hạn của dãy tổng riêng $S_n = 1 - \\frac{1}{10^n}$ khi $n \\to +\\infty$."
+      },
+      {
+        "type": "tech",
+        "title": "Đồ họa Game 3D & Màn hình 4K: Máy tính vẽ 'Hình tròn' từ các đoạn thẳng như thế nào?",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ nhanh tam giác đều -> lục giác đều -> đa giác 12 cạnh nội tiếp đường tròn.",
+        "script": "Các em có biết một bí mật thú vị của ngành đồ họa máy tính (GPU NVIDIA, PlayStation hay màn hình iPhone) không? Thực chất card đồ họa 3D **không hề biết vẽ đường cong hoàn hảo**! Mọi bánh xe ô tô, quả bóng tròn trong game đều được ghép từ những đoạn thẳng của một **đa giác đều $n$ cạnh** nội tiếp đường tròn. Khi $n = 3$ là tam giác, $n = 6$ là lục giác trông còn gãy khúc; tăng lên $n = 32$ đã bắt đầu tròn trịa; và khi $n = 1024$ cạnh trên màn hình 4K, mắt người hoàn toàn không thể phân biệt nó với đường tròn thật! Cách đây hơn $2.200$ năm, Archimedes cũng dùng chính ý tưởng kẹp đa giác đều $96$ cạnh để tính số $\\pi \\approx 3,14$! Khi số cạnh $n \\to +\\infty$, chu vi đa giác $P_n$ tiến tới giới hạn $2\\pi R$. Tư duy biến cái 'cong' phức tạp thành giới hạn của những cái 'thẳng' đơn giản chính là sức mạnh của **Giới hạn dãy số**!",
+        "tip": "Gắn kết tuyệt đẹp giữa lịch sử Toán học (Archimedes), Hình học và Khoa học máy tính hiện đại."
+      },
+      {
+        "type": "tech",
+        "title": "Y học thực tiễn: Uống thuốc kháng sinh mỗi ngày sao không tích tụ thành ngộ độc?",
+        "duration": "4 phút",
+        "props": "Ghi đề bài toán thực tế ngắn lên bảng: Mỗi sáng uống $150\\text{ mg}$, sau 24h cơ thể đào thải $60\\%$.",
+        "script": "Thầy đố các bạn dự định thi Y – Dược một bài toán sinh tử: Một bệnh nhân tim mạch được bác sĩ kê uống đều đặn mỗi sáng một viên thuốc $150\\text{ mg}$ suốt cả đời. Sau mỗi $24$ giờ, gan và thận đào thải được $60\\%$ lượng thuốc đang có trong máu (tức là còn tồn dư lại $40\\%$). Bệnh nhân lo lắng hỏi bác sĩ: *'Thưa bác sĩ, ngày nào cũng nạp thêm $150\\text{ mg}$ cộng dồn vào phần thuốc cũ chưa thải hết, liệu sau vài năm thuốc tích tụ trong máu lên tới vài chục nghìn mg làm tôi ngộ độc chết không?'* Nếu bạn là bác sĩ, bạn trả lời sao? Gọi $u_n$ là lượng thuốc ngay sau khi uống viên ngày thứ $n$: $u_1 = 150$, $u_2 = 0,4 \\cdot 150 + 150 = 210$, $u_3 = 234\\ldots$ Liệu dãy số $(u_n)$ này sẽ tăng mãi lên $+\\infty$ hay bị một 'trần vô hình' chặn lại ở đúng $250\\text{ mg}$ an toàn? Câu trả lời chính xác của Y học nằm trong **Bài 15: Giới hạn của dãy số**!",
+        "tip": "Cuối bài cho học sinh tự tính giới hạn $L = 0,4L + 150 \\Leftrightarrow L = 250\\text{ mg}$ — học sinh cực kỳ tâm đắc vì thấy Toán 11 giải quyết bài toán dược động học thực tế."
+      }
+    ]
+  },
+  {
+    "lessonId": "11-16",
+    "grade": "Toán 11",
+    "chapter": "Chương V. Giới hạn. Hàm số liên tục",
+    "lessonTitle": "Bài 16: Giới hạn của hàm số",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách Casio $30$ giây giải mã \"Hố đen Math ERROR\" của phân thức $\\frac{x^2 - 4}{x - 2}$",
+        "duration": "4 phút",
+        "props": "Máy tính cầm tay của học sinh trên bàn; viết to hàm số $f(x) = \\frac{x^2 - 4}{x - 2}$ lên chính giữa bảng.",
+        "script": "Cả lớp rút máy tính cầm tay ra làm thám tử với thầy trong $30$ giây nhé! Nhập hàm số $f(x) = \\frac{x^2 - 4}{x - 2}$ rồi bấm `CALC` tại đúng $x = 2$ xem màn hình hiện gì nào? Cả lớp đồng thanh: *\"Math ERROR ạ!\"* — dĩ nhiên rồi, vì thay $x = 2$ ta gặp \"hố đen\" $\\frac{0}{0}$, hàm số không xác định tại $2$! Nhưng khoan bỏ cuộc! Dãy bên trái bấm `CALC` tiến sát $2$ từ phía nhỏ hơn: $x = 1,9999$; dãy bên phải bấm tiến sát $2$ từ phía lớn hơn: $x = 2,0001$! Đọc to kết quả nào: một bên ra $3,9999$, một bên ra $4,0001$! Thêm vài chữ số $9$ và chữ số $0$ nữa, cả hai phía cùng lao thẳng về sát sạt con số **$4$**! Dù tại đúng $x = 2$ là một lỗ thủng trống rỗng, tại sao hàm số vẫn tiết lộ đích đến rõ mồn một bằng $4$?",
+        "tip": "Vẽ nhanh đường thẳng $y = x + 2$ có khoanh một vòng tròn rỗng tại điểm $(2; 4)$ để học sinh \"thấy tận mắt\" lỗ thủng nhưng hai nhánh vẫn chụm về tung độ $4$, rồi chốt: *\"Con số $4$ kỳ diệu ấy chính là Giới hạn của hàm số khi $x \\to 2$ — thầy trò mình mở ngay Bài 16: Giới hạn của hàm số!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Cuộc chiến \"Những bóng ma đại lượng vô cùng bé\" của Isaac Newton và Phép màu của Cauchy",
+        "duration": "4 phút",
+        "props": "Viết công thức vận tốc trung bình $\\frac{s(t) - s(t_0)}{t - t_0}$ và mũi tên $t \\to t_0$ lên góc bảng.",
+        "script": "Cuối thế kỷ $17$, thiên tài Isaac Newton trăn trở trước một câu hỏi tưởng chừng giản đơn: khi quả táo rơi xuống đất, tại đúng khoảnh khắc $t_0 = 2\\text{ giây}$, vận tốc **tức thời** của nó là bao nhiêu? Xét từ $t_0$ đến thời điểm $t$ gần đó, vận tốc trung bình là $\\frac{s(t) - s(t_0)}{t - t_0}$. Ngặt nỗi, nếu $t \\neq t_0$ thì chưa phải tức thời; còn nếu ép $t = t_0$ thì phép chia hóa thành $\\frac{0}{0}$ vô nghĩa! Khi Newton cho khoảng thời gian tiến sát về $0$ để rút gọn trước khi triệt tiêu, Giám mục George Berkeley đã gay gắt chế giễu đó là *\"những bóng ma của các đại lượng đã khuất\"*! Phải hơn $100$ năm sau, nhà toán học Pháp Cauchy mới dập tắt mọi tranh cãi bằng khái niệm chặt chẽ **Giới hạn hàm số** $\\lim_{t \\to t_0}$ — chìa khóa khai sinh nền Giải tích hiện đại!",
+        "tip": "Câu chuyện lịch sử kịch tính này vừa kết nối trực tiếp với bài Đạo hàm sắp học ở chương sau, vừa giải thích lý do sinh ra khái niệm giới hạn dạng $\\frac{0}{0}$; chuyển tiếp mượt mà: *\"Vũ khí đã giải cứu thiên tài Newton được định nghĩa chính xác ra sao, ta bước vào Mục 1: Giới hạn hữu hạn của hàm số tại một điểm!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cái bẫy ngây thơ: \"Tìm $\\lim_{x \\to x_0} f(x)$ chỉ việc lấy $x_0$ thay thẳng vào $f(x)$!\"",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh sơ đồ bảng giá gửi xe nhảy bậc tại mốc $2$ giờ (hoặc đồ thị đường thẳng $y = x + 1$ bị nhấc riêng điểm tại $x = 2$ nhảy vọt lên tung độ $100$).",
+        "script": "Nhiều bạn đọc lướt sách hay rỉ tai nhau một mẹo cực nguy hiểm: *\"Tính $\\lim_{x \\to x_0} f(x)$ dễ ợt, cứ thay thẳng $x = x_0$ vào công thức, ra $f(x_0)$ bao nhiêu thì giới hạn bằng bấy nhiêu!\"*. Thầy kiểm tra bằng hai cú lừa nhé! **Cú lừa $1$:** Cho hàm $f(x) = x + 1$ với mọi $x \\neq 2$, nhưng riêng tại $x = 2$ thầy gán $f(2) = 100$. Khi $x$ chạy sát sạt tới $2$ như $1,999$ hay $2,001$, giá trị $f(x)$ tiến sát về **$3$** chứ đâu nhảy lên $100$! Vậy $\\lim_{x \\to 2} f(x) = 3 \\neq f(2)$! **Cú lừa $2$:** Bãi gửi xe thu $5.000\\text{ đồng}$ nếu gửi từ $2\\text{ giờ}$ trở xuống, nhưng sang $2\\text{ giờ } 1\\text{ giây}$ nhảy vọt lên $15.000\\text{ đồng}$! Tiến tới mốc $2\\text{ giờ}$ từ bên trái ($x \\to 2^-$) ra $5$, từ bên phải ($x \\to 2^+$) ra $15$ — giới hạn tại $2$ thậm chí **không tồn tại**!",
+        "tip": "Khắc sâu triết lý cốt lõi: *\"Giới hạn chỉ quan tâm hành trình của $f(x)$ ở vùng lân cận sát cạnh $x_0$ với $x \\neq x_0$, hoàn toàn không phụ thuộc tại đúng $x_0$ xảy ra chuyện gì!\"*, rồi dẫn thẳng vào định nghĩa Mục 1 Bài 16!"
+      },
+      {
+        "type": "tech",
+        "title": "Đồng hồ công-tơ-mét xe điện VinFast & Thuật toán định giá bậc thang Logistics",
+        "duration": "3 - 4 phút",
+        "props": "Phác mặt đồng hồ tốc độ điện tử hiện con số $50\\text{ km/h}$ kèm kí hiệu $\\Delta t \\to 0$ trên bảng.",
+        "script": "Mỗi sáng ngồi xe máy điện hay ô tô tới trường, các em liếc màn hình điện tử thấy hiện tốc độ tức thời đúng lúc ấy là $50\\text{ km/h}$. Có bao giờ các em thắc mắc: tại một khoảnh khắc đứng im kéo dài $0\\text{ giây}$, bánh xe quay được $0\\text{ mét}$, lấy $\\frac{0}{0}$ làm sao chip xe tính ra $50\\text{ km/h}$ tài tình vậy? Thực chất, cảm biến vòng quay trên trục bánh xe liên tục lấy quãng đường dịch chuyển cực nhỏ $\\Delta s$ chia cho khoảng thời gian lấy mẫu siêu ngắn vài mili-giây khi $\\Delta t \\to 0$, xấp xỉ trực tiếp giới hạn $\\lim_{\\Delta t \\to 0} \\frac{\\Delta s}{\\Delta t}$! Tương tự, trong thương mại điện tử và tính cước vận chuyển theo trọng lượng $x\\text{ (kg)}$, việc xử lý ranh giới chuyển gói cước khi $x \\to x_0^-$ và $x \\to x_0^+$ chính là bài toán thực chiến mỗi ngày của kỹ sư phần mềm!",
+        "tip": "Từ chiếc công-tơ-mét gần gũi mỗi ngày đi học, học sinh thấy ngay ý nghĩa vật lý – công nghệ sống động của $\\lim$, từ đó chốt mượt mà vào đầu bài: *\"Để làm chủ ngôn ngữ của sự tiệm cận tinh tế ấy, chúng ta bắt đầu Mục 1 Bài 16: Giới hạn của hàm số!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-17",
+    "grade": "Toán 11",
+    "chapter": "Chương V. Giới hạn. Hàm số liên tục",
+    "lessonTitle": "Bài 17: Hàm số liên tục",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách \"Một nét phấn không nhấc tay\": Băng qua trục hoành mà không chạm vạch $0$!",
+        "duration": "4 phút",
+        "props": "Vẽ hệ trục $Oxy$ trên bảng, chấm điểm $A(1; -3)$ nằm dưới trục $Ox$ và điểm $B(5; 4)$ nằm trên trục $Ox$; mời $1$ học sinh lên cầm phấn thử sức.",
+        "script": "Thầy mời một bạn dũng cảm nhất lớp lên bảng nhận thử thách có thưởng nhé! Trên hệ trục tọa độ, điểm $A(1; -3)$ nằm ở \"bờ Nam\" phía dưới trục hoành $Ox$ ($y < 0$), còn điểm $B(5; 4)$ nằm ở \"bờ Bắc\" phía trên trục hoành ($y > 0$). Nhiệm vụ của em: vẽ đồ thị hàm số nối từ $A$ sang $B$ sao cho **không cắt trục hoành $Ox$ tại điểm nào**, với luật chơi duy nhất — **tuyệt đối không được nhấc viên phấn rời mặt bảng**! Cả lớp cổ vũ bạn nào: lượn lên, vòng xuống... ơ kìa, trục $Ox$ chặn ngang hết lối rồi, kiểu gì cũng phải cắt trục $Ox$ ít nhất $1$ lần! Chỉ khi thầy cho phép \"ăn gian\" nhấc phấn nhảy cóc qua trục $Ox$ tạo vết đứt gãy, bạn mới né được vạch $0$! Đường phấn liền mạch ấy chính là linh hồn bài học hôm nay!",
+        "tip": "Trò chơi nhỏ cực vui trên bảng giúp học sinh cảm nhận trực giác trọn vẹn cả khái niệm đường liền nét lẫn Định lí nghiệm $f(a) \\cdot f(b) < 0$ cuối bài; chuyển mượt vào Mục 1 SGK: *\"Tính chất 'không nhấc đầu phấn' được đại số hóa gọn gàng thành một đẳng thức duy nhất như thế nào, ta mở Bài 17: Hàm số liên tục!\"*"
+      },
+      {
+        "type": "story",
+        "title": "\"Lỗ hổng $2.000$ năm\" của Euclid và Cây cầu vượt sông của linh mục Bernard Bolzano",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh hai đường tròn giao nhau dựng tam giác đều của Euclid và dòng sông ngăn giữa hai độ cao âm – dương trên bảng.",
+        "script": "Các em có tin nổi ngay trang đầu tiên của bộ sách vĩ đại nhất lịch sử Toán học — bộ *Cơ sở* của Euclid — từng ẩn chứa một \"lỗ hổng logic\" suốt hơn $2.000$ năm không? Khi dựng tam giác đều bằng hai đường tròn đi từ trong ra ngoài nhau, Euclid mặc nhiên coi hai đường ấy **chắc chắn phải cắt nhau** tại một điểm mà không chứng minh! Nhỡ ngay chỗ giao nhau có một \"lỗ thủng vô hình\" nhỏ như hạt bụi bị khoét mất để đường kia lọt qua mà không chạm thì sao? Mãi đến năm $1817$, nhà toán học Tiệp Khắc Bernard Bolzano mới quyết tâm chứng minh bằng đại số chặt chẽ rằng một đại lượng biến thiên không đứt quãng đi từ âm sang dương ắt phải đi qua số $0$. Từ đó, ông chính thức định nghĩa viên ngọc quý của Giải tích: **Hàm số liên tục**!",
+        "tip": "Chi tiết \"lỗ thủng vô hình rộng đúng $1$ điểm\" kích thích tư duy phản biện sắc sảo của học sinh lớp 11, từ đó dẫn thẳng vào định nghĩa: *\"Làm sao dùng công cụ giới hạn $\\lim_{x \\to x_0} f(x)$ vừa học ở Bài 16 để 'vá kín' mọi lỗ thủng vô hình trên đồ thị? Ta vào ngay Mục 1: Hàm số liên tục tại một điểm!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Bẫy \"Nhịp cầu sập chốt giữa\" và Tai nạn kinh điển áp dụng $f(a) \\cdot f(b) < 0$ cho hàm $\\frac{1}{x}$",
+        "duration": "4 phút",
+        "props": "Vẽ cây cầu có hai nhịp trái – phải cùng tiến tới độ cao $10\\text{ m}$ nhưng viên đá khóa giữa tại $x_0$ rơi xuống độ cao $2\\text{ m}$; ghi thêm $f(x) = \\frac{1}{x}$ trên $[-1; 1]$.",
+        "script": "Cả lớp coi chừng hai cái bẫy tinh vi bậc nhất chương này nhé! **Bẫy $1$:** Có bạn nói: *\"Hàm $f(x)$ vừa có giá trị $f(x_0)$ xác định, vừa có giới hạn hữu hạn $\\lim_{x \\to x_0} f(x)$, thế thì chắc chắn liên tục tại $x_0$!\"*. Hãy nhìn cây cầu trên bảng: nhịp trái và nhịp phải cùng lao tới độ cao $10\\text{ m}$ nên $\\lim_{x \\to x_0} f(x) = 10$ quá chuẩn! Nhưng viên đá chốt ngay tại $x_0$ lại sụt lún nằm dưới sông ở độ cao $f(x_0) = 2\\text{ m}$! Xe lao qua vẫn rơi tõm xuống nước vì $\\lim_{x \\to x_0} f(x) \\neq f(x_0)$! **Bẫy $2$:** Xét $f(x) = \\frac{1}{x}$ trên $[-1; 1]$, thấy $f(-1) \\cdot f(1) = -1 < 0$. Bạn nào vội kết luận phương trình $\\frac{1}{x} = 0$ có nghiệm trong $(-1; 1)$ là sai chấn động — vì đồ thị đã đứt toác tại $x = 0$!",
+        "tip": "Hình ảnh \"nhịp cầu sập viên đá khóa giữa\" giúp học sinh nhớ trọn bộ $3$ điều kiện liên tục tại $x_0$ (có $f(x_0)$, có $\\lim$, và hai anh phải **bằng nhau**!) không bao giờ sót; chốt vào bài: *\"Ta cùng đóng đinh định nghĩa chuẩn xác này tại Mục 1 Bài 17!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Bí mật đằng sau phím SHIFT SOLVE của máy tính Casio & Cảm biến sinh tồn ICU",
+        "duration": "3 - 4 phút",
+        "props": "Viết phương trình bậc năm $x^5 + 2x - 1 = 0$ lên bảng và giơ chiếc máy tính cầm tay chỉ vào phím `SOLVE`.",
+        "script": "Thầy bật mí bí mật công nghệ ngay trên chiếc máy tính Casio các em cầm mỗi ngày nhé! Thế kỷ $19$, thiên tài Évariste Galois đã chứng minh phương trình bậc $5$ tổng quát như $x^5 + 2x - 1 = 0$ **không bao giờ** có công thức nghiệm chứa căn thức như $\\Delta$ của bậc $2$. Thế sao các em bấm `SHIFT SOLVE` chưa đầy $1\\text{ giây}$, con chip đã tìm ra nghiệm lẻ tới $10$ chữ số thập phân? Bí quyết nằm ở **Thuật toán Chia đôi** dựa trên **Hàm số liên tục**! Đa thức $f(x) = x^5 + 2x - 1$ liên tục trên $\\mathbb{R}$; máy tính thấy $f(0) = -1 < 0$ và $f(1) = 2 > 0$ trái dấu nên biết chắc $100\\%$ có nghiệm trong $(0; 1)$. Chip cứ chặt đôi khoảng tại $0,5$ rồi xét dấu lặp lại $30$ lần — vây bắt gọn nghiệm chính xác tức khắc!",
+        "tip": "Học sinh luôn cực kỳ phấn khích khi hiểu bản chất thuật toán đằng sau phím `SHIFT SOLVE` quen thuộc của máy tính cầm tay; chuyển mượt vào bài: *\"Sức mạnh giải phương trình của máy tính hiện đại bắt nguồn từ khái niệm Hàm số liên tục — thầy trò mình cùng khám phá ngay từ Mục 1!\"*"
+      }
+    ]
+  }
+]

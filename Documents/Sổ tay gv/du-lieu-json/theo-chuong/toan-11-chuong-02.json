@@ -1,0 +1,122 @@
+[
+  {
+    "lessonId": "11-05",
+    "grade": "Toán 11",
+    "chapter": "Chương II. Dãy số. Cấp số cộng và cấp số nhân",
+    "lessonTitle": "Bài 5: Dãy số",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách Tháp Hà Nội trên bàn giáo viên: $4$ đĩa mất $15$ bước, vậy $10$ đĩa mất bao nhiêu bước?",
+        "duration": "4 - 5 phút",
+        "props": "Bộ đồ chơi Tháp Hà Nội (hoặc $3$ chiếc cọc bút và $4$ tấm bìa tròn to nhỏ khác nhau) đặt ngay trên bàn giáo viên.",
+        "script": "Hôm nay thầy mang lên lớp trò chơi trí tuệ Việt Nam nổi tiếng toàn cầu: **Tháp Hà Nội**! Luật chơi rất gọn: chuyển chồng đĩa từ cọc $A$ sang cọc $C$ sao cho mỗi lần chỉ nhấc $1$ đĩa và đĩa lớn không bao giờ đè lên đĩa nhỏ. Thầy mời một bạn nhanh tay lên thử và cả lớp đếm số bước ít nhất nhé! Với $1$ đĩa: nhấc sang luôn, mất $1$ bước! Với $2$ đĩa: $1, 2, 3$ — mất $3$ bước! Với $3$ đĩa, bạn thao tác rất khéo: đúng $7$ bước! Nếu thêm đĩa thứ $4$, ta cần tối thiểu $15$ bước. Thầy ghi các kết quả theo đúng thứ tự số đĩa $1, 2, 3, 4, \\dots$ lên bảng: $1; 3; 7; 15; \\dots$ Nhìn chuỗi số có thứ tự này, đố ai phát hiện quy luật để tính ngay số bước ứng với $10$ đĩa mà không cần xếp thử tới hết tiết học?",
+        "tip": "Ghi các chỉ số $1, 2, 3, 4$ ở hàng trên và các giá trị $1, 3, 7, 15$ ở hàng dưới ($u_n = 2^n - 1$ hoặc $u_n = 2u_{n-1} + 1$) để làm nổi bật bản chất ánh xạ từ $\\mathbb{N}^*$ vào $\\mathbb{R}$, rồi chốt vào Mục 1 SGK: *\"Danh sách các số thực được đánh số thứ tự $u_1, u_2, u_3, \\dots$ như trò chơi vừa rồi chính là một Dãy số — chúng ta vào phần 1: Định nghĩa dãy số!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Đàn thỏ của Fibonacci năm $1202$ và mật mã xoắn ốc trên bông hoa hướng dương!",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh sơ đồ bông hoa hướng dương hoặc viết dãy số $1, 1, 2, 3, 5, 8, 13, 21, 34, 55, \\dots$ lên giữa bảng.",
+        "script": "Năm $1202$ tại Ý, nhà toán học Leonardo Fibonacci đặt ra bài toán sinh sản của các cặp thỏ trong cuốn *Liber Abaci*, từ đó viết ra chuỗi số kỳ lạ: $1; 1; 2; 3; 5; 8; 13; 21; 34; 55; \\dots$ Cả lớp tinh mắt nhìn xem số đứng sau được tạo thành từ hai số liền trước bằng phép tính siêu đơn giản nào? Đúng rồi, cứ cộng hai số đứng trước lại ra số tiếp theo: $1 + 1 = 2$, $1 + 2 = 3$, $2 + 3 = 5$, tổng quát là $u_n = u_{n-1} + u_{n-2}$! Điều khiến giới khoa học sững sờ suốt nhiều thế kỷ là khi các nhà thực vật học đếm số đường xoắn ốc của hạt trên hoa hướng dương, mắt quả dứa hay vảy trái thông, chúng luôn khớp chính xác với hai số kế tiếp nhau trong dãy Fibonacci như $21$ và $34$, hoặc $34$ và $55$! Thiên nhiên đang viết mật mã bằng ngôn ngữ **Dãy số**!",
+        "tip": "Khơi gợi sự thán phục trước vẻ đẹp của quy luật truy hồi $u_n = u_{n-1} + u_{n-2}$ trong tự nhiên, sau đó dẫn thẳng vào đầu bài: *\"Vậy trong Toán học, một dãy số hữu hạn hay vô hạn được định nghĩa chặt chẽ như thế nào và có những cách mô tả nào? Thầy trò ta mở Bài 5: Dãy số!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú lừa ngoạn mục \"$1, 2, 4, 8, 16$... số tiếp theo là $31$!\": Đừng vội đoán mò quy luật!",
+        "duration": "4 - 5 phút",
+        "props": "Vẽ $5$ đường tròn nhỏ trên bảng, chấm lần lượt $1, 2, 3, 4, 5$ điểm trên vành tròn và nối toàn bộ các dây cung.",
+        "script": "Thầy đố cả lớp một câu tưởng dễ như ăn kẹo: Cho $5$ số hạng đầu $1; 2; 4; 8; 16; \\dots$ — đố các em số thứ sáu là bao nhiêu? Hầu như cả lớp đồng thanh hô to: *\"Bằng $32$ ạ!\"*. Khoan ăn mừng nhé, hãy nhìn bài toán hình học sinh ra chính dãy số này trên bảng! Trên đường tròn, chấm $1$ điểm thì bên trong có $u_1 = 1$ miền; chấm $2$ điểm nối dây cung chia hình tròn thành $u_2 = 2$ miền; $3$ điểm chia làm $u_3 = 4$ miền; $4$ điểm nối đủ $6$ dây cung chia làm $u_4 = 8$ miền; $5$ điểm (không có $3$ dây cung nào đồng quy) đếm ra đúng $u_5 = 16$ miền! Ai cũng đinh ninh $u_n = 2^{n-1}$ đúng không? Nhưng khi chấm điểm thứ $6$ và đếm từng mảnh, tối đa chỉ có đúng **$31$ miền**, tuyệt đối không có miền thứ $32$! Nghịch lý Moser nhắc ta: đừng bao giờ đoán mò dãy số bằng mắt!",
+        "tip": "Khoảnh khắc con số $31$ xuất hiện thay vì $32$ (do công thức thật là $u_n = \\frac{n^4 - 6n^3 + 23n^2 - 18n + 24}{24}$) luôn làm cả lớp ồ lên kinh ngạc; chốt ngay vào bài: *\"Muốn xác định một dãy số không chút mập mờ, Toán học đòi hỏi quy tắc hàm số rõ ràng ứng với mọi $n \\in \\mathbb{N}^*$ — ta vào Mục 1: Định nghĩa dãy số!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Đồng hồ nguyên tử Carbon-$14$ & Liều thuốc phóng xạ Y học hạt nhân theo từng chu kì",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ sơ đồ chuỗi thời gian rời rạc $n = 1, 2, 3, \\dots$ kèm lượng chất phóng xạ giảm nửa $M_0 \\to \\frac{M_0}{2} \\to \\frac{M_0}{4}$.",
+        "script": "Các em có thắc mắc làm sao các nhà khảo cổ xác định tuổi của cổ vật Ai Cập nghìn năm, hay làm sao bác sĩ Y học hạt nhân tính chuẩn ngày bệnh nhân điều trị tuyến giáp bằng đồng vị Iốt-$131$ được xuất viện an toàn không? Bí quyết nằm ở **chu kì bán rã**! Chẳng hạn Iốt-$131$ có chu kì bán rã $8$ ngày: nếu ban đầu bệnh nhân nhận liều $64\\text{ mg}$, thì hết chu kì thứ $1$ ($8$ ngày) lượng chất còn lại là $u_1 = 32\\text{ mg}$; hết chu kì thứ $2$ ($16$ ngày) còn $u_2 = 16\\text{ mg}$; hết chu kì thứ $3$ còn $u_3 = 8\\text{ mg}$... Phần mềm y sinh theo dõi hàm số rời rạc $u(n)$ theo từng mốc nguyên dương $n \\in \\mathbb{N}^*$ để tìm đúng chu kì $n$ mà bức xạ hạ xuống ngưỡng an toàn! Những hàm số xác định trên tập số nguyên dương như thế chính là **Dãy số**!",
+        "tip": "Nhấn mạnh đặc trưng biến số chỉ nhận giá trị nguyên dương rời rạc $n = 1, 2, 3, \\dots$ khác với biến liên tục $x \\in \\mathbb{R}$ ở chương trước, rồi chuyển mượt vào SGK: *\"Bản chất hàm số trên tập $\\mathbb{N}^*$ của dãy số được phát biểu và ký hiệu chuẩn xác ra sao? Chúng ta cùng mở Bài 5: Dãy số!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-06",
+    "grade": "Toán 11",
+    "chapter": "Chương II. Dãy số. Cấp số cộng và cấp số nhân",
+    "lessonTitle": "Bài 6: Cấp số cộng",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Kiến trúc khán đài rạp chiếu phim: Đếm nhanh số ghế hàng thứ $30$ chỉ trong $5$ giây!",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh sơ đồ hình quạt $4$ hàng ghế đầu tiên của nhà hát ($12; 15; 18; 21$ ghế) trên bảng.",
+        "script": "Đi xem phim ở rạp CGV hay bước vào nhà hát lớn, các em có để ý các hàng ghế luôn tỏa rộng dần theo hình cánh quạt từ màn ảnh lên phía sau để không ai bị khuất tầm nhìn không? Giả sử lớp mình nhận thiết kế khán đài hội trường: hàng thứ nhất sát sân khấu xếp $u_1 = 12$ ghế; hàng thứ hai lùi ra sau mở rộng thêm $3$ ghế thành $u_2 = 15$ ghế; hàng thứ ba có $u_3 = 18$ ghế; hàng thứ tư có $u_4 = 21$ ghế... Cứ thế, hàng sau luôn nhiều hơn hàng ngay trước nó đúng $3$ ghế! Thầy ra hai thử thách tốc độ không được cộng nhẩm thủ công từng hàng: Một là hàng cuối cùng thứ $30$ có bao nhiêu ghế? Hai là nhà trường phải đặt mua tổng cộng bao nhiêu chiếc ghế cho cả $30$ hàng? Chìa khóa giải gọn trong $5$ giây chính là **Cấp số cộng**!",
+        "tip": "Viết nổi bật con số $+3$ nối giữa các số hạng liên tiếp $12 \\xrightarrow{+3} 15 \\xrightarrow{+3} 18 \\xrightarrow{+3} 21$ để làm bật hằng số không đổi $d$, sau đó dẫn thẳng vào Mục 1 SGK: *\"Những dãy số mà kể từ số hạng thứ hai, mỗi số hạng đều bằng số hạng đứng ngay trước nó cộng với một số không đổi $d$ được gọi là Cấp số cộng — ta vào phần 1: Định nghĩa!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Cậu bé $7$ tuổi Carl Friedrich Gauss và cú lật kèo phép cộng $1 + 2 + \\dots + 100$ trong $30$ giây!",
+        "duration": "4 phút",
+        "props": "Viết hai dòng đối xứng $S = 1 + 2 + \\dots + 99 + 100$ và $S = 100 + 99 + \\dots + 2 + 1$ lên giữa bảng.",
+        "script": "Cuối thế kỷ $18$ tại một lớp tiểu học ở Đức, thầy giáo Büttner muốn học trò ngồi im suốt một giờ nên giao bài toán \"khổng lồ\": cộng tất cả các số tự nhiên từ $1$ đến $100$! Khi cả lớp còn đang cặm cụi cộng $1 + 2 = 3$, $3 + 3 = 6$, $6 + 4 = 10$ toát mồ hôi trên bảng đá, thì chưa đầy $30$ giây sau, cậu bé $7$ tuổi Carl Friedrich Gauss đã bước lên đặt tấm bảng ghi duy nhất con số **$5050$** trước sự sững sờ của thầy giáo! Đôi mắt thần đồng của Gauss nhìn thấu điều gì? Cậu nhận ra các số đứng cách đều nhau $1$ đơn vị, nên nếu ghép cặp hai đầu tiến vào giữa thì $1 + 100 = 101$, $2 + 99 = 101$, $3 + 98 = 101$... tất cả $50$ cặp đều bằng nhau chằn chặn! Tuyệt chiêu của \"Hoàng tử Toán học\" chính là linh hồn của **Cấp số cộng**!",
+        "tip": "Vẽ các vòng cung nối cặp $(1; 100), (2; 99), (3; 98)$ ngay trên bảng để học sinh cảm nhận vẻ đẹp đối xứng tuyệt mỹ trước khi vào bài: *\"Đặc điểm 'cách đều một khoảng không đổi' giúp Gauss làm nên phép màu ấy được Toán học định nghĩa tổng quát như thế nào? Chúng ta mở Bài 6: Cấp số cộng!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Bẫy ngôn từ \"Đã gọi là Cấp số CỘNG thì dãy số bắt buộc phải tăng dần!\" — Đúng hay Sai?",
+        "duration": "3 - 4 phút",
+        "props": "Ghi $2$ dãy số lên bảng: Dãy A: $100; 95; 90; 85; \\dots$ và Dãy B: $7; 7; 7; 7; \\dots$ kèm câu hỏi \"Có phải cấp số cộng không?\".",
+        "script": "Thầy khảo sát nhanh trực giác cả lớp với hai dãy số trên bảng trước khi mở sách! Dãy A: $100; 95; 90; 85; \\dots$ cứ nhỏ dần đi, và Dãy B: $7; 7; 7; 7; \\dots$ dậm chân tại chỗ! Thầy hỏi: *\"Hai dãy này có phải là **cấp số cộng** không?\"*. Nhiều bạn lắc đầu ngay: *\"Thưa thầy tên nó là cấp số CỘNG cơ mà! Dãy A rõ ràng đang TRỪ đi $5$, còn Dãy B chẳng cộng thêm gì cả!\"*. Ai đồng tình giơ tay nào? Sập bẫy ngôn từ rồi nhé! Trong tập số thực, trừ đi $5$ chính là **cộng với số âm $-5$**, còn đứng yên chính là **cộng với số $0$**! Thêm một bẫy nữa: khi nhảy từ số hạng $u_1$ đến $u_{20}$, đố các em ta cộng thêm $20$ lần khoảng cách hay chỉ **$19$ lần** khoảng cách giống bài toán khoảng cây trên đường?",
+        "tip": "Giải tỏa ngay hai ngộ nhận phổ biến nhất của học sinh là dấu của công sai $d \\in \\mathbb{R}$ ($d < 0, d = 0, d > 0$) và số khoảng cách $(n - 1)$, rồi chốt vào Mục 1 SGK: *\"Để nắm thật vững khái niệm công sai $d$ mà không bị chữ 'cộng' đánh lừa, thầy trò ta đi vào Định nghĩa cấp số cộng!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Bóc trần hợp đồng mua trả góp: Hiểu rõ \"dư nợ giảm dần\" để không mất tiền oan!",
+        "duration": "3 - 4 phút",
+        "props": "Ghi bảng khoản vay $24$ triệu đồng trong $12$ tháng: gốc trả đều $2$ triệu/tháng + lãi $1\\%/\\text{tháng}$ trên dư nợ thực.",
+        "script": "Bước chân vào đại học hay đi làm, chắc chắn các em sẽ gặp những lời mời mua trả góp laptop, xe máy từ ngân hàng! Hãy xét bài toán tài chính sát sườn: Một sinh viên vay ngân hàng $24$ triệu đồng mua laptop học lập trình, trả trong $12$ tháng theo phương thức **dư nợ giảm dần** — mỗi tháng trả đều $2$ triệu tiền gốc cộng lãi $1\\%/\\text{tháng}$ tính trên số nợ thực tế còn lại. Tháng $1$ dư nợ đủ $24$ triệu nên đóng $2 + 0,24 = 2,24$ triệu đồng; tháng $2$ nợ gốc còn $22$ triệu nên đóng $2 + 0,22 = 2,22$ triệu đồng; tháng $3$ đóng $2,20$ triệu đồng... Các em thấy không, tiền đóng hàng tháng lập thành một dãy giảm đều đúng $0,02$ triệu đồng! Nắm vững **Cấp số cộng**, các em tính nhẩm ngay tổng chi phí thực trả để không bao giờ bị quảng cáo \"lãi suất phẳng giá rẻ\" đánh lừa!",
+        "tip": "Bài toán tài chính cá nhân thiết thực giúp học sinh thấy Toán 11 bảo vệ túi tiền ngoài đời thực như thế nào, từ đó chuyển mượt vào đầu bài: *\"Quy luật biến thiên đều đặn từng kì thanh toán vừa rồi có cấu trúc toán học tổng quát ra sao? Chúng ta cùng vào Bài 6: Cấp số cộng!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-07",
+    "grade": "Toán 11",
+    "chapter": "Chương II. Dãy số. Cấp số cộng và cấp số nhân",
+    "lessonTitle": "Bài 7: Cấp số nhân",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách gấp đôi tờ giấy A4 trên bục giảng: $42$ lần gấp vượt thẳng tới Mặt Trăng!",
+        "duration": "4 phút",
+        "props": "Một tờ giấy trắng A4 mỏng thông thường (dày khoảng $0,1\\text{ mm}$), mời một học sinh khỏe tay lên gấp đôi liên tiếp.",
+        "script": "Thầy mời bạn khỏe tay nhất lớp lên nhận thử thách với tờ giấy A4 mỏng dính chỉ dày $0,1\\text{ mm}$ này: đố em gấp đôi tờ giấy liên tiếp được tới lần thứ $10$! Cả lớp đếm nhé: Lần $1$ thành $2$ lớp; lần $2$ thành $4$ lớp; lần $3$ thành $8$ lớp... đến lần thứ $7$ ($128$ lớp dày hơn $1,2\\text{ cm}$) thì gồng hết sức cũng không gập thêm nổi! Giờ hãy tưởng tượng ta có tờ giấy siêu rộng vẫn mỏng $0,1\\text{ mm}$ và gấp đôi thành công **$42$ lần liên tiếp**. Đố cả lớp chồng giấy lúc ấy cao cỡ nào: bằng chiếc bàn, bằng tòa Landmark $81$, hay chạm đỉnh Everest? Đáp án thật sự sẽ làm cả lớp choáng váng: $0,1 \\times 2^{42}\\text{ mm} \\approx 439.800\\text{ km}$ — vượt qua cả Mặt Trăng (cách Trái Đất $384.400\\text{ km}$)! Đó chính là sức bùng nổ khủng khiếp của **Cấp số nhân**!",
+        "tip": "Sự tương phản giữa tờ giấy mỏng $0,1\\text{ mm}$ cầm trên tay và khoảng cách $439.800\\text{ km}$ tới Mặt Trăng tạo ấn tượng cực mạnh về phép nhân lặp lại, giúp chốt tự nhiên vào Mục 1 SGK: *\"Dãy độ dày tờ giấy mà số hạng sau luôn gấp đôi số hạng ngay trước nó là đại diện điển hình của Cấp số nhân — ta vào phần 1: Định nghĩa!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Bàn cờ vua của nhà thông thái Sissa và món nợ thóc làm phá sản hoàng cung Ấn Độ!",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh góc bàn cờ vua $8 \\times 8$ trên bảng, ghi số hạt thóc vào các ô đầu: $1; 2; 4; 8; 16; \\dots$",
+        "script": "Truyền thuyết Ấn Độ kể rằng khi nhà thông thái Sissa dâng lên nhà vua trò chơi cờ vua $64$ ô tuyệt diệu, đức vua hào sảng cho ông tự chọn phần thưởng vàng bạc. Sissa mỉm cười tâu: *\"Thần chỉ xin Bệ hạ ban thóc theo $64$ ô bàn cờ: ô thứ nhất đặt $1$ hạt, ô thứ hai $2$ hạt, ô thứ ba $4$ hạt, ô thứ tư $8$ hạt... cứ ô sau gấp đôi ô liền trước đến hết ô thứ $64$!\"*. Nhà vua bật cười chê ông khờ khạo vì ngỡ chỉ tốn vài bao thóc! Nào ngờ sáng hôm sau, các quan thái sử xanh mặt quỳ tâu: tổng số thóc phải trả là $2^{64} - 1 \\approx 18,45$ tỉ tỉ hạt — tương đương hơn **$1.000$ tỉ tấn thóc**, đủ phủ kín bề mặt Trái Đất và gom cả nghìn năm lúa gạo nhân loại cũng không trả nổi!",
+        "tip": "Chỉ vào bước nhảy từ $1, 2, 4, 8$ ban đầu cực nhỏ sang con số khổng lồ $2^{63}$ ở ô cuối để khắc họa sự bùng nổ hàm mũ của công bội $q = 2$, rồi dẫn thẳng vào bài: *\"Quy luật nhân gấp bội đánh gục trực giác nhà vua Ấn Độ được Toán học gọi tên và tính tổng nhanh gọn như thế nào? Chúng ta mở Bài 7: Cấp số nhân!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Hợp đồng lương $30$ ngày gây sập bẫy & Câu đố dãy số nhảy dấu loạn xạ $2; -6; 18; -54$!",
+        "duration": "3 - 4 phút",
+        "props": "Viết lên bảng hai gói lương $30$ ngày (Gói A: $10$ triệu/ngày; Gói B: ngày đầu $1$ đồng, ngày sau gấp đôi) và dãy $2; -6; 18; -54; \\dots$",
+        "script": "Nếu một tập đoàn tuyển các em làm việc $30$ ngày với hai phương án trả lương, cả lớp chọn ngay trong $5$ giây nhé! **Gói A**: mỗi ngày nhận đều $10$ triệu đồng (tổng $300$ triệu đồng). **Gói B**: ngày đầu chỉ trả $1$ đồng bạc lẻ, ngày hai $2$ đồng, ngày ba $4$ đồng... ngày sau gấp đôi ngày trước! Hết ngày thứ $10$, Gói B mới được $512$ đồng không đủ gửi xe đạp, chắc ai vội vàng cũng chê đúng không? Nhưng ai bỏ Gói B vừa đánh rơi một gia tài: riêng ngày thứ $30$ lương vọt lên $2^{29} \\approx 536,8$ triệu, tổng $30$ ngày vượt **$1$ tỉ đồng**! Nhân tiện thầy hỏi thêm câu bẫy: Dãy nhảy dấu lúc dương lúc âm $2; -6; 18; -54; \\dots$ trên bảng có phải cấp số nhân không? Nhiều bạn thấy không tăng một chiều là lắc đầu — coi chừng sập bẫy công bội âm $q = -3$ nhé!",
+        "tip": "Kết hợp cú lật kèo tài chính với câu hỏi bẫy về công bội âm $q < 0$ (dãy đan dấu không đơn điệu) giúp học sinh hiểu sâu định nghĩa tổng quát ngay từ phút đầu: *\"Để nắm trọn bản chất của số không đổi $q$ dù dương hay âm, lớn hơn $1$ hay nhỏ hơn $1$, thầy trò ta vào Mục 1: Định nghĩa cấp số nhân!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "\"Kỳ quan thứ $8$\" Lãi kép ngân hàng & Tốc độ nhân đôi của vi khuẩn trong Y sinh học",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh đồ thị đường thẳng (lãi đơn) bị đường cong dốc đứng (lãi kép $q = 1 + r$ và vi khuẩn nhân đôi) bỏ xa theo thời gian.",
+        "script": "Thiên tài Albert Einstein từng nói: *\"Lãi kép là kỳ quan thứ tám của thế giới; ai hiểu nó sẽ kiếm được tiền, ai không hiểu sẽ phải trả giá!\"*. Khi các em đầu tư dài hạn $100$ triệu đồng với lãi kép $10\\%/\\text{năm}$ (lãi năm trước gộp vào gốc sinh lãi năm sau), cuối mỗi năm tài sản tự động nhân với thừa số $q = 1,1$: sau $10$ năm lên $259$ triệu, sau $30$ năm vọt lên $1,74$ tỉ đồng mà không cần nạp thêm vốn! Ở chiều ngược lại trong phòng thí nghiệm Y sinh, một vi khuẩn *E. coli* cứ $20$ phút phân đôi một lần ($q = 2$); chỉ sau $10$ tiếng để thức ăn ngoài trời ($30$ thế hệ), từ $1$ tế bào đã bùng nổ thành $2^{30} > 1$ tỉ vi khuẩn! Cả tài chính hiện đại lẫn vi sinh học đều vận hành theo quy luật **Cấp số nhân**!",
+        "tip": "Nhấn mạnh cùng một mô hình toán học $u_n = u_{n-1} \\cdot q$ chi phối cả đầu tư tài chính lẫn sinh học phân tử, rồi chốt chuyển mượt vào bài: *\"Hãy cùng giải mã cỗ máy tăng trưởng theo cấp số nhân từ những công thức nền tảng nhất ở Bài 7: Cấp số nhân!\"*"
+      }
+    ]
+  }
+]

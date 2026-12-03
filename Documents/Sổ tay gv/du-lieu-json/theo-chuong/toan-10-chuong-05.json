@@ -1,0 +1,122 @@
+[
+  {
+    "lessonId": "10-12",
+    "grade": "Toán 10",
+    "chapter": "Chương V. Các số đặc trưng của mẫu số liệu không ghép nhóm",
+    "lessonTitle": "Bài 12: Số gần đúng và sai số",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Ba cây thước đo cùng một chiếc bàn — Ai mới nắm giữ 'con số sự thật'?",
+        "duration": "4 phút",
+        "props": "Một thước kẻ nhựa $30\\text{ cm}$, một thước cuộn kim loại và chính mặt bàn giáo viên.",
+        "script": "Thầy cần hai bạn tình nguyện lên đo chiều dài mặt bàn giáo viên ngay bây giờ! Bạn thứ nhất đo nối tiếp bằng cây thước nhựa $30\\text{ cm}$ trong hộp bút, đọc kết quả là $120,4\\text{ cm}$. Bạn thứ hai căng thước cuộn kim loại của thợ mộc, đọc ra $120,2\\text{ cm}$. Nếu lát nữa thầy mang máy đo laser chuyên dụng của kỹ sư xây dựng tới bắn, màn hình có thể hiện $120,263\\text{ cm}$! Thầy hỏi cả lớp một câu rất triết học nhé: liệu trên đời này có dụng cụ nào đo được chiều dài **đúng tuyệt đối** đến vô tận chữ số thập phân của mặt bàn này không? Hoàn toàn không! Trong đời sống thực nghiệm, gần như mọi con số đo đạc chỉ là **số gần đúng**. Vậy khi không biết chính xác số đúng $\\bar{a}$, làm sao ta đánh giá được phép đo của mình đáng tin tới mức nào?",
+        "tip": "Nhấn mạnh nghịch lý thực tế: ta thường không biết giá trị đúng tuyệt đối $\\bar{a}$, nên phải khống chế sai số thông qua độ chính xác $d$. Chốt chuyển tiếp: \"Để làm chủ những con số thực tế luôn đi kèm độ lệch ấy, chúng ta bước vào Bài 12: Số gần đúng và sai số!\""
+      },
+      {
+        "type": "story",
+        "title": "Sai lệch $0,000000095$ giây và vụ trượt mục tiêu lịch sử của tên lửa Patriot",
+        "duration": "4 - 5 phút",
+        "props": "Viết phân số $\\frac{1}{10}$ và con số $0,34\\text{ giây} \\to 600\\text{ mét}$ lên góc bảng.",
+        "script": "Nhiều bạn làm bài kiểm tra hay tặc lưỡi: \"Thầy ơi, em làm tròn lệch có xíu xiu ở chữ số cuối thôi mà!\". Hãy nghe câu chuyện có thật đêm $25$ tháng $2$ năm $1991$ để thấy một sai số tí hon đáng sợ nhường nào. Hệ thống phòng không Patriot dùng đồng hồ đếm từng $\\frac{1}{10}$ giây. Trớ trêu thay, số $0,1$ khi đổi sang hệ nhị phân của máy tính lại là số thập phân vô hạn tuần hoàn, bị thanh ghi $24\\text{-bit}$ cắt cụt mất khoảng $0,000000095$ giây mỗi nhịp. Lệch chưa tới một phần chục triệu giây thì đáng gì đâu nhỉ? Thế nhưng sau $100$ giờ bật máy liên tục, sai số tích lũy lên tới $0,34$ giây — đủ để quả tên lửa bay gần gấp năm lần vận tốc âm thanh trượt mục tiêu hơn $600\\text{ m}$! Làm thế nào toán học kiểm soát sai số trước khi nó gây thảm họa?",
+        "tip": "Câu chuyện lịch sử kỹ thuật năm 1991 giúp dập tắt ngay thói quen làm tròn tùy tiện ở các bước tính trung gian của học sinh. Chốt chuyển tiếp: \"Để hiểu nguyên tắc ghi nhận, ước lượng và quy tròn số chuẩn xác trong khoa học, ta cùng tìm hiểu khái niệm đầu tiên: Số gần đúng!\""
+      },
+      {
+        "type": "trap",
+        "title": "Cùng đo lệch $1\\text{ mét}$ như nhau — Tại sao một người được khen, một người bị phê bình?",
+        "duration": "4 phút",
+        "props": "Vẽ minh họa chiều dài lớp học ($8\\text{ m}$) và khoảng cách hai trạm radar ($80\\text{ km}$).",
+        "script": "Thầy có một tình huống gây tranh cãi nhờ cả lớp làm trọng tài phân xử nhé! Kỹ sư An đo chiều dài phòng học $8\\text{ m}$ nhưng ghi lệch mất $1\\text{ m}$. Cùng lúc đó, kỹ sư Bình dùng sóng vô tuyến đo khoảng cách giữa hai ngọn hải đăng ngoài biển xa $80.000\\text{ m}$ và cũng bị lệch đúng $1\\text{ m}$. Khi bị sếp phê bình, anh An cãi lý rất hùng hồn: \"Sai số tuyệt đối của tôi và anh Bình đều bằng đúng $1\\text{ m}$ như nhau, sao sếp lại thưởng anh Bình mà đòi trừ lương tôi?\". Nghe qua tưởng công bằng quá còn gì, cùng lệch $1\\text{ m}$ cơ mà! Cả lớp ơi, anh An đang ngụy biện ở điểm mù nào, và chúng ta cần phát minh thêm đại lượng toán học gì để vạch trần sự khác biệt một trời một vực giữa hai phép đo này?",
+        "tip": "Gợi mở học sinh lập tỉ số độ lệch trên độ lớn phép đo ($\\frac{1}{8}$ so với $\\frac{1}{80000}$) để tự bật ra ý nghĩa sai số tương đối. Chốt chuyển tiếp: \"Muốn phân biệt rạch ròi giữa độ lệch thô và chất lượng thực sự của phép đo, ta lần lượt khám phá Số gần đúng, sai số tuyệt đối $\\Delta_a$ và sai số tương đối $\\delta_a$!\""
+      },
+      {
+        "type": "tech",
+        "title": "Vòng tròn xanh mờ trên Google Maps và ý nghĩa ký hiệu '$\\pm d$' của công nghệ hiện đại",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ chấm tròn vị trí GPS kèm vòng tròn bán kính $d = 5\\text{ m}$ bao xung quanh trên bảng.",
+        "script": "Mỗi lần mở bản đồ trên điện thoại để đặt xe công nghệ trong ngõ nhỏ, các em có để ý quanh chấm xanh vị trí của mình luôn có một **vòng tròn màu xanh nhạt** co giãn kèm dòng thông báo \"Độ chính xác $5\\text{ m}$\" không? Tương tự, trên vỏ hộp điện trở linh kiện hay máy đo huyết áp điện tử tại nhà đều in thông số kiểu $120 \\pm 3\\text{ mmHg}$. Điện thoại của em không hề nói dối bằng cách khẳng định em đang đứng chết cứng tại một điểm duy nhất; thay vào đó, chip vệ tinh GPS cam kết vị trí thật $\\bar{a}$ của em chắc chắn nằm gọn trong khoảng từ $a - d$ đến $a + d$! Cách viết thành thật và chuẩn mực $\\bar{a} = a \\pm d$ ấy của giới kỹ sư toàn cầu được định nghĩa toán học chặt chẽ như thế nào?",
+        "tip": "Kết nối trực tiếp hình ảnh vòng tròn bán kính $d$ quanh tâm $a$ với đoạn $[a - d; a + d]$ trên trục số để học sinh nhớ công thức ngay tại lớp. Chốt chuyển tiếp: \"Cách biểu diễn $\\bar{a} = a \\pm d$ trên bản đồ GPS chính là trọng tâm mở đầu của Bài 12: Số gần đúng và sai số!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-13",
+    "grade": "Toán 10",
+    "chapter": "Chương V. Các số đặc trưng của mẫu số liệu không ghép nhóm",
+    "lessonTitle": "Bài 13: Các số đặc trưng đo xu thế trung tâm",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Khảo sát 30 giây những chiếc bút trên bàn đầu: Con số trung bình có đang nói dối?",
+        "duration": "4 phút",
+        "props": "Hỏi trực tiếp số cây bút đang có mặt trong hộp bút của 7 học sinh dãy bàn đầu.",
+        "script": "Chúng ta làm ngay một cuộc điều tra thống kê thần tốc trong $30$ giây tại dãy bàn đầu nhé! Giả sử bảy bạn bàn đầu lần lượt đếm số bút trong hộp được: $2, 3, 3, 3, 4, 4$, riêng bạn thứ bảy hôm nay có tiết Mỹ thuật nên mang cả bộ bút màu tổng cộng $30$ cây! Cộng tất cả lại được $49$ cây chia đều cho $7$ bạn, thầy tuyên bố trước toàn trường: \"Trung bình mỗi học sinh bàn đầu sở hữu $7$ cây bút!\". Các em nhìn lại dãy số xem có kỳ cục không: tới **sáu trên bảy bạn** chỉ có từ $2$ đến $4$ cây, chẳng ai đạt nổi mức \"trung bình $7$ cây\" cả! Vậy khi mẫu số liệu xuất hiện một nhân vật quá đột biến, con số nào mới đứng ra đại diện công bằng cho đa số lớp mình?",
+        "tip": "Có thể lấy số liệu thật của 7 học sinh rồi giả định thầy góp thêm hộp phấn 30 viên để tạo ngay giá trị đột biến vui nhộn. Chốt chuyển tiếp: \"Để tìm ra những 'người đại diện' trung thực nhất cho một tập dữ liệu trong từng hoàn cảnh, chúng ta bước vào Bài 13: Các số đặc trưng đo xu thế trung tâm!\""
+      },
+      {
+        "type": "story",
+        "title": "Khi tỷ phú bước vào quán trà đá vỉa hè: Giai thoại kinh điển của giới Thống kê học",
+        "duration": "4 phút",
+        "props": "Ghi nhanh dãy thu nhập của 9 khách quen và 1 vị tỷ phú mới bước vào lên bảng.",
+        "script": "Trong các giảng đường Kinh tế học thế giới có một giai thoại cực kỳ nổi tiếng gắn với hình ảnh tỷ phú Bill Gates. Hãy tưởng tượng trong một quán cà phê nhỏ đang có $9$ vị khách ngồi trò chuyện, mỗi người có thu nhập khoảng $10$ triệu đồng một tháng; lúc này thu nhập trung bình của khách trong quán đúng bằng $10$ triệu đồng. Đột nhiên, một vị tỷ phú có thu nhập $9.910$ triệu đồng mỗi tháng bước vào gọi một ly trà đá! Ngay lập tức, một phóng viên bấm máy tính rồi giật tít báo: \"Kinh ngạc: Khách uống quán này có thu nhập trung bình lên tới $1$ tỷ đồng mỗi tháng!\". Phép chia trung bình cộng $\\bar{x}$ không hề tính sai một bước nào, nhưng tại sao bức tranh thực tế lại bị bóp méo thảm hại, và nhà toán học dùng vũ khí gì để chống lại cú nhiễu đó?",
+        "tip": "Hỏi học sinh nếu xếp 10 người theo thứ tự thu nhập tăng dần rồi nhìn người đứng giữa thì thu nhập là bao nhiêu ($10$ triệu — không hề suy suyển!). Chốt chuyển tiếp: \"Cuộc đối đầu thú vị giữa Số trung bình $\\bar{x}$ và Trung vị $M_e$ chính là linh hồn của Bài 13 hôm nay!\""
+      },
+      {
+        "type": "trap",
+        "title": "Tin tuyển dụng 'Lương bình quân $25$ triệu đồng/tháng' — Nộp hồ sơ vội coi chừng hối hận!",
+        "duration": "4 phút",
+        "props": "Vẽ tấm biển tuyển dụng bắt mắt ghi $\\bar{x} = 25\\text{ triệu}$ bên cạnh bảng lương chi tiết bị che khuất.",
+        "script": "Sau này ra trường đi phỏng vấn xin việc, giả sử các em thấy một công ty nhỏ gồm $10$ người đăng thông báo rất hấp dẫn: \"Thu nhập bình quân nhân viên đạt $25$ triệu đồng/tháng — số liệu kiểm toán thật $100\\%$!\". Nhiều bạn mắt sáng rực ký hợp đồng ngay mà không hỏi thêm câu nào. Tháng đầu tiên nhận lương mới ngã ngửa: $9$ nhân viên mới mỗi người nhận đúng $8$ triệu đồng, còn riêng giám đốc nhận $178$ triệu đồng! Thầy kiểm tra giúp các em nhé: $(9 \\times 8 + 178) : 10 = 25$ triệu đồng, công ty chẳng hề gian lận toán học chút nào! Vậy nếu được quyền hỏi nhà tuyển dụng đúng **một chỉ số thống kê khác** thay vì số trung bình cộng, các em sẽ hỏi số nào để không bị hớ, và khi nào thì chỉ số Mốt $M_o$ lại lên ngôi?",
+        "tip": "Khơi gợi tư duy phản biện với các con số truyền thông đời thường đúng tinh thần bộ sách Kết nối tri thức với cuộc sống. Chốt chuyển tiếp: \"Muốn đọc vị mọi bảng số liệu mà không bao giờ bị đánh lừa, ta cùng hệ thống hóa trọn bộ $\\bar{x}$, Trung vị $M_e$, Tứ phân vị và Mốt $M_o$ bắt đầu từ Số trung bình!\""
+      },
+      {
+        "type": "tech",
+        "title": "Top $25\\%$ điểm thi Đánh giá năng lực và thuật toán nhập hàng của sàn Thương mại điện tử",
+        "duration": "4 phút",
+        "props": "Vẽ trục điểm thi chia làm 4 phần bằng nhau bởi 3 mốc $Q_1, Q_2, Q_3$ trên bảng.",
+        "script": "Chỉ hai năm nữa thôi, khi các em nhận giấy báo điểm thi chuẩn hóa như SAT hay Đánh giá năng lực đại học, bên cạnh điểm số sẽ có dòng thông báo rất hiện đại: \"Điểm của bạn thuộc nhóm **Top** $25\\%$ cao nhất cả nước!\". Hệ thống máy chủ khảo thí làm cách nào cắt hàng trăm nghìn bài thi thành bốn nhóm có số lượng thí sinh bằng nhau từng phần tư một? Tương tự, thuật toán kho vận của các hãng giày thể thao lớn không bao giờ ngây thơ sản xuất cỡ giày trung bình $39,7$ — một cỡ giày chẳng ai đi vừa — mà phải tìm đúng cỡ giày bán chạy nhất! Đằng sau hệ thống xếp hạng đại học và trí tuệ nhân tạo quản lý kho hàng ấy chính là bộ tứ chỉ số: Số trung bình, Trung vị, **Tứ phân vị** $Q_1, Q_2, Q_3$ và **Mốt** $M_o$ mà ta khám phá hôm nay!",
+        "tip": "Ví dụ \"cỡ giày $39,7$ không tồn tại trên đời\" là minh họa kinh điển giúp học sinh phân biệt ngay vai trò của Mốt $M_o$ với Số trung bình $\\bar{x}$. Chốt chuyển tiếp: \"Chúng ta hãy đi từ chỉ số quen thuộc nhất nhưng được nâng cấp cách tính nhanh trên bảng phân bố của lớp 10: Số trung bình cộng!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-14",
+    "grade": "Toán 10",
+    "chapter": "Chương V. Các số đặc trưng của mẫu số liệu không ghép nhóm",
+    "lessonTitle": "Bài 14: Các số đặc trưng đo độ phân tán",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Hai xạ thủ cùng điểm trung bình, cùng trung vị: Chọn ai đi thi đấu chung kết?",
+        "duration": "4 phút",
+        "props": "Kẻ nhanh bảng điểm 5 phát bắn của hai xạ thủ Hùng và Dũng lên mặt bảng.",
+        "script": "Giả sử thầy là huấn luyện viên đội bắn súng của trường, chỉ còn đúng **một suất** dự chung kết với điều kiện phát bắn quyết định phải đạt từ $7$ điểm trở lên mới thắng. Thầy mở sổ ghi $5$ phát bắn tập gần nhất của hai ứng viên: Hùng bắn được $8, 8, 8, 8, 8$; còn Dũng bắn được $10, 6, 10, 6, 8$. Cả lớp nhẩm nhanh cùng thầy nào: điểm trung bình của Hùng là $\\bar{x} = 8$, của Dũng cũng $\\bar{x} = 8$; trung vị $M_e$ của cả hai cũng đều bằng $8$! Toàn bộ các chỉ số Bài $13$ hôm trước bỗng nhiên \"bó tay\" vì không phân biệt nổi hai bạn này! Nếu là huấn luyện viên trưởng, các em chọn sự ổn định của Hùng hay phong độ lúc $10$ lúc $6$ của Dũng, và làm sao đo được **độ ổn định** ấy bằng một con số?",
+        "tip": "Cho cả lớp giơ tay biểu quyết chọn Hùng hay Dũng để thấy rõ nhu cầu cấp thiết phải có thước đo độ phân tán bên cạnh xu thế trung tâm. Chốt chuyển tiếp: \"Để lượng hóa độ đồng đều hay thất thường của dữ liệu bằng những con số sắc bén, ta bước vào Bài 14: Các số đặc trưng đo độ phân tán!\""
+      },
+      {
+        "type": "story",
+        "title": "Bi kịch 'Chết đuối trên dòng sông sâu trung bình $1\\text{ mét}$' và phát minh của Karl Pearson",
+        "duration": "4 phút",
+        "props": "Vẽ mặt cắt ngang lòng sông hai bên nông $0,2\\text{ m}$ nhưng chính giữa có hố sâu $3,5\\text{ m}$.",
+        "script": "Giới thống kê học thế giới có một câu chuyện ngụ ngôn vừa hài hước vừa thấm thía: Một nhà lữ hành cao $1,75\\text{ m}$ đứng trước con sông lạ, thấy tấm biển bên bờ ghi \"Độ sâu trung bình của sông là $1,0\\text{ m}$\". Nghĩ bụng mình cao hơn mức trung bình tới $75\\text{ cm}$, anh ta ung dung lội thẳng qua sông mà không biết bơi, để rồi sụp ngay xuống rãnh xoáy sâu $3,5\\text{ m}$ ở giữa dòng! Chỉ nhìn giá trị trung bình mà bỏ qua mức độ biến thiên quanh trung bình luôn tiềm ẩn rủi ro khôn lường. Chính vì trăn trở đo lường sự biến thiên sinh học và thiên văn ấy, năm $1894$, nhà toán học người Anh **Karl Pearson** đã chính thức khai sinh thuật ngữ **độ lệch chuẩn** (*standard deviation*) ký hiệu là $s$ — công cụ tới nay vẫn xuất hiện trong mọi công trình khoa học toàn cầu!",
+        "tip": "Hình vẽ mặt cắt lòng sông trên bảng mất 10 giây nhưng khắc sâu suốt đời bài học \"trung bình đẹp chưa chắc đã an toàn\". Chốt chuyển tiếp: \"Trước khi chạm tới công thức độ lệch chuẩn $s$ nổi tiếng của Karl Pearson, ta khởi động từ thước đo độ phân tán đơn giản nhất: Khoảng biến thiên và khoảng tứ phân vị!\""
+      },
+      {
+        "type": "trap",
+        "title": "Tại sao phải mất công bình phương độ lệch lên rồi lại khai căn cho khổ vậy thầy?",
+        "duration": "4 - 5 phút",
+        "props": "Viết mẫu số liệu nhỏ $4, 7, 10$ có $\\bar{x} = 7$ và cột tính $(x_i - \\bar{x})$ lên bảng.",
+        "script": "Hầu hết học sinh mới nhìn công thức phương sai $s^2$ và độ lệch chuẩn $s$ đều thắc mắc rất thật lòng: \"Thầy ơi, muốn đo các số liệu lệch khỏi $\\bar{x}$ nhiều hay ít, sao không lấy từng số trừ đi $\\bar{x}$ rồi cộng lại chia trung bình cho gọn, tự dưng bình phương $(x_i - \\bar{x})^2$ làm chi?\". Nghe hợp lý quá nhỉ, các em tính thử ngay trên ba số $4, 7, 10$ có $\\bar{x} = 7$ xem sao! Lấy $(4 - 7) + (7 - 7) + (10 - 7) = (-3) + 0 + 3 = 0$! Thử sang ba số cách xa hàng dặm là $-93, 7, 107$ cũng ra tổng độ lệch bằng $0$ nốt! Thì ra độ lệch âm và dương luôn tự triệt tiêu sạch sẽ! Vậy phép bình phương hóa giải cú lừa này thế nào, và vì sao khoảng biến thiên $R$ cũng dễ dính bẫy ngoại lai?",
+        "tip": "Để học sinh tự cộng ra số $0$ khiến các em tâm phục khẩu phục cấu trúc công thức phương sai mà không cần học vẹt máy móc. Chốt chuyển tiếp: \"Hiểu rõ lý do đằng sau từng phép tính, bây giờ thầy trò ta lần lượt định nghĩa Khoảng biến thiên $R$, Khoảng tứ phân vị $\\Delta_Q$, Phương sai và Độ lệch chuẩn!\""
+      },
+      {
+        "type": "tech",
+        "title": "Đo nhịp tim rủi ro cổ phiếu Phố Wall và radar bắt giao dịch thẻ tín dụng gian lận",
+        "duration": "4 phút",
+        "props": "Vẽ hai biểu đồ đường giá cổ phiếu: một đường tăng đều và một đường giật dốc lên xuống dữ dội.",
+        "script": "Trong tài chính hiện đại và ngân hàng số, các số đo độ phân tán chính là tiền tươi thóc thật đấy các em ạ! Giả sử hai mã cổ phiếu công nghệ cùng mang lại lợi nhuận trung bình $12\\%$ một năm, nhưng mã $A$ có độ lệch chuẩn $s = 2\\%$ còn mã $B$ có độ lệch chuẩn $s = 35\\%$. Trong kinh tế học, độ lệch chuẩn $s$ chính là thước đo **rủi ro** khiến nhà đầu tư mất ăn mất ngủ! Chưa hết, mỗi khi thẻ ngân hàng của bố mẹ các em phát sinh một giao dịch quẹt thẻ vượt quá ngưỡng $Q_3 + 1,5\\Delta_Q$ so với thói quen chi tiêu hằng ngày, hệ thống AI bảo mật lập tức nhận diện đó là **giá trị bất thường** và gửi tin nhắn khóa thẻ khẩn cấp trong nửa giây! Hôm nay chúng ta sẽ nắm trọn bộ công cụ phân tích dữ liệu quyền năng đó.",
+        "tip": "Kết nối trực tiếp công thức phát hiện giá trị ngoại lai $x > Q_3 + 1,5\\Delta_Q$ hoặc $x < Q_1 - 1,5\\Delta_Q$ trong SGK với tính năng chống trộm thẻ ngân hàng. Chốt chuyển tiếp: \"Để làm chủ từ chỉ số rủi ro đến bộ lọc giá trị bất thường như AI ngân hàng, ta vào mục 1: Khoảng biến thiên và khoảng tứ phân vị!\""
+      }
+    ]
+  }
+]

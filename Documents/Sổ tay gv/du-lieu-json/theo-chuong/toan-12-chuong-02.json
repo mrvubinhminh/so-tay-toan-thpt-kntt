@@ -1,0 +1,122 @@
+[
+  {
+    "lessonId": "12-06",
+    "grade": "Toán 12",
+    "chapter": "Chương II. Vectơ và hệ trục tọa độ trong không gian",
+    "lessonTitle": "Bài 6: Vectơ trong không gian",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thí nghiệm \"Hộp phấn & Chú ong bay 3 chiều\": Khám phá Quy tắc hình hộp ngay trên bục giảng!",
+        "duration": "4 phút",
+        "props": "Một chiếc hộp phấn hình hộp chữ nhật lớn (hoặc thùng carton nhỏ) có đánh dấu đỉnh gốc $A$ và đỉnh đối diện xuyên tâm $C'$.",
+        "script": "Các em quan sát chiếc hộp chữ nhật trên tay thầy nhé — thầy gọi góc dưới phía trước bên trái là đỉnh $A$. Hồi lớp $10$, thế giới vectơ của ta giống như một chú kiến chỉ bò trên mặt đáy $(ABCD)$: đi ngang theo $\\overrightarrow{AB}$ rồi đi sâu vào theo $\\overrightarrow{AD}$, tổng $\\overrightarrow{AB} + \\overrightarrow{AD}$ đưa chú kiến tới đỉnh chéo mặt đáy $\\overrightarrow{AC}$. Nhưng lên lớp $12$, chú kiến mọc cánh hóa thành chú ong bay vọt thẳng đứng lên không trung thêm vectơ chiều cao $\\overrightarrow{AA'}$! Thầy đố cả lớp nhìn vào chiếc hộp: Tổng hợp cả ba chuyển động dài - rộng - cao $\\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA'}$ sẽ đưa chú ong bay xuyên tâm hộp tới đúng đỉnh nào? Chính là đường chéo không gian $\\overrightarrow{AC'}$! Khi bước từ mặt phẳng $2\\text{D}$ lên không gian $3\\text{D}$, vectơ mở rộng thêm những quyền năng gì?",
+        "tip": "Dùng que chỉ (hoặc cây bút dài) đặt xuyên bên trong hộp nối từ đỉnh $A$ tới đỉnh $C'$ để học sinh nhìn tận mắt đường chéo hình hộp trong không gian $3$ chiều, rồi dẫn thẳng vào Mục 1 SGK: *\"Để định nghĩa bài bản các mũi tên định hướng lơ lửng trong vũ trụ $3$ chiều ấy, ta mở Chương II - Bài 6, Mục 1: Vectơ trong không gian!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Vết khắc lịch sử trên thành cầu Brougham năm $1843$: Cuộc vượt ngục khỏi \"Vương quốc Phẳng\" 2D!",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh ba mũi tên lực tỏa ra không gian $3$ chiều từ một chất điểm lơ lửng đối chiếu với mặt trang giấy phẳng.",
+        "script": "Suốt hơn hai thiên niên kỷ từ bộ *Cơ sở* của Euclid, hình học phẳng thống trị mạnh đến mức việc tính toán lực và chuyển động trong không gian $3$ chiều vô cùng cồng kềnh vì thiếu một ngôn ngữ ký hiệu gọn nhẹ. Chiều ngày $16$ tháng $10$ năm $1843$, nhà toán học Ireland William Rowan Hamilton đang đi dạo dọc kênh đào ở Dublin bỗng lóe lên quy tắc đại số cho không gian đa chiều; sợ đánh mất tia chớp thiên tài ấy, ông rút dao nhỏ khắc ngay hệ ký hiệu $\\vec{i}, \\vec{j}, \\vec{k}$ lên đá thành cầu Brougham! Cùng thời điểm năm $1844$, Hermann Grassmann đặt nền móng cho giải tích vectơ hiện đại với thuật ngữ **Vectơ** (*Vector* — tiếng Latin nghĩa là *\"người mang / vật dẫn truyền\"*), chính thức giải phóng Toán học và Vật lý bay bổng tự do trong không gian $3$ chiều!",
+        "tip": "Giải nghĩa từ gốc Latin *Vector* (\"người mang\" một điểm $A$ dịch chuyển tới điểm $B$ trong không gian) giúp học sinh nhớ sâu bản chất đoạn thẳng có hướng $\\overrightarrow{AB}$, từ đó chốt vào đầu bài: *\"Hãy xem khái niệm Vectơ khi bước ra không gian $3$ chiều được định nghĩa ra sao tại Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Hai cú bẫy \"Quen tay lớp 10\": Cùng vuông góc có song song không & Hai đường chéo nhau lấy đâu ra góc?",
+        "duration": "4 phút",
+        "props": "Ba cây bút dạ khác màu (xanh, đỏ, đen) cầm chụm đầu đôi một vuông góc như ba mép góc tường trước mặt cả lớp.",
+        "script": "Trước khi bước vào không gian $3\\text{D}$, thầy thử xem bao nhiêu bạn bị \"thói quen phẳng lớp $10$\" đánh lừa nhé! **Câu $1$**: Ở lớp $10$, hai vectơ khác $\\vec{0}$ cùng vuông góc với vectơ thứ ba thì chắc chắn cùng phương. Lên không gian lớp $12$ còn đúng không? Nhìn $3$ cây bút trên tay thầy kìa: bút xanh và bút đỏ cùng vuông góc bút đen thẳng đứng, nhưng bút xanh và bút đỏ lại vuông góc nhau chứ chẳng hề song song! **Câu $2$**: Nhìn mép bảng nằm ngang phía trước lớp (chứa $\\vec{u}$) và mép xà trần chạy dọc cửa sổ (chứa $\\vec{v}$) — hai đường ấy **chéo nhau**, không hề cắt nhau! Vậy làm thế nào người ta vẫn định nghĩa được góc $(\\vec{u}, \\vec{v})$ và tích vô hướng $\\vec{u} \\cdot \\vec{v}$ của hai vectơ chẳng bao giờ chạm mặt nhau?",
+        "tip": "Thực hiện động tác \"tịnh tiến cây bút trên không trung về chung một điểm gốc $O$\" ngay trước mắt học sinh để hóa giải thắc mắc về vectơ tự do trong không gian, rồi chuyển mượt vào Mục 1: *\"Mọi bí mật ấy nằm ở tính 'tự do không phụ thuộc vị trí điểm đặt' của vectơ — thầy trò ta vào ngay Mục 1: Vectơ trong không gian!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Cơ học hệ cáp treo camera bay Spidercam sân cỏ World Cup & Drone giao hàng $3$ chiều",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh chiếc camera bay Spidercam treo lơ lửng giữa sân vận động nhờ các sợi dây cáp xiên chéo nối lên đỉnh khán đài.",
+        "script": "Khi xem truyền hình trực tiếp chung kết World Cup hay Champions League, các em có ấn tượng với những góc quay bay là là ngay trên đầu cầu thủ không? Đó là **Spidercam** — chiếc máy quay nặng hàng chục kilôgam treo lơ lửng giữa không trung nhờ các sợi cáp kéo căng về $4$ góc mái vòm sân vận động, giống hệt bài toán mở đầu SGK về chiếc đèn chùm treo bằng $3$ sợi xích không đồng phẳng! Các lực căng dây $\\overrightarrow{F_1}, \\overrightarrow{F_2}, \\overrightarrow{F_3}$ tỏa xiên ra $3$ chiều không gian khác nhau; máy tính điều khiển phải liên tục giải phương trình cân bằng vectơ $\\overrightarrow{F_1} + \\overrightarrow{F_2} + \\overrightarrow{F_3} + \\overrightarrow{P} = \\vec{0}$ hàng trăm lần mỗi giây để cáp không đứt khi camera tăng tốc! Muốn lập trình hệ thống ấy, viên gạch đầu tiên ta cần là gì?",
+        "tip": "Gắn kết trực tiếp với bài toán mở đầu về các lực căng dây treo vật nặng trong SGK Kết nối tri thức Toán $12$ để tạo mạch dẫn tự nhiên nhất: *\"Muốn cộng hợp các lực không đồng phẳng như Spidercam hay đèn chùm, ta bắt đầu làm chủ Chương II - Bài 6, Mục 1: Vectơ trong không gian!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-07",
+    "grade": "Toán 12",
+    "chapter": "Chương II. Vectơ và hệ trục tọa độ trong không gian",
+    "lessonTitle": "Bài 7: Hệ trục tọa độ trong không gian",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách \"Đọc mật mã $3$ con số\": Định vị chính xác viên phấn lơ lửng giữa góc phòng học!",
+        "duration": "4 phút",
+        "props": "Bước tới góc phòng học (nơi $2$ bức tường giao với sàn nhà tại góc $O$), cầm $1$ viên phấn màu giơ lơ lửng giữa không trung.",
+        "script": "Cả lớp hướng mắt về góc phòng học nơi thầy đang đứng nhé! Điểm chụm nhau dưới sàn của hai bức tường thầy gọi là gốc $O$; mép chân tường dọc bảng là trục chuẩn thứ nhất, mép chân tường dọc hành lang là trục thứ hai, còn đường gờ góc tường chạy thẳng tắp lên trần nhà là trục thứ ba — cả ba đường đôi một vuông góc! Bây giờ thầy giữ nguyên viên phấn vàng lơ lửng tại điểm $M$ giữa không trung. Giả sử một bạn đứng ngoài cửa bịt mắt, thầy chỉ được nhắn qua bộ đàm **tối thiểu mấy con số** để bạn ấy bước vào đặt đầu ngón tay chạm trúng phóc viên phấn $M$? Hai con số dài - rộng dưới sàn đã đủ chưa, hay bắt buộc phải có con số thứ ba chỉ độ cao $z$?",
+        "tip": "Dùng thước mét (hoặc sải bước) minh họa ngay $3$ bước đi dọc $Ox \\to$ rẽ ngang song song $Oy \\to$ nâng thẳng đứng song song $Oz$ chạm đúng viên phấn $M(x; y; z)$, rồi chốt vào Mục 1 SGK: *\"Ba mép góc tường vừa biến lớp học của chúng ta thành Hệ trục tọa độ Descartes $Oxyz$ — thầy trò ta mở ngay Bài 7, Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Buổi sáng định mệnh của René Descartes: Nhìn chú ruồi bay trên góc trần nhà khai sinh tọa độ $Oxyz$!",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh góc phòng $3$ mặt phẳng vuông góc và chấm một chú ruồi nhỏ tại điểm $M(x; y; z)$ kèm $3$ đoạn gióng nét đứt.",
+        "script": "Một trong những giai thoại đẹp nhất lịch sử khoa học nhân loại bắt đầu ngay trên... chiếc giường ngủ của triết gia – nhà toán học Pháp René Descartes vào thế kỷ $\\text{XVII}$! Vốn có thể trạng yếu từ nhỏ, Descartes thường nằm trầm tư suy ngẫm trên giường mỗi sáng. Một hôm, ánh mắt ông cuốn theo chú ruồi đang bay vo ve lúc cao lúc thấp gần góc phòng. Descartes tự hỏi: *Làm sao ghi lại lên trang giấy vị trí chính xác của chú ruồi đang lơ lửng giữa không trung ở từng khoảnh khắc?* Nhìn ba mặt phẳng vuông góc nơi hai bức tường gặp trần nhà, ông chợt ngộ ra chân lý vĩ đại: chỉ cần đo ba khoảng cách vuông góc tới ba bức vách, mọi điểm vô hình trong không gian lập tức hóa thành bộ ba số thực $(x; y; z)$! **Hệ trục tọa độ trong không gian** ra đời từ đó!",
+        "tip": "Nhấn mạnh ý nghĩa cách mạng của Descartes: xây chiếc cầu nối liền Hình học không gian (điểm, đường, mặt) với Đại số (bộ ba số $(x; y; z)$), sau đó dẫn vào định nghĩa đầu tiên: *\"Cấu trúc chính xác của hệ trục $Oxyz$ với ba vectơ đơn vị $\\vec{i}, \\vec{j}, \\vec{k}$ được quy ước ra sao? Ta vào Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Hai cú lừa \"bay màu điểm số\": Quên thành phần thứ $3$ và tìm sai hình chiếu vuông góc lên trục $Oz$!",
+        "duration": "3 - 4 phút",
+        "props": "Ghi nhanh đề trắc nghiệm $10\\text{ giây}$ lên bảng: Cho $M(2; 3; 5)$, tìm hình chiếu của $M$ trên mặt phẳng $(Oxy)$ và trên trục $Oz$.",
+        "script": "Thầy có $2$ câu hỏi phản xạ $5\\text{ giây}$ từng đánh gục không ít sĩ tử thi Tốt nghiệp THPT vì chủ quan! Trong không gian $Oxyz$, cho điểm $M(2; 3; 5)$. **Câu $1$**: Hình chiếu vuông góc của $M$ xuống mặt sàn $(Oxy)$ có tọa độ là $(2; 3)$ — Đúng hay Sai? Nhiều bạn quen mặt phẳng lớp $10$ gật đầu ngay! Sai nhé: đã ở trong không gian $Oxyz$ thì **mọi điểm và vectơ bắt buộc có đủ $3$ tọa độ**, nằm trên sàn $(Oxy)$ tức cao độ bằng $0$, phải viết $(2; 3; 0)$! **Câu $2$** hiểm hơn: Thế hình chiếu vuông góc của $M(2; 3; 5)$ lên trục cao độ $Oz$ là $(2; 3; 0)$ hay $(0; 0; 5)$? Khối bạn cuống quýt xóa nhầm thành phần $z$, trong khi chiếu vuông góc lên trục nào thì giữ nguyên tọa độ tên trục đó! Vì sao lại thế?",
+        "tip": "Chỉ lại vào góc tường phòng học: gióng ngang từ viên phấn $M$ vào gờ góc tường thẳng đứng $Oz$ để cả lớp thấy tận mắt độ cao $z = 5$ giữ nguyên còn $x = y = 0$, rồi chuyển vào Mục 1: *\"Muốn nắm lòng gốc rễ các mặt phẳng tọa độ và bộ ba vectơ đơn vị $\\vec{i}, \\vec{j}, \\vec{k}$, ta vào Mục 1: Hệ trục tọa độ trong không gian!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Đài kiểm soát không lưu 3D ngăn máy bay va chạm & Mã lệnh \"G-code\" của máy in $3\\text{D}$ hiện đại",
+        "duration": "3 - 4 phút",
+        "props": "Ghi hai dữ liệu thực tế lên bảng: Tọa độ radar hai máy bay $A(12; 8; 10), B(12; 8; 11)$ và dòng lệnh máy in $3\\text{D}$ `G1 X120 Y85 Z42`.",
+        "script": "Hãy tưởng tượng các em đang trực trước màn hình radar Đài kiểm soát không lưu sân bay Nội Bài! Nếu màn hình chỉ có bản đồ phẳng $2\\text{D}$ như Google Maps, bất ngờ hai chấm sáng của hai chiếc Boeing chở $600$ hành khách tiến lại trùng khít nhau tại $(12; 8)$ — cả đài chỉ huy chắc chắn báo động khẩn cấp! Nhưng nhờ hệ tọa độ không gian $3\\text{D}$ (lấy đài radar làm gốc $O$, hướng Đông - Bắc - Độ cao làm $Ox, Oy, Oz$), kiểm soát viên hoàn toàn yên tâm vì máy bay $A$ đang ở $(12; 8; 10\\text{ km})$ còn máy bay $B$ ở $(12; 8; 11\\text{ km})$, chênh nhau an toàn đúng $1.000\\text{ m}$ độ cao! Từ đầu phun máy in $3\\text{D}$ chạy lệnh `X120 Y85 Z42`, robot phẫu thuật đến từng khối vuông trong game *Minecraft* đều vận hành trên hệ trục $Oxyz$ hôm nay!",
+        "tip": "Kết nối trực tiếp ví dụ Đài kiểm soát không lưu (trùng khớp tinh thần thực tiễn trong SGK Kết nối tri thức Bài $7$) để học sinh thấy tính cấp thiết của trục cao độ $Oz$, rồi dẫn vào bài: *\"Hệ quy chiếu $3$ chiều định vị bầu trời ấy được Toán học xây dựng chuẩn mực như thế nào? Ta mở Mục 1!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-08",
+    "grade": "Toán 12",
+    "chapter": "Chương II. Vectơ và hệ trục tọa độ trong không gian",
+    "lessonTitle": "Bài 8: Biểu thức tọa độ của các phép toán vectơ",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Cuộc đua \"Hình không gian cổ điển lớp 11 vs Tuyệt chiêu tọa độ lớp 12\": Giải xong trong $45\\text{ giây}$!",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh hình lập phương $ABCD.A'B'C'D'$ cạnh $1$ trên bảng, chấm trung điểm $M$ của $AB$ và trung điểm $N$ của $CC'$.",
+        "script": "Thầy mở màn bằng một cuộc so găng tốc độ cực thú vị! Trên bảng là hình lập phương $ABCD.A'B'C'D'$ cạnh $1$, với $M$ là trung điểm $AB$ và $N$ là trung điểm cạnh bên $CC'$. Đề yêu cầu: *\"Tính độ dài $MN$ và góc giữa hai đường chéo nhau $MN, AC'$\"*! Nếu giải bằng Hình học không gian thuần túy lớp $11$, các em phải vất vả dựng đường phụ song song, tìm hình chiếu, dùng chồng chất định lý Pythagore và định lý côsin — nhanh tay cũng mất $10\\text{ phút}$ mà rất dễ nhìn nhầm hình! Nhưng hôm nay, chỉ cần gắn gốc tọa độ $Oxyz$ vào đỉnh $A$, mọi nét vẽ phụ biến mất: $M, N, C'$ hóa thành các con số, và cả bài toán hóc búa được giải gọn bằng phép cộng - trừ - nhân lớp $6$ trong đúng $45\\text{ giây}$! Các em muốn sở hữu \"vũ khí tối thượng\" ấy không?",
+        "tip": "Ghi nhanh tọa độ $M\\left(\\frac{1}{2}; 0; 0\\right), N\\left(1; 1; \\frac{1}{2}\\right)$ ở góc bảng để hứa hẹn quay lại giải trọn vẹn bài toán này ở cuối tiết chỉ trong $3$ dòng, tạo động lực cực lớn trước khi vào Mục 1: *\"Bộ công thức biến hình học thành phép tính số học ấy bắt đầu ngay tại Mục 1: Biểu thức tọa độ của phép cộng, trừ, nhân một số với vectơ!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Giấc mơ \"Cỗ máy đại số hóa hình học\" của Descartes & Leibniz: Xóa bỏ nỗi ám ảnh kẻ thêm đường phụ!",
+        "duration": "4 phút",
+        "props": "Viết hai cột đối lập trên bảng: cột trái \"Trực giác kẻ đường phụ $\\perp, \\parallel$\" $\\longrightarrow$ cột phải \"Công thức số $x_1x_2 + y_1y_2 + z_1z_2$\".",
+        "script": "Trong các bức thư toán học thế kỷ $\\text{XVII}$, cả René Descartes và Gottfried Wilhelm Leibniz đều trăn trở trước một rào cản kéo dài hàng nghìn năm: Hình học cổ điển Hy Lạp rất đẹp nhưng lại đòi hỏi sự lóe sáng may rủi — đứng trước một khối chóp hay lăng trụ rối rắm, nếu không nghĩ ra cách \"kẻ thêm đường phụ thần sầu\" thì học trò giỏi cũng đành bó tay! Leibniz mơ ước tạo ra một *\"cỗ máy tư duy đại số\"* nơi mọi quan hệ vuông góc, độ dài, trung điểm, trọng tâm đều dịch thẳng sang phép tính con số rành mạch, để khi gặp bài khó ta chỉ cần mỉm cười ngồi xuống nói: *\"Calculemus — Nào, chúng ta hãy tính toán!\"*. Hôm nay, giấc mơ giải phóng hình học không gian ấy nằm trọn trong tay các em qua các biểu thức tọa độ!",
+        "tip": "Câu nói bất hủ *\"Calculemus! — Nào, chúng ta hãy tính toán!\"* của Leibniz truyền cảm hứng rất mạnh cho những học sinh từng \"sợ hình không gian lớp $11$\", giúp các em tự tin bước vào bài: *\"Hãy cùng lắp ráp cỗ máy tính toán tự động ấy từ những phép toán đầu tiên ở Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Hai cú sẩy chân kinh điển: Lấy \"đầu trừ cuối\" khi tính $\\overrightarrow{AB}$ và nhân vô hướng ra... một vectơ!",
+        "duration": "3 - 4 phút",
+        "props": "Viết hai lỗi sai \"kinh điển\" bằng phấn vàng lên bảng: $\\overrightarrow{AB} \\stackrel{?}{=} (x_A - x_B; \\dots)$ và $\\vec{a} \\cdot \\vec{b} \\stackrel{?}{=} (x_1x_2; y_1y_2; z_1z_2)$.",
+        "script": "Công thức bài hôm nay rất đẹp, nhưng lại ẩn chứa **hai cái bẫy tâm lý** lấy đi hàng vạn điểm số mỗi mùa thi! **Bẫy số $1$**: Cho $A(5; 2; 1)$ và $B(1; 4; -3)$, tính tọa độ $\\overrightarrow{AB}$. Vì chữ $A$ viết trước chữ $B$, tay ta rất hay phản bội não bộ mà lấy tọa độ $A$ trừ tọa độ $B$ ra $(4; -2; 4)$ — ngược dấu hoàn toàn với quy tắc vàng **\"Lấy điểm cuối trừ điểm đầu\"**! **Bẫy số $2$** còn hiểm hơn: Thấy cộng hai vectơ là cộng từng thành phần tạo ra vectơ mới, đến khi tính **tích vô hướng** của $\\vec{a} = (1; 2; 3)$ và $\\vec{b} = (4; 5; 6)$, nhiều bạn hồn nhiên ghi đáp số là bộ ba $(4; 10; 18)$! Sai bản chất nhé: \"vô hướng\" nghĩa là kết quả bắt buộc phải là **một con số thực duy nhất**! Tại sao lại là tổng $x_1x_2 + y_1y_2 + z_1z_2$?",
+        "tip": "Gạch chéo thật dứt khoát cặp ngoặc tròn sai $(x_1x_2; y_1y_2; z_1z_2)$ để tạo ấn tượng thị giác không thể quên về chữ \"vô hướng = con số\", rồi dẫn thẳng vào mạch chứng minh của SGK: *\"Để hiểu tận gốc từ đâu sinh ra bộ công thức chuẩn xác ấy nhờ $\\vec{i}, \\vec{j}, \\vec{k}$, ta vào ngay Mục 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Thuật toán đổ bóng ánh sáng $\\vec{n} \\cdot \\vec{l}$ trong Engine Game $3\\text{D}$ (Unreal / Unity) & Kỹ xảo Pixar",
+        "duration": "4 phút",
+        "props": "Phác nhanh một mặt đa giác nhỏ trên nhân vật $3\\text{D}$ có vectơ pháp tuyến $\\vec{n}$ và tia sáng mặt trời chiếu tới theo vectơ $\\vec{l}$.",
+        "script": "Khi chơi game đồ họa $3\\text{D}$ hay xem phim hoạt hình Pixar, các em có tự hỏi làm sao card đồ họa GPU biết chính xác gò má nhân vật phải rực sáng dưới nắng, phần cằm tối mờ, còn sau lưng đổ bóng đen — tính cho hàng triệu tam giác suốt $60$ khung hình mỗi giây? Bí mật triệu USD của mọi kỹ sư đồ họa gói gọn trong đúng hàm **tích vô hướng tọa độ** `dot(n, l)` tính độ sáng $\\max(0,\\, x_1x_2 + y_1y_2 + z_1z_2)$! Tại mỗi mảnh bề mặt có vectơ pháp tuyến đơn vị $\\vec{n} = (x_1; y_1; z_1)$ và hướng tia sáng $\\vec{l} = (x_2; y_2; z_2)$. Vì $|\\vec{n}| = |\\vec{l}| = 1$ nên phép tính $x_1x_2 + y_1y_2 + z_1z_2$ cho ra ngay $\\cos(\\vec{n}, \\vec{l})$ chỉ trong một xung nhịp chip mà chẳng cần thước đo góc nào! Cùng thầy mở khóa bộ phép toán quyền năng đứng sau thế giới $3\\text{D}$ này nhé!",
+        "tip": "Học sinh yêu thích công nghệ và lập trình cực kỳ hào hứng khi thấy công thức sách giáo khoa chính là hàm `Vector3.Dot` chạy hàng tỉ lần mỗi giây trong GPU máy tính; từ đó chốt vào đầu bài: *\"Nền tảng của toàn bộ hệ thống tính toán đồ họa $3\\text{D}$ ấy bắt đầu từ Mục 1: Biểu thức tọa độ của phép cộng, trừ và nhân vectơ với một số!\"*"
+      }
+    ]
+  }
+]

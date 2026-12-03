@@ -1,0 +1,162 @@
+[
+  {
+    "lessonId": "12-14",
+    "grade": "Toán 12",
+    "chapter": "Chương V. Phương pháp tọa độ trong không gian",
+    "lessonTitle": "Bài 14: Phương trình mặt phẳng",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thí nghiệm \"Một cây bút khóa cứng cả mặt bàn\": Tại sao mặt phẳng không gian lại chọn vectơ vuông góc làm đại diện?",
+        "duration": "4 phút",
+        "props": "Một tấm bìa cứng phẳng (hoặc bìa kẹp hồ sơ A4) và một cây bút dạ cắm vuông góc tại tâm $M_0$ của tấm bìa.",
+        "script": "Các em quan sát thí nghiệm trực quan ngay trên tay thầy nhé! Thầy có tấm bìa phẳng đóng vai mặt phẳng $(\\alpha)$ đi qua điểm cố định $M_0$. Đầu tiên, thầy đặt cây bút dạ nằm áp sát **song song** trên mặt bìa để giữ cố định hướng cây bút — thử nhìn xem tấm bìa đã đứng yên chưa? Chưa hề! Tấm bìa vẫn xoay vòng vòng quanh thân bút như cánh cửa quay! Nhưng bây giờ, thầy dựng cây bút **vuông góc** $90^\\circ$ với mặt bìa tại điểm $M_0$ và giữ chặt hướng cây bút trong không trung: lập tức cả tấm bìa bị \"khóa cứng\" hoàn toàn, không thể nghiêng ngả đi đâu nữa! Thầy nghiêng cây bút đi đâu, mặt phẳng buộc phải nghiêng theo đúng một tư thế duy nhất! Các em thấy điều kỳ diệu chưa: Chỉ cần điểm $M_0$ và **một vectơ vuông góc** $\\vec{n}$ là định vị trọn vẹn cả mặt phẳng mênh mông!",
+        "tip": "Xoay tấm bìa quanh cây bút nằm ngang rồi chuyển sang dựng cây bút vuông góc khóa chặt mặt bìa để học sinh khắc sâu trực giác hình học, sau đó dẫn thẳng vào Mục 1 SGK: *\"Cây bút vuông góc quyền năng khóa cứng độ nghiêng của mặt phẳng ấy mang tên Vectơ pháp tuyến — thầy trò ta mở ngay Bài 14, Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Bí mật chiếc kiềng ba chân ngàn đời không cập kênh & Giấc mơ mã hóa bầu trời bằng đại số của Descartes – Clairaut",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh kiềng $3$ chân (hoặc chân máy ảnh Tripod $A, B, C$) tạo thành cặp vectơ $\\overrightarrow{AB}, \\overrightarrow{AC}$ không cùng phương trên bảng.",
+        "script": "Ông bà ta có câu ca dao quen thuộc: *\"Dù ai nói ngả nói nghiêng / Lòng ta vẫn vững như kiềng ba chân\"*. Các em có bao giờ thắc mắc dưới góc nhìn Toán học: Tại sao chiếc bàn $4$ chân đặt trên sân gạch hơi lồi lõm là cập kênh ngay, còn chiếc kiềng $3$ chân hay chân máy ảnh **Tripod** đặt lên sỏi đá gồ ghề kiểu gì cả $3$ chân $A, B, C$ cũng chạm đất êm ru không bao giờ cập kênh? Bởi vì qua $3$ điểm không thẳng hàng $A, B, C$ luôn xác định **duy nhất** một mặt phẳng chứa hai vectơ không cùng phương $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$! Năm $1731$, nhà toán học thần đồng người Pháp Alexis Clairaut — khi mới $18$ tuổi — đã mở rộng tọa độ phẳng của Descartes lên không gian $Oxyz$, biến mọi mặt phẳng nghiêng ngả trong vũ trụ thành một phương trình đại số bậc nhất tuyệt đẹp!",
+        "tip": "Từ hình ảnh ba chân kiềng $A, B, C$ vẽ hai mũi tên $\\overrightarrow{AB}, \\overrightarrow{AC}$ và dựng vectơ pháp tuyến vuông góc với cả hai, rồi chuyển mượt vào đầu bài: *\"Mối liên hệ giữa cặp vectơ nằm trên mặt phẳng với vectơ pháp tuyến vuông góc mặt phẳng được định nghĩa ra sao? Ta vào Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú sốc vượt chiều không gian: Phương trình $2x + 3y - 6 = 0$ trong phòng học $Oxyz$ là đường thẳng hay bức tường?",
+        "duration": "3 - 4 phút",
+        "props": "Viết thật to phương trình $2x + 3y - 6 = 0$ ở giữa bảng và vẽ góc phòng học làm hệ trục $Oxyz$.",
+        "script": "Thầy có một câu đố gài bẫy \"vượt chiều không gian\" cực gắt cho cả lớp! Nhìn lên bảng: $2x + 3y - 6 = 0$. Hồi lớp 10, ai cũng trả lời ngay: *\"Thưa thầy, đó là phương trình tổng quát của đường thẳng!\"* Chính xác... nhưng là trong mặt phẳng hai chiều $Oxy$! Hôm nay ta đã bước sang không gian ba chiều $Oxyz$ của phòng học này, với sàn nhà là $(Oxy)$ và mép tường góc bảng là trục cao $Oz$. Thầy giữ nguyên phương trình $2x + 3y - 6 = 0$ — thực chất là $2x + 3y + 0z - 6 = 0$. Đố cả lớp: Tập hợp mọi điểm $M(x; y; z)$ thỏa mãn nó vẫn là đường thẳng dưới sàn nhà, hay đã mọc vút lên theo mọi cao độ $z$ thành hình gì khác hẳn? Ai đoán đường thẳng giơ tay, ai phản biện nào!",
+        "tip": "Chỉ ra vì hệ số của $z$ bằng $0$ nên $z$ nhận mọi giá trị tùy ý từ sàn lên trần nhà, kéo vệt đường thẳng dưới sàn vút cao thành cả một **mặt phẳng thẳng đứng**, rồi chốt vào bài: *\"Trong không gian $Oxyz$, phương trình bậc nhất $Ax + By + Cz + D = 0$ chính là diện mạo đại số của mặt phẳng — ta khám phá ngay từ Mục 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Đồ họa $3\\text{D}$ Ray Tracing trong Game Engine & Cách card đồ họa NVIDIA tính ánh sáng nhờ \"Normal Vector\"",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh lưới đa giác tam giác (Polygon Mesh) của một mô hình $3\\text{D}$ kèm mũi tên pháp tuyến $\\vec{n}$ phản xạ tia sáng.",
+        "script": "Lớp mình có bạn nào mê kỹ xảo điện ảnh *Avatar*, đồ họa game $3\\text{D}$ Unreal Engine hay thiết kế kiến trúc SketchUp không? Khi nhìn mặt nước lung linh hay bộ giáp kim loại phản chiếu ánh nắng chân thực trên màn hình, thực chất không có vật thể cong nào trong bộ nhớ máy tính cả: mọi nhân vật và tòa nhà đều được ghép từ hàng triệu **mặt phẳng tam giác** siêu nhỏ gọi là *Polygon Mesh*! Làm sao card đồ họa GPU tính được mặt nào sáng rực, mặt nào đổ bóng tối chỉ trong $\\frac{1}{120}$ giây mỗi khung hình? Bí mật cốt lõi của công nghệ **Ray Tracing** nằm ở chỗ: tại mỗi mặt phẳng tam giác, máy tính chỉ lưu đúng một **Normal Vector** — tiếng Việt chính là **vectơ pháp tuyến** $\\vec{n} = (A; B; C)$ — để tính góc phản xạ tia sáng với tốc độ chớp nhoáng!",
+        "tip": "Ghi thuật ngữ quốc tế *Normal Vector* ($\\vec{n}$, viết tắt chữ $n$ từ *normal*) lên bảng để học sinh hiểu luôn vì sao SGK ký hiệu vectơ pháp tuyến là $\\vec{n}$, rồi dẫn thẳng vào bài: *\"Để làm chủ ngôn ngữ tọa độ $3\\text{D}$ như một kỹ sư đồ họa thực thụ, thầy trò ta vào Mục 1: Vectơ pháp tuyến và cặp vectơ chỉ phương của mặt phẳng!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-15",
+    "grade": "Toán 12",
+    "chapter": "Chương V. Phương pháp tọa độ trong không gian",
+    "lessonTitle": "Bài 15: Phương trình đường thẳng trong không gian",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách \"Khóa cứng tia laser trong phòng học\": Tại sao vectơ pháp tuyến bất lực trước đường thẳng không gian?",
+        "duration": "4 phút",
+        "props": "Một cây bút dựng đứng làm vectơ $\\vec{n}$ và một cây thước dài xoay vòng như cánh quạt trực thăng quanh đầu bút.",
+        "script": "Ở Bài 14 hôm trước, chỉ cần một điểm $M_0$ và một cây bút vuông góc $\\vec{n}$ là ta khóa cứng hoàn toàn cả mặt phẳng. Hôm nay thầy thử áp dụng đúng chiêu đó cho **đường thẳng** trong không gian xem có ăn thua không nhé! Thầy giữ điểm $M_0$ ở đầu ngón tay, dựng đứng cây bút $\\vec{n}$ và yêu cầu tìm đường thẳng $\\Delta$ đi qua $M_0$ đồng thời vuông góc với $\\vec{n}$. Cả lớp nhìn cây thước dài trên tay thầy này: hướng ra cửa lớp cũng vuông góc với $\\vec{n}$, quay sang bảng đen cũng vuông góc, xoay $360^\\circ$ như cánh quạt trực thăng trực tiếp tạo ra **vô số** đường thẳng! Vậy trong không gian $3\\text{D}$, muốn khóa cứng duy nhất hướng đi của một tia laser qua $M_0$, thay vì đặt vectơ vuông góc, ta phải đặt vectơ theo tư thế nào so với đường thẳng?",
+        "tip": "Quay cây thước như cánh quạt trực thăng quanh cây bút dựng đứng rồi đặt chồng cây bút dọc theo cây thước để học sinh tự rút ra kết luận phải dùng vectơ giá song song/trùng, sau đó dẫn vào Mục 1 SGK: *\"Vectơ dẫn hướng trực tiếp cho tia laser ấy chính là Vectơ chỉ phương của đường thẳng — ta mở Bài 15, Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Vụ mất tích bí ẩn của \"phương trình tổng quát đường thẳng\" khi bước từ mặt phẳng $2\\text{D}$ lên không gian $3\\text{D}$!",
+        "duration": "4 phút",
+        "props": "Kẻ bảng so sánh nhanh hai dòng: $Oxy \\to ax + by + c = 0$ (Đường thẳng) và $Oxyz \\to Ax + By + Cz + D = 0$ (Mặt phẳng!).",
+        "script": "Trong lịch sử Hình học giải tích thế kỷ XVIII, khi Gaspard Monge và Joseph-Louis Lagrange đưa đường thẳng từ mặt phẳng $Oxy$ lên không gian $Oxyz$, một cú đảo lộn thú vị đã xảy ra: Đường thẳng bỗng dưng **đánh mất** phương trình tổng quát một dòng quen thuộc! Tại sao vậy? Hãy đếm \"bậc tự do\" cùng thầy: Trong mặt phẳng $2$ chiều, một phương trình $ax + by + c = 0$ ràng buộc bớt $1$ chiều, còn $2 - 1 = 1$ chiều nên ra đường thẳng. Nhưng lên không gian $3$ chiều, một phương trình $Ax + By + Cz + D = 0$ chỉ hạ xuống $3 - 1 = 2$ chiều — tức mặt phẳng! Muốn biểu diễn gọn đường thẳng $1$ chiều trong $Oxyz$, các nhà toán học đã mượn tư duy động học: cho điểm xuất phát $M_0$ trôi thẳng theo vectơ vận tốc $\\vec{u}$ cùng tham số thời gian $t$!",
+        "tip": "Dùng phép đếm bậc tự do \"$3 - 1 = 2$ chiều\" cực kỳ súc tích giúp học sinh thông suốt bản chất vì sao đường thẳng không gian dùng phương trình tham số và chính tắc, rồi chuyển mượt: *\"Cách mô tả đường thẳng bằng điểm đi qua, vectơ chỉ phương $\\vec{u}$ và tham số $t$ được viết cụ thể thế nào? Ta vào Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Hai cú lừa kinh điển ở $Oxyz$: \"Không cắt nhau thì song song\" và dấu trừ ẩn nấp trong biểu thức $\\frac{2 - y}{3}$!",
+        "duration": "3 - 4 phút",
+        "props": "Viết lên bảng phương trình $\\frac{x - 1}{2} = \\frac{2 - y}{3} = \\frac{z + 4}{5}$ và chỉ tay vào mép bảng ngang với mép tường đứng góc lớp.",
+        "script": "Thầy cảnh báo sớm hai cái bẫy khiến cực nhiều anh chị lớp 12 trượt chân ở bài Đường thẳng không gian! Bẫy thứ nhất đến từ quán tính hình học phẳng: *\"Hai đường thẳng phân biệt không có điểm chung nào thì chắc chắn song song với nhau\"* — Đúng hay Sai? Nhìn ngay mép dưới của bảng đen nằm ngang và đường gáy tường thẳng đứng ở cuối lớp kìa: kéo dài tới vô tận chúng có cắt nhau không? Không! Có song song không? Cũng không nốt — chúng **chéo nhau**! Bẫy thứ hai còn hiểm hơn trong bài thi trắc nghiệm: Nhìn phương trình $\\frac{x - 1}{2} = \\frac{2 - y}{3} = \\frac{z + 4}{5}$, tới $70\\%$ học sinh vội vàng chép ba mẫu số kết luận vectơ chỉ phương là $(2; 3; 5)$! Ai tinh mắt phát hiện \"sát thủ giấu mặt\" nằm trên tử số phân thức ở giữa làm đổi dấu đáp án nào?",
+        "tip": "Khoanh phấn đỏ vào cụm $2 - y = -(y - 2)$ đẩy dấu trừ xuống mẫu thành $-3$ để rèn phản xạ cẩn thận cho học sinh ngay từ đầu giờ, rồi dẫn thẳng vào bài: *\"Để hiểu rõ cấu trúc chuẩn mực của phương trình tham số, phương trình chính tắc và $4$ vị trí tương đối trong không gian, thầy trò ta vào ngay Mục 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Radar Kiểm soát không lưu $3\\text{D}$: Hai đường bay cắt nhau trên bầu trời có chắc chắn gây va chạm máy bay?",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh hai quỹ đạo đường bay thẳng trong không gian $Oxyz$ cùng đi qua điểm giao $I$ nhưng gắn mốc thời gian $t$ khác nhau.",
+        "script": "Tại đài Kiểm soát không lưu Nội Bài hay Tân Sơn Nhất, trên màn hình $Oxyz$, hàng chục máy bay thương mại đang lao đi ở tốc độ $850\\text{ km/h}$ theo các hành trình thẳng mô hình hóa bởi phương trình tham số $x = x_0 + at,\\; y = y_0 + bt,\\; z = z_0 + ct$. Giả sử hệ thống cảnh báo va chạm tự động **TCAS** phát hiện đường thẳng quỹ đạo của chuyến bay Hà Nội – Đà Nẵng và chuyến Bangkok – Tokyo **cắt nhau** đúng tại tọa độ $I$ ở độ cao $10.000\\text{ m}$! Thầy đố các kiểm soát viên tương lai: Hai máy bay đó có chắc chắn đâm vào nhau không? Chưa chắc nhé: nếu chiếc thứ nhất bay qua $I$ lúc $t = 10$ phút còn chiếc thứ hai qua $I$ lúc $t = 25$ phút thì hoàn toàn an toàn! Tham số $t$ chính là sinh mệnh của hàng trăm hành khách!",
+        "tip": "Nhấn mạnh sự khác biệt thú vị giữa \"hai đường thẳng hình học cắt nhau\" ($t \\ne t'$) và \"hai chuyển động va chạm\" ($t = t'$) để học sinh thấy ý nghĩa sống động của tham số, rồi chốt vào Mục 1 SGK: *\"Ngôn ngữ tọa độ đứng sau mọi hệ thống dẫn đường không lưu $3\\text{D}$ ấy bắt đầu từ Mục 1: Phương trình đường thẳng!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-16",
+    "grade": "Toán 12",
+    "chapter": "Chương V. Phương pháp tọa độ trong không gian",
+    "lessonTitle": "Bài 16: Công thức tính góc trong không gian",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Hai cây thước lơ lửng chéo nhau giữa không trung: Đặt thước đo độ vào đâu và lấy góc nhọn hay góc tù?",
+        "duration": "3 - 4 phút",
+        "props": "Hai cây thước kẻ dài cầm tách rời chéo nhau trong không trung trước bảng đen và một chiếc thước đo góc nửa hình tròn.",
+        "script": "Thầy đang cầm hai cây thước dài đại diện cho hai đường thẳng $\\Delta_1$ và $\\Delta_2$ chéo nhau lơ lửng giữa không trung, cách xa nhau cả nửa mét. Thầy mời một bạn cầm chiếc thước đo độ lên đo góc giữa hai đường thẳng này giúp thầy — ơ kìa, chúng chẳng hề chạm vào nhau thì đặt tâm thước đo độ vào đâu bây giờ? À, ta phải tịnh tiến hai vectơ chỉ phương $\\vec{u}_1$ và $\\vec{u}_2$ về chung một gốc! Nhưng khoan đã: khi hai đường thẳng cắt nhau tạo thành $4$ góc — hai góc nhọn $60^\\circ$ và hai góc tù kề bù $120^\\circ$ — trong khi góc giữa hai vectơ $(\\vec{u}_1, \\vec{u}_2)$ có thể ra $120^\\circ$ làm $\\cos 120^\\circ = -\\frac{1}{2}$ mang dấu âm, thì **góc giữa hai đường thẳng** được quy ước là $60^\\circ$ hay $120^\\circ$? Và làm sao sửa công thức tích vô hướng để kết quả luôn ra góc không vượt quá $90^\\circ$?",
+        "tip": "Ghép hai cây thước về chung điểm giao tạo hình chữ X có góc $60^\\circ$ và $120^\\circ$ để học sinh tự nêu quy ước góc hai đường thẳng thuộc $[0^\\circ; 90^\\circ]$ nên phải lấy giá trị tuyệt đối $|\\cos(\\vec{u}_1, \\vec{u}_2)|$, rồi dẫn vào Mục 1 SGK: *\"Từ phát hiện trực quan ấy, thầy trò ta viết ngay Công thức tính góc giữa hai đường thẳng ở Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Từ nỗi ám ảnh \"kẻ thêm đường phụ\" thời Euclid đến sức mạnh bấm máy tọa độ của giải tích vectơ hiện đại",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh hình chóp rối rắm chằng chịt đường kẻ phụ đặt cạnh công thức tích vô hướng gọn gàng một dòng.",
+        "script": "Cả lớp còn nhớ cảm giác \"toát mồ hôi\" hồi lớp 11 khi gặp bài toán tính góc giữa hai đường thẳng chéo nhau hay góc nhị diện trong hình chóp cổ điển không? Nào là phải mò mẫm dựng đường song song, hạ đường cao, tìm hình chiếu vuông góc, rồi áp định lý côsin qua ba bốn tam giác chồng chéo — chỉ kẻ sai một nét hình phụ là bế tắc cả bài! Suốt hơn $2.000$ năm kể từ thời Euclid, hình học không gian luôn đòi hỏi những nhát dựng hình tài hoa như thế. Cho đến cuối thế kỷ XIX, khi nhà bác học Mỹ Josiah Willard Gibbs hoàn thiện **giải tích vectơ tọa độ** trên nền tảng của Descartes, một phép màu đã xuất hiện: Không cần kẻ thêm bất kỳ đường phụ nào, mọi góc hóc búa nhất trong không gian đều quy về phép nhân cộng các con số tọa độ chính xác tuyệt đối!",
+        "tip": "Khơi gợi sự đồng cảm của học sinh với nỗi vất vả tìm hình chiếu ở lớp 11 để tạo tâm thế hào hứng đón nhận \"vũ khí tối thượng\" tọa độ $Oxyz$, rồi chuyển mượt: *\"Bộ ba công thức giải phóng hoàn toàn việc kẻ hình phụ tính góc bắt đầu từ Mục 1: Công thức tính góc giữa hai đường thẳng!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cái bẫy sinh tử số $1$ chương $Oxyz$: Tại sao hai công thức dùng $\\cos$, riêng góc đường với mặt lại đổi sang $\\sin$?!",
+        "duration": "4 phút",
+        "props": "Vẽ mặt phẳng $(P)$ nằm ngang, vectơ pháp tuyến $\\vec{n}$ dựng đứng $90^\\circ$ và đường thẳng $\\Delta$ cắm xiên tạo góc $\\varphi$ với mặt bàn.",
+        "script": "Nếu hỏi các anh chị khóa trước câu trắc nghiệm nào gây \"rơi nước mắt\" nhiều nhất chương $Oxyz$, câu trả lời số một chính là **nhầm lẫn giữa $\\cos$ và $\\sin$** khi tính góc! Các em nghe kĩ nghịch lý này nhé: Góc giữa đường thẳng với đường thẳng — ta tính $\\cos$; góc giữa mặt phẳng với mặt phẳng — ta cũng tính $\\cos$. Theo quán tính thuận miệng, đến khi tính góc $\\varphi$ giữa **đường thẳng $\\Delta$ và mặt phẳng $(P)$**, rất nhiều bạn lại viết luôn $\\cos\\varphi = \\frac{|\\vec{u}\\cdot\\vec{n}|}{|\\vec{u}|\\cdot|\\vec{n}|}$ và... sai mất sạch điểm! Nhìn hình vẽ trên bảng để bắt quả tang kẻ đánh tráo nào: Mặt phẳng $(P)$ không có vectơ chỉ phương riêng mà cử \"người gác cổng\" pháp tuyến $\\vec{n}$ đứng vuông góc $90^\\circ$ với nó! Vậy góc hợp bởi $\\vec{u}$ và $\\vec{n}$ có phải góc $\\varphi$ không, hay là góc phụ $90^\\circ - \\varphi$?",
+        "tip": "Vẽ cung góc vuông gồm góc $\\varphi$ (dưới mặt bàn) và góc $90^\\circ - \\varphi$ (cạnh cây bút pháp tuyến $\\vec{n}$) rồi nhắc công thức phụ chéo $\\cos(90^\\circ - \\varphi) = \\sin\\varphi$ để học sinh nhớ suốt đời không bao giờ nhầm, sau đó chốt vào bài: *\"Để hệ thống trọn vẹn và phân biệt rạch ròi cả ba công thức góc trong $Oxyz$, ta lần lượt đi từ Mục 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Tối ưu hiệu suất cánh đồng điện mặt trời Ninh Thuận & Góc trượt hạ cánh chuẩn $3^\\circ$ của máy bay dân dụng",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh tấm pin năng lượng mặt trời nghiêng có vectơ pháp tuyến $\\vec{n}$ đón chùm tia nắng mặt trời có vectơ $\\vec{u}$.",
+        "script": "Tại các cánh đồng điện mặt trời khổng lồ ở Ninh Thuận, hàng vạn tấm pin quang năng không hề lắp cố định mà được robot xoay nghiêng tự động theo hành trình Mặt Trời từ sáng đến chiều! Trong Vật lý năng lượng, chùm tia nắng chiếu theo đường thẳng có vectơ chỉ phương $\\vec{u}$, còn bề mặt tấm pin là mặt phẳng có vectơ pháp tuyến $\\vec{n}$; công suất thu điện đạt cực đại khi tia nắng chiếu vuông góc mặt pin — tức góc giữa đường thẳng tia sáng và mặt phẳng tấm pin bằng $90^\\circ$! Hay trong hàng không quốc tế, mọi máy bay chở khách khi tiếp cận đường băng đều phải giữ chuẩn **góc trượt hạ cánh** (*Glide Slope*) khoảng $3^\\circ$ so với mặt sân bay: dốc quá $5^\\circ$ dễ gãy càng đáp, thấp quá dễ vướng tòa nhà! Mọi bài toán kỹ thuật ấy đều giải trực tiếp bằng công thức Bài 16 hôm nay!",
+        "tip": "Gắn bài toán thực tế góc chiếu sáng tấm pin mặt trời (cũng chính là dạng toán thực tế trọng tâm trong đề thi THPT theo chương trình 2018) với bài học, rồi dẫn vào Mục 1: *\"Chúng ta cùng làm chủ bộ công thức tính góc trong không gian ngay từ Mục 1!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-17",
+    "grade": "Toán 12",
+    "chapter": "Chương V. Phương pháp tọa độ trong không gian",
+    "lessonTitle": "Bài 17: Phương trình mặt cầu",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Sợi dây căng $40\\text{ cm}$ từ mặt bảng phẳng bung ra không trung: Đọc phương trình mặt cầu chỉ trong $5$ giây!",
+        "duration": "3 - 4 phút",
+        "props": "Một sợi dây dù dài $40\\text{ cm}$ buộc viên phấn ở đầu (hoặc mô hình quả địa cầu trên bàn giáo viên).",
+        "script": "Thầy giữ chặt một đầu sợi dây dài $R = 40\\text{ cm}$ tại điểm $I$ áp sát mặt bảng: khi kéo căng đầu dây quay một vòng trên mặt bảng phẳng $Oxy$, ta thu được đường tròn $(x - a)^2 + (y - b)^2 = R^2$ quen thuộc từ lớp 10. Bây giờ thầy nhấc ngón tay đưa tâm $I(a; b; c)$ ra lơ lửng giữa không trung trong hệ trục $Oxyz$ của phòng học, rồi cho đầu dây căng $R$ quét bung ra khắp mọi hướng — lên trên, xuống dưới, sang trái, ra phía các em! Tập hợp mọi điểm $M(x; y; z)$ ở đầu dây cách tâm $I$ đúng một khoảng không đổi $IM = R$ vừa dệt nên bề mặt hình gì trong không gian? Nhớ lại công thức khoảng cách $IM = \\sqrt{(x - a)^2 + (y - b)^2 + (z - c)^2}$, ai bình phương hai vế đọc to phương trình của nó ngay tại chỗ nào!",
+        "tip": "Kéo căng sợi dây quét rộng ra không gian 3D trước mặt học sinh rồi ghi liền mạch $IM = R \\Leftrightarrow IM^2 = R^2$ lên bảng để học sinh tự kiến tạo công thức mà không cần học vẹt, sau đó chuyển mượt: *\"Đó chính là phương trình chính tắc của Mặt cầu trong không gian $Oxyz$ — thầy trò ta mở ngay Bài 17, Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Hình khối hoàn mỹ nhất vũ trụ trên bia mộ Archimedes & Câu hỏi tại sao giọt nước ngoài vũ trụ luôn tròn xoe",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh biểu tượng lịch sử hình cầu nội tiếp hình trụ của Archimedes cạnh hệ trục tọa độ $Oxyz$ xuyên tâm cầu.",
+        "script": "Các em từng xem video phi hành gia trên Trạm vũ trụ Quốc tế ISS vắt khăn ướt chưa? Trong môi trường không trọng lực, mọi giọt nước lơ lửng đều tự co tròn lại thành một **khối cầu** hoàn hảo, giống hệt bong bóng xà phòng hay các hành tinh và ngôi sao trong vũ trụ! Lý do vật lý - toán học sâu xa là: trong mọi hình khối có cùng thể tích, mặt cầu có **diện tích bề mặt nhỏ nhất**, giúp năng lượng sức căng bề mặt đạt cực tiểu bền vững! Hơn $2.200$ năm trước, Archimedes say mê vẻ đẹp của hình cầu đến mức di nguyện khắc hình cầu nội tiếp hình trụ lên chính bia mộ của mình tại Syracuse. Hôm nay, khép lại chương trình Hình học THPT, thầy trò ta sẽ mã hóa hình khối hoàn mỹ nhất vũ trụ ấy thành một phương trình đại số trong $Oxyz$!",
+        "tip": "Truyền cảm hứng tự hào vì Bài 17 cũng là mảnh ghép hình học cuối cùng khép lại hành trình tọa độ không gian phổ thông, rồi dẫn thẳng vào đầu bài: *\"Mặt cầu tâm $I(a; b; c)$ bán kính $R$ được định nghĩa và viết phương trình trong $Oxyz$ như thế nào? Ta vào Mục 1: Phương trình mặt cầu!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "\"Cứ thấy $x^2 + y^2 + z^2$ là mặt cầu?!\" — Cảnh giác mặt cầu ảo bán kính âm và bẫy đổi dấu tọa độ tâm!",
+        "duration": "4 phút",
+        "props": "Viết $3$ phương trình thử thách lên bảng: $(E_1): (x+2)^2 + (y-3)^2 + z^2 = 9$; $(E_2): x^2 + y^2 + z^2 + 4 = 0$; $(E_3): 2x^2 + 2y^2 + z^2 = 4$.",
+        "script": "Đừng thấy phương trình mặt cầu giống đường tròn lớp 10 mà chủ quan nhé — thầy đặt sẵn $3$ \"bãi mìn\" trên bảng xem ai gỡ sạch cả ba! Ở $(E_1): (x + 2)^2 + (y - 3)^2 + z^2 = 9$, một bạn đọc vội: *\"Tâm $I(2; -3; 0)$, bán kính $R = 9$\"* — bạn vừa mắc liền hai lỗi sai kinh điển nào nhỉ? Sang $(E_2): x^2 + y^2 + z^2 + 4 = 0$, có đủ $x^2, y^2, z^2$ hệ số bằng $1$, nhưng chuyển vế thì $x^2 + y^2 + z^2 = -4 < 0$ — làm gì có tổng ba bình phương thực nào âm, đây là \"mặt cầu ảo\" rỗng tuếch! Còn $(E_3): 2x^2 + 2y^2 + z^2 = 4$, hệ số của $z^2$ lệch chuẩn biến nó thành quả bóng bầu dục mất rồi! Vậy điều kiện sống còn để một phương trình thực sự là mặt cầu là gì?",
+        "tip": "Gạch chân hai điều kiện vàng \"hệ số $x^2, y^2, z^2$ phải bằng nhau\" và \"$a^2 + b^2 + c^2 - d > 0$\" ngay sau phần phản biện sôi nổi của lớp, rồi chốt vào Mục 1 SGK: *\"Để nhận diện trăm trận trăm thắng mọi dạng phương trình mặt cầu, tâm $I$ và bán kính $R$, thầy trò ta vào ngay Mục 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Giải mã bí mật định vị toàn cầu GPS: Giao của $4$ mặt cầu vệ tinh tìm ra chiếc điện thoại của em giữa Trái Đất!",
+        "duration": "4 phút",
+        "props": "Phác nhanh $3$ mặt cầu tâm là các vệ tinh giao nhau thu hẹp từ đường tròn xuống điểm vị trí smartphone trên mặt đất.",
+        "script": "Mỗi sáng các em mở Google Maps hay đặt xe công nghệ, chỉ $1$ giây là chấm xanh hiện đúng vị trí em đứng sai số dưới $3\\text{ m}$ trên cả hành tinh! Đố biết con chip **GPS** trong điện thoại vừa giải bài toán gì của lớp 12? Ở độ cao $20.200\\text{ km}$, vệ tinh thứ nhất phát tín hiệu mang tọa độ tâm $I_1(a_1; b_1; c_1)$ và thời gian truyền sóng giúp tính khoảng cách $R_1$ — nghĩa là điện thoại nằm trên **mặt cầu** thứ nhất! Thêm mặt cầu vệ tinh thứ hai cắt mặt cầu đầu, vị trí thu hẹp thành một đường tròn; thêm mặt cầu thứ ba cắt đường tròn tại $2$ điểm (một điểm ngoài vũ trụ bị loại, còn đúng $1$ điểm trên mặt đất); và vệ tinh thứ tư hiệu chỉnh đồng hồ nguyên tử! Mỗi lần bật định vị là một lần giải hệ **phương trình mặt cầu** đấy!",
+        "tip": "Vẽ nhanh quá trình thu hẹp giao điểm \"$2$ mặt cầu $\\to$ đường tròn, $3$ mặt cầu $\\to$ điểm trên mặt đất\" gắn thẳng với ứng dụng thực tế nổi bật ngay trong SGK Kết nối tri thức Bài 17, rồi dẫn vào bài: *\"Để hiểu trọn vẹn toán học đứng sau công nghệ định vị vệ tinh toàn cầu GPS, chúng ta bắt đầu Bài 17: Phương trình mặt cầu!\"*"
+      }
+    ]
+  }
+]

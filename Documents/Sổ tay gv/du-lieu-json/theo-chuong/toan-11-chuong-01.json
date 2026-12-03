@@ -1,0 +1,162 @@
+[
+  {
+    "lessonId": "11-01",
+    "grade": "Toán 11",
+    "chapter": "Chương I. Hàm số lượng giác và phương trình lượng giác",
+    "lessonTitle": "Bài 1: Giá trị lượng giác của góc lượng giác",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thí nghiệm Vô lăng ô tô / Chìa khóa cửa: Cùng điểm dừng nhưng khác chiều quay",
+        "duration": "3 phút",
+        "props": "Chìa khóa phòng học hoặc nắp chai nước suối xoay trước mặt học sinh.",
+        "script": "Thầy có một câu đố thực tế cực nhanh: Tay thầy cầm nắp chai nước này nhé. Nếu thầy xoay nắp **ngược chiều kim đồng hồ** đúng nửa vòng ($180^\\circ$), chuyện gì xảy ra? Chai nước mở ra! Thế nếu từ vị trí ban đầu, thầy xoay **cùng chiều kim đồng hồ** cũng đúng nửa vòng ($180^\\circ$), vị trí vạch đánh dấu trên nắp dừng lại y hệt chỗ cũ, nhưng kết quả thế nào? Nắp chai siết chặt lại! Hay khi vặn chìa khóa cửa, xoay vặn vô lăng ô tô $2$ vòng sang trái khác hẳn $2$ vòng sang phải! Vậy trong thực tế, một góc quay không chỉ cần độ lớn, mà bắt buộc phải có **chiều quay (dương $+$ / âm $-$) và số vòng quay**. Toán học gọi đó là **Góc lượng giác**!",
+        "tip": "Quy ước chiều dương (ngược chiều kim đồng hồ = mở nắp chai) và chiều âm (cùng chiều kim đồng hồ = vặn chặt nắp chai) giúp học sinh không bao giờ nhầm dấu góc lượng giác."
+      },
+      {
+        "type": "story",
+        "title": "Tại sao một vòng tròn là $360^\\circ$ mà các nhà toán học lại phát minh thêm Radian?",
+        "duration": "3 phút",
+        "props": "Sợi dây nhỏ (hoặc dây sạc điện thoại) đo bằng bán kính $R$ áp cong lên đường tròn vẽ trên bảng.",
+        "script": "Thầy hỏi cả lớp một câu tưởng dễ mà ít ai để ý: Tại sao một vòng tròn lại chia thành $360^\\circ$ chứ không phải $100^\\circ$ hay $400^\\circ$? Đó là di sản cách đây hơn $4.000$ năm của người Babylon cổ đại: họ đếm theo hệ cơ số $60$ và quan sát thấy Mặt Trời dịch chuyển hết một vòng bầu trời trong khoảng $360$ ngày! Nghĩa là con số $360$ gắn với lịch pháp Trái Đất chứ không phải bản chất nội tại của hình tròn. Giả sử một nền văn minh ngoài hành tinh ở hành tinh có $500$ ngày/năm, họ sẽ không hiểu $90^\\circ$ của chúng ta là gì! Vì vậy, các nhà toán học cần một đơn vị đo góc **vũ trụ và tự nhiên tuyệt đối**: lấy ngay sợi dây dài đúng bằng bán kính $R$ uốn cong ôm theo vành đường tròn — góc ở tâm chắn cung có độ dài đúng bằng $R$ được gọi là **$1$ Radian**! Hôm nay ta chính thức làm chủ cả Độ và Radian!",
+        "tip": "Dùng sợi dây sạc điện thoại đo bán kính $R$ trên bảng rồi áp lên cung tròn ngay trước mắt học sinh — cả lớp sẽ nhớ ngay công thức $l = R\\alpha$ và $2\\pi\\text{ rad} = 360^\\circ$."
+      },
+      {
+        "type": "trap",
+        "title": "Nhịp tim trên máy Điện tâm đồ (ECG) & Tai nghe chống ồn chủ động ANC",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ hai đường sóng hình sin ngược pha triệt tiêu nhau lên bảng.",
+        "script": "Các em đeo tai nghe AirPods Pro hay Sony có tính năng **Chống ồn chủ động (ANC)** bao giờ tự hỏi: Tại sao tai nghe không bịt kín bằng bê tông mà tiếng động cơ máy bay ầm ĩ lại biến mất kỳ diệu như vậy? Bí mật nằm trọn ở lượng giác! Tiếng ồn bên ngoài là một sóng âm hình sin $y = A\\sin(\\omega t)$. Micro trên tai nghe thu sóng đó rồi lập tức phát ra một sóng âm thứ hai lệch góc đúng $\\pi$ radian (tức $180^\\circ$): $y' = A\\sin(\\omega t + \\pi) = -A\\sin(\\omega t)$. Tổng hai sóng bằng $0$ — âm thanh cộng âm thanh tạo ra... sự im lặng tuyệt đối! Từ sóng điện tâm đồ theo dõi nhịp tim trong bệnh viện đến sóng điện xoay chiều $220\\text{V}$, tất cả đều bắt đầu từ **Bài 1: Giá trị lượng giác của góc lượng giác**!",
+        "tip": "Khơi gợi sự tò mò cực mạnh cho phần giá trị lượng giác của các góc có liên quan đặc biệt (bù nhau, hơn kém $\\pi$, đối nhau, phụ nhau) ở cuối bài."
+      },
+      {
+        "type": "tech",
+        "title": "Vòng đu quay Mặt Trời (Sun Wheel): Khi góc quay vượt xa $360^\\circ$",
+        "duration": "4 phút",
+        "props": "Hình vẽ nhanh vòng đu quay tròn bán kính $R$ trên bảng, đánh dấu cabin $M$.",
+        "script": "Ở lớp 10, thế giới lượng giác của các em dừng lại ở các góc hình học từ $0^\\circ$ đến $180^\\circ$ trong một tam giác tĩnh. Nhưng cuộc sống quanh ta luôn chuyển động quay không ngừng! Hãy tưởng tượng em ngồi vào cabin $M$ của Vòng đu quay Mặt Trời (Sun Wheel) tại Đà Nẵng hay Hạ Long. Sau $15$ phút cabin quay hết $1$ vòng ($360^\\circ$), rồi quay tiếp vòng thứ $2$ ($720^\\circ$), vòng thứ $3$ ($1080^\\circ$)... Nếu muốn lập trình tính chính xác **độ cao $h$ của cabin so với mặt đất** ở phút thứ $40$, hay khi bánh xe quay ngược chiều kim đồng hồ và cùng chiều kim đồng hồ, góc từ $0^\\circ$ đến $180^\\circ$ hoàn toàn bất lực! Để mô tả mọi chuyển động quay từ bánh răng đồng hồ đến quỹ đạo vệ tinh, hôm nay ta mở khóa khái niệm **Góc lượng giác** với số đo từ $-\\infty$ đến $+\\infty$!",
+        "tip": "Dẫn thẳng từ độ cao cabin $y_M = R\\sin\\alpha$ sang định nghĩa đường tròn lượng giác và tính tuần hoàn $\\alpha + k2\\pi$ cực kỳ trực quan."
+      }
+    ]
+  },
+  {
+    "lessonId": "11-02",
+    "grade": "Toán 11",
+    "chapter": "Chương I. Hàm số lượng giác và phương trình lượng giác",
+    "lessonTitle": "Bài 2: Công thức lượng giác",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách hai chiếc ê-ke gỗ: Tính chính xác $\\cos 15^\\circ$ và $\\sin 75^\\circ$ không cần Casio!",
+        "duration": "4 phút",
+        "props": "Bộ hai chiếc ê-ke dạy học lớn trên bảng (ê-ke vuông cân góc $45^\\circ$ và ê-ke nửa tam giác đều góc $30^\\circ, 60^\\circ$).",
+        "script": "Cả lớp cất hết máy tính cầm tay vào ngăn bàn trong $3$ phút nhé! Trên tay thầy là hai dụng cụ quen thuộc từ thuở tiểu học: chiếc ê-ke vuông cân có góc $45^\\circ$ và chiếc ê-ke có góc nhọn $30^\\circ$. Các giá trị $\\sin, \\cos$ của $30^\\circ$ và $45^\\circ$ như $\\frac{1}{2}, \\frac{\\sqrt{3}}{2}, \\frac{\\sqrt{2}}{2}$ ai cũng thuộc lòng rồi. Bây giờ thầy áp sát hai cạnh góc nhọn của hai chiếc ê-ke vào nhau trên bảng — ta thu được ngay góc $45^\\circ + 30^\\circ = 75^\\circ$! Rồi thầy đặt chồng chiếc ê-ke $30^\\circ$ đè lên góc $45^\\circ$, phần góc dư ra chính xác là $45^\\circ - 30^\\circ = 15^\\circ$! Thầy đố cả lớp: Chỉ từ những con số căn thức đẹp đẽ của hai chiếc ê-ke rời nhau, làm thế nào ghép chúng lại để tính đúng tuyệt đối dạng căn thức của $\\cos 15^\\circ$ và $\\sin 75^\\circ$ mà không bấm máy?",
+        "tip": "Áp trực tiếp hai chiếc ê-ke lên mặt bảng và vẽ tia chung để học sinh nhìn tận mắt góc tổng $a + b$ và góc hiệu $a - b$, sau đó chốt chuyển vào Mục 1 SGK: *\"Chìa khóa nối liền lượng giác của từng góc thành phần $a, b$ với góc ghép $a - b$ và $a + b$ chính là Công thức cộng — thầy trò ta mở ngay phần 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Mật mã bầu trời Alexandria: Làm sao Ptolemy lập bảng lượng giác khi chưa có máy tính?",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh đường tròn nội tiếp ngũ giác đều (góc tâm $72^\\circ$) và lục giác đều (góc tâm $60^\\circ$) trên góc bảng.",
+        "script": "Hãy quay ngược thời gian gần $1.900$ năm về thư viện Alexandria cổ đại cùng nhà thiên văn Claudius Ptolemy! Để dự báo chính xác nhật thực, nguyệt thực và dẫn đường cho thuyền buồm vượt Địa Trung Hải ban đêm, Ptolemy cần bảng tra lượng giác chi tiết tới từng nửa độ — khi hoàn toàn chưa có máy tính điện tử! Bằng hình học đa giác đều nội tiếp đường tròn, người Hy Lạp mới tính được dây cung ứng với góc $72^\\circ$ và góc $60^\\circ$. Làm sao tìm góc nhỏ hơn? Ptolemy nảy ra ý tưởng thiên tài: lấy hiệu $72^\\circ - 60^\\circ = 12^\\circ$, chứng minh định lý nối kết hai góc thành phần để tính ra góc $12^\\circ$, rồi chia đôi liên tiếp xuống $6^\\circ; 3^\\circ; 1,5^\\circ$! Kiệt tác *Almagest* ấy chính là tiền thân trực tiếp của bộ **Công thức lượng giác** mà ta khám phá hôm nay!",
+        "tip": "Nhấn mạnh chuỗi suy luận lịch sử \"từ hiệu hai góc $72^\\circ - 60^\\circ$ đến chia đôi góc\" để học sinh thấy toàn cảnh mạch kiến thức của cả bài (công thức cộng $\\to$ công thức nhân đôi), rồi dẫn vào định nghĩa đầu tiên: *\"Viên gạch gốc rễ mở ra mọi phép biến đổi của Ptolemy chính là công thức tính $\\cos(a - b)$ — chúng ta cùng vào Mục 1: Công thức cộng!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú lừa \"nhân phân phối\": Tại sao $\\sin(30^\\circ + 30^\\circ)$ dứt khoát không bằng $\\sin 30^\\circ + \\sin 30^\\circ$?",
+        "duration": "3 - 4 phút",
+        "props": "Ghi to phép biến đổi sai $\\sin(a + b) \\stackrel{?}{=} \\sin a + \\sin b$ bằng phấn vàng nổi bật giữa bảng.",
+        "script": "Trước khi vào bài mới, thầy viết lên bảng một đẳng thức trông rất \"thuận mắt\" mà nhiều anh chị khóa trên từng hồn nhiên viết trong bài thi: $\\sin(a + b) = \\sin a + \\sin b$! Trông giống hệt tính chất phân phối $k(a + b) = ka + kb$ học từ lớp 6 đúng không? Ai thấy hợp lý giơ tay nào? Khoan vội gật đầu, ta kiểm chứng ngay với $a = 30^\\circ$ và $b = 30^\\circ$ nhé! Vế trái là $\\sin(30^\\circ + 30^\\circ) = \\sin 60^\\circ = \\frac{\\sqrt{3}}{2} \\approx 0,866$; còn vế phải là $\\sin 30^\\circ + \\sin 30^\\circ = \\frac{1}{2} + \\frac{1}{2} = 1$! Chưa hết, thay $a = 90^\\circ, b = 90^\\circ$ thì vế trái $\\sin 180^\\circ = 0$, trong khi vế phải vọt lên $1 + 1 = 2$ — vượt cả trần giới hạn $[-1; 1]$ của hàm $\\sin$! Rõ ràng \"$\\sin$\" không phải thừa số để nhân phân phối, vậy quy luật thật sự của $\\sin(a + b)$ và $\\cos(a - b)$ là gì?",
+        "tip": "Dùng phấn đỏ gạch chéo thật đậm dấu bằng sai $\\sin(a + b) \\ne \\sin a + \\sin b$ ngay sau khi thay số để khắc sâu vào trí nhớ thị giác của học sinh, rồi chuyển mượt: *\"Để không bao giờ sập chiếc bẫy đại số này, ta sẽ xây dựng chuẩn xác hệ thống Công thức cộng ngay tại Mục 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Hiện tượng \"Phách âm nhạc\" khi lên dây đàn Guitar & Tai nghe chống ồn chủ động ANC",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh hai sóng âm lệch tần số nhẹ giao thoa tạo thành đường bao biên độ phập phồng to - nhỏ trên bảng.",
+        "script": "Lớp mình có bạn nào chơi đàn Guitar hay dùng tai nghe chống ồn chủ động như AirPods Pro không? Khi nghệ sĩ gảy hai dây đàn có tần số gần sát nhau — chẳng hạn sóng âm thứ nhất dao động theo $\\cos(880\\pi t)$ và sóng thứ hai lệch nhẹ thành $\\cos(884\\pi t)$ — tai ta sẽ nghe thấy hiện tượng vật lý rất lạ gọi là **\"phách\"**: tiếng đàn không đều mà cứ ngân u-ơ to dần rồi nhỏ dần đúng $2$ nhịp mỗi giây! Tại sao khi **cộng** hai sóng âm có biên độ không đổi lại sinh ra âm thanh phập phồng theo **tích** $2\\cos(882\\pi t)\\cos(2\\pi t)$? Và làm sao chip tai nghe chống ồn phát ra sóng ngược pha cộng vào tiếng động cơ máy bay để triệt tiêu ồn về $0$? Toàn bộ bí mật xử lý âm thanh ấy nằm gọn trong các **Công thức lượng giác** hôm nay!",
+        "tip": "Có thể ngân nhẹ nhịp \"u... ơ... u... ơ...\" minh họa hiệu ứng phách giúp lớp học hào hứng liên hệ Vật lý sóng âm, sau đó dẫn thẳng vào đầu bài: *\"Mọi công thức biến đổi tổng thành tích trong kỹ thuật sóng đều nảy mầm từ một gốc rễ duy nhất ở đầu bài học — ta vào Mục 1: Công thức cộng!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-03",
+    "grade": "Toán 11",
+    "chapter": "Chương I. Hàm số lượng giác và phương trình lượng giác",
+    "lessonTitle": "Bài 3: Hàm số lượng giác",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thí nghiệm \"Cây bút vẽ thời gian\": Biến chuyển động nhấp nhô thành đường sóng hình sin!",
+        "duration": "4 phút",
+        "props": "Một tờ giấy trắng khổ dài (hoặc bìa A3) và cây bút dạ màu cầm tay dao động lên xuống đều đặn trên mặt bảng.",
+        "script": "Thầy mời một bạn lên phụ thầy kéo đều băng giấy trắng này trượt ngang trên mặt bảng nhé! Các em quan sát đầu bút dạ đỏ trên tay thầy: nếu tờ giấy đứng yên, thầy đưa đầu bút dao động lên xuống đều đặn giữa hai vạch $-1$ và $1$ thì trên giấy chỉ lưu lại một đoạn thẳng đứng ngắn ngủn. Nhưng bây giờ — $1, 2, 3$ — bạn bắt đầu kéo tờ giấy trôi đều sang trái biểu diễn dòng thời gian $x$ đang chảy trôi, trong khi tay thầy vẫn nhịp nhàng đưa bút lên xuống tại chỗ! Cả lớp nhìn xem vết mực đỏ vừa hiện ra trên giấy là hình gì? Một đường lượn sóng mềm mại lặp đi lặp lại tuyệt đẹp! Ở mỗi thời điểm thực $x$ trên trục ngang, mũi bút xác định duy nhất một tung độ $y$ — quy tắc tương ứng ấy mở ra thế giới **Hàm số lượng giác**!",
+        "tip": "Giơ băng giấy vừa vẽ đường sóng lên cho cả lớp quan sát trực diện sự chuyển hóa từ dao động thẳng sang đồ thị theo biến thực $x \\in \\mathbb{R}$, rồi chốt vào Mục 1 SGK: *\"Mối quan hệ đặt tương ứng mỗi số thực $x$ với duy nhất giá trị $\\sin x, \\cos x$ vừa hiện hình dưới mũi bút được định nghĩa chính xác ra sao? Ta vào phần 1: Định nghĩa hàm số lượng giác!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Nhịp thở vĩnh cửu của thủy triều Bạch Đằng và sự \"bất lực\" của các hàm đa thức",
+        "duration": "4 phút",
+        "props": "Phác nhanh đồ thị parabol lao vút lên $\\infty$ đặt cạnh đường cong nhịp nhàng của độ dài ban ngày theo $12$ tháng.",
+        "script": "Các em còn nhớ chiến thắng Bạch Đằng lẫy lừng, cha ông ta đã nắm chắc quy luật con nước thủy triều dâng cao rồi rút cạn lặp đi lặp lại từng ngày như chiếc đồng hồ khổng lồ của biển cả không? Hay gần gũi hơn: tại Hà Nội, độ dài ban ngày tăng dần đạt đỉnh hơn $13$ giờ vào ngày Hạ chí tháng $6$, hạ xuống ngắn nhất dưới $11$ giờ vào ngày Đông chí tháng $12$, rồi năm sau, trăm năm sau vẫn lặp lại đúng chu kì $365,25$ ngày! Ở lớp 10, ta đã học hàm bậc nhất $y = ax + b$ và hàm bậc hai $y = ax^2 + bx + c$. Nhưng thử nhìn nhánh đồ thị của chúng xem: khi $x$ càng lớn, chúng chỉ biết lao vút ra vô cực, hoàn toàn **bất lực** trước những nhịp điệu lặp lại của tự nhiên! Chính khát vọng mô tả vòng tuần hoàn vũ trụ đã khai sinh ra **Hàm số lượng giác**!",
+        "tip": "Đối chiếu trực quan nhánh parabol đi ra vô cực với đường sóng bị chặn và lặp lại tuần hoàn để học sinh thấy sự tất yếu phải mở rộng kho tàng hàm số, rồi chuyển mượt: *\"Vậy lớp hàm số mới mang tính đối xứng chẵn - lẻ và tuần hoàn theo chu kì $T$ này được xây dựng trên tập số thực $\\mathbb{R}$ như thế nào? Ta mở Bài 3: Hàm số lượng giác!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Hai cú bẫy trực giác: \"$y = \\sin 30^\\circ$ là hàm tuần hoàn\" và \"Lặp lại sau $4\\pi$ thì chu kì là $4\\pi$\"!",
+        "duration": "3 - 4 phút",
+        "props": "Viết lên bảng hai mệnh đề Đúng/Sai: (1) \"$f(x) = \\sin 30^\\circ$ biến thiên tuần hoàn\" và (2) \"$\\sin(x + 4\\pi) = \\sin x \\Rightarrow T = 4\\pi$\".",
+        "script": "Thầy có hai câu hỏi Đúng - Sai tốc độ cao thử độ sắc bén của cả lớp! Mệnh đề $1$: *\"Biểu thức $y = \\sin 30^\\circ$ là hàm số biến thiên tuần hoàn\"* — Đúng hay Sai? Nhiều bạn thấy chữ \"$\\sin$\" là gật đầu ngay! Cẩn thận nhé: $\\sin 30^\\circ$ chỉ là hằng số $\\frac{1}{2}$ đứng im bất động, biến số $x$ nằm ở đâu mà lượn sóng? Mệnh đề $2$ hiểm hóc hơn: Với mọi $x \\in \\mathbb{R}$ ta luôn có $\\sin(x + 4\\pi) = \\sin x$; vậy thầy kết luận **chu kì** của hàm $y = \\sin x$ bằng $4\\pi$ — Đúng hay Sai? Lại khối bạn mắc bẫy! Giống như thứ Hai tuần này lặp lại sau $7$ ngày và sau $14$ ngày cũng vẫn là thứ Hai, nhưng chu kì tuần lễ chỉ là $7$ ngày chứ không phải $14$ ngày! Trong Toán học, chu kì $T$ bắt buộc phải là số dương **nhỏ nhất**!",
+        "tip": "Cho học sinh giơ tay biểu quyết nhanh trước khi lật mở đáp án để tạo tiếng cười nhận ra vai trò của biến số thực $x$ và điều kiện \"số dương nhỏ nhất $T$\", từ đó dẫn thẳng vào bài: *\"Để nắm thật chuẩn bản chất biến số rađian $x$, tính chẵn - lẻ và chu kì $T$, thầy trò ta vào Định nghĩa đầu tiên của Bài 3!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Bí mật dòng điện $220\\text{ V}$ trên tường lớp học: Bóng đèn đang đổi chiều $100$ lần mỗi giây!",
+        "duration": "3 - 4 phút",
+        "props": "Chỉ lên bóng đèn trên trần lớp và ghi công thức điện áp lưới điện Việt Nam $u = 220\\sqrt{2}\\cos(100\\pi t)\\text{ (V)}$ lên bảng.",
+        "script": "Các em hãy ngước nhìn bóng đèn điện đang sáng trưng trên trần lớp học! Mắt thường thấy ánh sáng liên tục đứng yên, và trên ổ cắm ai cũng đọc quen miệng con số $220\\text{ V}$. Nhưng nếu cắm ổ điện ấy vào máy hiện sóng điện tử (Oscilloscope), màn hình lập tức hiện ra sự thật đáng kinh ngạc: điện áp tức thời biến thiên theo hàm lượng giác $u(t) = 220\\sqrt{2}\\cos(100\\pi t)$, nghĩa là đỉnh thực tế vọt lên tới xấp xỉ $311\\text{ V}$ rồi lao xuống $-311\\text{ V}$, khiến dòng điện đổi chiều tới **$100$ lần chỉ trong $1$ giây** với chu kì $T = 0,02\\text{ s}$! Không chỉ lưới điện quốc gia, từ sóng Wi-Fi, sóng $5\\text{G}$ trong điện thoại các em đến nhịp sóng điện tâm đồ ECG theo dõi tim trong bệnh viện đều được mã hóa bằng đồ thị hình sin và côsin mà ta sắp làm chủ hôm nay!",
+        "tip": "Sự thật vật lý \"dòng điện đổi chiều $100$ lần/giây ngay trên đầu mình\" luôn gây ấn tượng mạnh với học sinh THPT; từ đó chốt sang phần 1 SGK: *\"Muốn đọc hiểu ngôn ngữ sóng của công nghệ hiện đại như hàm $u(t)$ vừa rồi, trước hết ta phải định nghĩa nghiêm ngặt các hàm số $y = \\sin x, \\cos x, \\tan x, \\cot x$!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-04",
+    "grade": "Toán 11",
+    "chapter": "Chương I. Hàm số lượng giác và phương trình lượng giác",
+    "lessonTitle": "Bài 4: Phương trình lượng giác cơ bản",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Cây thước cắt đường tròn lượng giác: Vì sao một phương trình bỗng đẻ ra vô số nghiệm?",
+        "duration": "4 phút",
+        "props": "Vẽ đường tròn lượng giác tâm $O$ bán kính $1$ trên bảng, dùng chiếc thước thẳng dài đặt nằm ngang di chuyển dọc trục $\\sin$ ($Oy$).",
+        "script": "Các em nhìn lên đường tròn lượng giác bán kính $1$ trên bảng, chiếc thước thẳng dài trên tay thầy đóng vai đường thẳng ngang $y = m$! Đầu tiên thầy nâng thước lên cao ở vạch $y = 2$: cây thước và đường tròn có điểm chung nào không cả lớp? Hoàn toàn không chạm nhau — tức không có góc $x$ nào thỏa mãn $\\sin x = 2$! Giờ thầy hạ thước xuống đúng vạch tung độ $y = \\frac{1}{2}$. Cây thước lập tức cắt đường tròn tại **hai điểm** đối xứng qua trục tung: điểm $M_1$ ứng với góc $\\frac{\\pi}{6}$ và điểm $M_2$ ứng với góc $\\frac{5\\pi}{6}$! Chưa dừng lại: nếu tia điểm ngọn quay thêm $1$ vòng, $2$ vòng hay $k$ vòng nguyên ($k2\\pi$), nó lại quét trúng đúng hai vị trí $M_1, M_2$ ấy! Một động tác đặt thước đã phơi bày trọn vẹn cấu trúc nghiệm của **Phương trình lượng giác cơ bản**!",
+        "tip": "Di chuyển thật chậm cây thước từ $m > 1$ (vô nghiệm) chạm đỉnh $m = 1$ rồi xuống $m = \\frac{1}{2}$ (cắt tại $2$ điểm trên đường tròn) để học sinh \"nhìn thấy nghiệm bằng mắt\", rồi dẫn ngay vào đầu bài: *\"Hình ảnh cây thước cắt đường tròn tại hai vị trí lặp lại theo chu kì chính là chìa khóa giải phương trình đầu tiên của Bài 4: Phương trình $\\sin x = m$!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Bài toán ngược của các nhà hàng hải cổ đại: Tìm giờ khắc con tàu vượt bãi đá ngầm!",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ nhanh đường sóng thủy triều và một vạch kẻ ngang màu vàng ghi \"Mực nước an toàn $3\\text{ m}$\" cắt qua các đỉnh sóng.",
+        "script": "Ở bài trước, ta đã giải bài toán *thuận*: biết thời điểm $x$ thì tính được chiều cao thủy triều hay độ cao Mặt Trời nhờ hàm số lượng giác. Nhưng trong lịch sử hàng hải và thiên văn từ thời Babylon đến thế kỷ $17$, câu hỏi sống còn với thuyền trưởng lại là **bài toán ngược**: Đáy tàu buồm cần mực nước sâu đúng $3\\text{ m}$ mới vượt qua rạn đá ngầm cửa cảng; vậy trong ngày hôm nay và suốt tháng tới, chính xác vào **những thời khắc $x$ nào** mực nước chạm mốc ấy? Các nhà thiên văn nhận ra quy luật bất biến: trong mỗi chu kì triều lên rồi rút, mực nước sẽ cắt vạch $3\\text{ m}$ đúng **hai lần** — một lần lúc nước đang dâng lên và một lần lúc nước đang hạ xuống! Khát vọng tìm lại góc thời gian từ giá trị lượng giác đã cho chính là cội nguồn của **Phương trình lượng giác**!",
+        "tip": "Gợi hình ảnh trực quan \"một lần lúc sóng dâng lên, một lần lúc sóng hạ xuống trong mỗi chu kì\" để học sinh cảm nhận tự nhiên vì sao có hai họ nghiệm trên mỗi vòng tuần hoàn, rồi chốt: *\"Để giải quyết trọn vẹn bài toán ngược ấy bằng ngôn ngữ Toán học chính xác, chúng ta bước vào Bài 4: Phương trình lượng giác cơ bản!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cái bẫy nút bấm SHIFT-SIN trên Casio: Ai chỉ ghi $x = 30^\\circ$ vừa đánh rơi... vô hạn nghiệm!",
+        "duration": "3 - 4 phút",
+        "props": "Ghi phương trình $\\sin x = \\frac{1}{2}$ lên bảng và cầm sẵn một chiếc máy tính cầm tay Casio/Vinacal giơ trước lớp.",
+        "script": "Thầy viết lên bảng một phương trình cực ngắn: $\\sin x = \\frac{1}{2}$. Đố cả lớp tìm $x$ trong $5$ giây! Rất nhiều bạn phản xạ bấm ngay tổ hợp phím **SHIFT + SIN(0.5)** trên máy tính cầm tay rồi dõng dạc hô: *\"Thưa thầy $x = 30^\\circ$ (tức $\\frac{\\pi}{6}$), xong ạ!\"* — giống hệt thói quen giải $2x = 1 \\Leftrightarrow x = \\frac{1}{2}$ chỉ có một nghiệm suốt cấp 2! Khoan đã, nếu bài thi chỉ ghi $x = 30^\\circ$, các em sẽ mất gần hết điểm! Vì sao? Cả lớp thử bấm $\\sin 150^\\circ$ xem máy hiện bao nhiêu? Vẫn bằng $\\frac{1}{2}$! Bấm tiếp $\\sin 390^\\circ$ nào? Vẫn bằng $\\frac{1}{2}$! Thay $x = -210^\\circ$ vào? Lại bằng $\\frac{1}{2}$ luôn! Chiếc máy tính bỏ túi chỉ trả về **một đại diện duy nhất**, còn người học Toán thực thụ phải tóm gọn cả **vô hạn nghiệm** không sót một giá trị nào!",
+        "tip": "Cho cả lớp tự tay bấm kiểm tra $\\sin 150^\\circ$ và $\\sin 390^\\circ$ để tạo cú sốc nhận thức về giới hạn của nút bấm Casio, từ đó chuyển tiếp sắc gọn: *\"Làm sao viết gọn vô số nghiệm ấy chỉ bằng hai dòng công thức tổng quát? Thầy trò mình cùng vào khái niệm phương trình tương đương và Mục 1: Phương trình $\\sin x = m$!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Săn khoảnh khắc vàng trên vòng đu quay Sun Wheel: Bấm máy chụp ảnh ở phút thứ mấy?",
+        "duration": "4 phút",
+        "props": "Phác nhanh vòng đu quay tâm cao $65\\text{ m}$, bán kính $50\\text{ m}$ và vạch ngang độ cao ngắm pháo hoa $90\\text{ m}$.",
+        "script": "Hãy tưởng tượng tối nay các em bước vào cabin vòng đu quay khổng lồ Sun Wheel có bán kính $50\\text{ m}$, tâm đặt ở độ cao $65\\text{ m}$ và quay đều mỗi vòng $15$ phút. Độ cao cabin theo thời gian $t$ (phút) được lập trình bởi $h(t) = 65 - 50\\cos\\left(\\frac{2\\pi}{15}t\\right)\\text{ (m)}$. Đạo diễn lễ hội pháo hoa yêu cầu camera tự động phải bấm máy đúng lúc cabin đạt độ cao $90\\text{ m}$ để thu trọn toàn cảnh thành phố! Muốn cài đặt bộ hẹn giờ, người kỹ sư bắt buộc phải giải phương trình $65 - 50\\cos\\left(\\frac{2\\pi}{15}t\\right) = 90 \\Leftrightarrow \\cos\\left(\\frac{2\\pi}{15}t\\right) = -\\frac{1}{2}$! Trong vòng quay đầu tiên có mấy thời điểm vàng để chụp (lúc cabin đi lên và lúc đi xuống), và ở các vòng quay tiếp theo thì sao? Mọi hệ thống rô-bốt khớp xoay và radar hàng không đều giải bài toán này mỗi giây!",
+        "tip": "Liên kết mạch lạc từ mô hình thực tế đã gặp ở đầu chương sang nhu cầu giải phương trình tìm thời gian $t$, rồi chốt vào đầu bài: *\"Để giải gọn phương trình $\\cos\\left(\\frac{2\\pi}{15}t\\right) = -\\frac{1}{2}$ vừa xuất hiện, ta sẽ làm chủ lần lượt $4$ phương trình lượng giác cơ bản — bắt đầu ngay từ Mục 1: Phương trình $\\sin x = m$!\"*"
+      }
+    ]
+  }
+]

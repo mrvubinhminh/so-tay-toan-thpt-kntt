@@ -1,0 +1,162 @@
+[
+  {
+    "lessonId": "11-18",
+    "grade": "Toán 11",
+    "chapter": "Chương VI. Hàm số mũ và hàm số lôgarit",
+    "lessonTitle": "Bài 18: Lũy thừa với số mũ thực",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Vi khuẩn nhân đôi sau $\\sqrt{2}$ giờ: Máy tính cầm tay tiến gần sự thật như thế nào?",
+        "duration": "4 phút",
+        "props": "Máy tính cầm tay và bảng giá trị $2^1, 2^2, 2^3$ viết sẵn trên bảng.",
+        "script": "Thầy có một bình nuôi cấy khởi đầu với $1$ tế bào vi khuẩn, cứ sau mỗi giờ lại phân đôi thành $2$ tế bào. Cả lớp nhẩm nhanh nhé: sau $1$ giờ có $2^1 = 2$ con, sau $2$ giờ có $2^2 = 4$ con, sau $3$ giờ có $2^3 = 8$ con! Quá dễ vì số mũ nguyên dương nghĩa là \"nhân lặp lại bấy nhiêu lần\". Nhưng giờ thầy bấm đồng hồ dừng ở đúng nửa giờ ($0,5$ giờ), hoặc hóc búa hơn là ở đúng $\\sqrt{2} \\approx 1,4142\\dots$ giờ — làm sao ta \"nhân số $2$ với chính nó $\\sqrt{2}$ lần\" được đây? Các em lấy máy tính bấm thử dãy lũy thừa hữu tỉ: $2^{1,4}$, rồi $2^{1,41}$, $2^{1,414}$, $2^{1,4142}$! Cả lớp có thấy kết quả đang chụm sát dần về một con số thực xác định cỡ $2,6651\\dots$ không? Hành trình mở rộng sang số mũ thực bắt đầu ngay tại đây!",
+        "tip": "Ghi dọc dãy giá trị $2^{1,4}; 2^{1,41}; 2^{1,414}\\dots$ lên bảng để học sinh tận mắt thấy sự hội tụ trực quan trước khi học định nghĩa chính thức, rồi dẫn mượt vào bài: *\"Để đi trọn hành trình mở rộng kỳ diệu ấy từ gốc rễ, trước hết thầy trò mình bước vào Mục 1: Lũy thừa với số mũ nguyên và căn bậc $n$!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Từ ký hiệu số mũ phân số của Nicole Oresme đến Bài toán thế kỷ $2^{\\sqrt{2}}$ của David Hilbert",
+        "duration": "4 phút",
+        "props": "Viết chuỗi tiến hóa số mũ lên góc bảng: $2^3 \\to 2^{-3} \\to 2^{\\frac{1}{2}} \\to 2^{\\sqrt{2}}$.",
+        "script": "Các em có biết suốt thời Cổ đại Hy Lạp, nói đến $a^2$ là người ta chỉ nghĩ tới diện tích hình vuông, $a^3$ là thể tích khối lập phương, còn $a^4$ hay $a^{\\frac{1}{2}}$ bị xem là \"phi tự nhiên\" vì không gian làm gì có chiều thứ tư hay nửa chiều! Phải đến thế kỷ $14$, nhà toán học Pháp Nicole Oresme mới táo bạo đề xuất số mũ phân số, rồi Isaac Newton hoàn thiện cả số mũ âm lẫn hữu tỉ để giải cơ học thiên thể. Đỉnh cao kịch tính nằm ở Đại hội Toán học Paris năm $1900$: David Hilbert nêu $23$ bài toán thách thức thế kỷ $20$, trong đó Bài toán số $7$ hỏi thẳng về bản chất siêu việt của con số $2^{\\sqrt{2}}$! Mất $34$ năm sau, Gelfond và Schneider mới giải mã xong bí ẩn ấy. Hôm nay, toàn bộ di sản hàng thế kỷ đó nằm gọn trong tiết học của chúng ta!",
+        "tip": "Nhấn giọng ở chi tiết \"nửa chiều không gian\" và cột mốc Paris $1900$ để tạo cảm giác tự hào khi tiếp cận tri thức lớn, rồi chuyển tiếp: *\"Vậy Toán học hiện đại đã định nghĩa lũy thừa từ số mũ nguyên, hữu tỉ tới vô tỉ chặt chẽ ra sao? Ta mở ngay Bài 18: Lũy thừa với số mũ thực!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú lừa \"Chứng minh $-2 = 2$\" và lý do sống còn khiến cơ số phải dương ($a > 0$)",
+        "duration": "3 - 4 phút",
+        "props": "Viết to chuỗi biến đổi ngụy biện $-2 = (-8)^{\\frac{1}{3}} = (-8)^{\\frac{2}{6}} = \\sqrt[6]{(-8)^2} = 2$ lên giữa bảng.",
+        "script": "Trước khi mở sách, thầy đố cả lớp tìm ra \"kẽ hở tử thần\" trong màn ảo thuật Toán học trên bảng! Ai cũng biết $(-2)^3 = -8$, nên căn bậc ba $\\sqrt[3]{-8} = -2$, chuẩn chưa nào? Thế nếu thầy viết $\\sqrt[3]{-8}$ thành lũy thừa mũ phân số $(-8)^{\\frac{1}{3}}$ thì chuyện động trời gì sẽ xảy ra? Nhìn kỹ nhé: vì phân số $\\frac{1}{3} = \\frac{2}{6}$, thầy thay $(-8)^{\\frac{1}{3}} = (-8)^{\\frac{2}{6}}$, sau đó đổi về căn bậc sáu $\\sqrt[6]{(-8)^2} = \\sqrt[6]{64} = 2$. Kết quả: $-2 = 2$! Các em thử bấm máy tính $(-8)^{\\frac{1}{3}}$ so với $(-8)^{\\frac{2}{6}}$ xem, kết quả vênh nhau hoặc báo lỗi ngay! Đố các em bước nào đã phá vỡ quy tắc Toán học? Chính là việc tự ý lấy cơ số âm $-8$ nâng lên số mũ không nguyên! Để mọi tính chất lũy thừa không bao giờ mâu thuẫn, Toán học bắt buộc đặt một \"hàng rào thép\" cho cơ số $a$!",
+        "tip": "Khoảnh khắc cả lớp ngỡ ngàng trước dòng $-2 = 2$ sẽ giúp học sinh khắc cốt ghi tâm điều kiện $a > 0$ cho lũy thừa mũ hữu tỉ và vô tỉ mà không cần học vẹt; chốt ngay: *\"Hàng rào điều kiện của cơ số thay đổi thế nào qua từng loại số mũ? Chúng ta bước vào Mục 1: Lũy thừa với số mũ nguyên và hữu tỉ!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Dược chất phóng xạ $\\text{I-131}$ trong Y học hạt nhân & Dòng thời gian trôi liên tục",
+        "duration": "3 - 4 phút",
+        "props": "Viết công thức phân rã phóng xạ $m(t) = m_0 \\cdot \\left(\\frac{1}{2}\\right)^{\\frac{t}{8}}$ lên bảng.",
+        "script": "Trong Y học hạt nhân hiện đại, bác sĩ dùng đồng vị phóng xạ Iốt $\\text{I-131}$ có chu kỳ bán rã $T = 8$ ngày để tiêu diệt chính xác tế bào ung thư tuyến giáp không cần phẫu thuật mở. Khi bệnh nhân uống liều ban đầu $m_0$ miligam, lượng chất phóng xạ còn lại sau $t$ ngày tuân theo công thức $m(t) = m_0 \\cdot \\left(\\frac{1}{2}\\right)^{\\frac{t}{8}}$. Các em để ý số mũ $\\frac{t}{8}$ nhé: thời gian thực không bao giờ nhảy cóc từng $8$ ngày hay $16$ ngày để chiều lòng số mũ nguyên đâu! Máy đo bức xạ bệnh viện phải tính lượng thuốc còn lại ở mọi thời điểm bất kỳ — có thể là $t = 3$ ngày (mũ hữu tỉ $\\frac{3}{8}$), hay đúng khoảnh khắc $t = 2\\sqrt{3}$ ngày (mũ vô tỉ)! Nhờ lũy thừa với số mũ thực, kỹ sư y sinh mới lập trình được đồ thị liều lượng mượt mà trên từng phần nghìn giây!",
+        "tip": "Kết nối thực tế Y sinh giúp học sinh hiểu vì sao phải lấp đầy trục số thực cho số mũ chứ không dừng ở số nguyên, từ đó dẫn vào bài: *\"Để làm chủ công cụ tính toán liên tục từ vật lý hạt nhân đến tài chính hiện đại ấy, thầy trò ta bắt đầu Bài 18 từ những định nghĩa nền tảng nhất!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-19",
+    "grade": "Toán 11",
+    "chapter": "Chương VI. Hàm số mũ và hàm số lôgarit",
+    "lessonTitle": "Bài 19: Lôgarit",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Phản xạ $3$ giây tìm số mũ bí ẩn: Khi phương trình $2^x = 10$ làm cả lớp khựng lại!",
+        "duration": "3 - 4 phút",
+        "props": "Viết ba dòng $2^x = 8$, $2^x = 16$ và $2^x = 10$ thật to ở chính giữa bảng.",
+        "script": "Cả lớp khởi động phản xạ $3$ giây cùng thầy nhé! Nhìn lên bảng nào: $2$ mũ mấy bằng $8$? Đồng thanh quá chuẩn: $x = 3$! Tiếp tục: $2$ mũ mấy bằng $16$? Quá dễ: $x = 4$! Giờ tăng độ khó lên một nấc: $2$ mũ mấy bằng $10$? Ơ kìa, sao cả lớp tự nhiên im ắng thế? Nhiều bạn nhẩm ngay: vì $8 < 10 < 16$ nên số mũ $x$ chắc chắn kẹp giữa $3$ và $4$, bấm mò máy tính thấy cỡ $3,3219\\dots$ kéo dài mãi không hết! Các em nhớ lại hồi lớp $7$ xem: khi phương trình $x^2 = 5$ không có nghiệm hữu tỉ, Toán học đã tạo ra ký hiệu căn bậc hai $\\sqrt{5}$ để gọi tên chính xác nghiệm đó. Hôm nay, trước bài toán ngược \"tìm số mũ\" $2^x = 10$, nhân loại cũng khai sinh một ký hiệu mới tinh tế không kém: $x = \\log_2 10$!",
+        "tip": "Phép đối chiếu song song giữa $x^2 = 5 \\Rightarrow x = \\sqrt{5}$ và $2^x = 10 \\Rightarrow x = \\log_2 10$ giúp xóa sạch tâm lý sợ hãi thuật ngữ \"Lôgarit\" ngay giây đầu tiên; chốt thẳng vào Mục 1: *\"Ký hiệu $\\log_a b$ đọc thế nào và đòi hỏi điều kiện gì của $a, b$? Ta vào ngay phần 1: Khái niệm lôgarit!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Phép màu của Nam tước John Napier: Phát minh \"nhân đôi tuổi thọ\" các nhà thiên văn!",
+        "duration": "4 phút",
+        "props": "Ghi phép nhân khổng lồ $384\\,729\\,156 \\times 912\\,468\\,375$ cạnh phép cộng hai số ngắn gọn trên bảng.",
+        "script": "Đầu thế kỷ $17$, nhà thiên văn Johannes Kepler và các hoa tiêu vượt đại dương phải vật lộn hàng tháng trời bên ánh nến chỉ để nhân, chia bằng tay những con số mười mấy chữ số khi tính quỹ đạo hành tinh — sai một chữ số là tàu biển đâm thẳng vào đá ngầm! Đúng lúc ấy, năm $1614$, Nam tước Scotland John Napier công bố công trình sau $20$ năm miệt mài tính toán mang tên *Lôgarit* (từ tiếng Hy Lạp *logos* là tỉ số và *arithmos* là con số). Ý tưởng thiên tài của ông là chuyển mỗi số dương sang \"số mũ đại diện\", biến phép nhân khổng lồ thành phép cộng đơn giản, phép chia thành phép trừ! Hai thế kỷ sau, nhà toán học Laplace đã thốt lên ngưỡng mộ: *\"Bằng cách rút ngắn lao động hàng tháng xuống vài ngày, lôgarit đã nhân đôi tuổi thọ cho các nhà thiên văn!\"*",
+        "tip": "Kể truyền cảm câu nói nổi tiếng của Laplace để học sinh thấy ý nghĩa lịch sử vĩ đại của phép toán lôgarit, rồi dẫn vào định nghĩa đầu bài: *\"Chiếc chìa khóa biến phép nhân thành phép cộng ấy được xây dựng từ định nghĩa gốc nào? Thầy trò mình cùng mở Bài 19: Lôgarit!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Ảo giác độ Richter: Động đất $8$ độ mạnh hơn $6$ độ chỉ một chút hay gấp hàng trăm lần?",
+        "duration": "4 phút",
+        "props": "Viết cặp số so sánh \"Động đất $6,0$ độ Richter vs $8,0$ độ Richter\" và \"$60\\text{ dB}$ vs $80\\text{ dB}$\" lên bảng.",
+        "script": "Thầy khảo sát trực giác cả lớp qua một bản tin thời sự nhé: Trận động đất A mạnh $6,0$ độ Richter làm rung lắc nhà cửa, còn trận B mạnh $8,0$ độ Richter. Hỏi trận B có biên độ rung chấn mặt đất gấp bao nhiêu lần trận A? Nhiều bạn lấy $8$ chia $6$ rồi đoán *\"Chắc chỉ mạnh hơn khoảng $1,33$ lần thôi thầy ạ!\"*. Cú lừa trực giác cực lớn đấy các em! Thực tế, động đất $8,0$ độ Richter có biên độ rung mặt đất mạnh gấp **đúng $100$ lần** trận $6,0$ độ (và năng lượng giải phóng gấp khoảng $1.000$ lần)! Tương tự, tiếng ồn giao thông $80\\text{ dB}$ có cường độ âm lớn gấp $100$ lần cuộc trò chuyện $60\\text{ dB}$! Tại sao trên thang đo con số chỉ cộng thêm $2$ đơn vị, mà sức mạnh vật lý bên dưới lại nhân bùng nổ theo lũy thừa của $10$?",
+        "tip": "Sự tương phản gây sốc giữa \"cộng thêm $2$\" và \"nhân gấp $100$ lần\" khắc sâu bản chất thang đo lôgarit cơ số $10$; từ đó chuyển mượt vào bài: *\"Bí mật nằm trọn ở phép toán Lôgarit nén những đại lượng khổng lồ về các con số nhỏ gọn — chúng ta cùng khám phá Khái niệm lôgarit ở Mục 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Từ chỉ số $\\text{pH}$ máu trong Y khoa đến Thuật toán tìm kiếm $1$ tỉ người dùng sau $30$ bước!",
+        "duration": "3 - 4 phút",
+        "props": "Viết hai công thức $\\text{pH} = -\\log[\\text{H}^+]$ và $\\log_2(1\\,000\\,000\\,000) \\approx 30$ lên bảng.",
+        "script": "Nhiều bạn thắc mắc học Lôgarit ra đời dùng ở đâu — thực chất nó đang vận hành ngay trong máu các em và trong chiếc điện thoại các em cầm mỗi ngày! Trong Y khoa, nồng độ ion $\\text{H}^+$ trong máu người cực nhỏ, cỡ $10^{-7,4}\\text{ mol/l}$, viết ra toàn số $0$ rất dễ nhầm khi cấp cứu; nhờ lôgarit thập phân $\\text{pH} = -\\log[\\text{H}^+]$, bác sĩ đọc ngay chỉ số $\\text{pH} = 7,4$ gọn gàng, chuẩn xác! Còn trong Khoa học máy tính, với danh bạ $1$ tỉ tài khoản xếp theo thứ tự: dò tuần tự mất $1$ tỉ bước, nhưng thuật toán Tìm kiếm nhị phân chặt đôi dữ liệu liên tiếp chỉ tốn tối đa $\\log_2(10^9) \\approx 30$ bước so sánh để tìm đúng tên các em! Một công cụ vừa cứu người trong phòng xét nghiệm, vừa tăng tốc máy chủ toàn cầu — quá đáng để chinh phục đúng không nào?",
+        "tip": "Liên hệ kép giữa Hóa sinh ($\\text{pH}$) và Tin học ($\\log_2 N$) thu hút cả học sinh ban Tự nhiên lẫn Công nghệ; chốt vào Mục 1 SGK: *\"Để đọc thông viết thạo cả lôgarit cơ số $2$, cơ số $10$ lẫn cơ số tự nhiên $e$, ta bắt đầu từ viên gạch đầu tiên: Khái niệm lôgarit!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-20",
+    "grade": "Toán 11",
+    "chapter": "Chương VI. Hàm số mũ và hàm số lôgarit",
+    "lessonTitle": "Bài 20: Hàm số mũ và hàm số lôgarit",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Hợp đồng lương $30$ ngày: Chọn $10$ triệu đồng/ngày hay khởi điểm $1.000$ đồng nhân đôi mỗi sáng?",
+        "duration": "4 phút",
+        "props": "Kẻ bảng hai cột \"Phương án A: $10$ triệu/ngày\" và \"Phương án B: Ngày đầu $1.000$ đồng, hôm sau gấp đôi\".",
+        "script": "Giả sử một tập đoàn mời các em thực tập $30$ ngày với hai lựa chọn nhận lương. Phương án A: nhận đều $10$ triệu đồng/ngày, hết tháng chắc chắn có $300$ triệu đồng! Phương án B: ngày đầu chỉ nhận $1.000$ đồng lẻ, nhưng ngày hôm sau gấp đôi ngày hôm trước! Ai chọn A, ai liều chọn B giơ tay nào? Nhìn diễn biến nghẹt thở nhé: ngày thứ $5$, phe B mới nhận $16.000$ đồng khi phe A đã bỏ túi $50$ triệu; tới ngày $10$, phe B vẫn chỉ được $512.000$ đồng! Nhưng đừng vội cười: ngày $20$ tiền lương vọt lên hơn $524$ triệu đồng, và riêng ngày thứ $30$ chạm mức $1000 \\cdot 2^{29} \\approx 536,87$ **tỉ đồng**! Đường cong là là mặt đất suốt đoạn đầu rồi bất ngờ phóng thẳng đứng lên bầu trời ấy chính là đồ thị **Hàm số mũ**!",
+        "tip": "Vẽ nhanh hai đường trên cùng hệ trục (đường thẳng bậc nhất $y = ax$ và đường cong mũ $y = 2^x$ cắt vượt lên dữ dội) tạo ấn tượng thị giác cực mạnh, rồi dẫn vào Mục 1: *\"Quy luật biến thiên bùng nổ ấy được Toán học mô tả tổng quát như thế nào? Ta vào ngay phần 1: Hàm số mũ $y = a^x$!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Bài toán lãi kép của Jacob Bernoulli, hằng số $e$ kỳ bí và \"Tấm gương thần $y = x$\"",
+        "duration": "4 phút",
+        "props": "Phác nhanh đường phân giác $y = x$ bằng phấn vàng và hai đường cong $y = a^x$, $y = \\log_a x$ đối xứng nhau.",
+        "script": "Năm $1683$, nhà toán học Thụy Sĩ Jacob Bernoulli đặt câu hỏi tài chính đầy mê hoặc: gửi $1$ đồng vào ngân hàng lãi suất $100\\%$/năm, nhận lãi cuối năm được $2$ đồng; chia $2$ kỳ sáu tháng gộp lãi gốc được $(1 + \\frac{1}{2})^2 = 2,25$ đồng; nếu chia theo từng ngày, từng giây, nhập lãi vào gốc **liên tục vô hạn lần** $\\left(1 + \\frac{1}{n}\\right)^n$ thì tiền có tăng lên vô cực không? Bất ngờ thay, tổng tiền bị chặn ở đúng hằng số tự nhiên $e \\approx 2,71828\\dots$, khai sinh hàm mũ tự nhiên $y = e^x$! Đẹp đẽ hơn nữa, khi vẽ đồ thị hàm mũ $y = a^x$ và hàm ngược $y = \\log_a x$ lên mặt phẳng Descartes, hai đường cong soi bóng đối xứng hoàn hảo qua \"tấm gương thần\" $y = x$: bên này tăng vọt bao nhiêu thì bên kia tăng chậm rãi bấy nhiêu!",
+        "tip": "Hình ảnh \"tấm gương thần $y = x$\" giúp học sinh suy ra tập xác định, tập giá trị và tiệm cận của hàm lôgarit từ hàm mũ chỉ trong tích tắc mà không cần học thuộc lòng máy móc; chốt ngay: *\"Để khám phá cặp đôi đồ thị đối xứng tuyệt đẹp này, thầy trò mình bắt đầu từ Mục 1: Hàm số mũ!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Bẫy ngôn từ: \"Tăng trưởng hàm mũ lúc nào chẳng vọt lên trời!\" — Thật vậy sao?",
+        "duration": "3 - 4 phút",
+        "props": "Ghi hai hàm số $y = 2^x$ và $y = (0,5)^x$ song song trên bảng.",
+        "script": "Trên báo chí, người ta hay dùng cụm từ *\"tăng theo cấp số mũ\"* để chỉ sự bùng nổ chóng mặt. Thế nên thầy hỏi cả lớp: *\"Mọi hàm số mũ $y = a^x$ đều đồng biến, nghĩa là $x$ càng lớn thì $y$ càng tăng vọt — Đúng hay Sai?\"*. Nhiều bạn gật đầu ngay! Khoan đã, các em thay $x = 1; 2; 3; 10$ vào hàm số mũ $y = (0,5)^x$ trên bảng giúp thầy nào: tại $x = 1$ bằng $0,5$; tại $x = 2$ tụt xuống $0,25$; tại $x = 3$ còn $0,125$; tới $x = 10$ chỉ còn $\\frac{1}{1024} \\approx 0,00097$! Nó chẳng hề bay lên trời mà đang cắm đầu lao dốc sát rạt trục hoành $Ox$! Hỏi thêm một câu bẫy: trượt sát thế thì $(0,5)^x$ có chạm $y = 0$ hay âm được không? Tuyệt đối không! Chỉ cần cơ số $a$ bước qua vạch số $1$, chiều biến thiên lật ngược hoàn toàn!",
+        "tip": "Phá vỡ định kiến \"hàm mũ = luôn tăng\" và nhấn mạnh hai trường hợp sống còn $a > 1$ với $0 < a < 1$ cùng đường tiệm cận ngang $y = 0$; chuyển mượt vào bài: *\"Tại sao số $1$ lại là vạch phân chia quyền lực đến thế (và $a \\ne 1$)? Chúng ta vào ngay Định nghĩa Hàm số mũ và khảo sát sự biến thiên!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Đồng vị Cacbon $\\text{C}^{14}$ giải mã tuổi xác ướp Ai Cập & Đường cong cảm nhận của tai người",
+        "duration": "3 - 4 phút",
+        "props": "Viết sơ đồ đối ứng: \"Phân rã $\\text{C}^{14}$: Hàm mũ $y = a^x$\" $\\leftrightarrow$ \"Tính niên đại cổ vật: Hàm lôgarit $y = \\log_a x$\".",
+        "script": "Khi các nhà khảo cổ khai quật một mảnh gỗ quan tài Ai Cập cổ đại hay di chỉ văn hóa Đông Sơn, làm sao họ đọc ra chính xác cổ vật đã $3.500$ năm tuổi? Bí quyết nằm ở giải Nobel Hóa học của Willard Libby với phương pháp đồng vị phóng xạ Cacbon $\\text{C}^{14}$! Khi sinh vật còn sống, tỉ lệ $\\text{C}^{14}$ giữ không đổi; nhưng từ lúc chết đi, lượng $\\text{C}^{14}$ suy giảm đều đặn theo hàm số mũ với chu kỳ bán rã $5.730$ năm. Đảo ngược bài toán ấy bằng **hàm số lôgarit**, từ tỉ lệ $\\text{C}^{14}$ còn sót lại, máy tính trả về ngay số năm tuổi của cổ vật! Thú vị hơn, trong công nghệ âm thanh hay màn hình OLED điện thoại, mắt và tai con người lại cảm nhận độ sáng và âm lượng theo đường cong hàm lôgarit để không bị chói lóa trước ánh nắng Mặt Trời mạnh gấp hàng vạn lần ánh nến!",
+        "tip": "Cho học sinh thấy sự phối hợp nhịp nhàng giữa hàm mũ và hàm lôgarit trong khoa học hiện đại, rồi chốt vào đầu bài: *\"Hai hàm số quyền năng ấy có tập xác định, chiều biến thiên và đồ thị ra sao? Thầy trò ta cùng mở Bài 20: Hàm số mũ và hàm số lôgarit!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-21",
+    "grade": "Toán 11",
+    "chapter": "Chương VI. Hàm số mũ và hàm số lôgarit",
+    "lessonTitle": "Bài 21: Phương trình, bất phương trình mũ và lôgarit",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Kế hoạch tài chính tuổi $18$: Gửi $100$ triệu đồng lãi kép $7\\%$/năm, bao giờ vốn tăng gấp đôi?",
+        "duration": "4 phút",
+        "props": "Viết bài toán thực tế $100 \\cdot (1,07)^x = 200$ và $100 \\cdot (1,07)^x \\ge 300$ lên bảng.",
+        "script": "Thầy đặt một bài toán tài chính sát sườn cho tuổi $17 - 18$ của các em nhé! Giả sử gia đình gửi tiết kiệm sổ $100$ triệu đồng lãi kép $7\\%$/năm không rút giữa chừng. Sau $x$ năm, tổng gốc lẫn lãi là $T = 100 \\cdot (1,07)^x$ triệu đồng. Có hai câu hỏi rất thực tế: Một là, chính xác bao nhiêu năm số tiền chạm mốc gấp đôi ($200$ triệu đồng)? Hai là, từ năm thứ mấy trở đi tài khoản vượt $300$ triệu đồng để đủ vốn khởi nghiệp? Trên bảng, câu đầu dẫn tới phương trình $100 \\cdot (1,07)^x = 200$, câu sau dẫn tới bất phương trình $100 \\cdot (1,07)^x \\ge 300$! Nếu chưa học bài hôm nay, các em phải bấm máy mò từng số $x = 1, 2, 3\\dots$ mất cả buổi; còn nắm được chìa khóa tiết học này, các em giải chính xác tuyệt đối chỉ trong $5$ giây!",
+        "tip": "Giữ nguyên hai biểu thức $100 \\cdot (1,07)^x = 200$ và $100 \\cdot (1,07)^x \\ge 300$ ở góc bảng để lát nữa học xong công thức cho học sinh tự giải lại trong $5$ giây như đã hứa; dẫn thẳng vào Mục 1: *\"Chúng ta bắt đầu mở khóa dạng toán đầu tiên ở Mục 1: Phương trình mũ!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Vụ án \"Nghiệm ma\" trong lịch sử Đại số và chốt chặn an toàn của Lôgarit",
+        "duration": "4 phút",
+        "props": "Viết phương trình $\\log_2(x - 1) + \\log_2(x - 3) = 3$ kèm hai đáp số $x = 5$ và $x = -1$ lên bảng.",
+        "script": "Trong lịch sử Đại số thế kỷ $17 - 18$, sau khi có quy tắc $\\log_a M + \\log_a N = \\log_a(MN)$, nhiều người từng ngỡ giải phương trình lôgarit giống hệt giải phương trình đa thức. Hãy xem \"vụ án toán học\" kinh điển trên bảng: giải $\\log_2(x - 1) + \\log_2(x - 3) = 3$. Gộp tổng hai lôgarit thành tích được $\\log_2[(x - 1)(x - 3)] = 3$, suy ra $(x - 1)(x - 3) = 2^3 = 8$, tức $x^2 - 4x - 5 = 0$. Phương trình bậc hai cho hai nghiệm đẹp như mơ: $x = 5$ và $x = -1$! Mọi bước nhìn qua đều hợp lý, nhưng khi thay ngược $x = -1$ vào đề bài gốc, ta sững sờ chạm mặt $\\log_2(-2)$ và $\\log_2(-4)$ — hoàn toàn vô nghĩa! Con số $x = -1$ chính là một \"nghiệm ma\" lẻn vào vì phép nhân $(-2) \\cdot (-4) = +8$ đã xóa sạch dấu âm!",
+        "tip": "Hình tượng \"nghiệm ma lẻn vào khi nhân hai số âm thành dương\" tạo ấn tượng sâu sắc về vai trò bắt buộc của Điều kiện xác định trước khi gộp lôgarit; chuyển tiếp mượt mà: *\"Để không bao giờ mắc bẫy nghiệm ngoại lai trong bài toán mũ và lôgarit, thầy trò ta đi tuần tự từ Mục 1: Phương trình mũ!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Hai cú \"trượt vỏ chuối\" mất điểm oan uổng nhất trong phòng thi THPT!",
+        "duration": "3 - 4 phút",
+        "props": "Chia đôi bảng ghi \"Bài giải lỗi 1: $(0,5)^x < (0,5)^3 \\Leftrightarrow x < 3$\" và \"Bài giải lỗi 2: $\\log_2(x - 2) < 1 \\Leftrightarrow x < 4$\".",
+        "script": "Thầy đưa lên bảng hai lời giải siêu tốc của các anh chị khóa trước — nhìn thoáng qua đẹp mượt mà nhưng cả hai đều nhận điểm $0$! Cả lớp làm giám khảo bắt lỗi trong $15$ giây nào! Câu 1: $(0,5)^x < (0,5)^3 \\Leftrightarrow x < 3$. Sai ở đâu? Thử ngay $x = 0 < 3$ vào đề: $(0,5)^0 = 1 < 0,125$ — Sai bét! Vì cơ số $a = 0,5 \\in (0; 1)$ nghịch biến, bỏ cơ số mà quên **đổi chiều bất đẳng thức** thành $x > 3$ là hỏng cả bài! Câu 2: $\\log_2(x - 2) < 1 \\Leftrightarrow x - 2 < 2^1 \\Leftrightarrow x < 4$. Cơ số $2 > 1$ giữ chiều đúng rồi, sao vẫn $0$ điểm? Thử thay $x = 0 < 4$ vào đề: $\\log_2(-2)$ không xác định! Quên khóa chặn dưới $x - 2 > 0 \\Leftrightarrow x > 2$, tập nghiệm đúng $(2; 4)$ bị phình sai thành $(-\\infty; 4)$!",
+        "tip": "Dùng phấn đỏ khoanh tròn cơ số $0,5 \\in (0; 1)$ và điều kiện $x - 2 > 0$ như hai biển cảnh báo nguy hiểm trước khi học bài, rồi chốt: *\"Chỉ cần nắm chắc quy trình chuẩn ngay từ đầu bài hôm nay, các em sẽ miễn nhiễm $100\\%$ với hai cái bẫy kinh điển đó — ta vào Bài 21!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Dược động học trong Y khoa: Giải bất phương trình mũ tìm \"Khung giờ vàng\" uống kháng sinh!",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ nhanh đường cong nồng độ thuốc trong máu $C(t) = 20 \\cdot (0,85)^t$ và vạch ngưỡng tối thiểu $C_{\\min} = 10\\text{ mg/l}$.",
+        "script": "Các em có thắc mắc vì sao đơn thuốc kháng sinh luôn dặn nghiêm ngặt: *\"Uống cách nhau đúng $8$ tiếng\"* hoặc *\"Đúng $12$ tiếng một viên\"*, không được bỏ quãng quá lâu không? Trong Dược động học hiện đại, sau khi thuốc vào máu đạt đỉnh $20\\text{ mg/l}$, gan và thận đào thải khiến nồng độ thuốc giảm dần theo hàm số mũ $C(t) = 20 \\cdot (0,85)^t$ sau $t$ giờ. Vi khuẩn chỉ bị tiêu diệt khi nồng độ thuốc duy trì từ ngưỡng tối thiểu $10\\text{ mg/l}$ trở lên — nếu tụt dưới vạch này, vi khuẩn sống sót và sinh ra **kháng thuốc** cực kỳ nguy hiểm! Để định ra khoảng thời gian hiệu lực tối đa của mỗi liều thuốc, nhà dược học phải giải bất phương trình mũ $20 \\cdot (0,85)^t \\ge 10$! Toán học ở đây chính là lá chắn bảo vệ sức khỏe con người!",
+        "tip": "Câu chuyện \"khung giờ uống kháng sinh chống kháng thuốc\" rất gần gũi với đời sống gia đình mỗi học sinh; từ đó dẫn tự nhiên vào bài: *\"Làm thế nào để giải chính xác các phương trình và bất phương trình dạng $a^x = b, a^x > b$ như bài toán y khoa vừa rồi? Thầy trò mình bước vào Mục 1 của Bài 21!\"*"
+      }
+    ]
+  }
+]

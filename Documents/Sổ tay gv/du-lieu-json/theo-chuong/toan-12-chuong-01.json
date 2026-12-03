@@ -1,0 +1,202 @@
+[
+  {
+    "lessonId": "12-01",
+    "grade": "Toán 12",
+    "chapter": "Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số",
+    "lessonTitle": "Bài 1: Tính đơn điệu và cực trị của hàm số",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách Kỹ sư Bao bì: Cùng 1 tấm bìa vuông, cắt góc bao nhiêu để hộp đựng được nhiều nhất?",
+        "duration": "4 phút",
+        "props": "Một tờ bìa cứng hình vuông cạnh $20\\text{ cm}$ đã cắt hờ 4 góc vuông nhỏ cạnh $x$, gấp thử thành hộp ngay trên tay.",
+        "script": "Thầy mang đến lớp một bài toán trị giá hàng tỷ đồng của các nhà máy sản xuất vỏ hộp sữa và thùng carton! Trên tay thầy là tấm bìa hình vuông cạnh $20\\text{ cm}$. Để làm một khay đựng quà không nắp, người ta cắt bỏ $4$ hình vuông nhỏ cạnh $x$ ở $4$ góc rồi gập bốn mép lên *(gập trực tiếp cho học sinh xem)*. Nhìn nhé: nếu thầy cắt góc $x$ quá nhỏ ($x = 1\\text{ cm}$), đáy hộp rất rộng nhưng thành hộp nông choẹt, đựng chẳng được bao nhiêu! Ngược lại, nếu cắt $x$ quá to ($x = 9\\text{ cm}$), hộp cao vút nhưng đáy bé tí như hộp bút, thể tích cũng rất nhỏ! Thể tích hộp là $V(x) = x(20 - 2x)^2$ với $0 < x < 10$. Rõ ràng khi $x$ tăng từ $0$ đến $10$, thể tích $V(x)$ lúc đầu **tăng lên**, đạt một **đỉnh cao nhất** ở vị trí vàng nào đó rồi **giảm xuống**! Làm sao tìm chính xác $x$ đến từng milimet chỉ trong $30$ giây mà không phải ngồi mò thử từng tấm bìa? Công cụ tối thượng đó chính là **Tính đơn điệu và cực trị của hàm số**!",
+        "tip": "Đạo cụ gấp tờ giấy mất 15 giây chuẩn bị nhưng hiệu ứng thị giác trên bục giảng đạt điểm 10 tuyệt đối; kết quả $x = \\frac{10}{3} \\approx 3,33\\text{ cm}$ sẽ được giải ngay ở phần luyện tập."
+      },
+      {
+        "type": "story",
+        "title": "Khoảnh khắc quả bóng 'đứng yên trên không trung' của Pierre de Fermat",
+        "duration": "3 phút",
+        "props": "Tung viên phấn thẳng đứng lên cao rồi bắt gọn.",
+        "script": "Nhìn viên phấn thầy tung thẳng đứng lên cao nhé! *(Tung và bắt)*. Lúc rời tay thầy, vận tốc $v(t) > 0$ (bay lên); lúc rơi xuống tay thầy, vận tốc $v(t) < 0$ (rơi xuống). Vào thế kỷ XVII, nhà toán học thiên tài người Pháp Pierre de Fermat — trước cả khi Newton và Leibniz hoàn thiện Giải tích — đã đặt câu hỏi: *'Điều gì xảy ra tại đúng đỉnh cao nhất của quỹ đạo?'* Muốn chuyển từ bay lên ($+$) sang rơi xuống ($-$) một cách trơn tru, viên phấn bắt buộc phải **đứng yên trong một khoảnh khắc tức thời**, tức là vận tốc tức thời $v(t) = h'(t) = 0$! Ý tưởng thiên tài về sự đổi dấu của tốc độ biến thiên đó chính là cội nguồn khai sinh ra lý thuyết **Đơn điệu và Cực trị** mà các em học hôm nay!",
+        "tip": "Ngắn gọn, giàu chất thơ khoa học, kết nối mượt từ ý nghĩa vật lý của đạo hàm lớp 11 sang Giải tích 12."
+      },
+      {
+        "type": "trap",
+        "title": "Tàu lượn siêu tốc & 2 cái bẫy kinh điển: 'Đỉnh đồi địa phương' và hàm $y = x^3$",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ nhanh đường ray tàu lượn có 2 đỉnh cao thấp khác nhau và 1 bậc nghỉ ngang giữa dốc.",
+        "script": "Khi đi tàu lượn siêu tốc ở công viên giải trí, đường ray có những ngọn đồi nhỏ cao $15\\text{ m}$ rồi đến ngọn đồi lớn cao $40\\text{ m}$, xen giữa là các thung lũng cao $20\\text{ m}$. Thầy đố cả lớp hai cái bẫy mà đề thi THPT rất hay gài: **Bẫy 1:** Có thể nào một điểm **Cực tiểu** (đáy thung lũng trên núi cao $20\\text{ m}$) lại có giá trị **lớn hơn** một điểm **Cực đại** (đỉnh ngọn đồi nhỏ dưới chân núi cao $15\\text{ m}$) không? Hoàn toàn CÓ! Vì cực trị là tính chất *địa phương* quanh lân cận điểm đó! **Bẫy 2:** Cứ hễ đạo hàm $f'(x_0) = 0$ thì chắc chắn đó là đỉnh hay đáy (cực trị) đúng hay sai? Khoan vội gật đầu! Giống xe đang leo dốc dừng nghỉ ở chiếu nghỉ bằng phẳng 1 giây rồi... leo dốc tiếp (như hàm $y = x^3$ có $y'(0) = 0$ nhưng luôn đi lên)! Muốn không sập bẫy đề thi năm nay, ta vào ngay **Bài 1: Tính đơn điệu và cực trị của hàm số**!",
+        "tip": "Đánh trúng 2 lỗi sai phổ biến nhất của học sinh lớp 12 trong các câu hỏi Đúng/Sai định dạng đề thi mới từ 2025 trở đi."
+      },
+      {
+        "type": "tech",
+        "title": "Chinh phục đỉnh đèo Hải Vân & Biểu đồ Chứng khoán 'Bắt đáy – Chốt lời'",
+        "duration": "4 phút",
+        "props": "Vẽ đường cong mặt cắt đèo (lên dốc – đỉnh đèo – xuống dốc – thung lũng – lên dốc) kèm véc-tơ tiếp tuyến.",
+        "script": "Chào mừng các anh chị lớp 12 bước vào bài học mở màn quan trọng nhất của kỳ thi Tốt nghiệp THPT! Hãy tưởng tượng các em đang lái xe vượt đèo Hải Vân, hoặc đang nhìn vào bảng điện tử chứng khoán VN-Index nhảy múa. Khi xe đang **leo dốc** (đồ thị đi lên — hàm số đồng biến), mũi xe hướng chếch lên trên, hệ số góc tiếp tuyến $f'(x)$ mang dấu gì các em? Mang dấu **Dương ($> 0$)**! Khi xe **đổ dốc** (đồ thị đi xuống — hàm số nghịch biến), mũi xe chúc xuống, $f'(x)$ mang dấu **Âm ($< 0$)**! Vậy khoảnh khắc vàng ngay tại **đỉnh đèo** (Cực đại — điểm chốt lời mơ ước) hay dưới **đáy thung lũng** (Cực tiểu — điểm bắt đáy), chiếc xe nằm ngang trong tích tắc, nghĩa là $f'(x)$ đổi dấu đi qua số $0$! Chỉ cần nắm được dấu của đạo hàm $f'(x)$, dù hàm số phức tạp đến đâu ta cũng 'nhìn xuyên thấu' mọi đỉnh cao và vực sâu của nó mà chưa cần vẽ hình!",
+        "tip": "Hình ảnh 'mũi xe ô tô = tiếp tuyến đồ thị' giúp học sinh khắc sâu mối liên hệ $f'(x) > 0 \\Rightarrow$ đi lên, $f'(x) < 0 \\Rightarrow$ đi xuống và điều kiện đổi dấu của cực trị."
+      }
+    ]
+  },
+  {
+    "lessonId": "12-02",
+    "grade": "Toán 12",
+    "chapter": "Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số",
+    "lessonTitle": "Bài 2: Giá trị lớn nhất và giá trị nhỏ nhất của hàm số",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Cuộc đọ sức chiều cao tại lớp: \"Quán quân của tổ\" chưa chắc là \"Người cao nhất lớp\"!",
+        "duration": "4 phút",
+        "props": "Mời $5$ học sinh đứng thành một hàng ngang trước bục giảng (sắp xếp có $1$ bạn nhô cao ở giữa hàng nhưng thấp hơn bạn đứng ngoài cùng bìa phải).",
+        "script": "Thầy mời $5$ bạn lên đứng thành một hàng ngang từ vị trí $x = 1$ đến $x = 5$ nhé! Ở Bài $1$, ta đã học về **cực đại**: nhìn bạn số $3$ đứng giữa hàng kìa, bạn ấy cao $1,72\\text{ m}$ — cao hơn hẳn hai bạn đứng kề sát hai bên ($1,65\\text{ m}$ và $1,66\\text{ m}$), nên bạn số $3$ chính là một \"đỉnh cực đại địa phương\", giống như người cao nhất trong một nhóm nhỏ! Nhưng bây giờ thầy hỏi trên toàn tập hợp $D = [1; 5]$: Ai mới là người cao nhất **cả hàng**? Cả lớp nhìn sang đầu mút phải $x = 5$: bạn ấy cao tới $1,81\\text{ m}$! Tại sao \"đỉnh cực đại\" ở giữa lại thua người đứng ngay rìa biên? Từ hình ảnh trực quan này, muốn tìm **giá trị lớn nhất** trên đoạn $[a; b]$, chỉ tìm cực trị thôi đã đủ chưa các em?",
+        "tip": "Phác nhanh đường nối đỉnh đầu $5$ học sinh lên bảng tạo thành đồ thị trên đoạn $[a; b]$ để học sinh phân biệt rạch ròi \"cực trị địa phương\" (Bài $1$) với \"GTLN/GTNN toàn cục\" và vai trò sống còn của hai đầu mút $f(a), f(b)$, rồi dẫn thẳng vào bài: *\"Để định nghĩa chuẩn xác khái niệm $\\max_D f(x)$ và $\\min_D f(x)$ trên một tập hợp $D$, thầy trò ta bước vào Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Từ tấm da bò của Nữ hoàng Dido thành Carthage đến phát kiến năm $1629$ của Fermat",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh đường bờ biển thẳng cùng sợi dây da bò vây quanh vùng đất ven biển Carthage trên góc bảng.",
+        "script": "Ngược dòng lịch sử gần $3.000$ năm về bờ Địa Trung Hải, truyền thuyết kể rằng công chúa Dido chạy nạn đến Bắc Phi chỉ được nhà vua bản địa cho mảnh đất *\"vừa đúng một tấm da bò bao phủ\"*. Thông minh tuyệt đỉnh, bà cho thái tấm da bò thành sợi chỉ mảnh nối dài hàng cây số, rồi giải bài toán tối ưu đầu tiên của nhân loại: với chu vi dây cố định tựa vào bờ biển, căng hình gì để diện tích vương quốc Carthage đạt **giá trị lớn nhất**? Suốt hai thiên niên kỷ sau đó, con người vẫn phải mò mẫm từng hình riêng lẻ, cho đến năm $1629$, Pierre de Fermat phát hiện ra bí mật chấn động: tại đỉnh lớn nhất hoặc đáy nhỏ nhất bên trong miền xác định, tốc độ biến thiên tức thời khựng lại bằng $0$! Ý tưởng thiên tài ấy đã mở đường cho bài học hôm nay!",
+        "tip": "Nhấn mạnh câu chuyện lịch sử nối liền trực giác tối ưu cổ đại với công cụ đạo hàm hiện đại $f'(x) = 0$, sau đó chốt chuyển mượt mà vào đầu bài SGK: *\"Trước khi dùng công cụ của Fermat tìm đỉnh cao nhất và đáy thấp nhất trên đoạn $[a; b]$, ta cùng thiết lập Định nghĩa nghiêm ngặt ở Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú bẫy \"Giải $f'(x) = 0$ rồi kết luận ngay\": Bỏ quên hai đầu mút $f(a), f(b)$ mất sạch điểm!",
+        "duration": "3 - 4 phút",
+        "props": "Viết to bài toán tìm $\\max_{[-1; 3]} f(x)$ với $f(x) = x^3 - 3x$ và lời giải \"ngây thơ\" kết luận $\\max = 2$ lên bảng.",
+        "script": "Thầy có lời giải cực nhanh của một anh khóa trước cho bài toán: *\"Tìm giá trị lớn nhất của $f(x) = x^3 - 3x$ trên đoạn $[-1; 3]$\"*. Anh ấy giải $f'(x) = 3x^2 - 3 = 0 \\Leftrightarrow x = \\pm 1$, thấy ngay giá trị cực đại $f(-1) = 2$ và cực tiểu $f(1) = -2$, rồi tự tin khoanh đáp án $\\max_{[-1; 3]} f(x) = 2$! Bao nhiêu bạn trong lớp đồng ý với con số $2$ này? Khoan vội gật đầu — hãy thay thử đầu mút bên phải $x = 3$ vào hàm số xem: $f(3) = 3^3 - 3 \\cdot 3 = 18$! Giá trị tại biên bằng $18$, cao gấp **$9$ lần** cái đỉnh cực đại $f(-1) = 2$ kia! Chưa kể trên khoảng mở $(0; 3)$, hàm số thậm chí chẳng có giá trị lớn nhất! Tại sao cực đại lại thua xa giá trị đầu mút, và quy tắc nào bảo vệ ta khỏi cú lừa này?",
+        "tip": "Ghi thật đậm con số $f(3) = 18 > 2$ bằng phấn đỏ bên cạnh lời giải sai để khắc sâu nguyên tắc \"bắt buộc kiểm tra $f(a), f(b)$ và điều kiện tập xác định $D$\", rồi chuyển vào Mục 1 SGK: *\"Để không bao giờ nhầm lẫn cực trị với GTLN - GTNN và hiểu rõ điều kiện tồn tại của chúng, ta vào Mục 1: Định nghĩa!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Bài toán triệu USD trong lon nước ngọt $330\\text{ ml}$: Vì sao lon Coca không quá lùn cũng chẳng quá cao?",
+        "duration": "4 phút",
+        "props": "Một vỏ lon nước giải khát bằng nhôm $330\\text{ ml}$ đặt trên bàn giáo viên cùng công thức diện tích toàn phần $S(r) = 2\\pi r^2 + \\frac{660}{r}$.",
+        "script": "Các em hãy nhìn vỏ lon nước ngọt dung tích $V = 330\\text{ ml}$ quen thuộc trên tay thầy! Có bao giờ các em tự hỏi: tại sao các hãng đồ uống toàn cầu không thiết kế chiếc lon thật dẹt như hộp cá ngừ, hay thật mảnh và cao vút như ống tre cho lạ mắt? Với thể tích cố định $330\\text{ cm}^3$, diện tích nhôm toàn phần để dập một vỏ lon bán kính đáy $r \\in [2; 6]\\text{ (cm)}$ là hàm số $S(r) = 2\\pi r^2 + \\frac{660}{r}$. Trên dây chuyền sản xuất $10\\text{ tỉ}$ vỏ lon mỗi năm, chỉ cần tìm đúng bán kính $r$ để $S(r)$ đạt **giá trị nhỏ nhất** $\\min_{[2; 6]} S(r)$, doanh nghiệp tiết kiệm hàng chục nghìn tấn nhôm, tương đương hàng chục triệu USD và giảm hàng vạn tấn khí thải $\\text{CO}_2$! Làm sao Toán học tìm ra kích thước \"vàng\" ấy chỉ trong vài dòng tính?",
+        "tip": "Cho học sinh cầm thử vỏ lon và nhận xét độ dày nắp lon (thực tế nắp dày gấp $3$ lần thành lon nên lon thương mại hơi thon cao hơn hình trụ lý tưởng $h = 2r$), tạo hứng thú liên môn Kinh tế - Kỹ thuật rồi chốt: *\"Công cụ giải quyết mọi bài toán tối ưu sản xuất ấy bắt đầu từ khái niệm Giá trị lớn nhất và giá trị nhỏ nhất của hàm số — ta mở Bài 2!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-03",
+    "grade": "Toán 12",
+    "chapter": "Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số",
+    "lessonTitle": "Bài 3: Đường tiệm cận của đồ thị hàm số",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thí nghiệm \"Cốc nước muối pha loãng vô tận\": Tiến sát vạch $2\\text{ g/l}$ nhưng muôn đời không chạm!",
+        "duration": "4 phút",
+        "props": "Một cốc thủy tinh trong suốt trên bục giảng và hình phác trục tọa độ hiển thị nồng độ $C(x) = \\frac{2x + 10}{x + 1}$ theo số lít pha thêm $x$.",
+        "script": "Trên tay thầy là cốc nước hòa tan sẵn $10\\text{ gam}$ muối trong $1\\text{ lít}$ nước, tức nồng độ đầu là $10\\text{ g/l}$. Bây giờ thầy rót thêm vào bình chứa $x\\text{ lít}$ nước muối loãng có nồng độ chuẩn $2\\text{ g/l}$. Khi đó, nồng độ mới của hỗn hợp là hàm số $C(x) = \\frac{2x + 10}{x + 1}\\text{ (g/l)}$ với $x \\ge 0$. Cả lớp nhẩm nhanh nhé: rót $x = 9\\text{ lít}$ thì $C = 2,8$; rót $x = 99\\text{ lít}$ thì $C = 2,08$; rót cả bể bơi $x = 9.999\\text{ lít}$ thì $C = 2,0008\\text{ g/l}$! Các em thấy điều gì kỳ lạ khi $x \\to +\\infty$? Đồ thị nồng độ cứ hạ dần, ép sát sạt vào đường nằm ngang $y = 2$, nhưng vì $10\\text{ gam}$ muối đặc ban đầu vẫn còn đó nên $C(x)$ **không bao giờ bằng đúng $2$**! Đường chuẩn vô hình $y = 2$ ấy gọi là gì?",
+        "tip": "Viết tách $C(x) = 2 + \\frac{8}{x + 1} > 2$ trên bảng để học sinh nhìn tận mắt phần dư $\\frac{8}{x + 1} \\to 0$ khi $x \\to +\\infty$, từ đó chuyển mượt mà vào định nghĩa đầu tiên của Bài $3$: *\"Đường thẳng $y = 2$ định hướng dáng điệu đồ thị ở vô cực chính là Đường tiệm cận ngang — thầy trò ta vào ngay Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Từ thuật ngữ Hy Lạp cổ \"Asymptotos\" của Apollonius đến \"Mối tình đơn phương đi tới vô cùng\"",
+        "duration": "4 phút",
+        "props": "Phác nhanh một nhánh đường cong tiến sát dần vào đường thẳng nét đứt khi kéo dài mãi về phía chân trời bên phải bảng.",
+        "script": "Trong tiếng Anh, đường tiệm cận là *Asymptote* — bắt nguồn từ tiếng Hy Lạp cổ *Asymptotos* do nhà hình học Apollonius xứ Perga đặt ra từ thế kỷ $\\text{III}$ trước Công nguyên khi nghiên cứu đường cônic, mang nghĩa gốc đầy gợi hình: *\"không rơi chập vào nhau\"*. Suốt hai nghìn năm qua, biết bao thế hệ học trò yêu Toán vẫn ví đường cong đồ thị $(C)$ và đường tiệm cận như **\"mối tình đơn phương bền bỉ nhất vũ trụ\"**: khi điểm $M$ chạy dọc đồ thị ra mãi chân trời vô cực, khoảng cách từ $M$ đến đường thẳng thu hẹp dần về $0$ — từ $0,1$ xuống $0,001$ rồi $0,000001$ — gần đến nghẹt thở tưởng chừng đã hòa làm một, nhưng đi hết cả vô cùng vẫn cách nhau một khe hở vi phân! Hôm nay, ngôn ngữ Giới hạn sẽ giúp ta định nghĩa trọn vẹn vẻ đẹp ấy!",
+        "tip": "Dùng hình ảnh khoảng cách $MH \\to 0$ khi $x \\to +\\infty$ (hoặc $y \\to +\\infty$) làm sợi chỉ đỏ xuyên suốt cả $3$ loại tiệm cận (ngang, đứng, xiên), rồi dẫn thẳng vào Mục 1 SGK: *\"Loại đường tiệm cận đầu tiên và gần gũi nhất khi $x \\to \\pm\\infty$ được định nghĩa ra sao? Chúng ta cùng mở Mục 1: Đường tiệm cận ngang!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Bẫy nhận thức kinh điển: \"Đường tiệm cận là đường mà đồ thị KHÔNG BAO GIỜ cắt\" — Đúng hay Sai?",
+        "duration": "3 - 4 phút",
+        "props": "Viết mệnh đề biểu quyết lên bảng: *\"Đồ thị hàm số không bao giờ có điểm chung với đường tiệm cận của nó\"* cùng hàm $y = \\frac{x}{x^2 + 1}$.",
+        "script": "Trước khi vào bài, thầy khảo sát trực giác cả lớp bằng câu Đúng - Sai: *\"Đã là đường tiệm cận thì đồ thị hàm số tuyệt đối không bao giờ cắt đường thẳng đó\"* — ai chọn **Đúng** giơ tay nào? Hơn nửa lớp giơ tay vì quen nhìn hình vẽ hàm phân thức bậc nhất! Chuẩn bị đón cú lật ngược bất ngờ nhé: xét hàm số $y = \\frac{x}{x^2 + 1}$. Khi $x \\to \\pm\\infty$, ta có $\\lim_{x \\to \\pm\\infty} \\frac{x}{x^2 + 1} = 0$, nên trục hoành $y = 0$ chắc chắn là đường tiệm cận ngang! Thế nhưng thay ngay $x = 0$ vào hàm số xem: ta được $y = 0$ — đồ thị đâm xuyên qua tiệm cận ngang ngay tại gốc tọa độ $O(0; 0)$! Thậm chí đồ thị $y = \\frac{\\sin x}{x}$ còn cắt tiệm cận ngang $y = 0$ **vô số lần**! Vậy bản chất thật sự của tiệm cận nằm ở đâu?",
+        "tip": "Vẽ nhanh đường cong lượn sóng tắt dần $y = \\frac{\\sin x}{x}$ ôm sát trục $Ox$ khi $x \\to +\\infty$ để đập tan định kiến \"không được cắt ở miền hữu hạn\", nhấn mạnh tiệm cận chỉ mô tả hành vi ở **lân cận vô cực** (hoặc điểm kỳ dị), rồi chốt vào Mục 1: *\"Để nắm định nghĩa chính xác tuyệt đối bằng giới hạn mà không bị hình vẽ đánh lừa, ta vào Mục 1: Đường tiệm cận ngang!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Kinh tế học quy mô lớn của nhà máy chip AI & \"Bức tường ánh sáng\" $v = c$ của Einstein",
+        "duration": "4 phút",
+        "props": "Ghi hai mô hình thực tiễn lên bảng: chi phí bình quân $\\overline{C}(x) = 0,5 + \\frac{10000}{x}$ và khối lượng tương đối tính $m(v) = \\frac{m_0}{\\sqrt{1 - v^2/c^2}}$.",
+        "script": "Đường tiệm cận không nằm yên trên giấy thi, mà đang chi phối cả nền công nghiệp bán dẫn lẫn định luật vũ trụ! Giả sử một tập đoàn chi $10.000\\text{ tỉ đồng}$ xây nhà máy đúc chip AI, còn nguyên liệu sản xuất mỗi con chip chỉ tốn $0,5\\text{ triệu đồng}$. Khi xuất xưởng $x$ triệu chip, chi phí bình quân mỗi chip là $\\overline{C}(x) = \\frac{10000}{x} + 0,5\\text{ (triệu đồng)}$: sản lượng $x \\to +\\infty$ càng lớn, giá thành càng trượt sát về \"đường sàn tiệm cận ngang\" $y = 0,5\\text{ triệu}$ — giải thích vì sao sản xuất hàng loạt lại rẻ đến thế! Ngược lại, trong Thuyết tương đối Einstein, khi tàu vũ trụ tăng tốc $v \\to c^-$ tiến sát vận tốc ánh sáng $c$, năng lượng cần thiết vọt thẳng lên $+\\infty$, dựng nên \"bức tường tiệm cận đứng\" bất khả xâm phạm $v = c$! Toán học gọi tên những ranh giới ấy thế nào?",
+        "tip": "Liên hệ hai ví dụ đối lập cực ấn tượng ($x \\to +\\infty \\Rightarrow y \\to 0,5$ là tiệm cận ngang; $v \\to c^- \\Rightarrow m \\to +\\infty$ là tiệm cận đứng) giúp học sinh cảm nhận trọn vẹn ý nghĩa thực tiễn của tiệm cận trước khi mở SGK: *\"Ta hãy bắt đầu giải mã ranh giới đầu tiên — Mục 1: Đường tiệm cận ngang!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-04",
+    "grade": "Toán 12",
+    "chapter": "Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số",
+    "lessonTitle": "Bài 4: Khảo sát sự biến thiên và vẽ đồ thị của hàm số",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Trò chơi \"Thám tử dựng chân dung bí ẩn\": Vẽ chuẩn đường cong trong $60\\text{ giây}$ từ $4$ mảnh manh mối!",
+        "duration": "4 phút",
+        "props": "Một tờ bìa A3 che kín đồ thị mẫu và $4$ tấm thẻ từ khóa dán lên bảng: Tập xác định, Đạo hàm $y'$, Cực trị, Tiệm cận.",
+        "script": "Hôm nay cả lớp sẽ hóa thân thành những thám tử hình học! Sau tấm bìa A3 trên tay thầy là chân dung một đường cong hàm số đang giấu mặt. Hồi cấp $2$, muốn vẽ một đường cong lạ, các em phải cặm cụi thay hàng chục giá trị $x = -3, -2, -1, 0, 1, 2, 3$ rồi chấm từng điểm cầu may. Nhưng qua $3$ bài đầu lớp $12$, các thám tử đã nắm giữ $4$ siêu manh mối: (1) Lãnh thổ hoạt động — Tập xác định $D$; (2) Chiều lên xuống — dấu đạo hàm $y'$; (3) Các đỉnh rẽ ngoặt — Cực trị; và (4) Khung ranh giới ở chân trời — các đường Tiệm cận! Thầy đố cả lớp: Làm sao kết nối $4$ mảnh ghép rời rạc ấy thành một quy trình chuẩn để phác họa trúng phóc dáng điệu và tâm đối xứng của đồ thị chỉ trong $60\\text{ giây}$?",
+        "tip": "Lật tấm bìa A3 sau khi học sinh nêu thứ tự suy luận để tạo hiệu ứng \"À!\" sảng khoái khi thấy mọi kiến thức Bài $1, 2, 3$ hội tụ hoàn hảo tại Bài $4$, rồi chốt: *\"Quy trình tổng hợp toàn bộ sức mạnh giải tích ấy chính là Mục 1: Sơ đồ khảo sát hàm số!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Cuộc cách mạng \"Chiếc kính X-quang Giải tích\": Tạm biệt thời kỳ vẽ đồ thị mù quáng bằng cách chấm điểm!",
+        "duration": "4 phút",
+        "props": "Phác nhanh trên góc bảng vài chấm điểm rời rạc đối lập với một bảng biến thiên có mũi tên lên - xuống sắc nét.",
+        "script": "Khi René Descartes mới phát minh hệ trục tọa độ năm $1637$, các nhà toán học muốn biết hình dạng một phương trình đại số phức tạp đã phải tính tay hàng chục điểm rời rạc rồi... đoán mò nét nối ở giữa! Cách làm \"mò kim đáy bể\" ấy liên tục sập bẫy: chỉ cần giữa $x = 1$ và $x = 2$ hàm số bất ngờ vọt lên đỉnh cực đại rồi tụt sâu xuống vực thẳm tiệm cận đứng tại $x = 1,5$, phép chấm điểm nguyên sẽ bỏ sót hoàn toàn! Chỉ khi phép tính vi phân của Newton, Leibniz và ký hiệu hàm của Euler ra đời, nhân loại mới sở hữu **\"chiếc máy chụp X-quang toán học\"**: chưa cần chấm vội điểm nào lên trục, chỉ nhìn dấu đạo hàm $f'(x)$ và giới hạn là đọc xuyên thấu mọi khúc uốn lượn của đồ thị trên toàn tập $\\mathbb{R}$!",
+        "tip": "Ví bảng biến thiên như \"tấm phim X-quang tổng quát\" của hàm số giúp học sinh hiểu vì sao bước lập Bảng biến thiên lại là trái tim của bài toán khảo sát, từ đó dẫn vào bài: *\"Để cầm chắc chiếc máy X-quang ấy theo đúng chuẩn Toán học hiện đại, thầy trò ta vào Mục 1: Sơ đồ khảo sát hàm số!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú lừa \"Ba điểm thẳng hàng\": Chấm $3$ nghiệm trên trục hoành rồi lấy thước kẻ nối thẳng băng!",
+        "duration": "3 - 4 phút",
+        "props": "Ghi hàm số $y = x^3 - 3x^2 + 2x$ lên bảng, chấm đậm $3$ điểm $(0; 0), (1; 0), (2; 0)$ thẳng hàng trên trục $Ox$.",
+        "script": "Thầy đố cả lớp bắt lỗi cách vẽ đồ thị \"siêu tốc\" này nhé! Đề yêu cầu vẽ đồ thị hàm bậc ba $y = x^3 - 3x^2 + 2x$. Một bạn lười tính đạo hàm, chỉ thay $3$ số nguyên quen thuộc: $x = 0 \\Rightarrow y = 0$; $x = 1 \\Rightarrow y = 1 - 3 + 2 = 0$; và $x = 2 \\Rightarrow y = 8 - 12 + 4 = 0$! Thấy cả $3$ điểm $(0; 0), (1; 0), (2; 0)$ nằm thẳng tắp trên trục hoành $Ox$, bạn ấy hí hửng đặt thước kẻ kéo roẹt một đường thẳng trùng khít trục $Ox$! Cả lớp thấy nguy hiểm chưa? Hay với hàm phân thức $y = \\frac{x + 1}{x - 1}$, có bạn chấm điểm hai bên $x = 1$ rồi nối xuyên thủng qua cả đường đứt gãy tiệm cận đứng! Vì sao vẽ đồ thị mà bỏ qua bước khảo sát biến thiên lại gây ra thảm họa ấy?",
+        "tip": "Dùng phấn màu vàng vẽ đường cong chữ $\\text{N}$ thật sự uốn lên cực đại tại $x = 1 - \\frac{\\sqrt{3}}{3}$ rồi lặn xuống cực tiểu tại $x = 1 + \\frac{\\sqrt{3}}{3}$ đè lên $3$ điểm thẳng hàng để cả lớp bật cười thấm thía, rồi chốt: *\"Muốn không bao giờ vẽ mù quáng, ta phải tuân thủ nghiêm ngặt $4$ bước vàng trong Mục 1: Sơ đồ khảo sát hàm số!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Đường cong Spline bậc ba trên tàu lượn siêu tốc & Thiết kế khí động học siêu xe thể thao",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh dáng đường ray tàu lượn dạng hàm bậc ba mềm mại có tâm đối xứng $I$ tại điểm chuyển tiếp độ cong.",
+        "script": "Khi ngồi tàu lượn siêu tốc lao từ đỉnh dốc xuống thung lũng rồi vút ngược lên cao, hay khi ngắm đường vuốt mui xe điện khí động học và nét chữ mượt mà trên màn hình điện thoại, các em đang nhìn thấy trực tiếp đồ thị **hàm đa thức bậc ba** $y = ax^3 + bx^2 + cx + d$! Tại sao các kỹ sư phần mềm đồ họa CAD và cầu đường lại chuộng hàm bậc ba đến thế mà không ghép đoạn thẳng hay parabol? Bởi đồ thị bậc ba là đường đa thức đơn giản nhất vừa sở hữu cả đỉnh cực đại lẫn đáy cực tiểu, vừa có **tâm đối xứng** giúp chuyển tiếp gia tốc đổi chiều êm ái tuyệt đối, không làm hành khách bị giật cục! Muốn làm chủ trọn vẹn dáng điệu của họ hàm bậc ba và hàm phân thức hữu tỉ này, ta cần quy trình tổng quát nào?",
+        "tip": "Chỉ vào điểm chuyển giao độ cong (tâm đối xứng $I$) của đường tàu lượn trên bảng để gieo sự tò mò về tính chất đối xứng đặc sắc của đồ thị bậc ba và phân thức, sau đó mở ngay đầu bài: *\"Chìa khóa giải mã trọn vẹn các họ đồ thị này nằm ở Mục 1: Sơ đồ khảo sát hàm số!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-05",
+    "grade": "Toán 12",
+    "chapter": "Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số",
+    "lessonTitle": "Bài 5: Ứng dụng đạo hàm để giải quyết một số vấn đề liên quan đến thực tiễn",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Bài toán sinh tử trên bãi biển: Tại sao nhân viên cứu hộ giỏi KHÔNG chạy thẳng một mạch tới người đuối nước?",
+        "duration": "4 - 5 phút",
+        "props": "Vẽ đường bờ biển ngang bảng, chấm tháp canh $A$ trên cát, người gặp nạn $B$ dưới biển và lộ trình gãy khúc qua $M(x)$.",
+        "script": "Cả lớp quyết định nhanh tình huống sinh tử này trong $30\\text{ giây}$ nhé! Từ tháp canh $A$ trên bãi cát, nhân viên cứu hộ thấy du khách gặp nạn tại điểm $B$ chéo góc ngoài biển. Anh cứu hộ chạy nước rút trên cát đạt $6\\text{ m/s}$, nhưng xuống nước biển cản mạnh chỉ bơi được $2\\text{ m/s}$ — chậm hơn gấp $3$ lần! Giữa hai cách: **Phương án $1$** lao theo đường thẳng nối trực tiếp $AB$ (quãng đường ngắn nhất nhưng đoạn bơi dưới nước rất dài); **Phương án $2$** chạy sải dài hơn trên cát tới điểm gãy khúc $M(x)$ rồi mới nhảy xuống bơi chéo ngắn hơn tới $B$ — phương án nào cứu người tốn **ít giây nhất**? Tại sao \"đường thẳng ngắn nhất về khoảng cách\" lại thua \"đường gấp khúc tối ưu bằng đạo hàm\" khi chạy đua với thời gian?",
+        "tip": "Cho học sinh tranh luận sôi nổi rồi viết nhanh biểu thức tổng thời gian $T(x) = \\frac{AM}{6} + \\frac{MB}{2}$ để thấy vai trò của đạo hàm $T'(x)$ trong thực tiễn, từ đó dẫn vào Mục 1 SGK: *\"Từ tốc độ biến thiên tức thời đến các bài toán tối ưu hóa đời sống đều là sức mạnh của đạo hàm — ta khám phá ngay Bài 5, Mục 1: Tốc độ thay đổi của một đại lượng!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Nguyên lý thời gian tối thiểu năm $1662$ của Fermat: Tia sáng \"biết tính đạo hàm\" giỏi hơn con người!",
+        "duration": "4 phút",
+        "props": "Phác nhanh tia sáng truyền từ không khí vào mặt nước bị khúc xạ gãy góc tại điểm tới $I(x)$ trên bảng.",
+        "script": "Khi cắm chiếc ống hút vào ly nước lọc, ta thấy ống hút như bị bẻ gãy tại mặt nước do khúc xạ ánh sáng. Suốt hơn $1.500$ năm từ thời Ptolemy đến Snell, các nhà vật lý đo đạc được công thức $\\frac{\\sin i}{\\sin r} = \\frac{v_1}{v_2}$, nhưng không ai giải thích nổi câu hỏi triết học sâu thẳm: *Làm thế nào hạt ánh sáng vô tri bay từ không khí (nhanh) chạm mặt nước (chậm hơn) lại \"biết\" bẻ lái chuẩn xác góc $r$ ấy?* Năm $1662$, Pierre de Fermat làm cả giới khoa học sững sờ khi lập hàm thời gian truyền sáng $T(x)$ rồi cho đạo hàm bằng $0$: hóa ra tự nhiên vận hành theo **Nguyên lý thời gian tối thiểu** — tia sáng tự động chọn lộ trình tốn ít thời gian nhất, giống hệt anh cứu hộ thông thái trên bãi biển! Đạo hàm chính là mật mã tối ưu của vũ trụ!",
+        "tip": "Sự giao thoa tuyệt đẹp giữa Lịch sử Vật lý quang học và Giải tích luôn khiến học sinh lớp $12$ trầm trồ; từ đó giáo viên chuyển mượt sang cấu trúc SGK: *\"Để vận dụng ngôn ngữ đạo hàm giải mã Vật lý, Hóa học, Sinh học và Kinh tế, trước hết ta làm chủ khái niệm gốc ở Mục 1: Tốc độ thay đổi của một đại lượng!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú lừa thương trường: \"Bán càng nhiều hàng thì lãi càng to\" và cái bẫy Chi phí biên $C'(x)$!",
+        "duration": "4 phút",
+        "props": "Ghi hai ký hiệu kinh tế học lên bảng: Doanh thu biên $R'(x)$ và Chi phí biên $C'(x)$ khi nhà máy chạy quá tải công suất.",
+        "script": "Giả sử các em làm Giám đốc nhà máy xe máy điện có công suất tối đa $1.000\\text{ chiếc/tháng}$. Nhiều người chưa học Giải tích tin vào trực giác ngây thơ: *\"Cứ ép xưởng sản xuất kịch kim $1.000$ chiếc bán sạch là thu lợi nhuận cao nhất!\"* — Đúng hay Sai các em? Coi chừng lỗ nặng đấy nhé! Khi vượt ngưỡng $700$ chiếc, máy móc quá tải hao điện gấp đôi, lương ca đêm tăng $200\\%$, tỷ lệ lỗi vọt lên theo hàm bậc ba khiến **tốc độ tăng chi phí** cho chiếc xe thứ $x + 1$ — kinh tế học gọi là **chi phí biên** $C'(x)$ — cao vượt cả **doanh thu biên** $R'(x)$ thu về từ chiếc xe đó! Nghĩa là từ chiếc $701$ trở đi, càng làm thêm mỗi chiếc càng tự cắn lẹm vào tiền lãi! Vậy làm sao dùng đạo hàm chốt đúng sản lượng vàng?",
+        "tip": "Giải thích trực quan \"biên\" (*marginal*) trong kinh tế học chính là đạo hàm $C'(x), R'(x)$ — tốc độ thay đổi tức thời của chi phí và doanh thu theo sản lượng $x$, khớp hoàn hảo với ví dụ mở đầu SGK Kết nối tri thức: *\"Đó chính xác là nội dung Mục 1 của bài học hôm nay: Tốc độ thay đổi của một đại lượng!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Từ nhịp độ phân hủy thuốc kháng sinh trong máu $C'(t)$ đến tuyến cáp ngầm triệu đô ngoài giàn khoan",
+        "duration": "3 - 4 phút",
+        "props": "Phác đồ thị nồng độ thuốc trong máu $C(t) = \\frac{5t}{t^2 + 4}$ sau mũi tiêm và sơ đồ giàn khoan nối cáp vào đất liền.",
+        "script": "Trong Y học lâm sàng, sau khi tiêm một liều kháng sinh vào tĩnh mạch, nồng độ thuốc trong máu bệnh nhân theo giờ $t$ biến thiên theo hàm $C(t) = \\frac{5t}{t^2 + 4}\\text{ (mg/l)}$. Bác sĩ không chỉ cần biết đỉnh nồng độ cực đại, mà sống còn hơn là phải đọc chuẩn **tốc độ thay đổi tức thời** $C'(t)$ tại giờ thứ $1$ (thuốc đang ngấm vọt lên với $C'(1) > 0$) hay giờ thứ $4$ (gan thận đang đào thải với $C'(4) < 0$) để canh đúng giờ tiêm liều tiếp theo mà không gây sốc quá liều! Cùng chiếc chìa khóa đạo hàm ấy, sang kỹ thuật Dầu khí, các kỹ sư tính điểm rẽ cáp ngầm từ giàn khoan ngoài biển vào bờ giúp tiết kiệm hàng triệu USD kinh phí! Hãy xem đạo hàm hóa giải các bài toán thực tiễn ấy như thế nào nhé!",
+        "tip": "Nhấn mạnh ý nghĩa dấu của tốc độ tức thời $C'(t) > 0$ (đang tăng) và $C'(t) < 0$ (đang giảm) gắn liền với Mục 1 SGK, sau đó dẫn dắt vào bài mới: *\"Tất cả bắt đầu từ việc định lượng tốc độ biến thiên tức thời của bất kỳ đại lượng nào qua đạo hàm — thầy trò ta mở Mục 1: Tốc độ thay đổi của một đại lượng!\"*"
+      }
+    ]
+  }
+]

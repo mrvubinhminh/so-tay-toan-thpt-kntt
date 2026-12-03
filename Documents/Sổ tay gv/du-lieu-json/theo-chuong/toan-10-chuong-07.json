@@ -1,0 +1,162 @@
+[
+  {
+    "lessonId": "10-19",
+    "grade": "Toán 10",
+    "chapter": "Chương VII. Phương pháp tọa độ trong mặt phẳng",
+    "lessonTitle": "Bài 19: Phương trình đường thẳng",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Một ngón tay giữ chốt xoay và hai cách khóa cứng cây thước trên mặt bảng",
+        "duration": "4 phút",
+        "props": "Một cây thước thẳng dài, một chiếc ê-ke vuông và một cây bút màu làm hướng chuẩn.",
+        "script": "Các em quan sát cây thước dài thầy đang đặt trên mặt bảng nhé! Nếu thầy dùng một ngón tay ấn giữ thước đi qua đúng một điểm cố định $A$, cây thước vẫn có thể xoay tít vòng tròn tạo ra vô số đường thẳng khác nhau. Bây giờ thầy đố cả lớp: không được chấm thêm điểm thứ hai trên thước, làm thế nào dùng một mũi tên định hướng để **khóa cứng** cây thước nằm im tại một vị trí duy nhất? Cách thứ nhất: thầy giơ cây bút đỏ cố định làm chuẩn và bắt cây thước phải nằm **song song** cùng phương với cây bút ấy! Cách thứ hai độc đáo không kém: thầy đặt cạnh chiếc ê-ke cố định và ép cây thước phải nằm **vuông góc** $90^\\circ$ với mũi tên chuẩn! Hai cách khóa cứng hình học trực quan vừa rồi sẽ đẻ ra đúng hai loại phương trình đường thẳng nổi tiếng nhất chương này!",
+        "tip": "Giữ nguyên cây thước và ê-ke trên bảng để dẫn dắt trực tiếp sang tên gọi \"vectơ chỉ phương\" (cùng phương/song song) và \"vectơ pháp tuyến\" (vuông góc). Chốt chuyển tiếp: \"Từ hai cách định vị đường thẳng bằng điểm đi qua và vectơ định hướng ấy, chúng ta mở màn Chương VII với Bài 19: Phương trình đường thẳng!\""
+      },
+      {
+        "type": "story",
+        "title": "Cuộc hôn nhân lịch sử biến Đường thẳng không số của Euclid thành phương trình $ax + by + c = 0$",
+        "duration": "4 phút",
+        "props": "Vẽ một bên là đường thẳng thuần hình học, một bên là phương trình $2x - y + 3 = 0$ nối bằng dấu $\\Leftrightarrow$.",
+        "script": "Suốt hơn hai mươi thế kỷ thống trị của bộ sách *Cơ sở* do Euclid biên soạn, đường thẳng là một khái niệm thuần túy hình ảnh: vạch một nét qua hai điểm bằng cây thước gỗ trơn không hề có vạch số. Muốn chứng minh ba đường thẳng đồng quy hay vuông góc, người xưa phải kẻ thêm hàng tá đường phụ vô cùng hiểm hóc! Mãi đến thập niên $1630$, hai thiên tài người Pháp là **Pierre de Fermat** và **René Descartes** mới độc lập nhận ra một chân lý làm rung chuyển toán học: mọi đường thẳng bất kỳ trên mặt phẳng tọa độ đều tương ứng trọn vẹn với phương trình bậc nhất hai ẩn $ax + by + c = 0$! Nhờ cuộc hôn nhân giữa Hình học và Đại số ấy, những bài hình hóc búa bỗng giải gọn bằng vài dòng bấm máy. Bí mật chuyển đổi nằm ở đâu?",
+        "tip": "Tạo cảm hứng lớn cho cả chương Phương pháp tọa độ trong mặt phẳng: học sinh yếu hình thuần túy sẽ thấy đây là cơ hội bứt phá nhờ tính toán đại số rõ ràng. Chốt chuyển tiếp: \"Để tự tay viết nên phương trình đại số cho mọi đường thẳng trên mặt phẳng $Oxy$, ta tìm hiểu khái niệm đầu tiên: Vectơ chỉ phương và phương trình tham số!\""
+      },
+      {
+        "type": "trap",
+        "title": "Nhìn $2x - 3y + 5 = 0$ đọc ngay vectơ chỉ phương $(2; -3)$ — Cú trượt vỏ chuối kinh điển!",
+        "duration": "4 phút",
+        "props": "Viết phương trình $2x - 3y + 5 = 0$ thật rõ và tô màu hai hệ số $2$, $-3$ trên bảng.",
+        "script": "Thầy báo trước một \"cú trượt vỏ chuối\" mà cứ $10$ anh chị khóa trước thì tới $7$ người từng vấp ngã trong tuần đầu học chương này nhé! Giả sử đề cho đường thẳng $\\Delta: 2x - 3y + 5 = 0$ và hỏi tọa độ vectơ chỉ phương — tức vectơ có giá song song hoặc trùng với $\\Delta$. Nhìn hai con số cạnh $x, y$ quá bắt mắt, nhiều bạn khoanh trắc nghiệm cái rụp trong $2$ giây: $(2; -3)$! Thầy kiểm tra ngay cho cả lớp giật mình nhé: điểm $A(-1; 1)$ và $B(2; 3)$ đều thuộc $\\Delta$, nên vectơ nằm dọc theo đường thẳng phải là $\\overrightarrow{AB} = (3; 2)$ chứ đâu phải $(2; -3)$! Hơn nữa tích vô hướng $3 \\cdot 2 + 2 \\cdot (-3) = 0$ chứng tỏ cặp $(2; -3)$ lại **vuông góc** với đường thẳng! Tại sao lại ngược đời thế nhỉ?",
+        "tip": "Phép thử nhanh hai điểm $A(-1; 1), B(2; 3)$ và tích vô hướng bằng $0$ giúp học sinh khắc cốt ghi tâm: hệ số $(a; b)$ của $ax + by + c = 0$ là vectơ pháp tuyến $\\vec{n}$ chứ không phải chỉ phương $\\vec{u}$! Chốt chuyển tiếp: \"Muốn phân biệt rạch ròi cặp song sinh $\\vec{u}$ và $\\vec{n}$ để không bao giờ nhầm lẫn, ta đi từng bước thật chắc từ mục 1: Phương trình tham số của đường thẳng!\""
+      },
+      {
+        "type": "tech",
+        "title": "Màn hình Radar kiểm soát không lưu: Hai vệt bay cắt nhau sao hai máy bay không hề va chạm?",
+        "duration": "4 - 5 phút",
+        "props": "Vẽ màn hình radar tròn có hai đường bay thẳng cắt nhau tại điểm $I$ kèm vị trí máy bay theo giờ.",
+        "script": "Hãy tưởng tượng các em đang ngồi trong đài chỉ huy không lưu sân bay Nội Bài, theo dõi màn hình radar tọa độ $Oxy$. Trên cùng một độ cao có hai máy bay thương mại đang bay thẳng: chiếc thứ nhất bay từ Nam ra Bắc, chiếc thứ hai bay từ Đông sang Tây. Nếu vẽ hai phương trình tổng quát $ax + by + c = 0$ biểu diễn vệt khói trắng của chúng trên trời, hai đường thẳng này chắc chắn **cắt nhau** tại giao điểm $I$! Thế nhưng kiểm soát viên không lưu vẫn bình tĩnh mà không bấm còi báo động va chạm! Vì sao vậy các em? À, chiếc thứ nhất bay qua $I$ lúc $8\\text{ giờ }00$, còn chiếc thứ hai mãi $8\\text{ giờ }15$ mới tới $I$! Để gắn tọa độ $(x; y)$ của vật chuyển động thẳng với từng thời điểm $t$, kỹ sư radar dùng loại phương trình nào?",
+        "tip": "Ví dụ không lưu làm nổi bật ưu thế độc quyền của phương trình tham số (chứa tham số thời gian $t$) so với phương trình tổng quát (chỉ mô tả hình dáng quỹ đạo tĩnh). Chốt chuyển tiếp: \"Chính công cụ theo dõi vị trí theo tham số $t$ của radar hàng không là nội dung mở đầu Bài 19 hôm nay: Vectơ chỉ phương và phương trình tham số của đường thẳng!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-20",
+    "grade": "Toán 10",
+    "chapter": "Chương VII. Phương pháp tọa độ trong mặt phẳng",
+    "lessonTitle": "Bài 20: Vị trí tương đối giữa hai đường thẳng. Góc và khoảng cách",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Hai cây thước thẳng, viên nam châm và đường cứu hộ ngắn nhất",
+        "duration": "4 phút",
+        "props": "Hai cây thước thẳng dài 60 cm, một viên nam châm tròn và chiếc ê-ke đặt trên bảng từ",
+        "script": "Các em quan sát lên bảng từ nhé! Thầy đặt hai cây thước thẳng tượng trưng cho hai con đường $\\Delta_1$ và $\\Delta_2$. Nếu giữ cố định một thước và xoay nhẹ thước kia, hai đường thẳng có thể rơi vào mấy trạng thái giao cắt? Đúng rồi, chỉ có ba khả năng: cắt nhau tại một điểm, song song không có điểm chung, hoặc chồng khít trùng nhau! Nhìn kỹ hơn khi chúng cắt nhau: tại giao điểm xuất hiện hai góc nhọn và hai góc tù bù nhau — vậy Toán học quy ước chọn góc nào làm góc giữa hai đường thẳng để không bị nhập nhằng? Thêm một câu hỏi nữa: giả sử viên nam châm $M$ là người đứng giữa cánh đồng cần chạy ra mặt đường $\\Delta_1$ nhanh nhất, người đó phải chạy theo hướng nào? Chính góc vuông của chiếc ê-ke này sẽ giải đáp!",
+        "tip": "Mời một học sinh lên đặt ê-ke từ viên nam châm $M$ vuông góc xuống thước thẳng để trực quan hóa khoảng cách ngắn nhất $d(M, \\Delta_1)$. Chốt chuyển tiếp: \"Làm thế nào để không cần thước hay ê-ke đo thủ công, chỉ nhìn vào phương trình đại số của hai đường thẳng mà đọc vị ngay vị trí tương đối, góc và khoảng cách? Thầy trò mình cùng vào Mục 1: Vị trí tương đối giữa hai đường thẳng!\""
+      },
+      {
+        "type": "story",
+        "title": "Giấc mơ của René Descartes: Biết hai con đường có gặp nhau mà không cần đi tới chân trời",
+        "duration": "4 phút",
+        "props": "Hình vẽ hai đoạn thẳng gần như song song trên bảng (tạo góc lệch cực nhỏ khoảng $1^\\circ$)",
+        "script": "Thầy vẽ trên bảng hai đoạn thẳng $\\Delta_1$ và $\\Delta_2$ trông rất giống song song. Nếu chỉ dùng mắt thường và chiếc thước ngắn trong phạm vi tấm bảng, đố em nào dám khẳng định chắc chắn khi kéo dài mãi ra cách đây $10\\,\\text{km}$ chúng có cắt nhau hay không? Suốt hàng ngàn năm thời cổ đại, các nhà hình học Hy Lạp cũng bị giới hạn bởi mép giấy và tầm mắt như thế. Đến năm $1637$, nhà toán học kiêm triết gia Pháp René Descartes đã tạo nên cuộc cách mạng vĩ đại: gắn hệ trục tọa độ $Oxy$ để biến mỗi đường thẳng thành một phương trình bậc nhất hai ẩn! Nhờ chiếc cầu nối ấy, việc tìm giao điểm của hai con đường tít tận chân trời bỗng thu gọn thành việc giải hệ hai phương trình ngay trên bàn học. Sức mạnh của tọa độ đáng kinh ngạc chưa nào?",
+        "tip": "Vẽ hai đường thẳng lệch nhau khoảng $1^\\circ$ để học sinh tranh luận xem chúng song song hay cắt nhau ngoài mép bảng. Chốt chuyển tiếp: \"Vậy số nghiệm của hệ phương trình và cặp vectơ pháp tuyến $\\overrightarrow{n_1}, \\overrightarrow{n_2}$ sẽ tiết lộ chính xác mối quan hệ giữa hai đường thẳng ra sao? Chúng ta cùng khám phá ngay định nghĩa đầu tiên của Bài 20!\""
+      },
+      {
+        "type": "trap",
+        "title": "Cú lừa góc $120^\\circ$ và hai đường thẳng song song 'giả danh'",
+        "duration": "4 - 5 phút",
+        "props": "Viết sẵn lên bảng hai cặp phương trình đường thẳng và câu hỏi trắc nghiệm nhanh 15 giây",
+        "script": "Trước khi vào bài mới, thầy có hai câu đố tốc độ xem lớp mình có ai sập bẫy không nhé! Bẫy thứ nhất: Cho $\\Delta_1: 2x - 3y + 4 = 0$ và $\\Delta_2: -4x + 6y - 8 = 0$. Nhìn hệ số khác hẳn nhau, nhiều anh chị khóa trước kết luận ngay hai đường thẳng song song. Theo các em đúng hay sai? Chia hai vế phương trình sau cho $-2$ xem điều gì xảy ra — chúng hoàn toàn trùng nhau đấy! Bẫy thứ hai còn hiểm hơn: Giả sử góc giữa hai vectơ pháp tuyến $(\\overrightarrow{n_1}, \\overrightarrow{n_2}) = 120^\\circ$, vậy góc giữa hai đường thẳng $\\Delta_1$ và $\\Delta_2$ có bằng $120^\\circ$ không? Ai chọn 'Có' là mất điểm oan ngay! Vectơ có hướng nên góc lên tới $180^\\circ$, còn đường thẳng không định hướng nên góc luôn từ $0^\\circ$ đến $90^\\circ$, đáp án đúng phải là $180^\\circ - 120^\\circ = 60^\\circ$!",
+        "tip": "Cho cả lớp giơ tay biểu quyết Đúng/Sai nhanh ở từng câu trước khi công bố lời giải để đẩy không khí tranh luận lên cao trào. Chốt chuyển tiếp: \"Để không bao giờ nhầm giữa song song với trùng nhau, hay giữa góc của hai vectơ với góc của hai đường thẳng, ta cùng xây dựng hệ thống tiêu chuẩn chặt chẽ bắt đầu từ vị trí tương đối giữa hai đường thẳng!\""
+      },
+      {
+        "type": "tech",
+        "title": "Hệ thống chống va chạm máy bay TCAS: Vài giây sinh tử trên bầu trời",
+        "duration": "4 phút",
+        "props": "Sơ đồ mô phỏng màn hình radar kiểm soát không lưu với hai vệt bay thẳng trên cùng mặt phẳng độ cao",
+        "script": "Mỗi ngày trên bầu trời có hàng chục nghìn chuyến bay đan chéo nhau ở vận tốc gần $900\\,\\text{km/h}$, làm sao các phi công tránh được va chạm giữa mây mù dày đặc? Bí mật nằm ở hệ thống cảnh báo tránh va chạm TCAS và đài kiểm soát không lưu! Khi hai máy bay bay trên cùng một mặt phẳng độ cao, đường bay dự kiến của chúng được máy tính mô hình hóa thành hai đường thẳng $\\Delta_1$ và $\\Delta_2$ trong hệ tọa độ mặt đất. Trong mỗi phần nghìn giây, thuật toán phải giải quyết ba câu hỏi sống còn: Hai quỹ đạo bay có cắt nhau không? Góc tiếp cận giữa hai hướng bay bằng bao nhiêu độ? Và khoảng cách ngắn nhất $d(M, \\Delta)$ từ máy bay đến luồng bay kia có vi phạm vùng an toàn tối thiểu hay không? Toàn bộ thuật toán triệu USD đó đều bắt đầu từ bài học hôm nay!",
+        "tip": "Liên hệ thêm cảm biến LiDAR của robot hút bụi hay xe tự lái đo khoảng cách $d(M, \\Delta)$ tới bức tường để mở rộng góc nhìn công nghệ. Chốt chuyển tiếp: \"Hôm nay các em sẽ vào vai những kỹ sư lập trình radar không lưu, bắt đầu từ bước kiểm tra đầu tiên: Xét vị trí tương đối giữa hai đường thẳng trong mặt phẳng tọa độ!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-21",
+    "grade": "Toán 10",
+    "chapter": "Chương VII. Phương pháp tọa độ trong mặt phẳng",
+    "lessonTitle": "Bài 21: Đường tròn trong mặt phẳng tọa độ",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Sợi dây dù, viên phấn màu và định lý Pythagore ẩn trong vòng quay",
+        "duration": "3 - 4 phút",
+        "props": "Một đoạn dây dù dài 30 cm, một viên nam châm cố định tâm $I$ và phấn màu trên bảng kẻ ô vuông $Oxy$",
+        "script": "Trên bảng kẻ lưới ô vuông tọa độ $Oxy$, thầy ghim chặt một đầu sợi dây dù tại điểm $I(a; b)$ bằng nam châm, đầu kia buộc phấn màu rồi kéo căng sợi dây dài đúng bằng $R$ và xoay một vòng tròn khép kín. Giờ thầy chấm một điểm $M(x; y)$ bất kỳ nằm trên vệt phấn này. Các em cho thầy biết: dù điểm $M$ di chuyển tới vị trí nào trên đường tròn, đại lượng hình học nào luôn không đổi? Chính xác, khoảng cách $IM$ luôn bằng bán kính $R$! Nhìn vào lưới ô vuông nhé, từ $I(a; b)$ và $M(x; y)$ ta dựng ngay được tam giác vuông có hai cạnh góc vuông độ dài $|x - a|$ và $|y - b|$, còn cạnh huyền là $R$. Áp dụng định lý Pythagore quen thuộc, cả lớp đọc vang đẳng thức liên hệ giữa $x, y$ và $R$ nào!",
+        "tip": "Kẻ nhanh hai nét đứt ngang và dọc từ $I$ và $M$ tạo tam giác vuông ngay trên bảng để học sinh tự bật ra công thức $(x - a)^2 + (y - b)^2 = R^2$. Chốt chuyển tiếp: \"Đẳng thức đẹp đẽ $(x - a)^2 + (y - b)^2 = R^2$ mà các em vừa tự tay thiết lập chính là phương trình đường tròn! Ta cùng ghi nhận định nghĩa đầu tiên trong Bài 21!\""
+      },
+      {
+        "type": "story",
+        "title": "Truy tìm tâm chấn động đất từ ba vòng tròn giao nhau trên bản đồ",
+        "duration": "4 phút",
+        "props": "Hình phác nhanh bản đồ với 3 trạm đo địa chấn $A, B, C$ và 3 đường tròn đồng quy tại tâm chấn",
+        "script": "Cuối thế kỷ XIX, khi nhà địa chất học John Milne chế tạo ra máy đo địa chấn hiện đại, giới khoa học đối mặt với một bài toán hóc búa: Khi mặt đất rung chuyển, một trạm quan trắc tại tọa độ $I(a; b)$ đo độ trễ giữa sóng dọc và sóng ngang thì tính được tâm chấn cách trạm đúng $R = 150\\,\\text{km}$, nhưng máy không biết rung chấn đến từ hướng Đông, Tây, Nam hay Bắc! Vậy trên bản đồ tọa độ, tâm chấn nằm ở đâu các em nhỉ? Đúng rồi, nó nằm trên đường tròn tâm $I$ bán kính $150\\,\\text{km}$! Một đường tròn chứa vô số điểm, nhưng điều kỳ diệu xảy ra khi ba trạm ở ba thành phố khác nhau cùng lập phương trình đường tròn của riêng mình: giao điểm chung duy nhất của ba đường tròn chỉ đích danh tọa độ tâm chấn để phát lệnh cứu hộ khẩn cấp!",
+        "tip": "Vẽ lần lượt từng đường tròn lên bảng: 1 đường tròn (vô số vị trí), 2 đường tròn (còn 2 điểm nghi vấn), 3 đường tròn (khóa chặt đúng 1 tâm chấn). Chốt chuyển tiếp: \"Để máy tính giải được bài toán định vị sinh tử ấy, trước hết mỗi đường tròn phải được mã hóa thành một phương trình đại số. Chúng ta cùng bước vào Mục 1: Phương trình đường tròn!\""
+      },
+      {
+        "type": "trap",
+        "title": "Đường tròn 'tàng hình': Có tâm đàng hoàng nhưng không vẽ nổi trên giấy!",
+        "duration": "4 phút",
+        "props": "Viết phương trình $x^2 + y^2 - 2x + 4y + 9 = 0$ thật to và rõ nét giữa bảng",
+        "script": "Thầy đố cả lớp một câu nhìn cực kỳ hiền lành trên bảng: Cho phương trình $x^2 + y^2 - 2x + 4y + 9 = 0$. Bạn nào xung phong đoán nhanh tọa độ tâm của đường tròn này? Rất nhiều bạn nhìn hệ số bậc nhất của $x, y$ rồi chia cho $-2$, đọc ngay tâm $I(1; -2)$ đúng không nào? Khoan vội mừng nhé, cả lớp cùng thầy nhóm hằng đẳng thức để tìm bán kính: $(x^2 - 2x + 1) + (y^2 + 4y + 4) + 4 = 0$, chuyển vế được $(x - 1)^2 + (y + 2)^2 = -4$! Ồ, chuyện gì vừa xảy ra thế này? Tổng hai bình phương luôn lớn hơn hoặc bằng $0$ với mọi $x, y \\in \\mathbb{R}$, làm sao bằng $-4$ được! Hóa ra phương trình nhìn hệt đường tròn kia lại chẳng có nổi một điểm thực nào trên mặt phẳng — một 'đường tròn ảo' chính hiệu!",
+        "tip": "Để học sinh tự phát hiện sự vô lý ở vế phải $-4 < 0$ rồi bật cười nhận ra cái bẫy nhận diện hình thức. Chốt chuyển tiếp: \"Vậy phương trình dạng khai triển $x^2 + y^2 - 2ax - 2by + c = 0$ phải thỏa mãn điều kiện sống còn nào ($a^2 + b^2 - c > 0$) mới thực sự là phương trình đường tròn? Ta vào ngay nội dung trọng tâm của Bài 21!\""
+      },
+      {
+        "type": "tech",
+        "title": "Tối ưu điểm đặt Router Wi-Fi trong căn hộ: Chấm dứt nỗi ám ảnh 'rớt mạng'",
+        "duration": "4 phút",
+        "props": "Bản vẽ phác mặt bằng căn hộ gắn hệ trục $Oxy$ (đơn vị mét) có phòng khách và góc bàn học",
+        "script": "Chắc hẳn nhiều bạn từng gặp cảnh đang học trực tuyến ở góc phòng ngủ thì vạch sóng Wi-Fi tụt xuống yếu ớt! Các kỹ sư viễn thông giải quyết bài toán vùng phủ sóng hoàn toàn bằng phương trình đường tròn đấy các em ạ. Giả sử mặt bằng căn hộ gắn hệ trục tọa độ $Oxy$ theo đơn vị mét, chiếc Router Wi-Fi đặt ở phòng khách tại $I(4; 3)$ có bán kính phủ sóng ổn định $R = 6\\,\\text{m}$. Khi đó ranh giới vùng sóng khỏe là đường tròn $(x - 4)^2 + (y - 3)^2 = 36$. Nếu bàn học đặt ở góc phòng tọa độ $M(9; 7)$, không cần cầm điện thoại đo thử, chỉ cần thay tọa độ $M$ vào vế trái ta được $5^2 + 4^2 = 41 > 36$ — điểm $M$ nằm ngoài vùng phủ sóng ngay! Vậy phải dời Router tới tọa độ nào để cả căn hộ đều căng tràn sóng?",
+        "tip": "Khuyến khích học sinh đề xuất thử một tọa độ đặt Router mới gần trung tâm căn hộ hơn rồi nhẩm lại bất đẳng thức khoảng cách. Chốt chuyển tiếp: \"Từ vùng phủ sóng Wi-Fi, trạm phát sóng 5G cho tới màn hình radar hàng hải đều vận hành trên cùng một mô hình toán học: Đường tròn trong mặt phẳng tọa độ và phương trình tiếp tuyến của nó!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-22",
+    "grade": "Toán 10",
+    "chapter": "Chương VII. Phương pháp tọa độ trong mặt phẳng",
+    "lessonTitle": "Bài 22: Ba đường conic",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Màn ảo thuật ánh sáng từ chiếc đèn pin và vòng dây vẽ Elip hoàn hảo",
+        "duration": "4 - 5 phút",
+        "props": "Đèn pin điện thoại (chùm sáng hình nón), hai viên nam châm làm tiêu điểm $F_1, F_2$ và một vòng dây khép kín",
+        "script": "Hôm nay thầy tắt bớt dãy đèn trước bảng để làm một thí nghiệm ánh sáng thú vị nhé! Chùm sáng tỏa ra từ đèn pin có dạng mặt nón tròn xoay trong không gian. Khi chiếu vuông góc với bảng, vệt sáng là hình tròn quen thuộc. Nhưng nhìn kỹ khi thầy nghiêng dần đèn pin: vệt sáng dẹt dài thành đường cong khép kín cực kỳ duyên dáng — đó là Elip! Nghiêng thêm cho mép chùm sáng song song mặt bảng ta thu được Parabol, và nghiêng dốc hơn nữa vệt sáng mở ra nhánh Hypebol! Giờ thầy gắn hai viên nam châm $F_1, F_2$ lên bảng, tròng vòng dây khép kín qua hai nam châm rồi dùng phấn căng dây vẽ một vòng. Vì sao độ dài vòng dây không đổi lại ép viên phấn tạo nên đúng đường Elip vừa nãy? Cả lớp cùng chú ý tổng khoảng cách $MF_1 + MF_2$ nhé!",
+        "tip": "Thao tác nghiêng đèn pin tạo hiệu ứng thị giác rất cuốn hút, sau đó mời một học sinh lên tự cầm phấn căng dây vẽ Elip. Chốt chuyển tiếp: \"Ba đường cong kỳ diệu bước ra từ những lát cắt hình nón ấy mang tên chung là Ba đường conic. Thầy trò mình cùng khám phá đại diện đầu tiên: Đường Elip và phương trình chính tắc của nó!\""
+      },
+      {
+        "type": "story",
+        "title": "Cú lật đổ bầu trời của Johannes Kepler sau 1800 năm ngủ yên trong hình nón",
+        "duration": "4 phút",
+        "props": "Hình vẽ mặt nón tròn xoay bị cắt bởi các mặt phẳng và sơ đồ quỹ đạo hành tinh quanh Mặt Trời",
+        "script": "Thế kỷ III trước Công nguyên, nhà toán học Hy Lạp Apollonius xứ Perga đã dùng mặt phẳng cắt khối nón theo nhiều góc nghiêng và đặt tên cho ba đường cong thu được là Elip, Parabol và Hypebol. Suốt hơn $1800$ năm sau đó, người đời coi công trình của ông chỉ là trò chơi trí tuệ thuần túy, còn giới thiên văn tin tuyệt đối rằng mọi hành tinh phải bay theo đường tròn hoàn hảo. Đến năm $1609$, sau nhiều năm ròng rã phân tích dữ liệu sao Hỏa lệch chỉ vài phút cung so với đường tròn, Johannes Kepler làm chấn động thế giới khi chứng minh: Trái Đất và các hành tinh quay quanh Mặt Trời theo quỹ đạo Elip, với Mặt Trời ngự tại một tiêu điểm! Một lý thuyết hình học âm thầm chờ gần hai thiên niên kỷ để giải mã quy luật vũ trụ — quá kỳ vĩ phải không các em?",
+        "tip": "Nhấn mạnh tinh thần trung thực khoa học của Kepler khi không bỏ qua sai số chỉ $8$ phút cung của sao Hỏa để tìm ra chân lý Elip. Chốt chuyển tiếp: \"Vậy đường Elip, Hypebol và Parabol sở hữu những tính chất hình học và phương trình tọa độ đặc sắc ra sao mà cả vũ trụ đều vận hành theo chúng? Ta cùng vào Bài 22: Ba đường conic!\""
+      },
+      {
+        "type": "trap",
+        "title": "Mặt Trời không nằm chính giữa tâm quỹ đạo và Elip không phải hình quả trứng!",
+        "duration": "4 phút",
+        "props": "Vẽ hai hình trên bảng: một hình quả trứng đầu to đầu nhỏ và một hình Elip chuẩn có tâm $O$, tiêu điểm $F_1, F_2$",
+        "script": "Thầy khảo sát nhanh trực giác cả lớp bằng hai câu hỏi 'bẫy' rất phổ biến nhé! Câu thứ nhất: Trong đời sống nhiều người gọi hình Elip là hình quả trứng, hoặc nghĩ chỉ cần dùng compa vẽ các cung tròn ghép lại là thành Elip. Theo các em, Elip có một đầu tù một đầu nhọn như quả trứng gà không? Tuyệt đối không nhé, Elip đối xứng hoàn hảo qua cả hai trục ngang và dọc! Câu thứ hai còn bất ngờ hơn: Trái Đất quay quanh Mặt Trời theo quỹ đạo Elip, vậy Mặt Trời có nằm ngay chính giữa tâm $O(0; 0)$ của Elip đó không? Ai gật đầu là sập bẫy rồi! Mặt Trời không nằm ở tâm đối xứng $O$, mà nằm lệch sang một trong hai tiêu điểm $F_1$ hoặc $F_2$ — nhờ vậy mới xuất hiện điểm cận nhật và điểm viễn nhật hằng năm!",
+        "tip": "Chỉ rõ trên hình vẽ sự khác biệt giữa tâm đối xứng $O(0; 0)$ và hai tiêu điểm $F_1(-c; 0), F_2(c; 0)$ để học sinh không bao giờ vẽ nhầm vị trí Mặt Trời. Chốt chuyển tiếp: \"Hai tiêu điểm $F_1, F_2$ giữ vai trò hạt nhân như thế nào trong định nghĩa của Elip, Hypebol và đường chuẩn của Parabol? Thầy trò mình cùng đi vào nội dung chính xác của Bài 22!\""
+      },
+      {
+        "type": "tech",
+        "title": "Tán sỏi thận không cần phẫu thuật, chảo vệ tinh và định vị tàu biển LORAN",
+        "duration": "4 phút",
+        "props": "Sơ đồ phản xạ sóng $F_1 \\to M \\to F_2$ của vòm Elip, gương Parabol và mạng lưới định vị Hypebol",
+        "script": "Ít ai ngờ rằng ba đường conic trong sách Toán 10 đang cứu người và kết nối thế giới từng giờ! Trong y học hiện đại, để tán nhỏ viên sỏi thận mà không cần mổ dao kéo, máy tán sỏi dùng vòm phản xạ Elip: nguồn sóng xung kích đặt đúng tại tiêu điểm $F_1$, còn viên sỏi định vị trùng khít tiêu điểm $F_2$; mọi tia sóng phát ra từ $F_1$ đập vào vòm Elip đều hội tụ chính xác tại $F_2$ phá vỡ viên sỏi mà không làm tổn thương mô lành! Tương tự, chảo vệ tinh dùng mặt Parabol gom chùm sóng song song từ vũ trụ về đầu thu tại tiêu điểm $F$, còn hệ thống hàng hải LORAN dùng hiệu khoảng cách không đổi $|MF_1 - MF_2| = 2a$ của Hypebol để dẫn đường tàu biển xuyên sương mù. Ba đường cong — ba kiệt tác công nghệ!",
+        "tip": "Kể thêm chi tiết thú vị về 'Hành lang thì thầm' hình vòm Elip ở Điện Capitol (Mỹ), nơi đứng ở tiêu điểm $F_1$ nói khẽ mà người đứng xa hàng chục mét tại $F_2$ nghe rõ mồn một. Chốt chuyển tiếp: \"Để giải thích trọn vẹn nguyên lý hội tụ kỳ diệu ấy, chúng ta bắt đầu ngay từ định nghĩa và phương trình chính tắc của Ba đường conic!\""
+      }
+    ]
+  }
+]

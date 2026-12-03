@@ -1,0 +1,242 @@
+[
+  {
+    "lessonId": "11-22",
+    "grade": "Toán 11",
+    "chapter": "Chương VII. Quan hệ vuông góc trong không gian",
+    "lessonTitle": "Bài 22: Hai đường thẳng vuông góc",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Hai cây thước lơ lửng giữa không trung & Góc ẩn giấu giữa trần nhà và cột tường!",
+        "duration": "4 phút",
+        "props": "Hai cây thước thẳng dài cầm trực tiếp trên bục giảng và chỉ vào các mép trần, mép tường lớp học.",
+        "script": "Cả lớp ngước mắt nhìn quanh phòng học của mình cùng thầy nào! Thầy chọn đường thẳng $a$ là mép trần nhà chạy ngang ngay phía trên bảng đen, còn đường thẳng $b$ là mép tường thẳng đứng ở góc cuối lớp đằng kia. Rõ ràng hai đường thẳng $a$ và $b$ cách xa nhau cả chục mét, không hề cắt nhau và cũng chẳng nằm chung trong mặt phẳng nào — tức là hai đường thẳng **chéo nhau** trong không gian! Giờ thầy cầm hai cây thước mô phỏng đúng phương của chúng giữa không trung: một cây nằm ngang, một cây dựng thẳng đứng cách xa nhau nửa mét. Thầy hỏi cả lớp: giữa hai đường thẳng không hề chạm nhau này có tồn tại \"góc\" không? Hãy xem thầy giữ nguyên hướng cây thước thứ hai rồi tịnh tiến song song đưa nó lại cắt cây thước thứ nhất nhé — ồ, chúng ghép khít thành góc vuông $90^\\circ$!",
+        "tip": "Thao tác dịch chuyển song song cây thước trên tay chính là hiện thân trực quan nhất của định nghĩa góc giữa hai đường thẳng trong không gian qua điểm $O$ tùy ý; chốt ngay vào Mục 1: *\"Phép dịch chuyển song song về chung một điểm ấy được Toán học định nghĩa chính xác ra sao? Ta mở Bài 22, Mục 1: Góc giữa hai đường thẳng trong không gian!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Bước nhảy vọt khỏi mặt giấy phẳng Euclid và bài toán Nút giao cầu vượt đa tầng",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh hình ảnh cầu vượt cao tốc bắc ngang phía trên tuyến đường quốc lộ bên dưới.",
+        "script": "Suốt hơn hai thiên niên kỷ kể từ bộ sách *Cơ sở* của Euclid, khi học Hình học phẳng trên mặt giấy hai chiều, tư duy chúng ta quen đóng đinh với chân lý: *\"Hai đường thẳng vuông góc thì bắt buộc phải cắt nhau tạo thành bốn góc vuông!\"*. Thế nhưng con người không sống trên tờ giấy phẳng! Khi nền văn minh hiện đại xuất hiện các nút giao cầu vượt ba tầng, đường hầm metro ngầm hay đường ống nhà máy đan chéo nhiều cao độ, hai luồng xe chạy theo hai đường thẳng ở tầng trên và tầng dưới **tuyệt đối không được cắt nhau** để tránh va chạm, nhưng kiến trúc sư vẫn nói cầu vượt bắc *vuông góc* qua quốc lộ bên dưới! Để mô tả thế giới $3\\text{D}$ chân thực ấy, Toán học phải cởi trói khái niệm góc và tính vuông góc khỏi điều kiện \"cắt nhau\" của mặt phẳng!",
+        "tip": "Hình ảnh cầu vượt bắc vuông góc qua đường bên dưới mà không giao cắt giúp học sinh phá bỏ rào cản tư duy từ Hình học phẳng sang Hình học không gian; dẫn mượt vào bài: *\"Vậy trong không gian ba chiều, góc giữa hai đường thẳng bất kì được đo như thế nào? Chúng ta cùng vào Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Bẫy kép \"Xà ngang cầu môn có vuông góc vạch biên dọc?\" và cú lừa góc tù $120^\\circ$!",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh khung thành sân bóng đá cạnh vạch biên dọc và một tam giác đều $ABC$ lên bảng.",
+        "script": "Thầy có hai câu hỏi trắc nghiệm \"sát thủ\" thử bản lĩnh không gian của cả lớp! Câu số 1: Trên sân bóng đá chuẩn quốc tế, thanh **xà ngang** khung thành (trên cao $2,44\\text{ m}$) và đường **vạch vôi biên dọc** sân cỏ (dưới mặt đất, chạy dọc sân) không hề chạm vào nhau — khẳng định *\"Xà ngang vuông góc với vạch biên dọc\"* là Đúng hay Sai? Ai chọn Sai vì thấy chúng không cắt nhau là sập bẫy phẳng rồi nhé: kết luận đó **Đúng $100\\%$** trong không gian! Câu số 2 hiểm hóc hơn: Cho tam giác đều $ABC$, hỏi góc giữa hai đường thẳng $AB$ và $BC$ bằng $60^\\circ$ hay $120^\\circ$? Coi chừng nhầm với góc giữa hai vectơ $(\\overrightarrow{AB}, \\overrightarrow{BC}) = 120^\\circ$ ở lớp $10$! Hai đường thẳng cắt nhau tạo ra hai cặp góc $60^\\circ$ và $120^\\circ$, nhưng góc giữa hai đường thẳng luôn chỉ lấy góc **không vượt quá $90^\\circ$**, tức là $60^\\circ$!",
+        "tip": "Ghi bảng so sánh rõ: Góc hai vectơ $\\in [0^\\circ; 180^\\circ]$ còn Góc hai đường thẳng $\\in [0^\\circ; 90^\\circ]$ để chặn đứng lỗi lấy góc tù ngay từ phút đầu; chốt vào bài: *\"Để nắm trọn quy ước chuẩn xác ấy và cách chứng minh hai đường thẳng chéo nhau vẫn vuông góc, ta vào Bài 22!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Kiểm soát không lưu $3\\text{D}$: Tính góc giao hội của hai máy bay chênh nhau $1.000\\text{ m}$ độ cao!",
+        "duration": "3 - 4 phút",
+        "props": "Phác sơ đồ hai đường bay $d_1$ (độ cao $10.000\\text{ m}$) và $d_2$ (độ cao $11.000\\text{ m}$) chéo nhau trên màn hình Radar.",
+        "script": "Trên bầu trời quốc tế mỗi giây có hàng chục nghìn chuyến bay thương mại đan chéo nhau. Để đảm bảo an toàn tuyệt đối, ngành Hàng không phân tầng độ cao: máy bay A bay hướng Đông–Bắc ở mực bay $10.000\\text{ m}$ theo đường thẳng $d_1$, còn máy bay B bay hướng Tây–Bắc ở mực bay $11.000\\text{ m}$ theo đường thẳng $d_2$. Hai quỹ đạo $d_1$ và $d_2$ chéo nhau trong không gian $3\\text{D}$, cách nhau $1\\text{ km}$ theo chiều thẳng đứng. Dù chúng không cắt nhau, máy tính của Đài kiểm soát không lưu vẫn phải tính tức thời **góc giữa hai đường bay** $(d_1, d_2)$ để dự báo tốc độ tiếp cận ngang, tránh vùng nhiễu động khí lưu và sắp xếp thứ tự hạ cánh! Khi chiếu lên màn hình radar mặt đất, góc nhọn tạo bởi hai vệt bay chính là hình ảnh thực tiễn của góc giữa hai đường thẳng chéo nhau!",
+        "tip": "Liên hệ thực tế Hàng không $3\\text{D}$ mở rộng tầm nhìn cho cả chương Quan hệ vuông góc và phương pháp tọa độ không gian lớp 12 sau này; dẫn vào bài: *\"Nguyên lý toán học đứng sau phép đo góc giữa hai quỹ đạo chéo nhau ấy chính là Mục 1 của Bài 22: Hai đường thẳng vuông góc!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-23",
+    "grade": "Toán 11",
+    "chapter": "Chương VII. Quan hệ vuông góc trong không gian",
+    "lessonTitle": "Bài 23: Đường thẳng vuông góc với mặt phẳng",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thí nghiệm dựng cột trên mặt bàn: Tại sao đo $1$ chiếc ê-ke vuông vắn mà cột vẫn... đổ nghiêng?",
+        "duration": "4 phút",
+        "props": "Một cây bút dạ to đóng vai \"cột nhà\" và $2$ chiếc thước ê-ke tam giác vuông trên bàn giáo viên.",
+        "script": "Cả lớp quan sát thí nghiệm \"dựng cột nhà\" ngay trên bàn giáo viên nhé! Thầy cầm cây bút dạ đóng vai chiếc cột $d$, đặt lên mặt bàn $(P)$. Giờ thầy áp chiếc ê-ke vuông góc giữa cây bút và mép bàn trước mặt các em: nhìn từ dưới lớp lên, cây bút đã tạo góc đúng $90^\\circ$ thẳng tắp chưa nào? Rất chuẩn đúng không! Nhưng khoan vội nghiệm thu — thầy giữ nguyên góc $90^\\circ$ với mép bàn đó rồi từ từ nghiêng cây bút ngả hẳn về phía bảng đen! Các bạn ngồi hai bên cánh ồ lên ngay: nhìn từ bên hông thì cột đang nghiêng sắp đổ, dù chiếc ê-ke đầu tiên vẫn khít $90^\\circ$! Thế nhưng khi thầy đặt thêm chiếc ê-ke thứ hai theo hướng khác **cắt ngang** hướng đầu tiên trên mặt bàn, cây cột lập tức bị khóa cứng thẳng đứng với mọi hướng nhìn!",
+        "tip": "Màn biểu diễn \"nghiêng cây bút giữ nguyên $1$ góc vuông\" trực quan đến mức học sinh nhớ suốt đời vì sao $1$ đường không đủ mà chỉ cần $2$ đường cắt nhau là khóa cứng mọi đường; chốt ngay: *\"Hiện tượng kỳ diệu vừa diễn ra trên mặt bàn dẫn thẳng chúng ta vào Định nghĩa và Định lí cốt lõi của Bài 23: Đường thẳng vuông góc với mặt phẳng!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Sợi dây dọi $4.500$ năm của người Ai Cập cổ đại đến tuyệt kỹ dựng cột của bác thợ xây",
+        "duration": "3 - 4 phút",
+        "props": "Một sợi dây buộc cục tẩy hoặc chùm chìa khóa làm \"dây dọi\" thả tự do trên bục giảng.",
+        "script": "Các em hãy nhìn vật dụng mộc mạc trên tay thầy: sợi dây mảnh treo vật nặng thả tự do hướng thẳng về tâm Trái Đất — dân gian gọi là **sợi dây dọi**! Hơn $4.500$ năm trước, khi chưa có tia laser hay cảm biến điện tử, các kiến trúc sư Ai Cập cổ đại dựng cột đá đền Karnak nặng hàng trăm tấn và thợ xây châu Âu dựng tháp chuông nhà thờ cao vút đều dựa vào dây dọi cùng chiếc thước góc vuông chữ L. Muốn biết mặt sàn đá $(P)$ đã phẳng ngang tuyệt đối so với phương thẳng đứng $d$ của dây dọi chưa, người thợ cả không bao giờ đi đo hàng nghìn hướng trên mặt đá! Bí truyền ngàn đời của nghề nề chỉ gói gọn một thao tác: áp thước góc vuông giữa dây dọi với đúng **hai đường kẻ cắt nhau** trên mặt sàn!",
+        "tip": "Thả sợi dây dọi đung đưa rồi đứng yên thẳng đứng trước mặt lớp để đánh thức trí tưởng tượng hình học gắn với văn hóa lao động, rồi dẫn vào Mục 1: *\"Toán học định nghĩa đường thẳng vuông góc với mặt phẳng nghiêm ngặt thế nào và chứng minh bí quyết của bác thợ xây ra sao? Ta mở Bài 23!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cái bẫy chữ nghĩa: \"Vuông góc với $1.000$ đường trong mặt phẳng thì chắc chắn vuông góc mặt phẳng!\"",
+        "duration": "3 - 4 phút",
+        "props": "Một quyển sách bìa cứng đặt gáy chạm mặt bàn, nghiêng mặt bìa một góc nhọn $45^\\circ$ so với mặt bàn.",
+        "script": "Thầy đặt một câu hỏi bẫy cực gắt, cả lớp suy nghĩ $10$ giây đừng để bị lừa nhé: *\"Nếu đường thẳng $d$ vuông góc với tới $1.000$ đường thẳng phân biệt nằm trong mặt phẳng $(P)$, thì $d$ chắc chắn vuông góc với $(P)$ — Đúng hay Sai?\"*. Nghe \"$1.000$ đường\" uy tín quá, nhiều bạn gật đầu cái rụp! Hãy nhìn phản ví dụ ngay trên tay thầy: thầy đặt gáy quyển sách chạm mặt bàn $(P)$, giữ bìa sách đổ nghiêng $45^\\circ$. Gọi $d$ là cạnh bên bìa sách đang nghiêng hẳn với mặt bàn! Rõ ràng $d$ **không hề** vuông góc với $(P)$, nhưng vì $d$ vuông góc với gáy sách, nên trên mặt bàn thầy kẻ $1.000$ đường thẳng song song với gáy sách thì cạnh nghiêng $d$ vẫn vuông góc với cả $1.000$ đường đó! Thiếu đúng hai chữ vàng **\"cắt nhau\"**, một vạn đường song song cũng vô tác dụng!",
+        "tip": "Phản ví dụ bằng bìa sách nghiêng giúp học sinh không bao giờ bỏ sót điều kiện hai đường thẳng \"cắt nhau\" khi trình bày tự luận chứng minh $d \\perp (P)$; chốt vào bài: *\"Định nghĩa đòi hỏi vuông góc với MỌI đường, còn điều kiện đủ chỉ cần HAI đường cắt nhau — ta làm rõ ngay ở Mục 1 và Mục 2 Bài 23!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Máy cân bằng Laser $3\\text{D}$ xây tòa nhà chọc trời & Trục tua-bin điện gió cao $120\\text{ m}$ ngoài khơi",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh trụ tua-bin điện gió $d$ cắm trên bệ móng phẳng $(P)$ với hai tia laser vuông góc $Ox, Oy$ trên mặt sàn.",
+        "script": "Khi các kỹ sư xây dựng thi công lõi thang máy siêu tốc cho tòa tháp Landmark $81$ cao $461,2\\text{ m}$ hay lắp đặt cột trụ tua-bin điện gió cao $120\\text{ m}$ giữa biển khơi, yêu cầu sống còn là trục trụ $d$ phải vuông góc tuyệt đối với mặt phẳng bệ móng $(P)$. Nếu trục thang máy hoặc trục tua-bin chỉ lệch khỏi phương vuông góc $0,2^\\circ$ thôi, khi cabin lao với vận tốc $8\\text{ m/s}$ hay cánh quạt nặng hàng chục tấn quay trong bão, lực ly tâm lệch trục sẽ gây rung lắc dữ dội và phá hủy kết cấu! Ngoài công trường hiện đại, máy cân bằng **Laser $3\\text{D}$** tự động bắn ra các mặt phẳng tia sáng xanh tạo thành hai trục chuẩn $Ox$ và $Oy$ cắt nhau trên mặt sàn $(P)$. Cảm biến quang học chỉ cần khóa $d \\perp Ox$ và $d \\perp Oy$ là đảm bảo $d \\perp (P)$ chính xác tới từng phần mười milimét!",
+        "tip": "Kết nối kiến thức SGK với thiết bị Laser $3\\text{D}$ thực tế ngoài công trường hiện đại tạo cảm hứng nghề nghiệp Kỹ thuật – Kiến trúc cho học sinh; dẫn mượt vào Mục 1: *\"Cơ sở hình học đằng sau chiếc máy laser tiền tỉ ấy bắt nguồn từ Định nghĩa đầu tiên của Bài 23: Đường thẳng vuông góc với mặt phẳng!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-24",
+    "grade": "Toán 11",
+    "chapter": "Chương VII. Quan hệ vuông góc trong không gian",
+    "lessonTitle": "Bài 24: Phép chiếu vuông góc. Góc giữa đường thẳng và mặt phẳng",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Đèn Flash điện thoại chiếu thẳng đứng: Tìm \"cái bóng\" và góc nhỏ nhất dưới gầm cây thước!",
+        "duration": "4 phút",
+        "props": "Một cây thước dài chống nghiêng trên mặt bàn và đèn flash điện thoại rọi thẳng từ trên cao xuống.",
+        "script": "Thầy bật đèn flash điện thoại chiếu thẳng đứng vuông góc từ trên cao xuống mặt bàn $(P)$ cho cả lớp cùng quan sát nhé! Thầy chống một đầu cây thước $d$ chạm mặt bàn tại điểm $I$, đầu kia nâng nghiêng lên không trung. Cả lớp nhìn thấy vệt bóng đen $d'$ in sắc nét trên mặt bàn ngay dưới gầm cây thước không? Trong Toán học, nếu từ mỗi điểm trên cây thước ta hạ một đường vuông góc xuống mặt bàn, tập hợp các chân đường vuông góc ấy tạo thành đường thẳng $d'$ gọi là **hình chiếu vuông góc** của $d$ trên $(P)$! Bây giờ thầy đặt một cây bút trên mặt bàn đi qua chân $I$ rồi xoay thử một vòng: khi cây bút trùng khít với cái bóng $d'$, góc nhọn giữa cây thước và cây bút đạt giá trị **nhỏ nhất**, còn càng xoay lệch khỏi cái bóng thì góc càng mở lớn dần tới $90^\\circ$!",
+        "tip": "Thí nghiệm đèn flash mất chưa đầy $1$ phút chuẩn bị nhưng cho học sinh nhìn tận mắt \"hình chiếu vuông góc $d'$\" và cảm nhận trực giác góc giữa $d$ với $(P)$ chính là góc $(d, d')$; chốt ngay: *\"Phép tạo bóng theo phương vuông góc vừa rồi chính là Mục 1 của Bài 24: Phép chiếu vuông góc!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Tháp nghiêng Pisa ở nước Ý và cuộc tranh cãi đo góc nghiêng từ hướng nhìn nào!",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ nhanh trục Tháp nghiêng Pisa $SI$ cắm nghiêng trên mặt đất phẳng $(P)$ với hướng Bắc–Nam và Đông–Tây.",
+        "script": "Nói đến công trình kỳ lạ nhất lịch sử kiến trúc thế giới, ai cũng nhớ **Tháp nghiêng Pisa** ở nước Ý — tháp chuông cao gần $56\\text{ m}$ lún nghiêng về phía Nam từ thế kỷ $12$, nơi Galileo từng làm thí nghiệm rơi tự do nổi tiếng! Nhưng có một câu hỏi hình học thú vị từng làm du khách bối rối: khi nói *\"Tháp Pisa nghiêng $3,97^\\circ$ so với phương thẳng đứng, tức tạo góc $86,03^\\circ$ với mặt đất\"*, góc ấy đo với đường thẳng nào trên sân quảng trường? Bởi nếu các em đứng ở hướng Nam nhìn sang hướng Bắc, các em sẽ thấy tòa tháp… thẳng đứng bình thường như chẳng hề nghiêng! Chỉ khi đứng ở hướng Đông hoặc Tây nhìn ngang mặt phẳng chứa trục tháp và cái bóng chiếu vuông góc của nó trên mặt đất, độ nghiêng thật sự mới lộ diện trọn vẹn!",
+        "tip": "Chi tiết \"đứng đúng góc nhìn chứa hình chiếu mới thấy hết độ nghiêng của Tháp Pisa\" giúp học sinh hiểu sâu vì sao góc giữa đường thẳng và mặt phẳng phải quy về góc với hình chiếu vuông góc; dẫn vào bài: *\"Để định nghĩa duy nhất góc nghiêng ấy không phụ thuộc vị trí người đứng xem, ta mở Bài 24!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú lừa kinh điển trong hình chóp: \"Góc giữa cạnh bên $SB$ và mặt đáy $(ABC)$ là góc $\\widehat{SBC}$!\"",
+        "duration": "4 phút",
+        "props": "Vẽ hình chóp $S.ABC$ có $SA \\perp (ABC)$ lên bảng, đánh dấu hỏi chấm vào hai góc $\\widehat{SBC}$ và $\\widehat{SBA}$.",
+        "script": "Thầy vẽ lên bảng mô hình quen thuộc nhất của mọi đề thi THPT: hình chóp $S.ABC$ có $SA$ vuông góc với mặt đáy $(ABC)$. Giờ đề bài yêu cầu xác định góc giữa cạnh bên $SB$ và mặt đáy $(ABC)$. Theo phản xạ vội vàng, rất nhiều bạn thấy $SB$ cắt cạnh $BC$ nằm sẵn dưới đáy tại $B$, liền kết luận ngay trong $2$ giây: *\"Thưa thầy, đó là góc $\\widehat{SBC}$ ạ!\"*. Ai đồng ý giơ tay nào? Sập bẫy tập thể rồi nhé! Bởi trên đáy $(ABC)$ có vô số đường đi qua $B$: nào là $BC$, trung tuyến $BM$, hay $BA$ — cớ sao lại chọn đại $BC$? Muốn tìm đúng góc giữa $SB$ và $(ABC)$, bước sống còn là phải tìm **hình chiếu vuông góc** của đỉnh $S$ xuống đáy! Vì $SA \\perp (ABC)$ nên bóng của $S$ là $A$, bóng của $SB$ là $AB$, vậy góc đúng phải là $\\widehat{SBA}$!",
+        "tip": "Dạy ngay khẩu quyết $3$ bước \"Giao điểm – Chân đường cao – Nối lại thành góc\" thông qua cú bẫy $\\widehat{SBC}$ vs $\\widehat{SBA}$ để học sinh khắc cốt ghi tâm; chuyển mượt vào đầu bài: *\"Để nắm vững cơ sở lý thuyết của quy tắc vàng $3$ bước ấy, thầy trò mình vào ngay Mục 1 Bài 24: Phép chiếu vuông góc!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Góc trượt hạ cánh $3^\\circ$ của máy bay thương mại & Hệ thống tấm Pin mặt trời xoay hướng nắng",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh đường trượt hạ cánh máy bay tạo góc $3^\\circ$ với đường băng và tia nắng chiếu vào tấm pin mặt trời.",
+        "script": "Hai ứng dụng công nghệ hiện đại sau đây đều xoay quanh bài học hôm nay! Thứ nhất là Hàng không: khi chiếc Boeing $787$ hạ cánh xuyên mây mù dày đặc, hệ thống dẫn đường vô tuyến ILS bắt buộc phi công đưa máy bay trượt dọc quỹ đạo $d$ tạo với mặt phẳng đường băng $(P)$ một góc chuẩn quốc tế đúng bằng $3^\\circ$ — lớn hơn $3,5^\\circ$ máy bay sẽ tiếp đất quá mạnh gây nguy hiểm, nhỏ hơn $2,5^\\circ$ dễ vướng chướng ngại vật đầu sân bay! Thứ hai là Năng lượng tái tạo: công suất phát điện của tấm pin mặt trời tỉ lệ thuận với $\\sin\\alpha$, trong đó $\\alpha$ chính là **góc giữa tia nắng Mặt Trời và mặt phẳng tấm pin**! Vì vậy các trang trại điện mặt trời thông minh đều gắn động cơ tự xoay nghiêng tấm pin theo giờ để giữ $\\alpha$ tiến sát $90^\\circ$!",
+        "tip": "Công thức công suất tỉ lệ với $\\sin\\alpha$ của tấm pin mặt trời chuẩn bị tâm thế tuyệt vời cho cả phương pháp tính góc sau này, rồi chốt vào bài: *\"Góc $\\alpha$ giữa đường thẳng và mặt phẳng được định nghĩa chặt chẽ qua phép chiếu vuông góc như thế nào? Chúng ta cùng mở Bài 24!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-25",
+    "grade": "Toán 11",
+    "chapter": "Chương VII. Quan hệ vuông góc trong không gian",
+    "lessonTitle": "Bài 25: Hai mặt phẳng vuông góc",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Mở cuốn sách trên mặt bàn: Làm sao đặt thước đo đúng \"độ mở\" giữa hai bìa sách?",
+        "duration": "4 phút",
+        "props": "Một cuốn sách bìa cứng đặt trên bàn giáo viên và hai cây bút thẳng áp lên hai mặt bìa.",
+        "script": "Các em đặt cuốn sách Toán 11 lên mặt bàn làm thí nghiệm $30$ giây với thầy nào! Áp bìa sau nằm yên trên bàn, tay kia nhấc bìa trước mở dần ra: gáy sách là đường thẳng $d$ cố định, còn hai bìa sách là hai nửa mặt phẳng $(P)$ và $(Q)$ chung bờ $d$ — hình ảnh ấy trong Hình học không gian gọi là một **góc nhị diện**! Giờ thầy giữ nguyên độ mở cuốn sách rồi nhờ hai bạn đo góc mở bằng hai cây bút áp sát hai mặt bìa tại cùng một điểm $O$ trên gáy sách. Lạ chưa kìa: bạn thứ nhất đặt hai bút xiên chéo gáy sách thì đo ra góc tù $120^\\circ$, bạn thứ hai đặt xiên kiểu khác lại ra $40^\\circ$, dù cuốn sách đứng im! Vậy phải đặt hai cây bút theo quy tắc nào mới đo ra con số duy nhất phản ánh đúng độ mở cuốn sách?",
+        "tip": "Cho học sinh tự phát hiện câu trả lời \"Cả hai cây bút phải cùng vuông góc với gáy sách $d$!\" ngay trên cuốn sách trước mặt, dẫn thẳng vào khái niệm góc giữa hai mặt phẳng và góc nhị diện: *\"Quy tắc đặt thước vuông góc với giao tuyến ấy đưa chúng ta vào ngay Mục 1 của Bài 25: Hai mặt phẳng vuông góc!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Sự cố \"Kim tự tháp Gãy\" thời Pharaoh Sneferu và góc nghiêng bất tử $51^\\circ 50'$ tại Giza!",
+        "duration": "4 phút",
+        "props": "Phác nhanh hình dáng gãy khúc độc đáo của Kim tự tháp Bent ($54^\\circ \\to 43^\\circ$) cạnh Đại Kim tự tháp Giza đều đặn.",
+        "script": "Ít ai biết trước khi dựng thành công Đại Kim tự tháp Giza tồn tại suốt $4.500$ năm, kiến trúc Ai Cập cổ đại từng trải qua \"bài học xương máu\" vì chọn sai **góc giữa mặt bên và mặt phẳng đáy**! Khoảng năm $2600$ trước Công nguyên dưới triều Pharaoh Sneferu, các kiến trúc sư ban đầu xây bốn mặt đá vôi dốc vút tạo với mặt nền phẳng góc $54^\\circ$. Khi xây lên nửa độ cao, khối đá khổng lồ nén xuống góc dốc quá lớn khiến hầm ngầm bên trong nứt toác có nguy cơ sụp đổ! Hoàng gia buộc phải hạ thấp góc nghiêng nửa trên xuống $43^\\circ$, để lại cho hậu thế \"Kim tự tháp Gãy\" độc nhất vô nhị! Nhờ bài học hình học đắt giá đó, thế hệ sau đã tính góc nhị diện đáy chuẩn xác $51^\\circ 50'$ cho kỳ quan Giza bất tử!",
+        "tip": "Câu chuyện lịch sử có thật về Kim tự tháp Gãy và hình chóp tứ giác đều Giza cực kỳ cuốn hút và nối thẳng tới cả phần Hình chóp đều cuối bài; chốt mượt vào Mục 1: *\"Vậy góc giữa hai mặt phẳng và góc nhị diện được Toán học định nghĩa, đo đạc ra sao? Thầy trò mình cùng khám phá Bài 25!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Bẫy thị giác: \"Trên mỗi mặt phẳng có một tia vuông góc nhau $\\widehat{xOy} = 90^\\circ$ thì hai mặt phẳng vuông góc!\"",
+        "duration": "3 - 4 phút",
+        "props": "Tờ bìa cứng gấp đôi tạo góc nhọn khoảng $30^\\circ$, trên hai mặt trong vẽ sẵn hai vạch bút xiên tạo góc $90^\\circ$.",
+        "script": "Thầy thử độ tỉnh táo của cả lớp bằng mệnh đề nghe rất xuôi tai nhé: *\"Hai mặt phẳng $(P)$ và $(Q)$ cắt nhau theo giao tuyến $d$. Từ điểm $O$ trên $d$, kẻ tia $Ox \\subset (P)$ và tia $Oy \\subset (Q)$ sao cho $Ox \\perp Oy$. Suy ra $(P)$ và $(Q)$ vuông góc với nhau!\"* — Đúng hay Sai nào? Nhiều bạn làm bài thấy hai đường thuộc hai mặt phẳng vuông góc nhau là kết luận ngay $(P) \\perp (Q)$! Hãy nhìn tờ bìa gấp trên tay thầy: hai nửa tờ bìa đang khép sát tạo góc nhọn chỉ khoảng $30^\\circ$, rõ ràng chẳng hề vuông góc! Ấy thế mà từ điểm $O$ trên nếp gấp, thầy kẻ hai tia bút đỏ $Ox, Oy$ xiên ra hai phía rồi đặt ê-ke đo thử… góc $\\widehat{xOy}$ vẫn bằng đúng $90^\\circ$! Tại sao có góc $90^\\circ$ mà hai mặt phẳng lại không vuông góc?",
+        "tip": "Đặt chiếc ê-ke khớp $90^\\circ$ ngay bên trong tờ bìa khép $30^\\circ$ sẽ tạo cú sốc trực quan xóa sạch lỗi xác định góc phẳng nhị diện sai cách; chốt ngay: *\"Bởi $Ox$ và $Oy$ chưa cùng vuông góc với nếp gấp $d$! Muốn xác định đúng góc giữa hai mặt phẳng và điều kiện $(P) \\perp (Q)$, ta vào ngay Mục 1 và Mục 2 Bài 25!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Góc nhị diện cánh máy bay tự cân bằng giữa bão & Gương góc vuông Apollo trên Mặt Trăng!",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ mặt cắt nhìn thẳng đầu máy bay với hai cánh vểnh chữ V nhẹ và hệ ba mặt gương vuông góc đôi một.",
+        "script": "Nếu nhìn chính diện từ mũi một chiếc Airbus A350 ngoài sân bay, các em để ý kỹ sẽ thấy hai sải cánh không hề duỗi ngang phẳng lì, mà hơi vểnh lên tạo hình chữ V nhẹ! Trong Kỹ thuật Hàng không, độ vểnh giữa hai mặt phẳng cánh được gọi đúng thuật ngữ Toán học là **Góc nhị diện** (từ $5^\\circ$ đến $7^\\circ$): nhờ góc này, khi gió lốc làm máy bay nghiêng, cánh thấp hơn lập tức sinh lực nâng lớn hơn để tự đẩy máy bay cân bằng trở lại! Còn với **hai mặt phẳng vuông góc**, năm $1969$ tàu Apollo $11$ đã đặt lên Mặt Trăng bộ \"Gương phản xạ góc\" gồm ba mặt kính đôi một vuông góc như góc hộp chữ nhật: tia laser bắn từ Trái Đất tới ở mọi hướng, sau ba lần phản xạ đều quay ngược song song đúng về đài quan sát để đo khoảng cách Mặt Trăng chính xác từng milimét!",
+        "tip": "Kết hợp hai kỳ tích Hàng không – Vũ trụ gắn khít với Góc nhị diện, Hai mặt phẳng vuông góc và Hình hộp chữ nhật của Bài 25 tạo cao trào hứng khởi cho toàn bộ chương Hình học không gian; dẫn vào bài: *\"Tất cả bắt đầu từ những khái niệm nền tảng nhất ở Mục 1 Bài 25: Hai mặt phẳng vuông góc!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-26",
+    "grade": "Toán 11",
+    "chapter": "Chương VII. Quan hệ vuông góc trong không gian",
+    "lessonTitle": "Bài 26: Khoảng cách",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Sợi dây dọi trên bục giảng: Con đường ngắn nhất xuyên qua khoảng không",
+        "duration": "4 phút",
+        "props": "Một chùm chìa khóa buộc vào cuộn chỉ dài $1\\text{ m}$ làm dây dọi và mặt bàn giáo viên.",
+        "script": "Các em quan sát lên bục giảng nhé! Thầy giữ đầu sợi chỉ cố định tại ngón tay là điểm $M$ lơ lửng trong không trung, phía dưới là mặt phẳng bàn giáo viên $(P)$. Nếu thầy nhờ một bạn kéo đầu kia sợi chỉ chạm vào các góc bàn $A, B, C$ bất kỳ, ta tốn khá nhiều dây đúng không? Nhưng bây giờ thầy buông nhẹ để chùm chìa khóa tự do kéo căng sợi chỉ chạm vừa khít mặt bàn tại điểm $H$! Cả lớp nhận xét xem sợi dây $MH$ lúc này tạo với mặt bàn góc bao nhiêu độ? Chính xác, nó vuông góc với mọi đường thẳng nằm trên mặt bàn! Thử nghiêng sợi dây lệch khỏi điểm $H$ chỉ $2\\text{ cm}$ thôi, chùm chìa khóa lập tức bị nhấc bổng lên khỏi mặt bàn vì thiếu dây! Tại sao trong vô số đường nối từ điểm $M$ xuống mặt phẳng $(P)$, đường vuông góc $MH$ luôn là con đường ngắn nhất?",
+        "tip": "Giữ nguyên sợi dây dọi thẳng đứng làm trực quan cho hình chiếu vuông góc $H$ của $M$ lên $(P)$, rồi chốt chuyển mượt vào Mục 1 SGK: *\"Độ dài đoạn vuông góc ngắn nhất $MH$ ấy chính là thước đo chuẩn xác mà Toán học gọi là Khoảng cách trong không gian — ta vào ngay phần 1: Khoảng cách từ một điểm đến một đường thẳng, đến một mặt phẳng!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Bí mật sợi dây dọi Kim tự tháp Ai Cập và Tháp nghiêng Pisa",
+        "duration": "4 phút",
+        "props": "Vẽ phác nhanh Tháp nghiêng Pisa có đỉnh lệch $M$ và đường gióng vuông góc $MH$ xuống mặt đất.",
+        "script": "Hơn $4.500$ năm trước, chưa hề có máy bắn tia laser, làm sao các kiến trúc sư Ai Cập cổ đại biết đỉnh một bức tường đá cao hàng chục mét đã đạt độ cao chuẩn xác so với mặt nền? Họ dùng đúng một viên đá buộc dây gai — chiếc **dây dọi** đầu tiên của nhân loại! Đến thế kỷ 14 tại Ý, khi tòa tháp chuông Pisa dần nghiêng hẳn sang một bên vì lún nền đất yếu, các kỹ sư đứng trước một câu hỏi sinh tử: chiều cao thực sự của ngọn tháp lúc này phải đo dọc theo bức tường cẩm thạch bị nghiêng dài $58\\text{ m}$, hay đo theo phương sợi dây dọi thả thẳng đứng từ đỉnh tháp xuống mặt đất chỉ còn gần $56\\text{ m}$? Toán học cổ điển từ thời Euclid đã khẳng định dứt khoát: mọi độ cao, độ sâu trong không gian ba chiều đều chỉ công nhận duy nhất đoạn vuông góc ngắn nhất mà thôi!",
+        "tip": "Nhấn mạnh sự phân biệt giữa \"độ dài đường xiên\" (bức tường nghiêng) và \"khoảng cách hình học\" (đường vuông góc $MH$), sau đó dẫn thẳng vào đầu bài: *\"Để quy chuẩn cách đo đạc mọi độ cao, khoảng hở trong không gian ba chiều mà không bao giờ nhầm sang đường xiên, chúng ta mở Bài 26: Khoảng cách!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cái bẫy kinh điển hình không gian: \"Cứ kẻ vuông góc với cạnh đáy là xong!\"",
+        "duration": "4 - 5 phút",
+        "props": "Quyển vở bìa cứng dựng nghiêng trên mặt bàn mô phỏng mặt bên $(SBC)$ của hình chóp $S.ABC$.",
+        "script": "Thầy cảnh báo trước một \"hố bẫy\" đã lấy đi điểm số của hơn $70\\%$ anh chị khóa trên khi mới học bài này! Giả sử thầy có hình chóp $S.ABC$ với cạnh $SA$ vuông góc mặt đáy $(ABC)$, còn mặt bên $(SBC)$ là tấm bìa nghiêng ngả vào phía trong như trên bàn thầy đây. Yêu cầu tìm khoảng cách từ điểm $A$ đến mặt phẳng nghiêng $(SBC)$. Rất nhiều bạn cầm thước kẻ ngay $AH \\perp BC$ nằm ngay dưới mặt bàn rồi reo lên: *\"Xong rồi thầy ơi, khoảng cách bằng $AH$!\"*. Khoan đã! Các em nhìn kỹ cây bút thầy đặt trùng đoạn $AH$ dưới mặt bàn nhé: nó có vuông góc với tấm bìa $(SBC)$ đang đổ nghiêng về phía $A$ không? Không hề! Góc giữa cây bút và tấm bìa đang là góc nhọn, nghĩa là từ $A$ đâm thẳng góc vào lưng tấm bìa còn có một đoạn ngắn hơn cả $AH$ nữa!",
+        "tip": "Dùng cây bút chạm trực tiếp vào mặt bìa nghiêng để học sinh \"tỉnh ngộ\" rằng muốn tính $d(A, (P))$ thì đoạn nối phải vuông góc với cả mặt phẳng $(P)$ chứ không phải một đường trong $(P)$, rồi chốt: *\"Muốn không bao giờ sập bẫy kẻ nhầm chân đường cao, ta phải nắm thật chắc Định nghĩa đầu tiên về khoảng cách từ điểm đến đường và mặt!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Radar kiểm soát không lưu 3D: Khi hai đường bay cắt nhau trên màn hình!",
+        "duration": "4 phút",
+        "props": "Hai cây bút bi khác màu cầm chéo nhau ở hai độ cao khác nhau trước mặt lớp học.",
+        "script": "Hãy tưởng tượng các em đang ngồi trong đài kiểm soát không lưu sân bay Nội Bài! Trên màn hình radar phẳng 2D, vệt bay của chiếc Airbus từ Tokyo về (đường thẳng $a$) và chiếc Boeing đi Paris (đường thẳng $b$) đang lao thẳng tới giao điểm cắt nhau! Cả phòng có cần bấm còi báo động khẩn cấp không? Bình tĩnh nhìn hai cây bút trên tay thầy trong không gian 3D nhé: chiếc Airbus bay ở độ cao $10.000\\text{ m}$, còn chiếc Boeing bay chéo bên trên ở độ cao $11.000\\text{ m}$ — hai đường thẳng chéo nhau hoàn toàn không chạm mặt! Nhưng câu hỏi sống còn của kỹ sư hàng không là: giữa hai đường bay nghiêng chéo đủ góc độ ấy, **khoảng cách gần nhất** $d(a, b)$ giữa chúng bằng bao nhiêu mét để luồng phản lực không cuốn nhau rơi? Máy tính TCAS trên buồng lái giải bài toán đó chính bằng **đường vuông góc chung**!",
+        "tip": "Giơ cao hai cây bút chéo nhau và kẹp viên phấn thẳng đứng nối chỗ gần nhất giữa chúng để gieo ấn tượng mạnh về toàn cảnh bài học, rồi chuyển mượt: *\"Hành trình từ khoảng cách của một điểm cho tới đỉnh cao là đường vuông góc chung của hai đường chéo nhau bắt đầu ngay từ Mục 1 Bài 26 hôm nay!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-27",
+    "grade": "Toán 11",
+    "chapter": "Chương VII. Quan hệ vuông góc trong không gian",
+    "lessonTitle": "Bài 27: Thể tích",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách đong nước trên bục giảng: Mấy cốc hình chóp thì đầy hộp lăng trụ?",
+        "duration": "4 - 5 phút",
+        "props": "Bộ mô hình nhựa rỗng gồm $1$ hình chóp và $1$ hình lăng trụ có cùng đáy, cùng chiều cao và $1$ chai nước màu.",
+        "script": "Hôm nay thầy mang lên bục giảng hai chiếc cốc hình học đặc biệt: một khối lăng trụ đứng và một khối chóp. Thầy áp hai mặt đáy vào nhau — khít rạt, tức là diện tích đáy $S$ bằng nhau! Thầy đặt chúng cạnh nhau trên bàn — đỉnh cao ngang bằng nhau, tức chiều cao $h$ cũng bằng nhau! Bây giờ trước khi thầy rót nước màu vào thí nghiệm, cả lớp đặt cược bằng trực giác xem: phải đong đầy mấy cốc hình chóp đổ sang thì chiếc hộp lăng trụ kia mới đầy tràn mép? Tổ 1 đoán $2$ cốc, tổ 2 đoán $3$ cốc, có bạn đoán $4$ cốc vì đầu nhọn của hình chóp bé tí! Cùng đếm theo tay thầy nhé: Cốc thứ nhất... mới lưng lửng! Cốc thứ hai... vượt quá nửa! Cốc thứ ba... vừa khít mặt nước phẳng lặng trên miệng hộp không thừa một giọt! Tại sao lại là con số $\\frac{1}{3}$ kỳ diệu đến thế?",
+        "tip": "Khoảnh khắc cốc thứ 3 chạm đúng mép hộp lăng trụ luôn khiến cả lớp vỗ tay trầm trồ; tận dụng ngay cảm xúc ấy để dẫn vào đầu bài: *\"Thực nghiệm vừa tiết lộ cho chúng ta hằng số vàng $\\frac{1}{3}$ nối liền thể tích khối chóp $V = \\frac{1}{3}Sh$ và khối lăng trụ $V = Sh$ — ta bước vào Bài 27: Thể tích!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Chồng đồng xu nghiêng của Cavalieri và Bí ẩn con số $\\frac{1}{3}$ Kim tự tháp",
+        "duration": "4 phút",
+        "props": "Một xấp giấy A4 dày (hoặc chồng $20$ tấm thẻ cứng) đặt ngay ngắn trên bàn giáo viên.",
+        "script": "Các em có biết hơn $2.300$ năm trước, khi chưa hề có phép tính tích phân hiện đại, nhà toán học Hy Lạp Eudoxus và Archimedes đã đau đầu suốt nhiều năm vì câu hỏi: tại sao thể tích Kim tự tháp luôn bằng đúng $\\frac{1}{3}$ khối hộp bao quanh nó? Mãi đến thế kỷ 17, tu sĩ kiêm nhà toán học người Ý Bonaventura Cavalieri đã đưa ra một ý tưởng thiên tài từ những chồng đồng xu và trang sách! Các em nhìn xấp giấy A4 dày $500$ tờ phẳng phiu trên bàn thầy nhé: diện tích đáy là $S$, độ dày là $h$. Bây giờ tay thầy đẩy trượt xấp giấy nghiêng hẳn đi một góc $45^\\circ$! Hình dáng bên ngoài biến thành khối hộp xiên kỳ dị, nhưng thầy hỏi cả lớp: có tờ giấy nào biến mất không? Chiều cao thẳng đứng $h$ có đổi không? Tuyệt đối không! Vậy thể tích của nó vẫn nguyên vẹn không đổi!",
+        "tip": "Vừa kể chuyện vừa dùng tay gạt nghiêng rồi vuốt thẳng lại xấp giấy A4 giúp học sinh trực quan hóa trọn vẹn tư tưởng lát cắt Cavalieri, rồi chuyển tiếp: *\"Nhờ tư duy cắt lát tuyệt đẹp ấy, mọi khối chóp, chóp cụt đều và lăng trụ đứng hay xiên đều quy về những công thức cực gọn — ta vào ngay Mục 1: Công thức tính thể tích khối chóp!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú lừa thị giác: \"Tòa tháp xây nghiêng dài hơn thì chứa được nhiều phòng hơn?\"",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ nhanh trên bảng $2$ khối lăng trụ cùng đáy vuông $S$, cùng độ cao mái $h$, một khối thẳng đứng và một khối nghiêng $60^\\circ$.",
+        "script": "Nhìn lên bản vẽ kiến trúc của hai tòa tháp đôi trên bảng và phán đoán thật nhanh trong $10$ giây cho thầy! Tòa tháp $A$ xây thẳng đứng vuông góc mặt đất, mặt sàn rộng $S = 400\\text{ m}^2$ và tầng mái cao đúng $h = 60\\text{ m}$. Tòa tháp $B$ lấy cảm hứng từ Cổng châu Âu ở Madrid, cũng có mặt sàn dưới đất rộng đúng $S = 400\\text{ m}^2$ và tầng mái cao đúng $h = 60\\text{ m}$ so với mặt đất, nhưng cả tòa tháp vươn nghiêng hẳn sang bên khiến các cột thép cạnh bên dài tới gần $70\\text{ m}$! Hỏi: không gian thể tích bên trong tòa tháp nghiêng $B$ lớn hơn, nhỏ hơn hay bằng tòa tháp đứng $A$? Rất nhiều bạn chọn $B$ lớn hơn vì thấy cột bên dài tới $70\\text{ m}$! Sai lầm chết người đấy nhé: lấy diện tích đáy nhân cạnh bên xiên là sập bẫy ngay từ vòng gửi xe!",
+        "tip": "Khơi dậy tranh luận giữa \"chiều dài cạnh bên $l$\" và \"chiều cao vuông góc $h$\" để khắc sâu quy tắc sống còn mọi công thức thể tích đều nhân với đường cao $h$, rồi dẫn vào bài: *\"Vậy công thức chuẩn xác tính thể tích khối chóp, khối chóp cụt đều và khối lăng trụ phụ thuộc vào $S$ và $h$ ra sao, ta mở ngay Bài 27!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Từ Silo ngũ cốc chóp cụt đến Thuật toán cắt lát 3D đo khối u trong Y học",
+        "duration": "4 phút",
+        "props": "Một chiếc ly giấy uống nước (dạng chóp cụt lật ngược) và hình vẽ lát cắt máy chụp CT trên bảng.",
+        "script": "Các em nhìn chiếc cốc giấy uống nước hằng ngày trên tay thầy hay những phễu Silo chứa hàng trăm tấn gạo ở nhà máy xay xát: chúng không phải hình trụ, cũng chẳng nhọn hoắt như hình chóp, mà là một **khối chóp cụt đều**! Nếu chủ nhà máy cần lập trình cảm biến báo lượng thóc còn lại trong phễu mà tính sai thể tích phần chóp cụt, dây chuyền đóng bao sẽ tê liệt ngay! Đỉnh cao hơn nữa, trong phòng chụp cắt lớp vi tính CT-Scan tại bệnh viện hiện đại, làm sao bác sĩ biết chính xác thể tích một khối u sâu trong não bệnh nhân giảm đi bao nhiêu $\\text{cm}^3$ sau đợt xạ trị? Máy tính y khoa chia khối u thành hàng trăm lát cắt mỏng có bề dày $h = 1\\text{ mm}$, đo diện tích hai mặt cắt $S, S'$ rồi cộng dồn thể tích từng khối chóp cụt siêu mỏng đó lại!",
+        "tip": "Cầm chiếc ly giấy xoay nhẹ cho cả lớp thấy hai đáy song song $S, S'$ của chóp cụt thực tế quen thuộc thế nào, rồi chốt vào bài: *\"Muốn chinh phục công thức chóp cụt đều trong kỹ thuật và y sinh, trước hết ta phải nắm chắc viên gạch gốc rễ ở Mục 1: Thể tích của khối chóp $V = \\frac{1}{3}Sh$!\"*"
+      }
+    ]
+  }
+]

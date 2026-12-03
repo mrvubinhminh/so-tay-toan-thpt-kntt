@@ -1,0 +1,1082 @@
+[
+  {
+    "lessonId": "10-01",
+    "grade": "Toán 10",
+    "chapter": "Chương I. Mệnh đề và tập hợp",
+    "lessonTitle": "Bài 1: Mệnh đề",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Bẫy 'Lời hứa của Thầy': Khi nào mệnh đề kéo theo $P \\Rightarrow Q$ bị coi là thất hứa?",
+        "duration": "4 phút",
+        "props": "Một chiếc bút bi hoặc phần quà nhỏ trên bàn giáo viên.",
+        "script": "Trước khi vào bài mới, thầy tuyên bố một lời hứa trước cả lớp: *'Nếu kiểm tra giữa kỳ cả lớp đều đạt từ $8$ điểm trở lên ($P$), thì thầy khao cả lớp trà sữa ($Q$)'*. Bây giờ các em làm quan tòa phán xử xem trường hợp nào thầy trở thành **người thất hứa (mệnh đề Sai)** nhé! Trường hợp 1: Cả lớp đạt $\\ge 8$ điểm và thầy mua trà sữa — Thầy giữ lời (Đúng!). Trường hợp 2: Cả lớp đạt $\\ge 8$ điểm nhưng thầy... lờ đi không mua — Chắc chắn thầy thất hứa (Sai!). Nhưng còn Trường hợp 3: Có bạn dưới $8$ điểm ($P$ sai), nhưng hôm đó vui quá thầy **vẫn mua trà sữa** cho cả lớp ($Q$ đúng) — Thầy có thất hứa không? Không hề! Thầy hào phóng đấy chứ! Vậy hóa ra mệnh đề kéo theo $P \\Rightarrow Q$ **chỉ Sai duy nhất khi $P$ Đúng mà $Q$ Sai**. Bí mật logic cực hay này nằm trọn trong **Bài 1: Mệnh đề**!",
+        "tip": "Ví dụ 'lời hứa trà sữa' giúp học sinh nhớ trọn đời bảng chân trị của mệnh đề kéo theo $P \\Rightarrow Q$ mà không bao giờ học vẹt."
+      },
+      {
+        "type": "story",
+        "title": "Nghịch lý Người thợ cạo thành Seville & Câu nói 'Tôi đang nói dối'",
+        "duration": "4 phút",
+        "props": "Viết to câu 'TÔI ĐANG NÓI DỐI' lên giữa bảng trước khi vào tiết.",
+        "script": "Chào mừng các em đến với tiết Toán đầu tiên của bậc THPT! Trước khi mở sách, thầy đố cả lớp một vụ án logic nổi tiếng của nhà toán học Bertrand Russell: Tại thị trấn Seville có một người thợ cạo treo biển tuyên bố: *'Tôi chỉ cạo râu cho tất cả những người đàn ông trong thị trấn KHÔNG tự cạo râu, và không cạo cho ai khác'*. Nghe rất hợp lý đúng không? Vậy thầy hỏi các em: **Ai cạo râu cho chính bác thợ cạo đó?** Nếu bác tự cạo thì vi phạm quy tắc chỉ cạo cho người không tự cạo; còn nếu bác không tự cạo thì theo biển hiệu bác lại bắt buộc phải cạo cho mình! Giống hệt câu trên bảng: *'Tôi đang nói dối'* — nếu câu này Đúng thì hóa ra người nói đang nói dối (tức là Sai); còn nếu câu này Sai thì người đó lại đang nói thật (tức là Đúng)! Trong Toán học, để không bao giờ rơi vào những vòng xoáy tự mâu thuẫn như vậy, chúng ta cần một viên gạch nền móng nghiêm ngặt đầu tiên mang tên: **Mệnh đề**!",
+        "tip": "Cho học sinh tranh luận 30 giây về bác thợ cạo để lớp học bùng nổ tiếng cười, sau đó chốt ngay: Một mệnh đề toán học bắt buộc phải hoặc Đúng, hoặc Sai — không thể vừa đúng vừa sai!"
+      },
+      {
+        "type": "trap",
+        "title": "Trò chơi phản xạ 30 giây: Tình huống giao tiếp đời thường",
+        "duration": "3 phút",
+        "props": "Không cần đạo cụ — sử dụng thẻ tay Đúng (giơ tay phải) / Sai (giơ tay trái) / Không giơ tay.",
+        "script": "Bây giờ cả lớp chơi nhanh trò phản xạ 5 giây cùng thầy nhé! Quy ước: Nếu câu thầy nói là **Đúng**, giơ tay phải; nếu **Sai**, giơ tay trái. Sẵn sàng chưa? Câu 1: *'Số $15$ chia hết cho $3$'* (Tốt lắm, tay phải!). Câu 2: *'Hà Nội là thủ đô của nước Pháp'* (Chính xác, tay trái!). Câu 3 — nghe kỹ nhé: *'Sáng nay em đã ăn sáng chưa?'*... Ơ kìa, sao có bạn khựng lại không biết giơ tay nào? Tiếp câu 4: *'Ôi, tiết Toán lớp 10 thú vị quá!'*... Đúng hay Sai? Không trả lời Đúng hay Sai được phải không các em! Trong tiếng Việt hàng ngày ta có câu hỏi, câu cảm thán, câu cầu khiến; nhưng bước vào thế giới tư duy Toán học, ta chỉ làm việc với những khẳng định phân định rạch ròi tính Đúng - Sai. Những câu như thế được gọi là gì và ký hiệu ra sao? Ta vào **Bài 1: Mệnh đề**!",
+        "tip": "Nhịp đọc câu 1, 2 thật nhanh để tạo quán tính, đến câu 3 đọc bất ngờ khiến vài học sinh giơ tay nhầm — tạo khoảnh khắc 'À há!' cực kỳ tự nhiên để phân biệt câu thông thường với mệnh đề."
+      },
+      {
+        "type": "tech",
+        "title": "Kết nối Lập trình & AI: Thế giới vận hành bằng 0 và 1 (True / False)",
+        "duration": "3 - 4 phút",
+        "props": "Điện thoại thông minh mở khóa bằng FaceID trên tay giáo viên.",
+        "script": "Các em nhìn chiếc điện thoại trên tay thầy nhé. Khi thầy đưa lên mặt mở khóa FaceID, chỉ trong $0,1$ giây con chip bên trong đã kiểm tra hàng loạt câu lệnh điều kiện `if ... else`: *'Khoảng cách hai mắt có khớp chủ nhân không?'* (`True` hay `False`?), *'Mắt có đang mở không?'* (`True` hay `False`?), *'Nếu $(P \\text{ đúng}) \\text{ VÀ } (Q \\text{ đúng}) \\Rightarrow \\text{Mở khóa}$'*. Toàn bộ siêu máy tính, trí tuệ nhân tạo ChatGPT, xe tự lái hay mọi trò chơi điện tử các em chơi mỗi ngày thực chất đều được xây dựng từ hàng tỷ phép toán Đúng ($1$) – Sai ($0$) ghép lại với nhau! Hôm nay, chúng ta sẽ học chính ngôn ngữ gốc điều khiển thế giới công nghệ đó qua **Bài 1: Mệnh đề**.",
+        "tip": "Rất hiệu quả với học sinh định hướng Tổ hợp Tự nhiên / Tin học; liên hệ tự nhiên sang mệnh đề kéo theo $P \\Rightarrow Q$ giống cấu trúc `if (P) then Q`."
+      }
+    ]
+  },
+  {
+    "lessonId": "10-02",
+    "grade": "Toán 10",
+    "chapter": "Chương I. Mệnh đề và tập hợp",
+    "lessonTitle": "Bài 2: Tập hợp và các phép toán trên tập hợp",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Vòng tròn phấn trên bục giảng: Bí ẩn phép cộng $4 + 3 = 5$!",
+        "duration": "4 phút",
+        "props": "Phấn hai màu vẽ 2 vòng tròn giao nhau trên sàn bục giảng (hoặc trên bảng), mời 5 học sinh lên tham gia.",
+        "script": "Thầy mời $5$ bạn lên bục giảng làm một thí nghiệm nhỏ nhé! Thầy vẽ hai vòng tròn lớn giao nhau: vòng $A$ cho các bạn thích Bóng đá, vòng $B$ cho các bạn thích Âm nhạc. Ai thích Bóng đá bước vào vòng $A$ — cả lớp đếm nào: $1, 2, 3, 4$ bạn! Ai thích Âm nhạc bước vào vòng $B$ — có $1, 2, 3$ bạn! Ơ kìa, $4$ cộng $3$ lẽ ra bằng $7$, tại sao trên bục giảng lúc này chỉ có đúng $5$ bạn học sinh? À, vì có $2$ bạn mê cả hai môn đang đứng ở phần chồng lấn giữa hai vòng tròn! Còn các bạn ngồi dưới lớp không chọn môn nào thì nằm ngoài cả hai vòng. Cách gom nhóm đối tượng rạch ròi như vậy chính là biểu đồ Venn và ngôn ngữ **Tập hợp** mà ta khám phá hôm nay!",
+        "tip": "Chỉ tay trực tiếp vào từng vị trí học sinh đang đứng để làm bật ký hiệu thuộc ($\\in$), không thuộc ($\\notin$) rồi chốt chuyển mượt vào Mục 1 SGK: *\"Mỗi nhóm đối tượng xác định rõ ràng như vòng tròn $A$, vòng tròn $B$ vừa rồi được Toán học định nghĩa chính xác là một Tập hợp — chúng ta cùng vào phần 1: Khái niệm tập hợp!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Khách sạn Vô cực và \"Thiên đường Toán học\" của Georg Cantor",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh dãy cửa phòng đánh số $1, 2, 3, \\dots$ kèm ký hiệu $\\infty$ lên góc bảng.",
+        "script": "Các em hãy tưởng tượng một khách sạn kỳ lạ có **vô số phòng** đánh số $1, 2, 3, \\dots$ kéo dài mãi mãi và tối nay đã kín sạch phòng! Nửa đêm, $1$ vị khách mới đến xin thuê chỗ nghỉ. Khách sạn thường thì hết cách rồi đúng không? Nhưng người quản lý mỉm cười bật loa thông báo: *\"Xin mời quý khách phòng số $n$ chuyển sang phòng số $n + 1$!\"*. Lập tức khách phòng $1$ sang phòng $2$, phòng $2$ sang phòng $3$... và kỳ diệu thay: phòng số $1$ trống ra cho khách mới! Thí nghiệm tư tưởng nổi tiếng này của David Hilbert lấy cảm hứng từ nhà toán học Georg Cantor cuối thế kỷ 19 — người đầu tiên gom cả hữu hạn lẫn vô hạn vào chung một khái niệm gốc rễ mà Hilbert ca ngợi là *\"Thiên đường Cantor tạo ra\"*!",
+        "tip": "Gợi sự tò mò về sự khác biệt giữa tập hữu hạn và tập vô hạn (như $\\mathbb{N}, \\mathbb{R}$), sau đó chốt ngay vào đầu bài: *\"Để bước vào thiên đường tư duy ấy mà không sập bẫy vô hạn, trước hết ta phải nắm thật chắc viên gạch đầu tiên: Khái niệm tập hợp và phần tử!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cái bẫy \"Bạn hát hay nhất lớp\" và chữ \"HOẶC\" gây tranh cãi",
+        "duration": "3 - 4 phút",
+        "props": "Ghi lên bảng hai dòng: (1) \"Các bạn hát hay lớp 10A\" và (2) \"Tuyển người biết bơi HOẶC biết võ\".",
+        "script": "Thầy có hai câu đố thử độ sắc bén của cả lớp trước khi mở sách! Câu thứ nhất: *\"Nhóm các bạn hát hay trong lớp 10A của chúng ta\"* có tạo thành một tập hợp toán học không? Nhiều bạn gật đầu ngay! Khoan đã: bạn Nam tự nhận mình hát rất truyền cảm, nhưng bạn ngồi cạnh lại bịt tai bảo chói quá — vậy Nam có nằm trong nhóm đó không? Tiêu chí mơ hồ không phân định nổi ai trong, ai ngoài thì **không thể** là tập hợp! Câu thứ hai: Đội cứu hộ trường tuyển thành viên *\"biết bơi HOẶC biết võ\"*. Một bạn vừa bơi giỏi vừa đai đen Taekwondo nộp đơn thì có bị loại không? Trong đời sống chữ \"hoặc\" hay ép chọn $1$ trong $2$, nhưng trong Toán học bạn ấy được tuyển thẳng! Tại sao ngôn ngữ tập hợp lại nghiêm ngặt và thú vị đến thế?",
+        "tip": "Cho học sinh tranh luận nhanh 20 giây ở từng câu để khắc sâu tính xác định rạch ròi ($\\in$ hoặc $\\notin$, không lưng chừng), rồi dẫn thẳng vào định nghĩa: *\"Vậy một tập hợp đòi hỏi tính xác định chặt chẽ ra sao và được mô tả bằng những cách nào, ta mở Bài 2: Tập hợp và các phép toán trên tập hợp!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Thuật toán lọc đơn hàng Shopee & Bộ truy vấn dữ liệu triệu người dùng",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ nhanh khung tìm kiếm thương mại điện tử gồm 3 ô tích chọn: \"Áo khoác\", \"Freeship\", \"Trừ màu trắng\".",
+        "script": "Mỗi lần các em mở Shopee tìm mua đồ hay lướt TikTok, có bao giờ các em tự hỏi làm sao ứng dụng lọc ra đúng thứ mình cần giữa $100$ triệu sản phẩm chỉ trong $0,2$ giây không? Hãy nhìn lên bảng: kho dữ liệu gom toàn bộ sản phẩm *\"Áo khoác\"* vào tập hợp $A$, toàn bộ sản phẩm *\"Miễn phí vận chuyển\"* vào tập hợp $B$, và các sản phẩm *\"Màu trắng\"* vào tập hợp $C$. Khi tay các em chạm nút lọc áo khoác có Freeship nhưng không lấy màu trắng, con chip máy chủ thực chất không hề \"đọc chữ\" như con người, mà nó thực thi tức khắc phép toán tập hợp $(A \\cap B) \\setminus C$! Toàn bộ ngôn ngữ truy vấn cơ sở dữ liệu SQL của Google, Facebook hay ngân hàng số đều chạy bằng giao ($\\cap$), hợp ($\\cup$) và hiệu ($\\setminus$) mà các em sắp làm chủ hôm nay!",
+        "tip": "Liên hệ gần gũi với thói quen mua sắm online giúp học sinh thấy Toán học cực kỳ thiết thực, rồi chuyển mượt: *\"Để hiểu cỗ máy dữ liệu gom nhóm từng đối tượng $x \\in A$ và kết hợp các tập hợp như thế nào, thầy trò mình bắt đầu từ khái niệm mở đầu: Tập hợp là gì?\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "10-03",
+    "grade": "Toán 10",
+    "chapter": "Chương II. Bất phương trình và hệ bất phương trình bậc nhất hai ẩn",
+    "lessonTitle": "Bài 3: Bất phương trình bậc nhất hai ẩn",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách $100.000$ đồng đi căn-tin: Bao nhiêu kịch bản mua trà sữa và bánh mì?",
+        "duration": "4 phút",
+        "props": "Tờ tiền $100.000$ đồng (hoặc vẽ nhanh ly trà sữa $25\\text{k}$ và ổ bánh mì $15\\text{k}$ trên bảng).",
+        "script": "Giờ ra chơi hôm nay, thầy đưa cho lớp trưởng đúng một tờ $100.000$ đồng chạy xuống căn-tin mua $x$ ly trà sữa giá $25.000$ đồng/ly và $y$ ổ bánh mì giá $15.000$ đồng/ổ khao tổ trực nhật. Ở lớp 9, bài toán luôn ép các em phải tiêu **vừa hết sạch** $100.000$ đồng để lập phương trình $25x + 15y = 100$. Nhưng ngoài đời thực, cô bán hàng chỉ cần tổng tiền các em mua **không vượt quá** tờ tiền trên tay, tức là $25x + 15y \\le 100$! Nào, cả lớp đọc nhanh cho thầy vài cặp $(x; y)$ mua được mà không bị thiếu tiền: $(2; 2)$ hết $80\\text{ nghìn}$ — dư sức! $(1; 4)$ hết $85\\text{ nghìn}$ — hợp lệ luôn! Còn $(3; 3)$ hết $120\\text{ nghìn}$ — thiếu tiền rồi! Nếu $x, y$ là hai đại lượng thực bất kỳ, hàng vạn cặp nghiệm $(x; y)$ ấy sẽ phủ thành hình gì trên mặt phẳng tọa độ $Oxy$?",
+        "tip": "Ghi nhanh các cặp đúng màu xanh, cặp sai màu đỏ lên bảng để học sinh cảm nhận trực tiếp khái niệm \"cặp nghiệm $(x_0; y_0)$\", rồi chốt vào định nghĩa đầu tiên: *\"Hệ thức $25x + 15y \\le 100$ vừa xuất hiện chính là một Bất phương trình bậc nhất hai ẩn — ta vào ngay Định nghĩa mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Đường biên giới trên bản đồ Descartes và Tuyệt chiêu \"Điểm trinh sát\"",
+        "duration": "4 phút",
+        "props": "Vẽ hệ trục tọa độ $Oxy$ và một đường thẳng $d$ cắt chéo bảng chia bảng thành hai miền rõ rệt.",
+        "script": "Thế kỷ 17, khi René Descartes phát minh ra hệ trục tọa độ $Oxy$, ông đã biến mỗi đường thẳng $d: ax + by = c$ thành một \"hàng rào biên giới\" kéo dài vô tận, chia mặt phẳng thành đúng **hai vùng lãnh thổ** đối diện nhau. Suốt những năm cấp 2, các em mới chỉ tập đi thăng bằng *trên đúng sợi dây biên giới* $ax + by = c$ ấy thôi! Nhưng các nhà toán học đặt câu hỏi táo bạo hơn: toàn bộ vùng đất mênh mông bên trái hàng rào và vùng đất bên phải hàng rào ẩn chứa quy luật đại số gì? Điều kỳ diệu là không cần thử cả vạn điểm, chỉ cần cử duy nhất **một điểm trinh sát** — thường là gốc tọa độ $O(0; 0)$ — bước vào thử phép tính, ta lập tức biết ngay nửa mặt phẳng nào là \"miền đất nghiệm\"!",
+        "tip": "Hình ảnh \"hàng rào biên giới $d$\" và \"điểm trinh sát $O(0; 0)$\" giúp học sinh nhớ quy tắc biểu diễn miền nghiệm cực nhanh và không bao giờ nhầm bờ; dẫn thẳng vào bài: *\"Để chinh phục hai miền lãnh thổ ấy, trước tiên ta định nghĩa chính xác Bất phương trình bậc nhất hai ẩn dạng $ax + by < c$!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú lừa kinh điển: \"Dấu lớn hơn ($>$) thì miền nghiệm chắc chắn nằm phía trên!\"",
+        "duration": "3 - 4 phút",
+        "props": "Viết to bất phương trình $2x - 3y > 6$ kèm đường thẳng bờ $2x - 3y = 6$ lên giữa bảng.",
+        "script": "Thầy khảo sát trực giác cả lớp trong $10$ giây với bất phương trình trên bảng: $2x - 3y > 6$. Có một \"mẹo truyền miệng\" nhiều anh chị khóa trên hay rỉ tai nhau: *\"Thấy dấu lớn hơn ($>$) thì tô miền nghiệm ở nửa PHÍA TRÊN đường thẳng, dấu nhỏ hơn ($<$) thì tô PHÍA DƯỚI!\"*. Ai tin mẹo này giơ tay nào? Khá nhiều cánh tay đấy! Ta kiểm chứng ngay bằng điểm $A(0; 5)$ nằm tít phía trên trục tung nhé: thay $x = 0, y = 5$ vào vế trái ta được $2 \\cdot 0 - 3 \\cdot 5 = -15 > 6$ — Sai bét! Trong khi điểm $B(0; -5)$ nằm tuốt phía dưới lại cho $-3 \\cdot (-5) = 15 > 6$ — Đúng hoàn toàn! Tại sao dấu $>$ mà nghiệm lại tụ hết xuống nửa dưới? Thủ phạm chính là dấu âm của hệ số $b = -3$ đã lật ngược mặt phẳng!",
+        "tip": "Khoảnh khắc $-15 > 6$ (vô lý) sẽ dập tắt hoàn toàn thói quen học vẹt nhìn dấu đoán trên/dưới của học sinh; từ đó chốt mượt mà: *\"Trực giác mắt thường rất dễ mắc bẫy, vì vậy chúng ta cần nắm vững khái niệm Bất phương trình bậc nhất hai ẩn và quy tắc xác định nghiệm chuẩn xác ngay từ đầu bài!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Hàng rào ảo Geofencing của Drone giao hàng & Bài toán giới hạn pin bay",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh sơ đồ trạm điều khiển Drone tại $O(0; 0)$ và vạch ranh giới cấm bay gần sân bay.",
+        "script": "Các em biết những chiếc máy bay không người lái (Drone) giao hàng tự động của Amazon hay thiết bị bay quay phim Flycam hiện nay làm sao để không vô tình bay lạc vào đường băng sân bay quân sự không? Các kỹ sư hàng không lập trình sẵn trong con chip điều khiển một \"bức tường vô hình\" gọi là công nghệ **Geofencing** (hàng rào địa lý). Trên bản đồ số hóa $Oxy$, ranh giới an toàn được nạp bằng bất phương trình bậc nhất $ax + by < c$. Đồng thời, viên pin trên Drone tiêu tốn $3\\%$ mỗi km bay ngược gió ($x$) và $1,5\\%$ mỗi km bay xuôi gió ($y$); để chừa tối thiểu $20\\%$ pin hạ cánh khẩn cấp, máy tính liên tục khóa điều kiện $3x + 1,5y \\le 80$! Cứ mỗi phần nghìn giây, tọa độ $(x; y)$ thỏa mãn bất phương trình thì đèn xanh, chạm vạch là Drone tự động lùi lại!",
+        "tip": "Khơi dậy hứng thú liên môn Tin học – Hàng không hiện đại, sau đó kết nối trực tiếp vào định nghĩa SGK: *\"Ngôn ngữ toán học đứng sau hàng rào ảo thông minh ấy có cấu trúc tổng quát ra sao? Thầy trò ta cùng mở Bài 3: Bất phương trình bậc nhất hai ẩn!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "10-04",
+    "grade": "Toán 10",
+    "chapter": "Chương II. Bất phương trình và hệ bất phương trình bậc nhất hai ẩn",
+    "lessonTitle": "Bài 4: Hệ bất phương trình bậc nhất hai ẩn",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Bản đồ kho báu và $3$ nhát phấn gạch bỏ \"vùng đất cấm\"",
+        "duration": "4 phút",
+        "props": "Phấn 3 màu (trắng, vàng, đỏ) thực hiện gạch chéo lần lượt trên hệ trục tọa độ $Oxy$ giữa bảng.",
+        "script": "Ở Bài 3, mỗi bất phương trình cho ta một nửa mặt phẳng. Hôm nay cả lớp cùng giải mã một bản đồ kho báu có **ba mật thư khóa chồng lên nhau** nhé! Nhìn lên hệ trục $Oxy$: Mật thư số $1$ báo $x \\ge 0$ — thầy gạch bỏ nửa bên trái trục tung! Mật thư số $2$ báo $y \\ge 0$ — thầy gạch bỏ tiếp nửa bên dưới trục hoành! Mật thư số $3$ báo $x + y \\le 4$ — thầy gạch bỏ nốt vùng phía ngoài đường thẳng $x + y = 4$! Cả lớp quan sát xem: sau ba nhát gạch dứt khoát bằng ba màu phấn, phần bảng sạch duy nhất còn sót lại có hình gì? Một **miền tam giác vuông** gọn gàng! Việc buộc cặp số $(x; y)$ thỏa mãn đồng thời nhiều điều kiện như vậy đưa ta tới khái niệm mới hôm nay!",
+        "tip": "Thao tác gạch bỏ vùng sai (chừa lại miền đúng sạch trắng ở giữa) là kỹ năng sống còn giúp hình vẽ không bị rối nát khi giao 3–4 nửa mặt phẳng; chốt ngay vào mục 1 SGK: *\"Tập hợp các điều kiện đồng thời vừa rồi chính là một Hệ bất phương trình bậc nhất hai ẩn — chúng ta vào phần 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Leonid Kantorovich, Nhà máy gỗ dán thời chiến và Giải Nobel Kinh tế duy nhất",
+        "duration": "4 - 5 phút",
+        "props": "Vẽ nhanh một miền đa giác lồi tứ giác $ABCD$ trên bảng và khoanh tròn nổi bật 4 đỉnh góc.",
+        "script": "Giải Nobel danh giá vốn không có hạng mục Toán học, thế nhưng năm 1975 nhà toán học Liên Xô **Leonid Kantorovich** đã bước lên bục nhận giải Nobel Kinh tế! Câu chuyện bắt đầu năm 1939 tại một nhà máy gỗ dán ở Leningrad: ban giám đốc đau đầu vì có $8$ loại máy bóc gỗ năng suất khác nhau, lượng gỗ, keo dán và giờ công đều bị giới hạn ngặt nghèo — phân bổ thế nào để sản lượng đạt tối đa? Khi Kantorovich viết mọi giới hạn nguyên liệu thành một hệ bất phương trình bậc nhất, ông phát hiện miền phương án khả thi ghép thành một khối đa diện lồi; và định lý chấn động của ông chỉ ra rằng: **giá trị tối ưu luôn nằm ngay tại một trong các đỉnh nhọn ở góc**, không bao giờ nằm lơ lửng ở giữa!",
+        "tip": "Câu chuyện giải Nobel tạo động lực cực lớn vì cho học sinh thấy trước ý nghĩa của việc tìm tọa độ các đỉnh đa giác miền nghiệm; dẫn dắt mượt mà: *\"Hôm nay chúng ta sẽ học chính công cụ đoạt giải Nobel ấy qua Bài 4: Hệ bất phương trình bậc nhất hai ẩn!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Nghịch lý Xưởng bánh Trung thu: Sao không dồn $100\\%$ vốn làm loại bánh lãi cao nhất?",
+        "duration": "4 phút",
+        "props": "Viết nhanh bảng so sánh lên góc bảng: Bánh nướng lãi $50\\text{k}$/hộp | Bánh dẻo lãi $35\\text{k}$/hộp.",
+        "script": "Mùa Trung thu tới, gia đình bạn An mở xưởng làm hai dòng bánh: mỗi hộp Bánh nướng bán lãi $50.000$ đồng, còn mỗi hộp Bánh dẻo chỉ lãi $35.000$ đồng. Thầy hỏi nhanh các \"nhà kinh doanh tương lai\" lớp 10: muốn thu về tổng tiền lãi cao nhất mỗi ngày, có phải cứ dồn toàn bộ bột đường làm $100\\%$ Bánh nướng, dẹp luôn Bánh dẻo không? Rất nhiều bạn gật đầu cái rụp vì $50$ lớn hơn $35$ rõ rệt! Nhưng coi chừng sập bẫy thực tế nhé: mỗi mẻ Bánh nướng chiếm lò nướng suốt $45$ phút mà lò chỉ chạy tối đa $12$ tiếng/ngày; nếu chỉ làm Bánh nướng thì lò cháy công suất rất sớm trong khi $40\\text{ kg}$ đường và nhân đậu xanh trong kho nằm đắp chiếu lãng phí! Phối hợp khéo cả $x$ hộp nướng lẫn $y$ hộp dẻo mới chạm đỉnh lợi nhuận!",
+        "tip": "Phá vỡ tư duy tuyến tính đơn biến \"cái gì lãi to thì làm tất\" của học sinh, làm nổi bật sự kiềm chế lẫn nhau giữa nhiều điều kiện ràng buộc, rồi chốt: *\"Để giải bài toán cân đối nhiều nguồn lực giới hạn cùng lúc, Toán học trang bị cho ta Hệ bất phương trình bậc nhất hai ẩn!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "AI thiết kế thực đơn Olympic & Thuật toán điều phối đội bay hàng không",
+        "duration": "3 - 4 phút",
+        "props": "Ghi nhanh 3 ngưỡng dinh dưỡng mẫu lên bảng: $\\text{Protein} \\ge 45\\text{ g}$, $\\text{Tinh bột} \\ge 70\\text{ g}$, $\\text{Chất béo} \\le 15\\text{ g}$.",
+        "script": "Trước mỗi kỳ Thế vận hội Olympic, phần mềm trí tuệ nhân tạo dinh dưỡng phải thiết kế khẩu phần ăn từng bữa gồm $x$ trăm gam ức gà và $y$ trăm gam yến mạch cho vận động viên bơi lội sao cho vượt qua một \"ma trận điều kiện\" cực gắt: lượng đạm $\\ge 45\\text{ g}$ để phục hồi cơ bắp, tinh bột $\\ge 70\\text{ g}$ để nạp năng lượng, tổng chất béo $\\le 15\\text{ g}$ để giữ thể trạng săn chắc, tổng khối lượng bữa ăn $\\le 500\\text{ g}$ để không tức bụng khi xuống hồ, đồng thời chi phí hoặc lượng calo dư thừa phải nhỏ nhất! Ở quy mô lớn hơn, các hãng hàng không như Vietnam Airlines dùng chính hệ hàng nghìn bất phương trình bậc nhất để xếp lịch bay tiết kiệm hàng triệu lít nhiên liệu mỗi năm. Tất cả đều khởi nguồn từ bài học hôm nay của các em!",
+        "tip": "Nhấn mạnh các từ khóa thực tế \"tối thiểu\" ($\\ge$), \"tối đa\" ($\\le$), \"không vượt quá\" ($\\le$) để học sinh quen dịch đề toán thực tiễn sang ký hiệu đại số, rồi mở ngay mục 1: *\"Vậy hệ bất phương trình bậc nhất hai ẩn có dạng tổng quát và nghiệm hiểu thế nào, ta vào phần 1!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "10-05",
+    "grade": "Toán 10",
+    "chapter": "Chương III. Hệ thức lượng trong tam giác",
+    "lessonTitle": "Bài 5: Giá trị lượng giác của một góc từ $0^\\circ$ đến $180^\\circ$",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Chiếc thước mở quá góc vuông: Khi câu thần chú \"Tìm sin lấy đối chia huyền\" bất lực!",
+        "duration": "4 phút",
+        "props": "Đặt cây thước gỗ dài của giáo viên tựa trên mép bàn làm tia quay mở góc từ $0^\\circ$ đến $180^\\circ$.",
+        "script": "Cả lớp nhìn cây thước gỗ trên mép bàn giáo viên nhé! Khi thầy nâng thước tạo góc nhọn $\\alpha = 30^\\circ$ hay $60^\\circ$, các em đọc vanh vách câu thơ nằm lòng suốt năm lớp 9: *\"Tìm sin lấy đối chia huyền, côsin hai cạnh kề huyền chia nhau\"* vì ta luôn hạ được đường vuông góc ghép thành một tam giác vuông. Nhưng bây giờ nhìn kỹ tay thầy này: thầy mở cây thước vượt qua cột mốc thẳng đứng $90^\\circ$, ngả hẳn sang phía bên trái tạo thành góc tù $\\alpha = 135^\\circ$! Thầy thách cả lớp lên bảng vẽ được một **tam giác vuông** nào mà chứa góc nhọn bên trong bằng $135^\\circ$ đấy! Tổng ba góc tam giác chỉ vỏn vẹn $180^\\circ$, đã có một góc vuông $90^\\circ$ thì lấy đâu ra chỗ cho góc $135^\\circ$ nữa! Chẳng lẽ lên THPT, góc tù $135^\\circ$ hay góc bẹt $180^\\circ$ bị... tước quyền có $\\sin, \\cos$?",
+        "tip": "Tạo xung đột nhận thức trực diện với định nghĩa tỉ số lượng giác trong tam giác vuông ở THCS, rồi vẽ ngay nửa đường tròn đơn vị lên bảng và chốt: *\"Tam giác vuông đã quá chật hẹp rồi! Hôm nay Toán 10 mở ra một sân khấu mới rộng lớn hơn mang tên Nửa đường tròn đơn vị!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Vòm trời đêm của các nhà thiên văn cổ đại và Ý tưởng thu nhỏ bầu trời về bán kính $R = 1$",
+        "duration": "4 phút",
+        "props": "Vẽ nửa vòm tròn tượng trưng bầu trời từ chân trời Đông ($0^\\circ$), đỉnh đầu ($90^\\circ$) sang chân trời Tây ($180^\\circ$).",
+        "script": "Hơn $2.000$ năm trước, khi nhà thiên văn học Hy Lạp Hipparchus ngước nhìn bầu trời đêm để lập bản đồ sao, ông đứng ở tâm $O$ mặt đất quan sát hai ngôi sao: một ngôi sao vừa mọc ở sát chân trời hướng Đông và một ngôi sao khác đang lặn dần về phía chân trời hướng Tây, hợp với mắt người quan sát một góc tù tới $140^\\circ$! Nếu lượng giác chỉ giam mình trong những mảnh ruộng tam giác vuông dưới mặt đất thì nhân loại không bao giờ tính được quỹ đạo các hành tinh trên vòm trời $180^\\circ$. Các nhà toán học thế kỷ 17–18 đã hoàn thiện một cú đột phá tuyệt đẹp: thu nhỏ toàn bộ vòm trời thành **nửa đường tròn đơn vị** có bán kính đúng bằng $1$ đặt trên hệ trục $Oxy$, biến độ cao ngôi sao thành $\\sin\\alpha$ và vị trí ngang thành $\\cos\\alpha$!",
+        "tip": "Hình ảnh \"độ cao là tung độ $y_0 = \\sin\\alpha$, vị trí ngang là hoành độ $x_0 = \\cos\\alpha$\" giúp học sinh nhớ định nghĩa lượng giác trên nửa đường tròn đơn vị trọn đời mà không bao giờ tráo nhầm $\\sin$ với $\\cos$!"
+      },
+      {
+        "type": "trap",
+        "title": "Cú sốc máy tính Casio: Tại sao độ dài luôn dương mà $\\cos 120^\\circ$ lại ra $-0,5$?",
+        "duration": "3 - 4 phút",
+        "props": "Máy tính cầm tay Casio/Vinacal trên tay giáo viên, yêu cầu cả lớp cùng rút máy tính bấm trực tiếp.",
+        "script": "Cả lớp lấy máy tính cầm tay ra làm cùng thầy một phép thử $5$ giây nhé! Chuyển máy về đơn vị độ (**D**), bấm cho thầy $\\cos(120^\\circ)$ rồi ấn phím bằng! Đọc thật to con số hiện trên màn hình nào: **$-0,5$**! Khoan đã, máy tính cả lớp có bị lỗi chip đồng loạt không các em? Suốt năm lớp 9, các em được học $\\cos$ bằng cạnh kề chia cạnh huyền — độ dài đoạn thẳng dương chia độ dài đoạn thẳng dương thì đời nào lại nảy ra **dấu trừ**? Hấp dẫn hơn nữa, các em bấm tiếp $\\sin(120^\\circ)$ xem sao: kết quả lại dương $\\frac{\\sqrt{3}}{2} \\approx 0,866$! Tại sao cùng một góc tù $120^\\circ$ mà anh chàng $\\sin$ vẫn mang dấu dương, còn anh chàng $\\cos$ lại bất ngờ đảo sang dấu âm? Bí mật của dấu trừ ấy sẽ lộ diện ngay trong $3$ phút tới!",
+        "tip": "Cho học sinh tự tay bấm máy thấy số $-0,5$ tạo ấn tượng thị giác cực mạnh; từ câu hỏi \"vì sao $\\cos$ âm mà $\\sin$ dương\", dẫn thẳng vào việc gắn điểm $M(x_0; y_0)$ sang góc phần tư thứ hai (nơi $x_0 < 0, y_0 > 0$) ở Mục 1 SGK!"
+      },
+      {
+        "type": "tech",
+        "title": "Khớp cánh tay Robot hàn xe điện & Quỹ đạo tấm pin Mặt Trời tự xoay",
+        "duration": "3 - 4 phút",
+        "props": "Giáo viên dùng cánh tay và khuỷu tay gập – duỗi từ $0^\\circ$ sang $150^\\circ$ mô phỏng cánh tay Robot công nghiệp.",
+        "script": "Hãy nhìn vào dây chuyền sản xuất tự động của nhà máy ô tô điện hiện đại: một cánh tay Robot dài $R = 1\\text{ m}$ gắn cố định khớp xoay tại gốc $O$, có nhiệm vụ gắp linh kiện bên phải (ứng với góc $30^\\circ$) rồi vươn ngược qua đầu trục sang phía bên trái ở góc tù $\\alpha = 150^\\circ$ để chấm mối hàn chính xác tới phần mười milimét! Bộ vi xử lý điều khiển động cơ servo không thể ngồi kẻ từng tam giác vuông cho mỗi góc quay, mà nó dùng duy nhất bộ công thức tọa độ $x = R\\cos\\alpha$ và $y = R\\sin\\alpha$ cho toàn bộ dải góc từ $0^\\circ$ đến $180^\\circ$. Chính nhờ $\\cos 150^\\circ$ mang giá trị âm mà con chip nhận biết tức khắc đầu hàn đã vượt qua trục thẳng đứng sang miền tọa độ âm bên trái! Công nghệ thông minh đó vận hành bằng chính bài học hôm nay!",
+        "tip": "Kết nối mượt mà giữa góc quay cơ học liên tục $[0^\\circ; 180^\\circ]$ với tọa độ $(x_0; y_0)$ trên nửa đường tròn đơn vị, chốt ngay: *\"Vậy với mỗi góc $\\alpha$ từ $0^\\circ$ đến $180^\\circ$, các giá trị lượng giác được định nghĩa chính xác như thế nào? Ta vào Mục 1!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "10-06",
+    "grade": "Toán 10",
+    "chapter": "Chương III. Hệ thức lượng trong tam giác",
+    "lessonTitle": "Bài 6: Hệ thức lượng trong tam giác",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách bắc cầu qua hồ sâu: Đo khoảng cách mà không ai được lội xuống nước!",
+        "duration": "4 phút",
+        "props": "Vẽ trên bảng một hồ nước rộng chắn giữa hai mố cầu $B, C$ và một mốc ngắm $A$ trên bờ đất khô.",
+        "script": "Giả sử lớp 10 của chúng ta được giao nhiệm vụ khảo sát thực địa để xây một cây cầu đi bộ nối hai bờ $B$ và $C$ của một hồ nước rất sâu. Kẹt một nỗi: không chiếc thước cuộn nào căng nổi qua mặt hồ, thuyền cũng chưa có, vậy làm sao biết chính xác khoảng cách $BC = a$ dài bao nhiêu mét để đặt đúc dầm cầu? Một bạn kỹ sư nhí hiến kế: chọn một gốc cây $A$ trên bãi cỏ khô ráo nhìn thông suốt sang cả $B$ lẫn $C$; ta đi bộ trên bờ đo dễ dàng đoạn $AB = c$, đoạn $AC = b$, rồi đặt giác kế tại $A$ ngắm đo góc kẹp $\\widehat{BAC} = A$. Nhưng ngặt nỗi góc $A$ đo được lại là $72^\\circ$ chứ **không hề vuông**! Chỉ với hai cạnh và góc xen giữa của một tam giác thường, liệu Toán học có tính xuyên qua mặt hồ được không?",
+        "tip": "Đây đúng là bài toán mở đầu kinh điển gắn liền với thực tế trắc địa của SGK Kết nối tri thức; sau khi học sinh đoán hướng giải (kẻ đường cao chia thành tam giác vuông), chốt ngay: *\"Các nhà toán học đã đúc kết sẵn phép kẻ đường cao ấy thành một vũ khí siêu hạng mang tên Định lí Côsin — ta vào Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Al-Kashi — Nhà thiên văn Ba Tư \"vá lỗ hổng\" $2.000$ năm của Định lí Pythagore",
+        "duration": "4 phút",
+        "props": "Viết thật to đẳng thức $a^2 = b^2 + c^2$ lên bảng rồi điền thêm dấu $?$ màu đỏ vào phía sau.",
+        "script": "Nhìn lên bảng thấy $a^2 = b^2 + c^2$, chắc chắn $100\\%$ các em nhận ra ngay Định lí Pythagore huyền thoại! Suốt gần hai thiên niên kỷ, nhân loại tôn sùng công thức này, nhưng nó lại mang một nhược điểm chí mạng: chỉ cần người thợ xây đặt lệch góc vuông $90^\\circ$ đi đúng $1^\\circ$ thành $89^\\circ$ hay $91^\\circ$, đẳng thức $a^2 = b^2 + c^2$ lập tức sụp đổ hoàn toàn! Chẳng lẽ với hàng tỷ tam giác nhọn và tam giác tù ngoài tự nhiên, ta đành bó tay? Mãi đến thế kỷ 15 tại đài thiên văn Samarkand tráng lệ, nhà toán học Ba Tư **Jamshid al-Kashi** đã tìm ra \"mảnh ghép còn thiếu\" gắn thêm vào đuôi công thức Pythagore là $-2bc\\cos A$, hợp nhất mọi tam giác vào một quy luật duy nhất! Ở nước Pháp hôm nay, sách giáo khoa vẫn trang trọng gọi Định lí Côsin là *Định lí Al-Kashi*!",
+        "tip": "Cho học sinh thử nhẩm ngay khi $A = 90^\\circ$ thì $\\cos 90^\\circ = 0$ nên phần đuôi $-2bc\\cos A$ biến mất, trả lại đúng Pythagore $a^2 = b^2 + c^2$ — học sinh sẽ trầm trồ vì sự kế thừa tuyệt đẹp của Toán học!"
+      },
+      {
+        "type": "trap",
+        "title": "Cái bẫy phản xạ \"$3 - 4 - 5$\": Khi mở rộng góc kẹp, cạnh thứ ba vọt lên bao nhiêu?",
+        "duration": "3 - 4 phút",
+        "props": "Hai cây thước có độ dài tỉ lệ $3$ và $4$ ghép đầu mút tại $A$, khép mở góc từ $60^\\circ$ sang $120^\\circ$.",
+        "script": "Thầy đố phản xạ nhanh cả lớp trong $3$ giây nhé: Cho tam giác $ABC$ có cạnh $AC = 3\\text{ m}$ và cạnh $AB = 4\\text{ m}$, hỏi cạnh $BC$ dài bao nhiêu mét? Đấy, thầy vừa nghe ít nhất năm bạn buột miệng hô to *\"Bằng $5\\text{ m}$ ạ!\"*! Chậm lại một nhịp nào: đề bài của thầy có chữ nào nói tam giác $ABC$ vuông tại $A$ đâu! Hãy nhìn hai cây thước dài $3$ và $4$ trên tay thầy: chỉ tại góc vuông $90^\\circ$ khoảng cách hai đầu mút mới bằng $5$; nếu thầy khép hẹp góc $A$ xuống $60^\\circ$, hai đầu mút co gần nhau chỉ còn $\\sqrt{13} \\approx 3,6\\text{ m}$; ngược lại nếu thầy mở toạc góc $A$ thành góc tù $120^\\circ$, khoảng cách vọt lên tới $\\sqrt{37} \\approx 6,08\\text{ m}$! Đại lượng nào đóng vai \"lò xo điều chỉnh\" sự co giãn ấy?",
+        "tip": "Thao tác khép – mở hai cây thước giúp học sinh thấy bằng mắt thường sự tăng giảm của cạnh đối diện theo góc $A$ (và dấu âm của $\\cos 120^\\circ$ biến $-2bc\\cos A$ thành phép cộng!), từ đó bước thẳng vào phát biểu Định lí Côsin ở Mục 1."
+      },
+      {
+        "type": "tech",
+        "title": "Định vị cuộc gọi khẩn cấp qua trạm phát sóng 5G & Hải đồ cứu nạn trên biển",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ sơ đồ 2 trạm thu phát sóng $A, B$ cách nhau $4\\text{ km}$ cùng bắt tín hiệu chiếc điện thoại tại $C$.",
+        "script": "Một người đi leo núi gặp sương mù dày đặc bị lạc đường, điện thoại cạn pin GPS chỉ còn thực hiện được duy nhất một cuộc gọi cứu hộ khẩn cấp $114$. Làm sao đội cứu hộ xác định được vị trí người gặp nạn giữa rừng sâu? Ngay khoảnh khắc cuộc gọi kết nối, hai trạm phát sóng viễn thông 5G đặt tại hai đỉnh đồi $A$ và $B$ (đã biết trước khoảng cách $AB = 4\\text{ km}$ trên bản đồ số) sẽ đo chính xác góc hướng sóng truyền tới là góc $\\widehat{CAB}$ và góc $\\widehat{CBA}$ nhờ hệ thống ăng-ten mảng pha. Hai góc và một cạnh tạo thành một tam giác thường $ABC$ khổng lồ trên không trung! Chỉ trong phần trăm giây, thuật toán **Tam giác đạc (Triangulation)** dùng Định lí Sin và Định lí Côsin sẽ khóa chặt tọa độ điểm $C$ để trực thăng cất cánh cứu người!",
+        "tip": "Liên hệ công nghệ viễn thông cứu hộ thực tế tạo cảm hứng mạnh mẽ cho toàn bộ Chương III, sau đó chốt chuyển vào bài: *\"Những công thức vàng giúp giải trọn vẹn mọi yếu tố cạnh và góc của tam giác thường nằm trong Bài 6: Hệ thức lượng trong tam giác!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "10-07",
+    "grade": "Toán 10",
+    "chapter": "Chương IV. Vectơ",
+    "lessonTitle": "Bài 7: Các khái niệm mở đầu",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Trò chơi \"Giải cứu kho báu $3$ bước chân\": Thiếu hướng đi là đâm sầm vào tường!",
+        "duration": "3 - 4 phút",
+        "props": "Đặt một hộp bút làm \"kho báu\" trên bàn đầu, mời 1 học sinh lên đứng giữa bục giảng nhận lệnh.",
+        "script": "Thầy mời một bạn dũng cảm bước lên giữa bục giảng làm \"nhà thám hiểm\" nhé! Trên bàn đầu kia là kho báu, nhưng thầy chỉ ra đúng một mật lệnh duy nhất: *\"Em hãy đi đúng $3$ bước chân!\"*. Nào, bước đi em! Ơ kìa, sao bạn ấy đứng khựng lại nhìn thầy ngơ ngác thế? À, bạn hỏi: *\"Thưa thầy, bước về phía cửa ra vào, bước xuống cuối lớp hay bước thẳng vào... bảng đen ạ?\"*. Cả lớp thấy chưa: nếu đi sai hướng, đủ $3$ bước chân là bạn ấy đâm sầm trán vào tường ngay! Trong cuộc sống, khi nói cân nặng $52\\text{ kg}$ hay nhiệt độ $36,5^\\circ\\text{C}$, một con số là quá đủ; nhưng khi nói về độ dịch chuyển, vận tốc hay lực kéo, nếu chỉ có **độ lớn** mà thiếu **hướng** thì thông tin hoàn toàn vô nghĩa! Toán học gọi đại lượng mang cả hai yếu tố ấy là gì?",
+        "tip": "Màn tương tác vui nhộn phân biệt cực kỳ sắc nét \"đại lượng vô hướng\" (khối lượng, nhiệt độ) và \"đại lượng có hướng\" (vận tốc, lực, độ dịch chuyển), dẫn thẳng vào dòng đầu tiên của Chương IV – Bài 7: *\"Đó chính là Vectơ — khái niệm mở màn cho cả một chương Hình học hoàn toàn mới!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Những cánh buồm vượt đại dương và Khai sinh ký hiệu mũi tên của Hamilton",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh chiếc thuyền buồm cùng mũi tên gió thổi xuôi và mũi tên dòng hải lưu ngược trên bảng.",
+        "script": "Suốt hàng nghìn năm từ thời Euclid, Hình học cổ điển chỉ quen vẽ những đoạn thẳng \"tĩnh lặng\" không phân biệt đầu đuôi, còn Đại số chỉ cộng trừ những con số trần trụi. Thế nhưng vào kỷ nguyên hàng hải vượt Đại Tây Dương và cách mạng cơ học thế kỷ 19, các nhà bác học đối mặt với một thực tế hóc búa: cùng một cơn gió tốc độ $45\\text{ km/h}$, nếu thổi từ đuôi tàu tới sẽ đẩy con tàu lướt băng băng, nhưng nếu thổi tạt ngang hay ngược mũi lại đánh chìm cả đoàn thuyền! Để mô tả thế giới chuyển động sống động ấy, nhà toán học Ireland **William Rowan Hamilton** đã đưa vào Toán học thuật ngữ *Vector* — bắt nguồn từ tiếng Latinh *vehere* nghĩa là *\"mang đi, dịch chuyển\"* — biến đoạn thẳng tĩnh thành một mũi tên mang linh hồn của hướng chuyển động!",
+        "tip": "Giải nghĩa gốc từ *Vector* (\"dịch chuyển từ $A$ đến $B$\") giúp học sinh tự nhiên khắc sâu vai trò của điểm đầu $A$ và điểm cuối $B$ trong ký hiệu $\\overrightarrow{AB}$ khi bước vào Định nghĩa đầu tiên của SGK."
+      },
+      {
+        "type": "trap",
+        "title": "Cái bẫy $9$ năm phổ thông: Đoạn thẳng $AB$ trùng $BA$, sao $\\overrightarrow{AB}$ lại khác hẳn $\\overrightarrow{BA}$?",
+        "duration": "4 phút",
+        "props": "Vẽ hai chấm tròn Hà Nội ($A$) và Đà Nẵng ($B$) trên bảng kèm hai mũi tên ngược chiều nhau.",
+        "script": "Thầy kiểm tra kiến thức nền $9$ năm cấp 1, cấp 2 của cả lớp nhé: Trên bảng có hai điểm $A$ và $B$, thầy viết *\"đoạn thẳng $AB$\"* và *\"đoạn thẳng $BA$\"* — hai cách viết này chỉ cùng một hình hay hai hình khác nhau? Chắc chắn là một hình duy nhất! Nhưng bây giờ gắn $A$ là sân bay Nội Bài, $B$ là sân bay Đà Nẵng: tấm vé máy bay in hành trình $A \\to B$ và tấm vé in hành trình $B \\to A$ có giống nhau không? Cầm nhầm vé là bay ngược hàng trăm kilômét ngay! Chưa hết đâu: thầy vẽ một mũi tên dài $20\\text{ cm}$ ở góc trái bảng và một mũi tên song song cùng chiều dài $20\\text{ cm}$ ở tận góc phải bảng — đứng rời nhau cả mét mà Toán học lại tuyên bố hai vectơ ấy **bằng nhau**! Tại sao lại kỳ lạ thế?",
+        "tip": "Hai nghịch lý liên tiếp ($\\overrightarrow{AB} \\ne \\overrightarrow{BA}$ dù chung đoạn thẳng, và hai vectơ rời nhau vẫn bằng nhau $\\vec{a} = \\vec{b}$) sẽ cuốn hút học sinh tập trung tuyệt đối vào toàn bộ các khái niệm mở đầu của Bài 7!"
+      },
+      {
+        "type": "tech",
+        "title": "Bản đồ siêu bão Windy.com & Hàng triệu mũi tên trong Đồ họa Game 3D",
+        "duration": "3 - 4 phút",
+        "props": "Mở nhanh giao diện bản đồ gió Windy trên điện thoại (hoặc vẽ trường mũi tên xoáy tâm bão lên bảng).",
+        "script": "Mỗi mùa mưa bão trên Biển Đông, nếu các em mở ứng dụng dự báo thời tiết nổi tiếng **Windy.com**, toàn bộ màn hình điện thoại bừng lên hàng vạn vệt mũi tên chuyển động cuồn cuộn quanh mắt bão: nơi mũi tên dài rực đỏ báo hiệu gió giật cấp $14$, nơi mũi tên ngắn xanh dịu là vùng lặng gió, còn đầu mũi tên chỉ chính xác hướng bão đổ bộ vào đất liền. Không chỉ khí tượng học, trong mọi tựa game 3D các em yêu thích hay kỹ xảo điện ảnh Hollywood, để tính xem tia sáng phản chiếu lên mặt nước góc nào, viên đạn bay lệch gió ra sao, chiếc card đồ họa (GPU) trong máy tính phải xử lý hàng tỷ **Vectơ** trong mỗi giây! Hôm nay, thầy trò mình chính thức chạm tay vào ngôn ngữ quyền năng bậc nhất của Vật lý và Công nghệ hiện đại!",
+        "tip": "Rất hiệu quả để kết nối liên môn Toán – Vật lý 10 (chương Động học cũng đang học độ dịch chuyển và vận tốc ngay đầu năm lớp 10!), sau đó chốt: *\"Vậy một vectơ được định nghĩa, ký hiệu và so sánh phương hướng như thế nào? Chúng ta vào Mục 1 Bài 7!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "10-08",
+    "grade": "Toán 10",
+    "chapter": "Chương IV. Vectơ",
+    "lessonTitle": "Bài 8: Tổng và hiệu của hai vectơ",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thí nghiệm xách balo hai dây trên bục giảng: Sao càng đứng dạng xa tay càng mỏi nhừ?",
+        "duration": "4 phút",
+        "props": "Một chiếc balo học sinh nặng vừa phải (có sách bên trong), mời 2 học sinh cầm mỗi người một quai xách.",
+        "script": "Thầy cần $2$ bạn khỏe tay lên bục giảng làm thí nghiệm Vật lý – Toán học cực vui với chiếc balo đầy sách này! Hiệp $1$: Hai bạn đứng sát cạnh nhau, mỗi người cầm một quai nhấc thẳng đứng chiếc balo lên cao ngang ngực — nhẹ như lông hồng đúng không? Hiệp $2$: Hai bạn lùi xa nhau ra hai đầu bục giảng, kéo căng hai quai balo dang rộng tạo góc tù gần $150^\\circ$ mà vẫn phải giữ chiếc balo ở đúng độ cao cũ! Cả lớp nhìn mặt hai bạn kìa — tay run lên, gồng mỏi nhừ dù chiếc balo chẳng hề nặng thêm một lạng sách nào! Tại sao khi hai lực kéo lệch hướng nhau, phần lớn sức lực lại bị \"triệt tiêu\" sang hai bên, và tại sao chiếc balo luôn cân bằng theo đường chéo ở giữa? Phép cộng kỳ diệu của những mũi tên sẽ giải đáp ngay bây giờ!",
+        "tip": "Trải nghiệm cơ bắp thực tế khiến cả lớp bật cười và cảm nhận sâu sắc Quy tắc hình bình hành trước cả khi vẽ hình; từ đó chuyển sang trường hợp nối tiếp đơn giản nhất ở đầu SGK: *\"Để tìm hợp lực hay tổng độ dịch chuyển ấy, trước tiên ta khám phá Quy tắc ba điểm trong Mục 1: Tổng của hai vectơ!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Con đò vượt sông mùa nước lũ và Quy tắc Hình bình hành của Simon Stevin",
+        "duration": "4 phút",
+        "props": "Vẽ hai bờ sông song song, mũi tên thuyền chèo $\\overrightarrow{AB}$ vuông góc bờ và mũi tên dòng nước $\\overrightarrow{BC}$ xuôi dòng.",
+        "script": "Từ thời cổ đại, những người lái đò qua sông lớn mùa nước lũ đã nhận ra một quy luật bất di bất dịch: nếu bác lái đò giữ mũi thuyền chèo vuông góc từ bến $A$ hướng thẳng sang bến $B$ đối diện với vận tốc $4\\text{ km/h}$, trong khi dòng nước lũ chảy ngang từ $B$ xuôi xuống $C$ với vận tốc $3\\text{ km/h}$, thì con đò không bao giờ cập được bến $B$! Thay vào đó, nó trôi chéo một mạch từ $A$ thẳng tới bến $C$ phía hạ lưu với vận tốc thực tế đúng bằng $5\\text{ km/h}$! Thế kỷ 16–17, nhà bác học Simon Stevin và Isaac Newton đã nâng hiện tượng đời thường ấy thành nguyên lý tổng hợp chuyển động bất hủ: đi từ $A$ sang $B$ rồi dịch chuyển tiếp từ $B$ tới $C$ cho kết quả cuối cùng hệt như nối thẳng từ điểm đầu $A$ đến điểm cuối $C$!",
+        "tip": "Vẽ nối điểm $A \\to B \\to C$ ngay trên sơ đồ dòng sông để hiện hình công thức nối đuôi $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$ cực kỳ tự nhiên, rồi dẫn thẳng vào định nghĩa Tổng của hai vectơ trong SGK."
+      },
+      {
+        "type": "trap",
+        "title": "Cú sốc phá vỡ Số học tiểu học: Khi $3$ \"cộng\" $4$ không bằng $7$, mà bằng $5$ hoặc bằng $1$!",
+        "duration": "3 - 4 phút",
+        "props": "Viết thật lớn lên bảng: $|\\vec{a}| = 3,\\ |\\vec{b}| = 4 \\Rightarrow |\\vec{a} + \\vec{b}| = 7$ (Đúng hay Sai?).",
+        "script": "Từ năm lớp 1 tiểu học, ai cũng thuộc lòng $3 + 4 = 7$. Thế nhưng hôm nay bước chân vào thế giới Vectơ lớp 10, thầy viết lên bảng: Cho vectơ $\\vec{a}$ có độ dài bằng $3$ và vectơ $\\vec{b}$ có độ dài bằng $4$, suy ra vectơ tổng $\\vec{a} + \\vec{b}$ có độ dài bằng $7$ — Đúng hay Sai? Bạn nào gật đầu \"Đúng\" là mất điểm ngay trong $1$ nốt nhạc! Hãy tưởng tượng bạn Minh đi bộ $3\\text{ m}$ về hướng Đông ($\\overrightarrow{AB}$), rồi rẽ vuông góc đi tiếp $4\\text{ m}$ về hướng Bắc ($\\overrightarrow{BC}$): khoảng cách chim bay từ vạch xuất phát $A$ đến đích $C$ chỉ dài đúng $5\\text{ m}$! Thậm chí nếu Minh đi $3\\text{ m}$ hướng Đông rồi quay đầu đi ngược $4\\text{ m}$ hướng Tây, bạn ấy chỉ cách vạch xuất phát đúng $1\\text{ m}$! Tại sao trong phép cộng vectơ, $|\\vec{a} + \\vec{b}|$ lại biến thiên kỳ ảo từ $1$ đến $7$?",
+        "tip": "Khắc sâu sự khác biệt bản chất giữa \"quãng đường vô hướng\" ($3 + 4 = 7$) và \"độ dịch chuyển có hướng\" ($\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$), tạo đà hoàn hảo bước vào Quy tắc ba điểm đầu bài!"
+      },
+      {
+        "type": "tech",
+        "title": "Kỹ thuật \"Drift trên không\" khi máy bay Boeing hạ cánh ngang gió bão (Crosswind)",
+        "duration": "3 - 4 phút",
+        "props": "Dùng chiếc bút bi làm thân máy bay nghiêng mũi chếch gió nhưng di chuyển thẳng dọc mép bàn (đường băng).",
+        "script": "Các em đã bao giờ xem những đoạn clip triệu lượt xem quay cảnh siêu máy bay Boeing 787 hạ cánh giữa cơn giông gió tạt ngang (*Crosswind Landing*) chưa? Nhìn từ đầu đường băng cực kỳ thót tim: thân máy bay không hề hướng thẳng theo vạch sơn trắng mà **xoay chéo nghiêng hẳn một góc $15^\\circ - 20^\\circ$ về phía gió thổi**, trông chẳng khác nào xe đua đang \"drift\" ngang giữa bầu trời, thế mà bánh xe vẫn trượt thẳng tắp dọc tim đường băng! Tại sao cơ trưởng buộc phải bẻ mũi máy bay lệch đi như vậy? Bởi nếu hướng thẳng mũi dọc đường băng, vectơ vận tốc máy bay cộng với vectơ gió ngang sẽ hất văng tàu bay ra bãi cỏ! Máy tính buồng lái phải giải tức thời bài toán **hiệu và tổng hai vectơ** để triệt tiêu độ trôi ngang trước khi chạm đất!",
+        "tip": "Màn minh họa bằng cây bút trượt dọc mép bàn cực kỳ sinh động và hiện đại, giúp học sinh thấy ứng dụng sống còn của cả phép cộng lẫn phép trừ vectơ trong Bài 8!"
+      }
+    ]
+  },
+  {
+    "lessonId": "10-09",
+    "grade": "Toán 10",
+    "chapter": "Chương IV. Vectơ",
+    "lessonTitle": "Bài 9: Tích của một vectơ với một số",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Sợi dây chun biến hình: Núm vặn Tăng tốc – Giảm tốc – Cài số lùi của Vectơ!",
+        "duration": "3 - 4 phút",
+        "props": "Một sợi dây chun lớn gắn đầu mũi tên giấy màu đỏ, giữ điểm đầu trên bảng và kéo giãn hai phía.",
+        "script": "Ở bài trước, khi lấy $\\vec{a} + \\vec{a}$, cả lớp dễ dàng đoán ra ta thu được một vectơ cùng hướng với $\\vec{a}$ nhưng dài gấp đôi. Bây giờ các em nhìn sợi dây chun gắn mũi tên biểu diễn vectơ $\\vec{a}$ trên tay thầy nhé! Thầy giữ nguyên phương nằm ngang, kéo căng sợi chun dài gấp $2,5$ lần về cùng phía bên phải; sau đó thả chùng lại chỉ còn $\\frac{1}{2}$ độ dài ban đầu; rồi bất ngờ thầy lật ngoắt đầu mũi tên sang phía bên trái và kéo căng gấp $3$ lần! Các em thấy đấy: chỉ cần nhân vectơ $\\vec{a}$ với một con số thực $k$ bất kỳ như $2,5$, $0,5$ hay số âm $-3$, con số $k$ lập tức biến thành \"hộp số điều khiển\" vừa phóng đại, thu nhỏ độ dài, vừa cài số lùi đảo ngược chiều mũi tên! Quy tắc chính xác của phép nhân ấy là gì?",
+        "tip": "Cho học sinh dự đoán ngay hai trường hợp $k > 0$ (cùng hướng) và $k < 0$ (ngược hướng) cùng độ dài $|k|\\cdot|\\vec{a}|$ ngay từ sợi dây chun co giãn, dẫn thẳng vào Định nghĩa Mục 1 của SGK cực mượt!"
+      },
+      {
+        "type": "story",
+        "title": "Chiếc đòn bẩy của Archimedes và Dòng phương trình gói trọn Trọng tâm tam giác",
+        "duration": "4 phút",
+        "props": "Một miếng bìa cứng cắt hình tam giác bất kỳ đặt thăng bằng hoàn hảo trên đầu ngón trỏ hoặc đầu bút.",
+        "script": "Các em nhìn kỹ nhé: trên tay thầy là một miếng bìa hình tam giác lệch bất kỳ, không cân cũng chẳng đều, thế nhưng thầy đặt nó nằm thăng bằng phăng phắc chỉ trên đúng **một đầu bút nhỏ xíu** mà không hề rơi! Hơn $2.200$ năm trước, nhà bác học vĩ đại **Archimedes** tại thành Syracuse đã dùng nguyên lý đòn bẩy để chứng minh điểm thăng bằng kỳ diệu đó chính là giao điểm ba đường trung tuyến — Trọng tâm $G$ chia trung tuyến theo tỉ số $\\frac{2}{3}$. Ở lớp 7, để chứng minh các tính chất quanh trọng tâm hay ba điểm thẳng hàng, các em phải kẻ thêm hình phụ kín cả trang vở. Nhưng hôm nay, nhờ phép **nhân một vectơ với một số**, toàn bộ bí mật cân bằng của Archimedes sẽ được gói gọn trong một đẳng thức đẹp như thơ: $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$!",
+        "tip": "Màn giữ thăng bằng miếng bìa tam giác trên đầu bút luôn khiến cả lớp ồ lên thích thú; dùng đó làm đòn bẩy giới thiệu sức mạnh đại số hóa hình học của Bài 9!"
+      },
+      {
+        "type": "trap",
+        "title": "Bẫy mất điểm $1$ giây: $0 \\cdot \\vec{a}$ bằng số $0$ hay $\\vec{0}$? Và phép thuật chứng minh thẳng hàng không cần thước!",
+        "duration": "4 phút",
+        "props": "Viết câu hỏi trắc nghiệm bẫy lên bảng: \"$0 \\cdot \\vec{a} = 0$ hay $0 \\cdot \\vec{a} = \\vec{0}$?\" và chấm 3 điểm $A, B, C$ xa nhau.",
+        "script": "Thầy có một câu trắc nghiệm tưởng dễ như ăn kẹo nhưng năm nào kiểm tra giữa kỳ cũng đánh gục một nửa lớp 10: Kết quả của phép nhân số $0$ với vectơ $\\vec{a}$ viết là $0 \\cdot \\vec{a} = 0$ hay $0 \\cdot \\vec{a} = \\vec{0}$? Nhiều bạn quen tay từ cấp 2 *\"số nào nhân với $0$ chẳng bằng số $0$\"* nên khoanh ngay đáp án đầu tiên — và mất điểm tức tưởi! Hãy nhớ kỹ: một con số nhân với một vectơ **không bao giờ biến chất thành con số**, nó bắt buộc phải sinh ra một vectơ! Hấp dẫn hơn nữa: giả sử có ba cột mốc $A, B, C$ cách nhau hàng chục kilômét xuyên qua núi rừng không thể căng dây ngắm thẳng, chỉ cần biến đổi ra $\\overrightarrow{AB} = k\\overrightarrow{AC}$ là ta kết luận đanh thép $A, B, C$ thẳng hàng! Vì sao một con số $k$ lại thay thế được cả cây thước thẳng?",
+        "tip": "Cảnh báo sớm lỗi ký hiệu kinh điển $0 \\cdot \\vec{a} = \\vec{0}$ (thiếu dấu mũi tên trên số $0$) giúp học sinh tránh mất điểm oan, đồng thời gieo câu hỏi lớn dẫn vào Định nghĩa tích của vectơ với một số và điều kiện cùng phương!"
+      },
+      {
+        "type": "tech",
+        "title": "Cử chỉ Pinch-to-Zoom trên màn hình cảm ứng & Đồ họa Vector không bao giờ vỡ nét",
+        "duration": "3 - 4 phút",
+        "props": "Điện thoại thông minh dùng hai ngón tay phóng to / thu nhỏ một logo hoặc bản đồ Google Maps.",
+        "script": "Mỗi ngày các em dùng hai ngón tay chạm và vuốt mở rộng trên màn hình iPhone hay iPad để phóng to (*Pinch-to-Zoom*) bản đồ Google Maps lên gấp $3$ lần, gấp $10$ lần mà con đường và dòng chữ vẫn sắc nét từng chi tiết, không hề bị nhòe vỡ ô vuông! Các kỹ sư phần mềm đã lập trình phép biến hình ấy như thế nào? Khi hai ngón tay các em đặt tâm chạm tại điểm $O$ và kéo giãn hệ số $k = 3$, vi xử lý đồ họa lập tức quét mọi điểm đỉnh $M$ của hình vẽ và biến vectơ $\\overrightarrow{OM}$ thành vectơ mới $\\overrightarrow{OM'} = 3\\overrightarrow{OM}$! Ngay cả trong công nghệ vũ trụ khi tên lửa Falcon 9 của SpaceX phụt lửa hạ cánh ngược, định luật $\\vec{F} = m\\vec{a}$ cũng chính là phép nhân số dương khối lượng $m$ với vectơ gia tốc $\\vec{a}$! Chúng ta cùng khám phá phép toán nền tảng ấy trong Bài 9!",
+        "tip": "Hình ảnh phóng to/thu nhỏ từ tâm $O$ theo tỉ số $\\overrightarrow{OM'} = k\\overrightarrow{OM}$ vừa hiện đại, vừa chuẩn bị trực giác tuyệt vời cho phép vị tự sau này và định nghĩa $k\\vec{a}$ ngay đầu bài học!"
+      }
+    ]
+  },
+  {
+    "lessonId": "10-10",
+    "grade": "Toán 10",
+    "chapter": "Chương IV. Vectơ",
+    "lessonTitle": "Bài 10: Vectơ trong mặt phẳng tọa độ",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Mật mã kho báu trên nền gạch lát sàn lớp học",
+        "duration": "4 phút",
+        "props": "Các viên gạch vuông lát nền lớp học và một hộp phấn màu đặt làm kho báu trên bàn học sinh.",
+        "script": "Các em hãy nhìn xuống những viên gạch vuông lát dưới sàn lớp học của chúng ta nhé! Bây giờ thầy chọn góc chân bàn giáo viên làm điểm xuất phát $O$, quy ước mỗi bước trượt ngang sang phải đúng $1$ viên gạch là vectơ đơn vị $\\vec{i}$, và mỗi bước tiến thẳng xuống cuối lớp đúng $1$ viên gạch là vectơ đơn vị $\\vec{j}$. Thầy vừa đặt hộp phấn màu tại bàn của bạn Minh. Nếu không được chỉ tay mà chỉ được nhắn một mật mã gồm đúng **hai con số** để hướng dẫn một bạn đi từ $O$ tới đúng chỗ hộp phấn, các em sẽ nhắn cặp số nào? À, sang phải $3$ gạch rồi tiến lên $5$ gạch! Vậy mọi mũi tên dịch chuyển bất kỳ trong mặt phẳng liệu có phân tích duy nhất được theo $\\vec{i}$ và $\\vec{j}$ để biến thành một cặp số gọn gàng không?",
+        "tip": "Cho học sinh đếm trực tiếp ô gạch dưới chân để cảm nhận trực quan sự phân tích $\\vec{u} = x\\vec{i} + y\\vec{j}$. Chốt chuyển tiếp: \"Để mã hóa mọi vectơ phẳng thành cặp số đại số chính xác như mật mã vừa rồi, chúng ta cùng khám phá khái niệm đầu tiên: Hệ trục tọa độ $Oxy$ và tọa độ của vectơ!\""
+      },
+      {
+        "type": "story",
+        "title": "Chú ruồi trên trần nhà và giấc mơ hợp nhất Hình – Số của Descartes",
+        "duration": "4 phút",
+        "props": "Phác nhanh khung lưới ô vuông trần nhà và một chấm nhỏ biểu diễn chú ruồi trên bảng.",
+        "script": "Các em có biết ai đã giải cứu nhân loại khỏi cảnh giải Hình học chỉ bằng thước kẻ và compa suốt gần hai thiên niên kỷ không? Năm $1637$, nhà toán học và triết gia Pháp René Descartes nằm dưỡng bệnh trên giường, tình cờ ngước nhìn một chú ruồi đang bò rồi bay đậu từ chỗ này sang chỗ khác trên trần nhà ghép bởi các tấm gỗ vuông. Ông chợt tự hỏi: làm sao mô tả chính xác vị trí và cả hướng bay của chú ruồi cho người khác biết mà không cần vẽ lại trần nhà? Ý tưởng lấy hai mép tường vuông góc làm chuẩn đo khoảng cách đã khai sinh ra **hệ tọa độ Descartes**. Từ khoảnh khắc lịch sử ấy, những mũi tên hình học trừu tượng bỗng biến thành các con số cộng trừ được! Hôm nay, thầy trò mình sẽ tái hiện đúng phát minh vĩ đại đó cho vectơ.",
+        "tip": "Kể chậm rãi đoạn Descartes nhìn trần nhà để học sinh thấy toán học nảy sinh từ sự quan sát tinh tế. Chốt chuyển tiếp: \"Vậy chiếc cầu nối biến một mũi tên hình học thành cặp số của Descartes được định nghĩa chuẩn xác thế nào? Ta vào ngay mục 1: Tọa độ của vectơ đối với hệ trục tọa độ!\""
+      },
+      {
+        "type": "trap",
+        "title": "Cặp số $(3; 4)$ là một điểm đứng yên hay một mũi tên biết đi?",
+        "duration": "4 - 5 phút",
+        "props": "Vẽ hệ trục $Oxy$, điểm $M(3; 4)$ và hai vectơ bằng nhau ở hai góc bảng khác nhau.",
+        "script": "Từ năm lớp $7$, hễ thấy cặp số $(3; 4)$ trên mặt phẳng $Oxy$ là các em chấm ngay một điểm $M$ cố định. Hôm nay thầy vẽ một mũi tên $\\vec{u}$ nằm tuốt ở góc trên bên phải bảng, không hề chạm vào gốc $O$, có độ dời sang phải $3$ đơn vị và đi lên $4$ đơn vị, rồi thầy cũng viết $\\vec{u} = (3; 4)$! Bây giờ thầy bê nguyên mũi tên $\\vec{u}$ đó trượt sang góc trái bảng mà giữ nguyên hướng và độ dài, thầy đố cả lớp: tọa độ của vectơ $\\vec{u}$ lúc này có bị đổi sang cặp số khác không? Rất nhiều anh chị khóa trước đã sập bẫy khi khẳng định \"dời chỗ thì tọa độ phải đổi chứ thầy\"! Theo các em, tọa độ của vectơ đo **vị trí đứng** hay đo **độ dời**, và khi nào tọa độ vectơ trùng khít với tọa độ điểm ngọn?",
+        "tip": "Cho lớp tranh luận nhanh 30 giây giữa hai phe \"đổi\" và \"không đổi\" trước khi giải mã bản chất vectơ tự do. Chốt chuyển tiếp: \"Muốn biết vì sao dời chỗ mà tọa độ vectơ vẫn bất biến, ta hãy đóng đinh định nghĩa tọa độ của một vectơ $\\vec{u} = (x; y) \\Leftrightarrow \\vec{u} = x\\vec{i} + y\\vec{j}$ ngay sau đây!\""
+      },
+      {
+        "type": "tech",
+        "title": "Bên trong cần gạt Joystick điều khiển Drone và nhân vật Game 2D",
+        "duration": "3 - 4 phút",
+        "props": "Hình vẽ minh họa cần gạt điều khiển (joystick) trên tay cầm chơi game hoặc điều khiển flycam.",
+        "script": "Bạn nào từng cầm tay điều khiển bay flycam hoặc chơi game trên điện thoại chắc đều quen với nút gạt tròn **Joystick** ở góc màn hình. Khi ngón cái của em đẩy chéo nút gạt một góc bất kỳ để nhân vật lao chéo lên phía trước, bộ vi xử lý bên trong điện thoại thực chất không hề hiểu khái niệm \"chạy chéo\" theo kiểu con người đâu! Dưới lớp kính cảm ứng là hai cảm biến đo độ lệch vuông góc: một kênh đo mức đẩy ngang theo trục $Ox$ và một kênh đo mức đẩy dọc theo trục $Oy$. Vi xử lý lập tức đọc hai tín hiệu điện đó thành cặp số $(v_x; v_y)$ để tổng hợp vectơ vận tốc $\\vec{v} = v_x\\vec{i} + v_y\\vec{j}$ tới từng khung hình mỗi giây! Vậy làm thế nào toán học chuẩn hóa quy tắc tách và ghép vectơ thần tốc như chip máy tính?",
+        "tip": "Liên hệ trải nghiệm vuốt nút di chuyển trong game mobile giúp học sinh nam lẫn nữ lập tức hào hứng. Chốt chuyển tiếp: \"Nguyên lý điều khiển flycam và đồ họa game đều bắt đầu từ hai vectơ đơn vị vuông góc $\\vec{i}, \\vec{j}$ trong định nghĩa mở đầu Bài 10 hôm nay!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-11",
+    "grade": "Toán 10",
+    "chapter": "Chương IV. Vectơ",
+    "lessonTitle": "Bài 11: Tích vô hướng của hai vectơ",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách kéo cặp sách trên bàn: Tốn sức cực nhiều sao công bằng không?",
+        "duration": "4 phút",
+        "props": "Một chiếc cặp sách khá nặng đặt trên bàn giáo viên và một sợi dây đeo cặp.",
+        "script": "Thầy mời một bạn khỏe nhất lớp lên thử thách cùng chiếc cặp sách này nhé! Lần thứ nhất, em cầm quai kéo xiên một góc $\\alpha$ làm chiếc cặp trượt ngang từ đầu bàn bên này sang đầu bàn bên kia một đoạn $\\vec{d}$. Lần thứ hai, em nhấc căng tay hướng thẳng đứng lên trần nhà tạo góc $90^\\circ$ trong khi thầy đẩy nhẹ cho cặp trượt ngang trên bàn. Cả lớp quan sát kỹ này: ở lần thứ hai, tay bạn ấy mỏi nhừ vì lực kéo $\\vec{F}$ rất lớn và cặp vẫn dời đi đoạn $\\vec{d}$, nhưng lực hướng thẳng lên trời đó đóng góp được bao nhiêu phần trăm vào việc làm cặp tiến về phía trước? Bằng không! Vậy đại lượng toán học nào vừa kết hợp độ lớn $|\\vec{F}|$, độ lớn $|\\vec{d}|$, lại vừa biết \"triệt tiêu\" khi góc $\\alpha = 90^\\circ$?",
+        "tip": "Biểu diễn trực tiếp góc kéo $0^\\circ$, góc nhọn $\\alpha$ và góc $90^\\circ$ để học sinh thấy vai trò quyết định của $\\cos\\alpha$. Chốt chuyển tiếp: \"Để đo chính xác sự tác động hiệu quả giữa hai đại lượng có hướng như lực và độ dời, Toán học định nghĩa góc giữa hai vectơ và tích vô hướng!\""
+      },
+      {
+        "type": "story",
+        "title": "Phép nhân 'lạ đời' của Gibbs: Nhân hai mũi tên lại biến mất sạch phương hướng!",
+        "duration": "4 phút",
+        "props": "Viết đối chiếu phép cộng $\\vec{a} + \\vec{b} = \\vec{c}$ và phép nhân $\\vec{a} \\cdot \\vec{b} = k$ trên bảng.",
+        "script": "Ở những bài trước, khi các em lấy vectơ cộng vectơ thì ra một vectơ; lấy một số nhân với vectơ cũng vẫn ra một vectơ. Thế nhưng vào thập niên $1880$, khi nhà vật lý – toán học người Mỹ Josiah Willard Gibbs xây dựng giải tích vectơ hiện đại tại Đại học Yale để mô tả cơ học và điện từ trường, ông đã đứng trước một nghịch lý thú vị. Trong tự nhiên, lực $\\vec{F}$ có hướng, độ dời $\\vec{d}$ cũng có hướng, nhưng năng lượng hay **công cơ học** $A$ sinh ra khi kéo vật lại chỉ là một con số đo bằng Jun, hoàn toàn không có mũi tên chỉ hướng nào cả! Vì thế, Gibbs đã định nghĩa phép nhân đặc biệt ký hiệu bằng dấu chấm, biến hai vectơ thành một con số thuần túy gọi là **vô hướng**. Phép nhân kỳ lạ ấy vận hành theo quy luật nào?",
+        "tip": "Giải thích rõ chữ \"vô hướng\" nghĩa là \"không còn hướng, chỉ còn con số thực\" giúp học sinh không bao giờ viết nhầm dấu vectơ trên kết quả. Chốt chuyển tiếp: \"Trước khi viết công thức phép nhân lịch sử của Gibbs, ta cần thống nhất cách xác định góc giữa hai vectơ bất kỳ!\""
+      },
+      {
+        "type": "trap",
+        "title": "Tích bằng $0$ nhưng chẳng thừa số nào bằng $0$ — Cú sốc chia tay quán tính cấp hai!",
+        "duration": "4 - 5 phút",
+        "props": "Ghi to hai dòng: $a \\cdot b = 0$ (số thực) và $\\vec{a} \\cdot \\vec{b} = 0$ (vectơ) kèm dấu chấm hỏi lớn.",
+        "script": "Suốt chín năm học phổ thông, các em đã thuộc nằm lòng quy tắc vàng để giải phương trình tích: nếu hai số thực nhân nhau bằng không, tức $a \\cdot b = 0$, thì bắt buộc $a = 0$ hoặc $b = 0$. Hôm nay lên lớp $10$, thầy viết lên bảng đẳng thức tích vô hướng của hai vectơ: $\\vec{a} \\cdot \\vec{b} = 0$. Thầy đố cả lớp, có được phép suy ra ngay $\\vec{a} = \\vec{0}$ hoặc $\\vec{b} = \\vec{0}$ không? Bạn nào gật đầu là vừa bước chân vào cái bẫy lớn nhất chương Vectơ rồi đấy! Trên mặt bảng này có hai mũi tên dài cả mét, rõ ràng khác vectơ-không, nhưng nhân vô hướng với nhau lại ra đúng con số $0$ tròn trĩnh! Chuyện gì đã xảy ra giữa hai mũi tên ấy, và còn một cái bẫy nữa khi nhìn góc giữa hai vectơ nối đuôi nhau là gì?",
+        "tip": "Gài thêm chi tiết hai vectơ nối đuôi trong tam giác đều dễ bị đọc nhầm góc $60^\\circ$ thay vì $120^\\circ$ để tạo ấn tượng cực mạnh. Chốt chuyển tiếp: \"Muốn phá giải trọn vẹn hai cái bẫy nhận thức này, thầy trò mình vào ngay mục 1: Góc giữa hai vectơ và định nghĩa tích vô hướng!\""
+      },
+      {
+        "type": "tech",
+        "title": "Bí mật đổ bóng khuôn mặt 3D trong phim hoạt hình Pixar và thuật toán AI",
+        "duration": "4 phút",
+        "props": "Chiếu đèn flash điện thoại xiên góc vào một quả bóng tròn hoặc nắm tay trên bục giảng.",
+        "script": "Các em nhìn nắm tay thầy dưới ánh đèn flash điện thoại nhé: mặt hướng thẳng về phía đèn thì sáng rực, mặt nghiêng thì sáng mờ, còn phần rìa vuông góc với tia sáng thì tối sẫm lại. Nhưng trong thế giới ảo của phim hoạt hình Pixar hay các tựa game 3D, làm gì có bóng đèn thật nào mà máy tính vẫn tô sáng tối mượt mà cho hàng triệu đa giác mỗi giây? Bí quyết nằm trọn trong **tích vô hướng**! Card đồ họa gắn cho mỗi mảnh bề mặt một vectơ pháp tuyến $\\vec{N}$ và tia sáng một vectơ $\\vec{L}$, rồi tính liên tục tích $\\vec{N} \\cdot \\vec{L}$. Khi hai vectơ cùng hướng, tích đạt cực đại nên điểm ảnh sáng rực; khi vuông góc $90^\\circ$, tích bằng $0$ tạo ngay đường ranh giới bóng tối! Vậy công thức toán học đứng sau kỹ xảo triệu đô này viết cụ thể ra sao?",
+        "tip": "Dùng đèn điện thoại chiếu thật vào quả bóng hoặc hộp phấn chỉ mất 15 giây nhưng hiệu ứng thị giác cực kỳ thuyết phục. Chốt chuyển tiếp: \"Chính công thức tính độ sáng của card đồ họa cũng là định nghĩa mở đầu bài học hôm nay: Tích vô hướng của hai vectơ!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-12",
+    "grade": "Toán 10",
+    "chapter": "Chương V. Các số đặc trưng của mẫu số liệu không ghép nhóm",
+    "lessonTitle": "Bài 12: Số gần đúng và sai số",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Ba cây thước đo cùng một chiếc bàn — Ai mới nắm giữ 'con số sự thật'?",
+        "duration": "4 phút",
+        "props": "Một thước kẻ nhựa $30\\text{ cm}$, một thước cuộn kim loại và chính mặt bàn giáo viên.",
+        "script": "Thầy cần hai bạn tình nguyện lên đo chiều dài mặt bàn giáo viên ngay bây giờ! Bạn thứ nhất đo nối tiếp bằng cây thước nhựa $30\\text{ cm}$ trong hộp bút, đọc kết quả là $120,4\\text{ cm}$. Bạn thứ hai căng thước cuộn kim loại của thợ mộc, đọc ra $120,2\\text{ cm}$. Nếu lát nữa thầy mang máy đo laser chuyên dụng của kỹ sư xây dựng tới bắn, màn hình có thể hiện $120,263\\text{ cm}$! Thầy hỏi cả lớp một câu rất triết học nhé: liệu trên đời này có dụng cụ nào đo được chiều dài **đúng tuyệt đối** đến vô tận chữ số thập phân của mặt bàn này không? Hoàn toàn không! Trong đời sống thực nghiệm, gần như mọi con số đo đạc chỉ là **số gần đúng**. Vậy khi không biết chính xác số đúng $\\bar{a}$, làm sao ta đánh giá được phép đo của mình đáng tin tới mức nào?",
+        "tip": "Nhấn mạnh nghịch lý thực tế: ta thường không biết giá trị đúng tuyệt đối $\\bar{a}$, nên phải khống chế sai số thông qua độ chính xác $d$. Chốt chuyển tiếp: \"Để làm chủ những con số thực tế luôn đi kèm độ lệch ấy, chúng ta bước vào Bài 12: Số gần đúng và sai số!\""
+      },
+      {
+        "type": "story",
+        "title": "Sai lệch $0,000000095$ giây và vụ trượt mục tiêu lịch sử của tên lửa Patriot",
+        "duration": "4 - 5 phút",
+        "props": "Viết phân số $\\frac{1}{10}$ và con số $0,34\\text{ giây} \\to 600\\text{ mét}$ lên góc bảng.",
+        "script": "Nhiều bạn làm bài kiểm tra hay tặc lưỡi: \"Thầy ơi, em làm tròn lệch có xíu xiu ở chữ số cuối thôi mà!\". Hãy nghe câu chuyện có thật đêm $25$ tháng $2$ năm $1991$ để thấy một sai số tí hon đáng sợ nhường nào. Hệ thống phòng không Patriot dùng đồng hồ đếm từng $\\frac{1}{10}$ giây. Trớ trêu thay, số $0,1$ khi đổi sang hệ nhị phân của máy tính lại là số thập phân vô hạn tuần hoàn, bị thanh ghi $24\\text{-bit}$ cắt cụt mất khoảng $0,000000095$ giây mỗi nhịp. Lệch chưa tới một phần chục triệu giây thì đáng gì đâu nhỉ? Thế nhưng sau $100$ giờ bật máy liên tục, sai số tích lũy lên tới $0,34$ giây — đủ để quả tên lửa bay gần gấp năm lần vận tốc âm thanh trượt mục tiêu hơn $600\\text{ m}$! Làm thế nào toán học kiểm soát sai số trước khi nó gây thảm họa?",
+        "tip": "Câu chuyện lịch sử kỹ thuật năm 1991 giúp dập tắt ngay thói quen làm tròn tùy tiện ở các bước tính trung gian của học sinh. Chốt chuyển tiếp: \"Để hiểu nguyên tắc ghi nhận, ước lượng và quy tròn số chuẩn xác trong khoa học, ta cùng tìm hiểu khái niệm đầu tiên: Số gần đúng!\""
+      },
+      {
+        "type": "trap",
+        "title": "Cùng đo lệch $1\\text{ mét}$ như nhau — Tại sao một người được khen, một người bị phê bình?",
+        "duration": "4 phút",
+        "props": "Vẽ minh họa chiều dài lớp học ($8\\text{ m}$) và khoảng cách hai trạm radar ($80\\text{ km}$).",
+        "script": "Thầy có một tình huống gây tranh cãi nhờ cả lớp làm trọng tài phân xử nhé! Kỹ sư An đo chiều dài phòng học $8\\text{ m}$ nhưng ghi lệch mất $1\\text{ m}$. Cùng lúc đó, kỹ sư Bình dùng sóng vô tuyến đo khoảng cách giữa hai ngọn hải đăng ngoài biển xa $80.000\\text{ m}$ và cũng bị lệch đúng $1\\text{ m}$. Khi bị sếp phê bình, anh An cãi lý rất hùng hồn: \"Sai số tuyệt đối của tôi và anh Bình đều bằng đúng $1\\text{ m}$ như nhau, sao sếp lại thưởng anh Bình mà đòi trừ lương tôi?\". Nghe qua tưởng công bằng quá còn gì, cùng lệch $1\\text{ m}$ cơ mà! Cả lớp ơi, anh An đang ngụy biện ở điểm mù nào, và chúng ta cần phát minh thêm đại lượng toán học gì để vạch trần sự khác biệt một trời một vực giữa hai phép đo này?",
+        "tip": "Gợi mở học sinh lập tỉ số độ lệch trên độ lớn phép đo ($\\frac{1}{8}$ so với $\\frac{1}{80000}$) để tự bật ra ý nghĩa sai số tương đối. Chốt chuyển tiếp: \"Muốn phân biệt rạch ròi giữa độ lệch thô và chất lượng thực sự của phép đo, ta lần lượt khám phá Số gần đúng, sai số tuyệt đối $\\Delta_a$ và sai số tương đối $\\delta_a$!\""
+      },
+      {
+        "type": "tech",
+        "title": "Vòng tròn xanh mờ trên Google Maps và ý nghĩa ký hiệu '$\\pm d$' của công nghệ hiện đại",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ chấm tròn vị trí GPS kèm vòng tròn bán kính $d = 5\\text{ m}$ bao xung quanh trên bảng.",
+        "script": "Mỗi lần mở bản đồ trên điện thoại để đặt xe công nghệ trong ngõ nhỏ, các em có để ý quanh chấm xanh vị trí của mình luôn có một **vòng tròn màu xanh nhạt** co giãn kèm dòng thông báo \"Độ chính xác $5\\text{ m}$\" không? Tương tự, trên vỏ hộp điện trở linh kiện hay máy đo huyết áp điện tử tại nhà đều in thông số kiểu $120 \\pm 3\\text{ mmHg}$. Điện thoại của em không hề nói dối bằng cách khẳng định em đang đứng chết cứng tại một điểm duy nhất; thay vào đó, chip vệ tinh GPS cam kết vị trí thật $\\bar{a}$ của em chắc chắn nằm gọn trong khoảng từ $a - d$ đến $a + d$! Cách viết thành thật và chuẩn mực $\\bar{a} = a \\pm d$ ấy của giới kỹ sư toàn cầu được định nghĩa toán học chặt chẽ như thế nào?",
+        "tip": "Kết nối trực tiếp hình ảnh vòng tròn bán kính $d$ quanh tâm $a$ với đoạn $[a - d; a + d]$ trên trục số để học sinh nhớ công thức ngay tại lớp. Chốt chuyển tiếp: \"Cách biểu diễn $\\bar{a} = a \\pm d$ trên bản đồ GPS chính là trọng tâm mở đầu của Bài 12: Số gần đúng và sai số!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-13",
+    "grade": "Toán 10",
+    "chapter": "Chương V. Các số đặc trưng của mẫu số liệu không ghép nhóm",
+    "lessonTitle": "Bài 13: Các số đặc trưng đo xu thế trung tâm",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Khảo sát 30 giây những chiếc bút trên bàn đầu: Con số trung bình có đang nói dối?",
+        "duration": "4 phút",
+        "props": "Hỏi trực tiếp số cây bút đang có mặt trong hộp bút của 7 học sinh dãy bàn đầu.",
+        "script": "Chúng ta làm ngay một cuộc điều tra thống kê thần tốc trong $30$ giây tại dãy bàn đầu nhé! Giả sử bảy bạn bàn đầu lần lượt đếm số bút trong hộp được: $2, 3, 3, 3, 4, 4$, riêng bạn thứ bảy hôm nay có tiết Mỹ thuật nên mang cả bộ bút màu tổng cộng $30$ cây! Cộng tất cả lại được $49$ cây chia đều cho $7$ bạn, thầy tuyên bố trước toàn trường: \"Trung bình mỗi học sinh bàn đầu sở hữu $7$ cây bút!\". Các em nhìn lại dãy số xem có kỳ cục không: tới **sáu trên bảy bạn** chỉ có từ $2$ đến $4$ cây, chẳng ai đạt nổi mức \"trung bình $7$ cây\" cả! Vậy khi mẫu số liệu xuất hiện một nhân vật quá đột biến, con số nào mới đứng ra đại diện công bằng cho đa số lớp mình?",
+        "tip": "Có thể lấy số liệu thật của 7 học sinh rồi giả định thầy góp thêm hộp phấn 30 viên để tạo ngay giá trị đột biến vui nhộn. Chốt chuyển tiếp: \"Để tìm ra những 'người đại diện' trung thực nhất cho một tập dữ liệu trong từng hoàn cảnh, chúng ta bước vào Bài 13: Các số đặc trưng đo xu thế trung tâm!\""
+      },
+      {
+        "type": "story",
+        "title": "Khi tỷ phú bước vào quán trà đá vỉa hè: Giai thoại kinh điển của giới Thống kê học",
+        "duration": "4 phút",
+        "props": "Ghi nhanh dãy thu nhập của 9 khách quen và 1 vị tỷ phú mới bước vào lên bảng.",
+        "script": "Trong các giảng đường Kinh tế học thế giới có một giai thoại cực kỳ nổi tiếng gắn với hình ảnh tỷ phú Bill Gates. Hãy tưởng tượng trong một quán cà phê nhỏ đang có $9$ vị khách ngồi trò chuyện, mỗi người có thu nhập khoảng $10$ triệu đồng một tháng; lúc này thu nhập trung bình của khách trong quán đúng bằng $10$ triệu đồng. Đột nhiên, một vị tỷ phú có thu nhập $9.910$ triệu đồng mỗi tháng bước vào gọi một ly trà đá! Ngay lập tức, một phóng viên bấm máy tính rồi giật tít báo: \"Kinh ngạc: Khách uống quán này có thu nhập trung bình lên tới $1$ tỷ đồng mỗi tháng!\". Phép chia trung bình cộng $\\bar{x}$ không hề tính sai một bước nào, nhưng tại sao bức tranh thực tế lại bị bóp méo thảm hại, và nhà toán học dùng vũ khí gì để chống lại cú nhiễu đó?",
+        "tip": "Hỏi học sinh nếu xếp 10 người theo thứ tự thu nhập tăng dần rồi nhìn người đứng giữa thì thu nhập là bao nhiêu ($10$ triệu — không hề suy suyển!). Chốt chuyển tiếp: \"Cuộc đối đầu thú vị giữa Số trung bình $\\bar{x}$ và Trung vị $M_e$ chính là linh hồn của Bài 13 hôm nay!\""
+      },
+      {
+        "type": "trap",
+        "title": "Tin tuyển dụng 'Lương bình quân $25$ triệu đồng/tháng' — Nộp hồ sơ vội coi chừng hối hận!",
+        "duration": "4 phút",
+        "props": "Vẽ tấm biển tuyển dụng bắt mắt ghi $\\bar{x} = 25\\text{ triệu}$ bên cạnh bảng lương chi tiết bị che khuất.",
+        "script": "Sau này ra trường đi phỏng vấn xin việc, giả sử các em thấy một công ty nhỏ gồm $10$ người đăng thông báo rất hấp dẫn: \"Thu nhập bình quân nhân viên đạt $25$ triệu đồng/tháng — số liệu kiểm toán thật $100\\%$!\". Nhiều bạn mắt sáng rực ký hợp đồng ngay mà không hỏi thêm câu nào. Tháng đầu tiên nhận lương mới ngã ngửa: $9$ nhân viên mới mỗi người nhận đúng $8$ triệu đồng, còn riêng giám đốc nhận $178$ triệu đồng! Thầy kiểm tra giúp các em nhé: $(9 \\times 8 + 178) : 10 = 25$ triệu đồng, công ty chẳng hề gian lận toán học chút nào! Vậy nếu được quyền hỏi nhà tuyển dụng đúng **một chỉ số thống kê khác** thay vì số trung bình cộng, các em sẽ hỏi số nào để không bị hớ, và khi nào thì chỉ số Mốt $M_o$ lại lên ngôi?",
+        "tip": "Khơi gợi tư duy phản biện với các con số truyền thông đời thường đúng tinh thần bộ sách Kết nối tri thức với cuộc sống. Chốt chuyển tiếp: \"Muốn đọc vị mọi bảng số liệu mà không bao giờ bị đánh lừa, ta cùng hệ thống hóa trọn bộ $\\bar{x}$, Trung vị $M_e$, Tứ phân vị và Mốt $M_o$ bắt đầu từ Số trung bình!\""
+      },
+      {
+        "type": "tech",
+        "title": "Top $25\\%$ điểm thi Đánh giá năng lực và thuật toán nhập hàng của sàn Thương mại điện tử",
+        "duration": "4 phút",
+        "props": "Vẽ trục điểm thi chia làm 4 phần bằng nhau bởi 3 mốc $Q_1, Q_2, Q_3$ trên bảng.",
+        "script": "Chỉ hai năm nữa thôi, khi các em nhận giấy báo điểm thi chuẩn hóa như SAT hay Đánh giá năng lực đại học, bên cạnh điểm số sẽ có dòng thông báo rất hiện đại: \"Điểm của bạn thuộc nhóm **Top** $25\\%$ cao nhất cả nước!\". Hệ thống máy chủ khảo thí làm cách nào cắt hàng trăm nghìn bài thi thành bốn nhóm có số lượng thí sinh bằng nhau từng phần tư một? Tương tự, thuật toán kho vận của các hãng giày thể thao lớn không bao giờ ngây thơ sản xuất cỡ giày trung bình $39,7$ — một cỡ giày chẳng ai đi vừa — mà phải tìm đúng cỡ giày bán chạy nhất! Đằng sau hệ thống xếp hạng đại học và trí tuệ nhân tạo quản lý kho hàng ấy chính là bộ tứ chỉ số: Số trung bình, Trung vị, **Tứ phân vị** $Q_1, Q_2, Q_3$ và **Mốt** $M_o$ mà ta khám phá hôm nay!",
+        "tip": "Ví dụ \"cỡ giày $39,7$ không tồn tại trên đời\" là minh họa kinh điển giúp học sinh phân biệt ngay vai trò của Mốt $M_o$ với Số trung bình $\\bar{x}$. Chốt chuyển tiếp: \"Chúng ta hãy đi từ chỉ số quen thuộc nhất nhưng được nâng cấp cách tính nhanh trên bảng phân bố của lớp 10: Số trung bình cộng!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-14",
+    "grade": "Toán 10",
+    "chapter": "Chương V. Các số đặc trưng của mẫu số liệu không ghép nhóm",
+    "lessonTitle": "Bài 14: Các số đặc trưng đo độ phân tán",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Hai xạ thủ cùng điểm trung bình, cùng trung vị: Chọn ai đi thi đấu chung kết?",
+        "duration": "4 phút",
+        "props": "Kẻ nhanh bảng điểm 5 phát bắn của hai xạ thủ Hùng và Dũng lên mặt bảng.",
+        "script": "Giả sử thầy là huấn luyện viên đội bắn súng của trường, chỉ còn đúng **một suất** dự chung kết với điều kiện phát bắn quyết định phải đạt từ $7$ điểm trở lên mới thắng. Thầy mở sổ ghi $5$ phát bắn tập gần nhất của hai ứng viên: Hùng bắn được $8, 8, 8, 8, 8$; còn Dũng bắn được $10, 6, 10, 6, 8$. Cả lớp nhẩm nhanh cùng thầy nào: điểm trung bình của Hùng là $\\bar{x} = 8$, của Dũng cũng $\\bar{x} = 8$; trung vị $M_e$ của cả hai cũng đều bằng $8$! Toàn bộ các chỉ số Bài $13$ hôm trước bỗng nhiên \"bó tay\" vì không phân biệt nổi hai bạn này! Nếu là huấn luyện viên trưởng, các em chọn sự ổn định của Hùng hay phong độ lúc $10$ lúc $6$ của Dũng, và làm sao đo được **độ ổn định** ấy bằng một con số?",
+        "tip": "Cho cả lớp giơ tay biểu quyết chọn Hùng hay Dũng để thấy rõ nhu cầu cấp thiết phải có thước đo độ phân tán bên cạnh xu thế trung tâm. Chốt chuyển tiếp: \"Để lượng hóa độ đồng đều hay thất thường của dữ liệu bằng những con số sắc bén, ta bước vào Bài 14: Các số đặc trưng đo độ phân tán!\""
+      },
+      {
+        "type": "story",
+        "title": "Bi kịch 'Chết đuối trên dòng sông sâu trung bình $1\\text{ mét}$' và phát minh của Karl Pearson",
+        "duration": "4 phút",
+        "props": "Vẽ mặt cắt ngang lòng sông hai bên nông $0,2\\text{ m}$ nhưng chính giữa có hố sâu $3,5\\text{ m}$.",
+        "script": "Giới thống kê học thế giới có một câu chuyện ngụ ngôn vừa hài hước vừa thấm thía: Một nhà lữ hành cao $1,75\\text{ m}$ đứng trước con sông lạ, thấy tấm biển bên bờ ghi \"Độ sâu trung bình của sông là $1,0\\text{ m}$\". Nghĩ bụng mình cao hơn mức trung bình tới $75\\text{ cm}$, anh ta ung dung lội thẳng qua sông mà không biết bơi, để rồi sụp ngay xuống rãnh xoáy sâu $3,5\\text{ m}$ ở giữa dòng! Chỉ nhìn giá trị trung bình mà bỏ qua mức độ biến thiên quanh trung bình luôn tiềm ẩn rủi ro khôn lường. Chính vì trăn trở đo lường sự biến thiên sinh học và thiên văn ấy, năm $1894$, nhà toán học người Anh **Karl Pearson** đã chính thức khai sinh thuật ngữ **độ lệch chuẩn** (*standard deviation*) ký hiệu là $s$ — công cụ tới nay vẫn xuất hiện trong mọi công trình khoa học toàn cầu!",
+        "tip": "Hình vẽ mặt cắt lòng sông trên bảng mất 10 giây nhưng khắc sâu suốt đời bài học \"trung bình đẹp chưa chắc đã an toàn\". Chốt chuyển tiếp: \"Trước khi chạm tới công thức độ lệch chuẩn $s$ nổi tiếng của Karl Pearson, ta khởi động từ thước đo độ phân tán đơn giản nhất: Khoảng biến thiên và khoảng tứ phân vị!\""
+      },
+      {
+        "type": "trap",
+        "title": "Tại sao phải mất công bình phương độ lệch lên rồi lại khai căn cho khổ vậy thầy?",
+        "duration": "4 - 5 phút",
+        "props": "Viết mẫu số liệu nhỏ $4, 7, 10$ có $\\bar{x} = 7$ và cột tính $(x_i - \\bar{x})$ lên bảng.",
+        "script": "Hầu hết học sinh mới nhìn công thức phương sai $s^2$ và độ lệch chuẩn $s$ đều thắc mắc rất thật lòng: \"Thầy ơi, muốn đo các số liệu lệch khỏi $\\bar{x}$ nhiều hay ít, sao không lấy từng số trừ đi $\\bar{x}$ rồi cộng lại chia trung bình cho gọn, tự dưng bình phương $(x_i - \\bar{x})^2$ làm chi?\". Nghe hợp lý quá nhỉ, các em tính thử ngay trên ba số $4, 7, 10$ có $\\bar{x} = 7$ xem sao! Lấy $(4 - 7) + (7 - 7) + (10 - 7) = (-3) + 0 + 3 = 0$! Thử sang ba số cách xa hàng dặm là $-93, 7, 107$ cũng ra tổng độ lệch bằng $0$ nốt! Thì ra độ lệch âm và dương luôn tự triệt tiêu sạch sẽ! Vậy phép bình phương hóa giải cú lừa này thế nào, và vì sao khoảng biến thiên $R$ cũng dễ dính bẫy ngoại lai?",
+        "tip": "Để học sinh tự cộng ra số $0$ khiến các em tâm phục khẩu phục cấu trúc công thức phương sai mà không cần học vẹt máy móc. Chốt chuyển tiếp: \"Hiểu rõ lý do đằng sau từng phép tính, bây giờ thầy trò ta lần lượt định nghĩa Khoảng biến thiên $R$, Khoảng tứ phân vị $\\Delta_Q$, Phương sai và Độ lệch chuẩn!\""
+      },
+      {
+        "type": "tech",
+        "title": "Đo nhịp tim rủi ro cổ phiếu Phố Wall và radar bắt giao dịch thẻ tín dụng gian lận",
+        "duration": "4 phút",
+        "props": "Vẽ hai biểu đồ đường giá cổ phiếu: một đường tăng đều và một đường giật dốc lên xuống dữ dội.",
+        "script": "Trong tài chính hiện đại và ngân hàng số, các số đo độ phân tán chính là tiền tươi thóc thật đấy các em ạ! Giả sử hai mã cổ phiếu công nghệ cùng mang lại lợi nhuận trung bình $12\\%$ một năm, nhưng mã $A$ có độ lệch chuẩn $s = 2\\%$ còn mã $B$ có độ lệch chuẩn $s = 35\\%$. Trong kinh tế học, độ lệch chuẩn $s$ chính là thước đo **rủi ro** khiến nhà đầu tư mất ăn mất ngủ! Chưa hết, mỗi khi thẻ ngân hàng của bố mẹ các em phát sinh một giao dịch quẹt thẻ vượt quá ngưỡng $Q_3 + 1,5\\Delta_Q$ so với thói quen chi tiêu hằng ngày, hệ thống AI bảo mật lập tức nhận diện đó là **giá trị bất thường** và gửi tin nhắn khóa thẻ khẩn cấp trong nửa giây! Hôm nay chúng ta sẽ nắm trọn bộ công cụ phân tích dữ liệu quyền năng đó.",
+        "tip": "Kết nối trực tiếp công thức phát hiện giá trị ngoại lai $x > Q_3 + 1,5\\Delta_Q$ hoặc $x < Q_1 - 1,5\\Delta_Q$ trong SGK với tính năng chống trộm thẻ ngân hàng. Chốt chuyển tiếp: \"Để làm chủ từ chỉ số rủi ro đến bộ lọc giá trị bất thường như AI ngân hàng, ta vào mục 1: Khoảng biến thiên và khoảng tứ phân vị!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-15",
+    "grade": "Toán 10",
+    "chapter": "Chương VI. Hàm số, đồ thị và ứng dụng",
+    "lessonTitle": "Bài 15: Hàm số",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Chiếc máy bán nước tự động 'ngoan' và 'hỏng'",
+        "duration": "3 phút",
+        "props": "Vẽ sơ đồ chiếc máy bán nước có nút bấm A1, A2, A3 trên bảng.",
+        "script": "Hãy tưởng tượng trước cổng trường đặt một máy bán nước tự động. Nút `A1` là Nước cam, nút `A2` cũng là Nước cam (vì bán chạy nên xếp 2 khay), nút `A3` là Trà đào. Khi em bấm một mã nút đầu vào $x$, máy nhả ra đúng một lon nước đầu ra $y$ đã định sẵn — đó là một chiếc máy hoạt động chuẩn xác! Nhưng chuyện gì xảy ra nếu chiếc máy bị **chập mạch**: cùng bấm nút `A1`, lúc nó nhả Nước cam, lúc lại nhả... Nước khoáng mặn không đoán trước được? Chiếc máy đó bị coi là hỏng! Hàm số $y = f(x)$ trong Toán học chính là một 'cỗ máy quy tắc chuẩn xác': hai nút khác nhau (`A1`, `A2`) có quyền ra cùng một loại nước ($y$ bằng nhau), nhưng **một đầu vào $x$ tuyệt đối chỉ được phép cho ra duy nhất một đầu ra $y$**!",
+        "tip": "Ẩn dụ 'nút bấm = tập xác định $\\mathscr{D}$' và 'các loại nước nhả ra = tập giá trị' giúp học sinh yếu – trung bình nắm khái niệm Tập xác định và Tập giá trị trong vòng 1 phút."
+      },
+      {
+        "type": "story",
+        "title": "Biểu đồ nhịp nhiệt độ Đà Lạt 24h mà không cần phương trình",
+        "duration": "3 phút",
+        "props": "Mở ứng dụng Thời tiết trên điện thoại cho học sinh hàng đầu quan sát đường cong nhiệt độ theo giờ.",
+        "script": "Các em có biết ở cấp 2, nhắc tới hàm số là ta nghĩ ngay đến công thức kiểu $y = 2x + 1$ hay $y = ax^2$. Nhưng tự nhiên đâu phải lúc nào cũng chiều lòng con người bằng một công thức gọn đẹp! Nhìn vào đường cong dự báo nhiệt độ 24 giờ hôm nay trên điện thoại của thầy: lúc $6$ giờ sáng là $19^\\circ\\text{C}$, $13$ giờ trưa vọt lên $28^\\circ\\text{C}$, tối giảm dần... Không một nhà khí tượng nào viết nổi một đa thức đơn giản cho đường ngoằn ngoèo đó, nhưng các nhà toán học từ thời Euler và Dirichlet khẳng định: **Đó vẫn là một Hàm số hoàn chỉnh!** Vậy bản chất thực sự của Hàm số, Tập xác định, Tập giá trị và Đồ thị là gì? Chúng ta cùng khám phá **Bài 15: Hàm số**.",
+        "tip": "Kết nối trực tiếp với Ví dụ mở đầu về bảng và biểu đồ nhiệt độ/dân số trong SGK Toán 10 Tập 2 Kết nối tri thức."
+      },
+      {
+        "type": "trap",
+        "title": "Bảng giá cước Taxi công nghệ bậc thang: Đi thêm 200m sao tiền nhảy vọt?",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh 3 mức giá mở cửa / km tiếp theo lên góc bảng.",
+        "script": "Cuối tuần đi chơi bằng xe công nghệ hoặc taxi, có bao giờ các em thắc mắc cách ứng dụng tính tiền chưa? Giả sử hãng xe niêm yết: Giá mở cửa $2\\text{ km}$ đầu tiên đồng giá $25.000$ đồng; từ km thứ $2$ đến km thứ $10$ tính $14.000\\text{ đ/km}$; từ trên $10\\text{ km}$ trở đi giảm còn $11.000\\text{ đ/km}$. Thầy đố cả lớp hai câu: Thứ nhất, bạn An đi $0,8\\text{ km}$ và bạn Bình đi $1,9\\text{ km}$ đều trả đúng $25.000$ đồng — vậy số tiền cước $T$ có phải là hàm số theo quãng đường $x$ không? Thứ hai, tại sao không có công thức đơn lẻ kiểu $y = ax + b$ như cấp THCS mà vẫn gọi là một hàm số? Hôm nay lên lớp 10, khái niệm **Hàm số** của chúng ta sẽ rộng lớn và thực tế hơn cấp 2 rất nhiều!",
+        "tip": "Mở đường cực mượt cho cả 3 dạng biểu diễn hàm số trong SGK Kết nối tri thức (bằng bảng, bằng biểu đồ, và bằng công thức cho từng khoảng)."
+      },
+      {
+        "type": "tech",
+        "title": "Quỹ đạo cú lốp bóng Pickleball / Ném bóng rổ theo thời gian",
+        "duration": "3 - 4 phút",
+        "props": "Một quả bóng nhỏ (bóng Pickleball hoặc bóng bàn) tung nhẹ trên bục giảng.",
+        "script": "Các em nhìn kỹ quả bóng Pickleball trên tay thầy nhé! *(Tung nhẹ quả bóng theo đường cong sang tay kia)*. Toàn bộ cú bay vừa rồi chỉ diễn ra trong khoảng $1,2$ giây. Hãy tưởng tượng ta quay chậm bằng camera Slow-Motion trên điện thoại: ứng với **mỗi thời điểm** $t$ bất kỳ trong khoảng từ $0$ đến $1,2$ giây — ví dụ tại $t = 0,5$ giây — quả bóng có thể cùng lúc lơ lửng ở **hai độ cao $h$ khác nhau** được không? Chắc chắn không! Tại mỗi thời điểm $t$ xác định, luôn tồn tại **duy nhất một** độ cao $h$ tương ứng, chẳng hạn $h(t) = -4,9t^2 + 6t + 1,5$. Ngược lại, một độ cao $h$ có thể xuất hiện hai lần (lúc bóng bay lên và lúc bóng rơi xuống). Quy tắc gắn mỗi giá trị đầu vào $t$ với **duy nhất** một đầu ra $h$ chính là linh hồn của khái niệm quan trọng bậc nhất Toán THPT: **Hàm số**!",
+        "tip": "Nhấn mạnh sự bất đối xứng cực đắt giá: 1 thời điểm $t$ chỉ có 1 độ cao $h$, nhưng 1 độ cao $h$ có thể ứng với 2 thời điểm $t_1, t_2$ — giúp xóa sạch nhầm lẫn khi xét ánh xạ 1 chiều của hàm số."
+      }
+    ]
+  },
+  {
+    "lessonId": "10-16",
+    "grade": "Toán 10",
+    "chapter": "Chương VI. Hàm số, đồ thị và ứng dụng",
+    "lessonTitle": "Bài 16: Hàm số bậc hai",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Đường bay viên phấn màu và vệt sáng đèn pin kỳ diệu ngay trên bảng lớp",
+        "duration": "3 - 4 phút",
+        "props": "Một viên phấn màu và đèn flash điện thoại chiếu chếch góc sát vào mặt bảng phẳng.",
+        "script": "Các em hướng mắt lên bục giảng xem hai màn trình diễn trong $10$ giây nhé! Đầu tiên, thầy tung nhẹ viên phấn màu từ tay trái sang tay phải trước mặt bảng: quỹ đạo viên phấn vút lên tới một **đỉnh cao nhất** rồi rơi xuống đối xứng tuyệt đẹp. Tiếp theo, thầy áp nghiêng chiếc đèn flash điện thoại sát vào mặt bảng đen: đường viền ranh giới giữa vùng sáng và vùng tối trên bảng lại hiện ra đúng hình dáng đường cong uyển chuyển vừa rồi! Năm lớp $9$, các em mới chỉ làm quen với đường cong đặc biệt có đỉnh nằm chết cứng ngay tại gốc tọa độ $O(0; 0)$ là $y = ax^2$. Nhưng viên phấn thầy vừa tung có đỉnh nằm lơ lửng ở tọa độ bất kỳ cơ mà! Vậy công thức tổng quát nào mô tả trọn vẹn mọi đường **Parabol** tự do như thế?",
+        "tip": "Màn chiếu nghiêng đèn flash điện thoại lên bảng tạo hình nón cắt mặt phẳng ra đường Parabol rất sắc nét và gây trầm trồ ngay lập tức. Chốt chuyển tiếp: \"Để mở rộng từ đường cong $y = ax^2$ ở THCS lên mọi đường Parabol trong đời sống, chúng ta bước vào Bài 16: Hàm số bậc hai!\""
+      },
+      {
+        "type": "story",
+        "title": "Galileo Galilei và cuộc lật đổ ngộ nhận $2.000$ năm về đường bay đạn đại bác",
+        "duration": "4 phút",
+        "props": "Vẽ hai đường bay trên bảng: đường gãy khúc kỳ quặc thời Trung cổ và đường Parabol của Galileo.",
+        "script": "Các em có tin nổi không, suốt gần hai nghìn năm kể từ thời triết gia Aristotle cho tới tận thời Phục Hưng, các pháo thủ châu Âu vẫn đinh ninh rằng: viên đạn đại bác bắn ra sẽ bay thẳng tắp theo một đoạn xiên, đến khi \"hết đà\" thì đột ngột rơi thẳng đứng $90^\\circ$ xuống đất! Vì niềm tin sai lầm ấy mà việc căn góc bắn pháo cực kỳ may rủi. Đầu thế kỷ XVII, nhà bác học **Galileo Galilei** đã nảy ra thí nghiệm thiên tài: ông tẩm mực vào viên bi đồng rồi cho lăn xiên trên tấm bảng nghiêng. Vệt mực để lại không phải đường gãy khúc, mà là một đường **Parabol** hoàn mỹ dạng $y = ax^2 + bx + c$! Nhờ tìm ra tọa độ đỉnh của nó, Galileo đã chỉ cho nhân loại cách tính tầm cao cực đại. Bí quyết tìm đỉnh ấy là gì?",
+        "tip": "Vẽ đối chiếu nét đứt gãy khúc của Aristotle với nét cong mượt của Galileo trên bảng tạo hiệu ứng thị giác và lịch sử cực kỳ cuốn hút. Chốt chuyển tiếp: \"Hôm nay thầy trò mình sẽ nắm trọn công cụ toán học từng làm thay đổi lịch sử vật lý của Galileo qua mục 1: Khái niệm hàm số bậc hai!\""
+      },
+      {
+        "type": "trap",
+        "title": "Bài toán chủ quán trà sữa: Tăng giá thì vắng khách, hạ giá thì mỏng lời — Đâu mới là đỉnh vàng?",
+        "duration": "4 - 5 phút",
+        "props": "Viết đề bài toán định giá ly trà sữa (giá gốc $30$ nghìn bán $200$ ly/ngày) lên góc bảng.",
+        "script": "Giả sử lớp mình mở một gian hàng trà sữa hội trại: nếu bán $30$ nghìn đồng một ly thì bán được $200$ ly, thu về $6$ triệu đồng. Khảo sát cho thấy cứ tăng giá mỗi lần $2$ nghìn đồng thì mất đi $10$ khách, nhưng nếu giữ giá thấp thì bán mỏi tay doanh thu vẫn lẹt đẹt! Nhiều người làm kinh doanh theo cảm tính hay mắc một cái bẫy cực lớn: tưởng rằng \"cứ tăng giá cao mãi là thu về nhiều tiền hơn\" giống như hàm bậc nhất đi lên mãi! Nhưng các em nhìn kỹ nhé: gọi $x$ là số lần tăng giá, doanh thu sẽ là tích $(30 + 2x)(200 - 10x) = -20x^2 + 100x + 6000$! Xuất hiện anh chàng $-20x^2$ kéo đồ thị vòng ngược xuống rồi! Vậy tăng đúng mấy nghìn đồng thì chạm **đỉnh doanh thu cao nhất**, trước khi khách bỏ đi hết làm tiền thu về tụt dốc?",
+        "tip": "Cho học sinh dự đoán cảm tính trước rồi hé lộ biểu thức bậc hai có hệ số $a = -20 < 0$ để thấy sức mạnh của tọa độ đỉnh $I\\left(-\\frac{b}{2a}; -\\frac{\\Delta}{4a}\\right)$. Chốt chuyển tiếp: \"Chìa khóa tìm điểm tối ưu trong kinh doanh cũng chính là đối tượng trung tâm của Bài 16: Hàm số bậc hai $y = ax^2 + bx + c$ ($a \\ne 0$)!\""
+      },
+      {
+        "type": "tech",
+        "title": "Chảo thu sóng vệ tinh Internet không gian, đèn pha ô tô và kiến trúc vòm cầu thế kỷ",
+        "duration": "4 phút",
+        "props": "Vẽ mặt cắt chảo ăng-ten Parabol hội tụ các tia sóng song song về đúng một tiêu điểm thu sóng.",
+        "script": "Có bao giờ các em tự hỏi vì sao từ chiếc chảo thu sóng vệ tinh viễn thông Starlink hướng lên bầu trời, gương phản xạ trong đèn pha LED ô tô, cho đến những vòm cầu thép nhịp lớn bắc qua sông đều nhất loạt mang hình dáng đường cong của **hàm số bậc hai** chứ không phải một cung tròn vẽ bằng compa? Bởi vì Parabol sở hữu hai siêu năng lực vật lý độc nhất vô nhị! Thứ nhất, mọi tia sóng điện từ yếu ớt từ vệ tinh cách hàng nghìn kilômét chiếu song song với trục đối xứng vào mặt chảo Parabol đều phản xạ hội tụ chính xác về đúng một đầu thu duy nhất. Thứ hai, vòm cầu hình Parabol phân tán trọng lực mặt cầu xuống hai chân trụ cực kỳ bền vững! Muốn thiết kế độ mở và chiều cao đỉnh vòm cầu $I\\left(-\\frac{b}{2a}; -\\frac{\\Delta}{4a}\\right)$, các kỹ sư phải bắt đầu từ đâu?",
+        "tip": "Nhấn mạnh sự phân biệt thú vị: vòm cầu treo chịu tải đều và chóa đèn pha có mặt cắt là Parabol chứ không phải nửa đường tròn. Chốt chuyển tiếp: \"Để hiểu rõ cấu trúc đại số và hình dáng đồ thị đứng sau những kỳ quan kỹ thuật ấy, ta vào ngay định nghĩa Hàm số bậc hai!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-17",
+    "grade": "Toán 10",
+    "chapter": "Chương VI. Hàm số, đồ thị và ứng dụng",
+    "lessonTitle": "Bài 17: Dấu của tam thức bậc hai",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Sợi dây uốn Parabol nhúng qua 'mặt nước' bàn giáo viên: Nhìn thấu dấu chỉ trong 5 giây!",
+        "duration": "4 phút",
+        "props": "Một sợi dây sạc cứng (hoặc dây thép mềm) uốn hình chữ U và mép ngang của bàn giáo viên.",
+        "script": "Các em hãy tưởng tượng mép ngang mặt bàn giáo viên chính là trục hoành $Ox$ — giống mặt nước hồ có độ cao $y = 0$: phần nhô lên trên mặt bàn mang dấu dương ($> 0$), phần chìm dưới mặt bàn mang dấu âm ($< 0$). Trên tay thầy là sợi dây uốn thành Parabol bề lõm quay lên ($a > 0$). Cả lớp quan sát ba vị trí nhé! Vị trí $1$: thầy nâng cả sợi dây lơ lửng hoàn toàn phía trên mặt bàn — có khúc nào bị ướt âm không? Không hề! Vị trí $2$: đáy Parabol vừa khít chạm mặt nước tại đúng một điểm. Vị trí $3$: thầy nhúng đáy chìm xuống dưới mặt bàn, cắt mặt nước tại hai điểm $x_1, x_2$! Các em thấy chưa: chỉ cần biết Parabol cắt mặt nước mấy lần và quay lên hay úp xuống là đọc vanh vách dấu của nó!",
+        "tip": "Thao tác nâng – chạm – nhúng sợi dây chữ U rồi lật ngược thành chữ U úp ($a < 0$) giúp học sinh tự suy ra toàn bộ định lí dấu mà không cần học thuộc lòng! Chốt chuyển tiếp: \"Để dịch màn thí nghiệm mặt nước vừa rồi sang ngôn ngữ đại số chính xác, chúng ta bước vào Bài 17: Dấu của tam thức bậc hai!\""
+      },
+      {
+        "type": "story",
+        "title": "Từ bài toán rào đất cổ đại đến bí kíp 'Trong trái – Ngoài cùng' của bao thế hệ học trò",
+        "duration": "4 phút",
+        "props": "Viết biểu thức $ax^2 + bx + c$ và cụm từ khóa ẩn số $\\Delta = b^2 - 4ac$ trên bảng.",
+        "script": "Ngày xưa ở Lưỡng Hà và Hy Lạp cổ đại, khi người nông dân dùng một cuộn dây rào dài cố định quây mảnh vườn hình chữ nhật sao cho diện tích thu hoạch phải **vượt mức tối thiểu** để nuôi sống gia đình, họ đã chạm trán thử thách vượt xa phương trình thông thường: không phải tìm một con số đơn lẻ, mà phải tìm **cả một khoảng kích thước** làm biểu thức bậc hai mang dấu dương! Hàng thế kỷ sau, khi đồ thị tọa độ kết hợp với biệt thức $\\Delta = b^2 - 4ac$, các nhà sư phạm toán học đã đúc kết mối liên hệ tuyệt đẹp giữa hệ số $a$ và hai nghiệm thành câu khẩu quyết truyền qua bao thế hệ học sinh Việt Nam. Hôm nay, thầy trò mình sẽ giải mã tận gốc cơ sở khoa học của quy tắc lừng danh đó!",
+        "tip": "Gợi sự tò mò về quy tắc xét dấu nhanh nhưng nhấn mạnh hiểu bản chất đồ thị Parabol của chương trình GDPT 2018 mới giúp nhớ bền vững. Chốt chuyển tiếp: \"Trước khi khám phá định lí xét dấu thần tốc ấy, ta cùng gọi tên chính xác đối tượng nghiên cứu ở mục 1: Tam thức bậc hai!\""
+      },
+      {
+        "type": "trap",
+        "title": "Thấy $\\Delta < 0$ liền phán ngay biểu thức luôn âm — Cái bẫy hạ gục một nửa học sinh lớp 10!",
+        "duration": "4 phút",
+        "props": "Viết thật to tam thức $f(x) = x^2 - 2x + 5$ lên chính giữa bảng.",
+        "script": "Thầy có bài kiểm tra phản xạ $15$ giây cho cả lớp với biểu thức $f(x) = x^2 - 2x + 5$. Nào, các em nhẩm nhanh biệt thức $\\Delta = (-2)^2 - 4 \\cdot 1 \\cdot 5 = -16 < 0$. Thấy $\\Delta$ âm rành rành rồi, bạn nào đồng ý với nhận định: \"Vì $\\Delta < 0$ nên $f(x) < 0$ với mọi $x \\in \\mathbb{R}$\" thì giơ tay? Ái chà, khá nhiều cánh tay vừa đưa lên! Bây giờ thầy mời một bạn thay thử số dễ nhất là $x = 0$ vào $f(x)$ giúp thầy nào: $f(0) = 0^2 - 2 \\cdot 0 + 5 = 5 > 0$! Ồ, sao $\\Delta$ âm tận $-16$ mà $f(x)$ lại dương rực rỡ thế kia? Hóa ra $\\Delta < 0$ không hề có nghĩa là biểu thức âm! Vậy $\\Delta$ thực chất điều khiển điều gì, còn ai mới là \"ông chủ\" quyết định dấu?",
+        "tip": "Cú phản đòn bằng phép thay $x = 0 \\Rightarrow f(0) = 5 > 0$ tạo ấn tượng cực mạnh, trị dứt điểm căn bệnh đánh đồng dấu của $\\Delta$ với dấu của $f(x)$. Chốt chuyển tiếp: \"Để hiểu rõ vai trò của biệt thức $\\Delta$ và 'ông chủ' hệ số $a$, chúng ta vào ngay khái niệm Tam thức bậc hai và Định lí về dấu!\""
+      },
+      {
+        "type": "tech",
+        "title": "Khung giờ 'vàng' của pháo sáng cứu hộ trên biển và liều thuốc kháng sinh trong máu",
+        "duration": "4 phút",
+        "props": "Vẽ đường cong độ cao quả pháo sáng $h(t)$ cắt ngang vạch mây $45\\text{ m}$ tạo khoảng thời gian phát tín hiệu.",
+        "script": "Hãy đặt mình vào vị trí thủy thủ đoàn gặp nạn ban đêm ngoài khơi nhé! Em bắn một quả pháo sáng cứu hộ thẳng đứng lên trời với độ cao theo thời gian $t$ giây là $h(t) = -5t^2 + 30t + 5$. Trực thăng ở xa chỉ nhìn thấy ánh pháo khi nó vượt lên trên tầng sương mù dày đặc cao $45\\text{ m}$, tức là $h(t) \\ge 45$, tương đương $-5t^2 + 30t - 40 \\ge 0$. Tương tự trong y học, nồng độ một liều kháng sinh trong máu bệnh nhân tăng rồi giảm theo đường cong bậc hai và chỉ diệt được vi khuẩn khi vượt ngưỡng tối thiểu! Trực thăng có đúng **mấy giây ngắn ngủi** để bắt tín hiệu pháo sáng từ lúc vượt mây đến trước khi chìm lại vào sương mù? Công cụ giải cứu tình huống ấy chính là xét dấu tam thức bậc hai!",
+        "tip": "Bài toán pháo sáng vượt tầng mây $45\\text{ m}$ minh họa cực kỳ trực quan ý nghĩa hình học của bất phương trình bậc hai $f(t) \\ge 0$. Chốt chuyển tiếp: \"Muốn tìm chính xác khoảng thời gian vàng từ giây thứ mấy đến giây thứ mấy, ta bắt đầu xây dựng nền tảng từ mục 1: Dấu của tam thức bậc hai!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-18",
+    "grade": "Toán 10",
+    "chapter": "Chương VI. Hàm số, đồ thị và ứng dụng",
+    "lessonTitle": "Bài 18: Phương trình quy về phương trình bậc hai",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Cánh cổng 'Bình phương' xóa sạch dấu vết: Vì sao $-3$ và $3$ bỗng hóa anh em sinh đôi?",
+        "duration": "3 - 4 phút",
+        "props": "Hai tờ giấy A4 ghi thật đậm số $-3$ và số $3$ phát cho hai học sinh cầm trước lớp.",
+        "script": "Thầy mời hai bạn lên bục giảng cầm hai tấm bảng ghi số $-3$ và số $3$. Cả lớp làm chứng giúp thầy: lúc đầu $-3$ có bằng $3$ không? Tất nhiên là khác nhau một trời một vực, một âm một dương! Thế nhưng bây giờ thầy cho cả hai con số này bước qua một \"chiếc máy giặt\" mang tên **phép bình phương hai vế**: $(-3)^2$ ra $9$, và $3^2$ cũng ra đúng số $9$! Nhìn từ phía sau cánh cổng bình phương, hai kẻ vốn đối lập nhau bỗng biến thành hai kết quả bằng nhau y hệt! Vậy thầy đố các em suy luận ngược lại nhé: khi giải một phương trình chứa căn thức mà ta lỡ tay bình phương hai vế lên để làm mất dấu căn, liệu có kẻ \"âm mưu giả danh\" nào vốn làm hai vế trái dấu nhau lại lọt lưới chui vào tập nghiệm không?",
+        "tip": "Hình ảnh \"chiếc máy giặt bình phương xóa sạch dấu âm\" giúp học sinh hiểu thấu tận gốc vì sao phép bình phương không phải lúc nào cũng là phép biến đổi tương đương. Chốt chuyển tiếp: \"Để tóm gọn mọi 'kẻ giả danh' khi khử căn thức, chúng ta bước vào Bài 18: Phương trình quy về phương trình bậc hai!\""
+      },
+      {
+        "type": "story",
+        "title": "Những 'nghiệm ma' làm đau đầu các nhà đại số thời Phục Hưng và chữ $r$ hóa thành dấu căn",
+        "duration": "4 phút",
+        "props": "Viết tiến trình biến đổi chữ $r$ (radix) thành ký hiệu $\\sqrt{\\phantom{x}}$ hiện đại trên bảng.",
+        "script": "Các em viết dấu căn $\\sqrt{\\phantom{x}}$ suốt từ lớp $7$, nhưng có biết ký hiệu ấy thực chất là chữ $r$ viết thường cách điệu từ chữ Latinh *radix* (nghĩa là rễ cây) xuất hiện ở châu Âu thế kỷ XVI không? Thời ấy, khi các nhà đại số như François Viète hay René Descartes tìm cách \"nhổ rễ căn\" khỏi phương trình bằng phép bình phương hai vế để quy về phương trình bậc hai quen thuộc, họ sững sờ phát hiện một hiện tượng kỳ quái! Có những phương trình gốc rõ ràng vô nghiệm, nhưng sau khi bình phương lại nhả ra nghiệm dương hẳn hoi; khi thay ngược vào đề bài thì hai vế lệch nhau hoàn toàn! Giới toán học gọi những vị khách không mời sinh ra do phép biến đổi không tương đương đó là **nghiệm ngoại lai**. Làm sao khử căn mà trị sạch nghiệm ngoại lai?",
+        "tip": "Chi tiết nguồn gốc dấu căn từ chữ *radix* (rễ cây) luôn làm học sinh thích thú và nhớ lâu thuật ngữ căn thức. Chốt chuyển tiếp: \"Hôm nay chúng ta sẽ làm chủ hai quy trình giải phương trình chứa căn gọn gàng, an toàn tuyệt đối ngay từ dạng đầu tiên của Bài 18!\""
+      },
+      {
+        "type": "trap",
+        "title": "Bài giải 4 dòng ra nghiệm nguyên cực đẹp — Tại sao thầy vẫn gạch đỏ trừ nửa số điểm?",
+        "duration": "4 phút",
+        "props": "Chép sẵn lời giải 'bẫy' của phương trình $\\sqrt{x + 2} = x - 4$ ra tập nghiệm $\\{2; 7\\}$ lên bảng.",
+        "script": "Trên bảng là bài kiểm tra giải phương trình $\\sqrt{x + 2} = x - 4$, cả lớp làm giám khảo chấm điểm cùng thầy nhé! Dòng $1$: bình phương hai vế được $x + 2 = (x - 4)^2$. Dòng $2$: thu gọn thành $x^2 - 9x + 14 = 0$. Dòng $3$: bấm máy tính ra hai nghiệm nguyên đẹp như mơ là $x = 7$ và $x = 2$. Dòng $4$: kết luận tập nghiệm $S = \\{2; 7\\}$! Chữ viết sạch đẹp, biến đổi hằng đẳng thức chuẩn không sai một dấu nào, vậy mà bài này vẫn bị gạch đỏ trừ nửa số điểm! Mời cả lớp thay thử $x = 2$ ngược lên đề bài xem chuyện động trời gì vừa xảy ra: vế trái là $\\sqrt{2 + 2} = 2$, còn vế phải là $2 - 4 = -2$! Lẽ nào $2 = -2$? Lời giải trên đã bỏ quên chốt chặn sinh tử nào?",
+        "tip": "Gợi mở hai lối thoát chuẩn mực của SGK Kết nối tri thức: hoặc đặt điều kiện $g(x) \\ge 0$ trước, hoặc biến đổi hệ quả rồi bắt buộc thử lại nghiệm vào phương trình đầu! Chốt chuyển tiếp: \"Để không bao giờ rơi vào cái bẫy đáng tiếc vừa rồi, ta cùng phân tích kỹ hai dạng phương trình quy về phương trình bậc hai ngay sau đây!\""
+      },
+      {
+        "type": "tech",
+        "title": "Bài toán đặt tuyến cáp quang biển chữ L triệu đô của kỹ sư viễn thông",
+        "duration": "4 - 5 phút",
+        "props": "Vẽ sơ đồ đảo $A$ ngoài khơi cách bờ $3\\text{ km}$, trạm $B$ trên bờ và đường cáp gấp khúc $A \\to M \\to B$.",
+        "script": "Phương trình chứa căn không chỉ nằm trên trang giấy thi đâu nhé, nó chính là bài toán tiền tỷ của các kỹ sư viễn thông biển đấy! Nhìn sơ đồ trên bảng: cần kéo cáp quang từ đảo $A$ cách bờ biển thẳng góc $3\\text{ km}$ về trung tâm dữ liệu $B$ nằm dọc trên bờ cách điểm đối diện $6\\text{ km}$. Ngặt nỗi chi phí rải cáp ngầm dưới đáy biển đắt gấp đôi chi phí chôn cáp trên đất liền! Vì thế kỹ sư không kéo thẳng một mạch dưới nước cũng chẳng đi vuông góc, mà cho cáp chạy chéo dưới biển theo cạnh huyền dài $\\sqrt{x^2 + 9}\\text{ km}$ cập bờ tại điểm $M$, rồi đi tiếp đoạn $6 - x$ trên bờ. Để tổng kinh phí khớp đúng gói thầu cho trước, người kỹ sư bắt buộc phải giải phương trình dạng $\\sqrt{f(x)} = g(x)$! Chúng ta chinh phục công cụ ấy thế nào?",
+        "tip": "Chỉ vào tam giác vuông trên biển để học sinh thấy định lí Pythagore $\\sqrt{x^2 + 9}$ chính là nguồn gốc tự nhiên nhất sinh ra phương trình chứa căn trong kỹ thuật. Chốt chuyển tiếp: \"Nào, hãy trang bị ngay kỹ năng giải hai dạng phương trình chứa căn cốt lõi của Bài 18 để giải quyết những bài toán thực tiễn như thế!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-19",
+    "grade": "Toán 10",
+    "chapter": "Chương VII. Phương pháp tọa độ trong mặt phẳng",
+    "lessonTitle": "Bài 19: Phương trình đường thẳng",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Một ngón tay giữ chốt xoay và hai cách khóa cứng cây thước trên mặt bảng",
+        "duration": "4 phút",
+        "props": "Một cây thước thẳng dài, một chiếc ê-ke vuông và một cây bút màu làm hướng chuẩn.",
+        "script": "Các em quan sát cây thước dài thầy đang đặt trên mặt bảng nhé! Nếu thầy dùng một ngón tay ấn giữ thước đi qua đúng một điểm cố định $A$, cây thước vẫn có thể xoay tít vòng tròn tạo ra vô số đường thẳng khác nhau. Bây giờ thầy đố cả lớp: không được chấm thêm điểm thứ hai trên thước, làm thế nào dùng một mũi tên định hướng để **khóa cứng** cây thước nằm im tại một vị trí duy nhất? Cách thứ nhất: thầy giơ cây bút đỏ cố định làm chuẩn và bắt cây thước phải nằm **song song** cùng phương với cây bút ấy! Cách thứ hai độc đáo không kém: thầy đặt cạnh chiếc ê-ke cố định và ép cây thước phải nằm **vuông góc** $90^\\circ$ với mũi tên chuẩn! Hai cách khóa cứng hình học trực quan vừa rồi sẽ đẻ ra đúng hai loại phương trình đường thẳng nổi tiếng nhất chương này!",
+        "tip": "Giữ nguyên cây thước và ê-ke trên bảng để dẫn dắt trực tiếp sang tên gọi \"vectơ chỉ phương\" (cùng phương/song song) và \"vectơ pháp tuyến\" (vuông góc). Chốt chuyển tiếp: \"Từ hai cách định vị đường thẳng bằng điểm đi qua và vectơ định hướng ấy, chúng ta mở màn Chương VII với Bài 19: Phương trình đường thẳng!\""
+      },
+      {
+        "type": "story",
+        "title": "Cuộc hôn nhân lịch sử biến Đường thẳng không số của Euclid thành phương trình $ax + by + c = 0$",
+        "duration": "4 phút",
+        "props": "Vẽ một bên là đường thẳng thuần hình học, một bên là phương trình $2x - y + 3 = 0$ nối bằng dấu $\\Leftrightarrow$.",
+        "script": "Suốt hơn hai mươi thế kỷ thống trị của bộ sách *Cơ sở* do Euclid biên soạn, đường thẳng là một khái niệm thuần túy hình ảnh: vạch một nét qua hai điểm bằng cây thước gỗ trơn không hề có vạch số. Muốn chứng minh ba đường thẳng đồng quy hay vuông góc, người xưa phải kẻ thêm hàng tá đường phụ vô cùng hiểm hóc! Mãi đến thập niên $1630$, hai thiên tài người Pháp là **Pierre de Fermat** và **René Descartes** mới độc lập nhận ra một chân lý làm rung chuyển toán học: mọi đường thẳng bất kỳ trên mặt phẳng tọa độ đều tương ứng trọn vẹn với phương trình bậc nhất hai ẩn $ax + by + c = 0$! Nhờ cuộc hôn nhân giữa Hình học và Đại số ấy, những bài hình hóc búa bỗng giải gọn bằng vài dòng bấm máy. Bí mật chuyển đổi nằm ở đâu?",
+        "tip": "Tạo cảm hứng lớn cho cả chương Phương pháp tọa độ trong mặt phẳng: học sinh yếu hình thuần túy sẽ thấy đây là cơ hội bứt phá nhờ tính toán đại số rõ ràng. Chốt chuyển tiếp: \"Để tự tay viết nên phương trình đại số cho mọi đường thẳng trên mặt phẳng $Oxy$, ta tìm hiểu khái niệm đầu tiên: Vectơ chỉ phương và phương trình tham số!\""
+      },
+      {
+        "type": "trap",
+        "title": "Nhìn $2x - 3y + 5 = 0$ đọc ngay vectơ chỉ phương $(2; -3)$ — Cú trượt vỏ chuối kinh điển!",
+        "duration": "4 phút",
+        "props": "Viết phương trình $2x - 3y + 5 = 0$ thật rõ và tô màu hai hệ số $2$, $-3$ trên bảng.",
+        "script": "Thầy báo trước một \"cú trượt vỏ chuối\" mà cứ $10$ anh chị khóa trước thì tới $7$ người từng vấp ngã trong tuần đầu học chương này nhé! Giả sử đề cho đường thẳng $\\Delta: 2x - 3y + 5 = 0$ và hỏi tọa độ vectơ chỉ phương — tức vectơ có giá song song hoặc trùng với $\\Delta$. Nhìn hai con số cạnh $x, y$ quá bắt mắt, nhiều bạn khoanh trắc nghiệm cái rụp trong $2$ giây: $(2; -3)$! Thầy kiểm tra ngay cho cả lớp giật mình nhé: điểm $A(-1; 1)$ và $B(2; 3)$ đều thuộc $\\Delta$, nên vectơ nằm dọc theo đường thẳng phải là $\\overrightarrow{AB} = (3; 2)$ chứ đâu phải $(2; -3)$! Hơn nữa tích vô hướng $3 \\cdot 2 + 2 \\cdot (-3) = 0$ chứng tỏ cặp $(2; -3)$ lại **vuông góc** với đường thẳng! Tại sao lại ngược đời thế nhỉ?",
+        "tip": "Phép thử nhanh hai điểm $A(-1; 1), B(2; 3)$ và tích vô hướng bằng $0$ giúp học sinh khắc cốt ghi tâm: hệ số $(a; b)$ của $ax + by + c = 0$ là vectơ pháp tuyến $\\vec{n}$ chứ không phải chỉ phương $\\vec{u}$! Chốt chuyển tiếp: \"Muốn phân biệt rạch ròi cặp song sinh $\\vec{u}$ và $\\vec{n}$ để không bao giờ nhầm lẫn, ta đi từng bước thật chắc từ mục 1: Phương trình tham số của đường thẳng!\""
+      },
+      {
+        "type": "tech",
+        "title": "Màn hình Radar kiểm soát không lưu: Hai vệt bay cắt nhau sao hai máy bay không hề va chạm?",
+        "duration": "4 - 5 phút",
+        "props": "Vẽ màn hình radar tròn có hai đường bay thẳng cắt nhau tại điểm $I$ kèm vị trí máy bay theo giờ.",
+        "script": "Hãy tưởng tượng các em đang ngồi trong đài chỉ huy không lưu sân bay Nội Bài, theo dõi màn hình radar tọa độ $Oxy$. Trên cùng một độ cao có hai máy bay thương mại đang bay thẳng: chiếc thứ nhất bay từ Nam ra Bắc, chiếc thứ hai bay từ Đông sang Tây. Nếu vẽ hai phương trình tổng quát $ax + by + c = 0$ biểu diễn vệt khói trắng của chúng trên trời, hai đường thẳng này chắc chắn **cắt nhau** tại giao điểm $I$! Thế nhưng kiểm soát viên không lưu vẫn bình tĩnh mà không bấm còi báo động va chạm! Vì sao vậy các em? À, chiếc thứ nhất bay qua $I$ lúc $8\\text{ giờ }00$, còn chiếc thứ hai mãi $8\\text{ giờ }15$ mới tới $I$! Để gắn tọa độ $(x; y)$ của vật chuyển động thẳng với từng thời điểm $t$, kỹ sư radar dùng loại phương trình nào?",
+        "tip": "Ví dụ không lưu làm nổi bật ưu thế độc quyền của phương trình tham số (chứa tham số thời gian $t$) so với phương trình tổng quát (chỉ mô tả hình dáng quỹ đạo tĩnh). Chốt chuyển tiếp: \"Chính công cụ theo dõi vị trí theo tham số $t$ của radar hàng không là nội dung mở đầu Bài 19 hôm nay: Vectơ chỉ phương và phương trình tham số của đường thẳng!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-20",
+    "grade": "Toán 10",
+    "chapter": "Chương VII. Phương pháp tọa độ trong mặt phẳng",
+    "lessonTitle": "Bài 20: Vị trí tương đối giữa hai đường thẳng. Góc và khoảng cách",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Hai cây thước thẳng, viên nam châm và đường cứu hộ ngắn nhất",
+        "duration": "4 phút",
+        "props": "Hai cây thước thẳng dài 60 cm, một viên nam châm tròn và chiếc ê-ke đặt trên bảng từ",
+        "script": "Các em quan sát lên bảng từ nhé! Thầy đặt hai cây thước thẳng tượng trưng cho hai con đường $\\Delta_1$ và $\\Delta_2$. Nếu giữ cố định một thước và xoay nhẹ thước kia, hai đường thẳng có thể rơi vào mấy trạng thái giao cắt? Đúng rồi, chỉ có ba khả năng: cắt nhau tại một điểm, song song không có điểm chung, hoặc chồng khít trùng nhau! Nhìn kỹ hơn khi chúng cắt nhau: tại giao điểm xuất hiện hai góc nhọn và hai góc tù bù nhau — vậy Toán học quy ước chọn góc nào làm góc giữa hai đường thẳng để không bị nhập nhằng? Thêm một câu hỏi nữa: giả sử viên nam châm $M$ là người đứng giữa cánh đồng cần chạy ra mặt đường $\\Delta_1$ nhanh nhất, người đó phải chạy theo hướng nào? Chính góc vuông của chiếc ê-ke này sẽ giải đáp!",
+        "tip": "Mời một học sinh lên đặt ê-ke từ viên nam châm $M$ vuông góc xuống thước thẳng để trực quan hóa khoảng cách ngắn nhất $d(M, \\Delta_1)$. Chốt chuyển tiếp: \"Làm thế nào để không cần thước hay ê-ke đo thủ công, chỉ nhìn vào phương trình đại số của hai đường thẳng mà đọc vị ngay vị trí tương đối, góc và khoảng cách? Thầy trò mình cùng vào Mục 1: Vị trí tương đối giữa hai đường thẳng!\""
+      },
+      {
+        "type": "story",
+        "title": "Giấc mơ của René Descartes: Biết hai con đường có gặp nhau mà không cần đi tới chân trời",
+        "duration": "4 phút",
+        "props": "Hình vẽ hai đoạn thẳng gần như song song trên bảng (tạo góc lệch cực nhỏ khoảng $1^\\circ$)",
+        "script": "Thầy vẽ trên bảng hai đoạn thẳng $\\Delta_1$ và $\\Delta_2$ trông rất giống song song. Nếu chỉ dùng mắt thường và chiếc thước ngắn trong phạm vi tấm bảng, đố em nào dám khẳng định chắc chắn khi kéo dài mãi ra cách đây $10\\,\\text{km}$ chúng có cắt nhau hay không? Suốt hàng ngàn năm thời cổ đại, các nhà hình học Hy Lạp cũng bị giới hạn bởi mép giấy và tầm mắt như thế. Đến năm $1637$, nhà toán học kiêm triết gia Pháp René Descartes đã tạo nên cuộc cách mạng vĩ đại: gắn hệ trục tọa độ $Oxy$ để biến mỗi đường thẳng thành một phương trình bậc nhất hai ẩn! Nhờ chiếc cầu nối ấy, việc tìm giao điểm của hai con đường tít tận chân trời bỗng thu gọn thành việc giải hệ hai phương trình ngay trên bàn học. Sức mạnh của tọa độ đáng kinh ngạc chưa nào?",
+        "tip": "Vẽ hai đường thẳng lệch nhau khoảng $1^\\circ$ để học sinh tranh luận xem chúng song song hay cắt nhau ngoài mép bảng. Chốt chuyển tiếp: \"Vậy số nghiệm của hệ phương trình và cặp vectơ pháp tuyến $\\overrightarrow{n_1}, \\overrightarrow{n_2}$ sẽ tiết lộ chính xác mối quan hệ giữa hai đường thẳng ra sao? Chúng ta cùng khám phá ngay định nghĩa đầu tiên của Bài 20!\""
+      },
+      {
+        "type": "trap",
+        "title": "Cú lừa góc $120^\\circ$ và hai đường thẳng song song 'giả danh'",
+        "duration": "4 - 5 phút",
+        "props": "Viết sẵn lên bảng hai cặp phương trình đường thẳng và câu hỏi trắc nghiệm nhanh 15 giây",
+        "script": "Trước khi vào bài mới, thầy có hai câu đố tốc độ xem lớp mình có ai sập bẫy không nhé! Bẫy thứ nhất: Cho $\\Delta_1: 2x - 3y + 4 = 0$ và $\\Delta_2: -4x + 6y - 8 = 0$. Nhìn hệ số khác hẳn nhau, nhiều anh chị khóa trước kết luận ngay hai đường thẳng song song. Theo các em đúng hay sai? Chia hai vế phương trình sau cho $-2$ xem điều gì xảy ra — chúng hoàn toàn trùng nhau đấy! Bẫy thứ hai còn hiểm hơn: Giả sử góc giữa hai vectơ pháp tuyến $(\\overrightarrow{n_1}, \\overrightarrow{n_2}) = 120^\\circ$, vậy góc giữa hai đường thẳng $\\Delta_1$ và $\\Delta_2$ có bằng $120^\\circ$ không? Ai chọn 'Có' là mất điểm oan ngay! Vectơ có hướng nên góc lên tới $180^\\circ$, còn đường thẳng không định hướng nên góc luôn từ $0^\\circ$ đến $90^\\circ$, đáp án đúng phải là $180^\\circ - 120^\\circ = 60^\\circ$!",
+        "tip": "Cho cả lớp giơ tay biểu quyết Đúng/Sai nhanh ở từng câu trước khi công bố lời giải để đẩy không khí tranh luận lên cao trào. Chốt chuyển tiếp: \"Để không bao giờ nhầm giữa song song với trùng nhau, hay giữa góc của hai vectơ với góc của hai đường thẳng, ta cùng xây dựng hệ thống tiêu chuẩn chặt chẽ bắt đầu từ vị trí tương đối giữa hai đường thẳng!\""
+      },
+      {
+        "type": "tech",
+        "title": "Hệ thống chống va chạm máy bay TCAS: Vài giây sinh tử trên bầu trời",
+        "duration": "4 phút",
+        "props": "Sơ đồ mô phỏng màn hình radar kiểm soát không lưu với hai vệt bay thẳng trên cùng mặt phẳng độ cao",
+        "script": "Mỗi ngày trên bầu trời có hàng chục nghìn chuyến bay đan chéo nhau ở vận tốc gần $900\\,\\text{km/h}$, làm sao các phi công tránh được va chạm giữa mây mù dày đặc? Bí mật nằm ở hệ thống cảnh báo tránh va chạm TCAS và đài kiểm soát không lưu! Khi hai máy bay bay trên cùng một mặt phẳng độ cao, đường bay dự kiến của chúng được máy tính mô hình hóa thành hai đường thẳng $\\Delta_1$ và $\\Delta_2$ trong hệ tọa độ mặt đất. Trong mỗi phần nghìn giây, thuật toán phải giải quyết ba câu hỏi sống còn: Hai quỹ đạo bay có cắt nhau không? Góc tiếp cận giữa hai hướng bay bằng bao nhiêu độ? Và khoảng cách ngắn nhất $d(M, \\Delta)$ từ máy bay đến luồng bay kia có vi phạm vùng an toàn tối thiểu hay không? Toàn bộ thuật toán triệu USD đó đều bắt đầu từ bài học hôm nay!",
+        "tip": "Liên hệ thêm cảm biến LiDAR của robot hút bụi hay xe tự lái đo khoảng cách $d(M, \\Delta)$ tới bức tường để mở rộng góc nhìn công nghệ. Chốt chuyển tiếp: \"Hôm nay các em sẽ vào vai những kỹ sư lập trình radar không lưu, bắt đầu từ bước kiểm tra đầu tiên: Xét vị trí tương đối giữa hai đường thẳng trong mặt phẳng tọa độ!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-21",
+    "grade": "Toán 10",
+    "chapter": "Chương VII. Phương pháp tọa độ trong mặt phẳng",
+    "lessonTitle": "Bài 21: Đường tròn trong mặt phẳng tọa độ",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Sợi dây dù, viên phấn màu và định lý Pythagore ẩn trong vòng quay",
+        "duration": "3 - 4 phút",
+        "props": "Một đoạn dây dù dài 30 cm, một viên nam châm cố định tâm $I$ và phấn màu trên bảng kẻ ô vuông $Oxy$",
+        "script": "Trên bảng kẻ lưới ô vuông tọa độ $Oxy$, thầy ghim chặt một đầu sợi dây dù tại điểm $I(a; b)$ bằng nam châm, đầu kia buộc phấn màu rồi kéo căng sợi dây dài đúng bằng $R$ và xoay một vòng tròn khép kín. Giờ thầy chấm một điểm $M(x; y)$ bất kỳ nằm trên vệt phấn này. Các em cho thầy biết: dù điểm $M$ di chuyển tới vị trí nào trên đường tròn, đại lượng hình học nào luôn không đổi? Chính xác, khoảng cách $IM$ luôn bằng bán kính $R$! Nhìn vào lưới ô vuông nhé, từ $I(a; b)$ và $M(x; y)$ ta dựng ngay được tam giác vuông có hai cạnh góc vuông độ dài $|x - a|$ và $|y - b|$, còn cạnh huyền là $R$. Áp dụng định lý Pythagore quen thuộc, cả lớp đọc vang đẳng thức liên hệ giữa $x, y$ và $R$ nào!",
+        "tip": "Kẻ nhanh hai nét đứt ngang và dọc từ $I$ và $M$ tạo tam giác vuông ngay trên bảng để học sinh tự bật ra công thức $(x - a)^2 + (y - b)^2 = R^2$. Chốt chuyển tiếp: \"Đẳng thức đẹp đẽ $(x - a)^2 + (y - b)^2 = R^2$ mà các em vừa tự tay thiết lập chính là phương trình đường tròn! Ta cùng ghi nhận định nghĩa đầu tiên trong Bài 21!\""
+      },
+      {
+        "type": "story",
+        "title": "Truy tìm tâm chấn động đất từ ba vòng tròn giao nhau trên bản đồ",
+        "duration": "4 phút",
+        "props": "Hình phác nhanh bản đồ với 3 trạm đo địa chấn $A, B, C$ và 3 đường tròn đồng quy tại tâm chấn",
+        "script": "Cuối thế kỷ XIX, khi nhà địa chất học John Milne chế tạo ra máy đo địa chấn hiện đại, giới khoa học đối mặt với một bài toán hóc búa: Khi mặt đất rung chuyển, một trạm quan trắc tại tọa độ $I(a; b)$ đo độ trễ giữa sóng dọc và sóng ngang thì tính được tâm chấn cách trạm đúng $R = 150\\,\\text{km}$, nhưng máy không biết rung chấn đến từ hướng Đông, Tây, Nam hay Bắc! Vậy trên bản đồ tọa độ, tâm chấn nằm ở đâu các em nhỉ? Đúng rồi, nó nằm trên đường tròn tâm $I$ bán kính $150\\,\\text{km}$! Một đường tròn chứa vô số điểm, nhưng điều kỳ diệu xảy ra khi ba trạm ở ba thành phố khác nhau cùng lập phương trình đường tròn của riêng mình: giao điểm chung duy nhất của ba đường tròn chỉ đích danh tọa độ tâm chấn để phát lệnh cứu hộ khẩn cấp!",
+        "tip": "Vẽ lần lượt từng đường tròn lên bảng: 1 đường tròn (vô số vị trí), 2 đường tròn (còn 2 điểm nghi vấn), 3 đường tròn (khóa chặt đúng 1 tâm chấn). Chốt chuyển tiếp: \"Để máy tính giải được bài toán định vị sinh tử ấy, trước hết mỗi đường tròn phải được mã hóa thành một phương trình đại số. Chúng ta cùng bước vào Mục 1: Phương trình đường tròn!\""
+      },
+      {
+        "type": "trap",
+        "title": "Đường tròn 'tàng hình': Có tâm đàng hoàng nhưng không vẽ nổi trên giấy!",
+        "duration": "4 phút",
+        "props": "Viết phương trình $x^2 + y^2 - 2x + 4y + 9 = 0$ thật to và rõ nét giữa bảng",
+        "script": "Thầy đố cả lớp một câu nhìn cực kỳ hiền lành trên bảng: Cho phương trình $x^2 + y^2 - 2x + 4y + 9 = 0$. Bạn nào xung phong đoán nhanh tọa độ tâm của đường tròn này? Rất nhiều bạn nhìn hệ số bậc nhất của $x, y$ rồi chia cho $-2$, đọc ngay tâm $I(1; -2)$ đúng không nào? Khoan vội mừng nhé, cả lớp cùng thầy nhóm hằng đẳng thức để tìm bán kính: $(x^2 - 2x + 1) + (y^2 + 4y + 4) + 4 = 0$, chuyển vế được $(x - 1)^2 + (y + 2)^2 = -4$! Ồ, chuyện gì vừa xảy ra thế này? Tổng hai bình phương luôn lớn hơn hoặc bằng $0$ với mọi $x, y \\in \\mathbb{R}$, làm sao bằng $-4$ được! Hóa ra phương trình nhìn hệt đường tròn kia lại chẳng có nổi một điểm thực nào trên mặt phẳng — một 'đường tròn ảo' chính hiệu!",
+        "tip": "Để học sinh tự phát hiện sự vô lý ở vế phải $-4 < 0$ rồi bật cười nhận ra cái bẫy nhận diện hình thức. Chốt chuyển tiếp: \"Vậy phương trình dạng khai triển $x^2 + y^2 - 2ax - 2by + c = 0$ phải thỏa mãn điều kiện sống còn nào ($a^2 + b^2 - c > 0$) mới thực sự là phương trình đường tròn? Ta vào ngay nội dung trọng tâm của Bài 21!\""
+      },
+      {
+        "type": "tech",
+        "title": "Tối ưu điểm đặt Router Wi-Fi trong căn hộ: Chấm dứt nỗi ám ảnh 'rớt mạng'",
+        "duration": "4 phút",
+        "props": "Bản vẽ phác mặt bằng căn hộ gắn hệ trục $Oxy$ (đơn vị mét) có phòng khách và góc bàn học",
+        "script": "Chắc hẳn nhiều bạn từng gặp cảnh đang học trực tuyến ở góc phòng ngủ thì vạch sóng Wi-Fi tụt xuống yếu ớt! Các kỹ sư viễn thông giải quyết bài toán vùng phủ sóng hoàn toàn bằng phương trình đường tròn đấy các em ạ. Giả sử mặt bằng căn hộ gắn hệ trục tọa độ $Oxy$ theo đơn vị mét, chiếc Router Wi-Fi đặt ở phòng khách tại $I(4; 3)$ có bán kính phủ sóng ổn định $R = 6\\,\\text{m}$. Khi đó ranh giới vùng sóng khỏe là đường tròn $(x - 4)^2 + (y - 3)^2 = 36$. Nếu bàn học đặt ở góc phòng tọa độ $M(9; 7)$, không cần cầm điện thoại đo thử, chỉ cần thay tọa độ $M$ vào vế trái ta được $5^2 + 4^2 = 41 > 36$ — điểm $M$ nằm ngoài vùng phủ sóng ngay! Vậy phải dời Router tới tọa độ nào để cả căn hộ đều căng tràn sóng?",
+        "tip": "Khuyến khích học sinh đề xuất thử một tọa độ đặt Router mới gần trung tâm căn hộ hơn rồi nhẩm lại bất đẳng thức khoảng cách. Chốt chuyển tiếp: \"Từ vùng phủ sóng Wi-Fi, trạm phát sóng 5G cho tới màn hình radar hàng hải đều vận hành trên cùng một mô hình toán học: Đường tròn trong mặt phẳng tọa độ và phương trình tiếp tuyến của nó!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-22",
+    "grade": "Toán 10",
+    "chapter": "Chương VII. Phương pháp tọa độ trong mặt phẳng",
+    "lessonTitle": "Bài 22: Ba đường conic",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Màn ảo thuật ánh sáng từ chiếc đèn pin và vòng dây vẽ Elip hoàn hảo",
+        "duration": "4 - 5 phút",
+        "props": "Đèn pin điện thoại (chùm sáng hình nón), hai viên nam châm làm tiêu điểm $F_1, F_2$ và một vòng dây khép kín",
+        "script": "Hôm nay thầy tắt bớt dãy đèn trước bảng để làm một thí nghiệm ánh sáng thú vị nhé! Chùm sáng tỏa ra từ đèn pin có dạng mặt nón tròn xoay trong không gian. Khi chiếu vuông góc với bảng, vệt sáng là hình tròn quen thuộc. Nhưng nhìn kỹ khi thầy nghiêng dần đèn pin: vệt sáng dẹt dài thành đường cong khép kín cực kỳ duyên dáng — đó là Elip! Nghiêng thêm cho mép chùm sáng song song mặt bảng ta thu được Parabol, và nghiêng dốc hơn nữa vệt sáng mở ra nhánh Hypebol! Giờ thầy gắn hai viên nam châm $F_1, F_2$ lên bảng, tròng vòng dây khép kín qua hai nam châm rồi dùng phấn căng dây vẽ một vòng. Vì sao độ dài vòng dây không đổi lại ép viên phấn tạo nên đúng đường Elip vừa nãy? Cả lớp cùng chú ý tổng khoảng cách $MF_1 + MF_2$ nhé!",
+        "tip": "Thao tác nghiêng đèn pin tạo hiệu ứng thị giác rất cuốn hút, sau đó mời một học sinh lên tự cầm phấn căng dây vẽ Elip. Chốt chuyển tiếp: \"Ba đường cong kỳ diệu bước ra từ những lát cắt hình nón ấy mang tên chung là Ba đường conic. Thầy trò mình cùng khám phá đại diện đầu tiên: Đường Elip và phương trình chính tắc của nó!\""
+      },
+      {
+        "type": "story",
+        "title": "Cú lật đổ bầu trời của Johannes Kepler sau 1800 năm ngủ yên trong hình nón",
+        "duration": "4 phút",
+        "props": "Hình vẽ mặt nón tròn xoay bị cắt bởi các mặt phẳng và sơ đồ quỹ đạo hành tinh quanh Mặt Trời",
+        "script": "Thế kỷ III trước Công nguyên, nhà toán học Hy Lạp Apollonius xứ Perga đã dùng mặt phẳng cắt khối nón theo nhiều góc nghiêng và đặt tên cho ba đường cong thu được là Elip, Parabol và Hypebol. Suốt hơn $1800$ năm sau đó, người đời coi công trình của ông chỉ là trò chơi trí tuệ thuần túy, còn giới thiên văn tin tuyệt đối rằng mọi hành tinh phải bay theo đường tròn hoàn hảo. Đến năm $1609$, sau nhiều năm ròng rã phân tích dữ liệu sao Hỏa lệch chỉ vài phút cung so với đường tròn, Johannes Kepler làm chấn động thế giới khi chứng minh: Trái Đất và các hành tinh quay quanh Mặt Trời theo quỹ đạo Elip, với Mặt Trời ngự tại một tiêu điểm! Một lý thuyết hình học âm thầm chờ gần hai thiên niên kỷ để giải mã quy luật vũ trụ — quá kỳ vĩ phải không các em?",
+        "tip": "Nhấn mạnh tinh thần trung thực khoa học của Kepler khi không bỏ qua sai số chỉ $8$ phút cung của sao Hỏa để tìm ra chân lý Elip. Chốt chuyển tiếp: \"Vậy đường Elip, Hypebol và Parabol sở hữu những tính chất hình học và phương trình tọa độ đặc sắc ra sao mà cả vũ trụ đều vận hành theo chúng? Ta cùng vào Bài 22: Ba đường conic!\""
+      },
+      {
+        "type": "trap",
+        "title": "Mặt Trời không nằm chính giữa tâm quỹ đạo và Elip không phải hình quả trứng!",
+        "duration": "4 phút",
+        "props": "Vẽ hai hình trên bảng: một hình quả trứng đầu to đầu nhỏ và một hình Elip chuẩn có tâm $O$, tiêu điểm $F_1, F_2$",
+        "script": "Thầy khảo sát nhanh trực giác cả lớp bằng hai câu hỏi 'bẫy' rất phổ biến nhé! Câu thứ nhất: Trong đời sống nhiều người gọi hình Elip là hình quả trứng, hoặc nghĩ chỉ cần dùng compa vẽ các cung tròn ghép lại là thành Elip. Theo các em, Elip có một đầu tù một đầu nhọn như quả trứng gà không? Tuyệt đối không nhé, Elip đối xứng hoàn hảo qua cả hai trục ngang và dọc! Câu thứ hai còn bất ngờ hơn: Trái Đất quay quanh Mặt Trời theo quỹ đạo Elip, vậy Mặt Trời có nằm ngay chính giữa tâm $O(0; 0)$ của Elip đó không? Ai gật đầu là sập bẫy rồi! Mặt Trời không nằm ở tâm đối xứng $O$, mà nằm lệch sang một trong hai tiêu điểm $F_1$ hoặc $F_2$ — nhờ vậy mới xuất hiện điểm cận nhật và điểm viễn nhật hằng năm!",
+        "tip": "Chỉ rõ trên hình vẽ sự khác biệt giữa tâm đối xứng $O(0; 0)$ và hai tiêu điểm $F_1(-c; 0), F_2(c; 0)$ để học sinh không bao giờ vẽ nhầm vị trí Mặt Trời. Chốt chuyển tiếp: \"Hai tiêu điểm $F_1, F_2$ giữ vai trò hạt nhân như thế nào trong định nghĩa của Elip, Hypebol và đường chuẩn của Parabol? Thầy trò mình cùng đi vào nội dung chính xác của Bài 22!\""
+      },
+      {
+        "type": "tech",
+        "title": "Tán sỏi thận không cần phẫu thuật, chảo vệ tinh và định vị tàu biển LORAN",
+        "duration": "4 phút",
+        "props": "Sơ đồ phản xạ sóng $F_1 \\to M \\to F_2$ của vòm Elip, gương Parabol và mạng lưới định vị Hypebol",
+        "script": "Ít ai ngờ rằng ba đường conic trong sách Toán 10 đang cứu người và kết nối thế giới từng giờ! Trong y học hiện đại, để tán nhỏ viên sỏi thận mà không cần mổ dao kéo, máy tán sỏi dùng vòm phản xạ Elip: nguồn sóng xung kích đặt đúng tại tiêu điểm $F_1$, còn viên sỏi định vị trùng khít tiêu điểm $F_2$; mọi tia sóng phát ra từ $F_1$ đập vào vòm Elip đều hội tụ chính xác tại $F_2$ phá vỡ viên sỏi mà không làm tổn thương mô lành! Tương tự, chảo vệ tinh dùng mặt Parabol gom chùm sóng song song từ vũ trụ về đầu thu tại tiêu điểm $F$, còn hệ thống hàng hải LORAN dùng hiệu khoảng cách không đổi $|MF_1 - MF_2| = 2a$ của Hypebol để dẫn đường tàu biển xuyên sương mù. Ba đường cong — ba kiệt tác công nghệ!",
+        "tip": "Kể thêm chi tiết thú vị về 'Hành lang thì thầm' hình vòm Elip ở Điện Capitol (Mỹ), nơi đứng ở tiêu điểm $F_1$ nói khẽ mà người đứng xa hàng chục mét tại $F_2$ nghe rõ mồn một. Chốt chuyển tiếp: \"Để giải thích trọn vẹn nguyên lý hội tụ kỳ diệu ấy, chúng ta bắt đầu ngay từ định nghĩa và phương trình chính tắc của Ba đường conic!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-23",
+    "grade": "Toán 10",
+    "chapter": "Chương VIII. Đại số tổ hợp",
+    "lessonTitle": "Bài 23: Quy tắc đếm",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thực đơn căng-tin buổi sáng: Khi nào dùng phép cộng, lúc nào dùng phép nhân?",
+        "duration": "3 - 4 phút",
+        "props": "Phấn màu viết nhanh thực đơn trên bảng: 3 món nước (Phở, Bún, Miến), 2 món khô (Bánh mì, Xôi) và 3 loại đồ uống",
+        "script": "Sáng nay bước vào căng-tin trường, trước mắt các em là thực đơn gồm $3$ món nước (Phở, Bún, Miến), $2$ món khô (Bánh mì, Xôi) và quầy bên cạnh có $3$ loại đồ uống (Sữa đậu, Nước cam, Trà đào). Thầy đặt ra hai tình huống quen thuộc nhé! Tình huống 1: Em chỉ gọi đúng $1$ món ăn sáng duy nhất, hoặc món nước hoặc món khô — em có bao nhiêu lựa chọn? Rất nhanh, $3 + 2 = 5$ cách! Sang Tình huống 2: Em gọi một suất 'combo' hoàn chỉnh gồm $1$ món ăn đi kèm $1$ ly đồ uống. Lúc này tổng số combo khác nhau là $5 + 3 = 8$ hay $5 \\times 3 = 15$? Hãy nối thử các nhánh từ mỗi món ăn sang từng loại đồ uống trên bảng, các em sẽ thấy sơ đồ hình cây xòe ra đúng $15$ nhánh!",
+        "tip": "Vẽ nhanh 2 nhánh mẫu của sơ đồ hình cây trên bảng để học sinh thấy trực quan vì sao mỗi lựa chọn ở bước 1 lại kéo theo trọn bộ lựa chọn ở bước 2. Chốt chuyển tiếp: \"Hai tình huống đời thường vừa rồi chính là hình ảnh cô đọng nhất của Quy tắc cộng và Quy tắc nhân — cánh cửa mở đầu Chương VIII: Đại số tổ hợp!\""
+      },
+      {
+        "type": "story",
+        "title": "Từ bài toán 7 ngôi nhà của Ai Cập cổ đại đến cỗ máy giải mã Enigma",
+        "duration": "4 phút",
+        "props": "Viết dãy lũy thừa $7^1, 7^2, 7^3, 7^4$ lên góc bảng",
+        "script": "Hơn $3600$ năm trước, trong cuộn giấy cói Rhind của người Ai Cập cổ đại đã xuất hiện bài toán nổi tiếng: Có $7$ ngôi nhà, mỗi nhà nuôi $7$ con mèo, mỗi con mèo bắt $7$ con chuột, mỗi con chuột ăn $7$ bông lúa mạch... Người xưa đã sớm nhận ra sức mạnh bùng nổ của phép nhân liên tiếp khi đếm theo từng tầng nhánh! Tua nhanh tới Thế chiến thứ II, quân đội Đức dùng cỗ máy mật mã Enigma gồm các bánh răng chữ cái nối tiếp nhau: chỉ vài bánh răng xoay kết hợp bảng cắm dây theo quy tắc nhân đã tạo ra hơn $150$ triệu tỉ cấu hình khóa mã mỗi ngày! Đếm thủ công là bất khả thi, và nhà toán học Alan Turing đã vận dụng tư duy tổ hợp cùng máy tính sơ khai để bẻ gãy mật mã, góp phần kết thúc sớm cuộc chiến!",
+        "tip": "Nhấn mạnh sự đối lập giữa cách đếm liệt kê thủ công bất lực trước con số khổng lồ và sức mạnh tổng quát của quy tắc đếm. Chốt chuyển tiếp: \"Vậy làm thế nào để đếm chính xác hàng triệu khả năng mà không bỏ sót hay trùng lặp bất kỳ trường hợp nào? Thầy trò mình cùng nắm chắc hai công cụ gốc rễ trong Bài 23: Quy tắc đếm!\""
+      },
+      {
+        "type": "trap",
+        "title": "Bẫy phối đồ ra phố: Cộng hết cũng sai mà nhân hết cũng trật!",
+        "duration": "4 phút",
+        "props": "Tóm tắt bài toán tủ đồ của bạn Nam trên bảng với 3 phương án trắc nghiệm: $9$, $24$, $14$",
+        "script": "Nhiều học sinh hay hỏi thầy: 'Đọc đề toán đếm làm sao phân biệt dứt điểm lúc nào cộng, lúc nào nhân?'. Cả lớp thử sức ngay với cái bẫy này nhé: Tủ đồ của Nam có $4$ áo sơ mi, $3$ quần âu, và thêm $2$ bộ đồ thể thao liền nguyên cây (mặc bộ thể thao thì không phối chung với sơ mi hay quần âu). Hỏi Nam có bao nhiêu cách chọn trang phục chỉnh tề ra khỏi nhà? Thầy đưa $3$ đáp án: $9$, $24$ hay $14$? Bạn nào lấy $4 + 3 + 2 = 9$ là quên mất mới mặc áo sơ mi mà chưa mặc quần thì... không ra phố được! Còn bạn nào lấy $4 \\times 3 \\times 2 = 24$ lại bắt Nam mặc quần âu áo sơ mi xong tròng thêm bộ thể thao bên ngoài! Đáp án chuẩn phải phối hợp cả hai quy tắc: $4 \\times 3 + 2 = 14$ cách!",
+        "tip": "Chi tiết hài hước 'mặc áo quên mặc quần' khiến cả lớp cười vang nhưng nhớ cực sâu tiêu chí vàng: 'Hành động đó đã hoàn thành xong công việc chưa?'. Chốt chuyển tiếp: \"Chìa khóa phân biệt phương án độc lập với công đoạn nối tiếp được phát biểu chuẩn xác ra sao? Chúng ta cùng đi vào Mục 1: Quy tắc cộng và sơ đồ hình cây!\""
+      },
+      {
+        "type": "tech",
+        "title": "Mã OTP ngân hàng 6 chữ số và bài toán quy hoạch kho biển số xe",
+        "duration": "4 phút",
+        "props": "Viết mẫu ô nhập mã OTP `[_][_][_][_][_][_]` và mẫu biển số xe `29A - XXX.XX` lên bảng",
+        "script": "Mỗi lần chuyển khoản trên ứng dụng ngân hàng số, điện thoại nhận được một mã xác thực OTP gồm $6$ chữ số có hiệu lực trong $60$ giây, chẳng hạn $048291$. Các em có thắc mắc vì sao chữ số đầu tiên của mã OTP được phép bằng $0$, và liệu kẻ gian nhập mò ngẫu nhiên có kịp trúng mã trước khi hết giờ không? Tính nhanh cùng thầy nhé: mỗi ô trong $6$ vị trí đều có $10$ lựa chọn từ $0$ đến $9$, vậy tổng số mã OTP sinh ra là $10 \\times 10 \\times 10 \\times 10 \\times 10 \\times 10 = 10^6$, tức đúng một triệu mã khác nhau — cơ hội đoán mò một lần trúng chỉ là một phần triệu! Tương tự, ngành giao thông cũng dùng đúng phép tính này để quy hoạch một đầu biển số $5$ chữ số cấp đủ cho bao nhiêu phương tiện đăng ký mới!",
+        "tip": "Đặt thêm câu hỏi mở rộng nhanh: Nếu mật khẩu Wi-Fi gồm $8$ ký tự lấy từ chữ hoa, chữ thường và chữ số ($62$ ký tự) thì số mật khẩu lên tới $62^8$ lớn cỡ nào. Chốt chuyển tiếp: \"Tất cả những bài toán bảo mật ngân hàng và quản lý dữ liệu số ấy đều đứng trên nền tảng Bài 23: Quy tắc đếm — chúng ta bắt đầu ngay nhé!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-24",
+    "grade": "Toán 10",
+    "chapter": "Chương VIII. Đại số tổ hợp",
+    "lessonTitle": "Bài 24: Hoán vị, chỉnh hợp và tổ hợp",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Bốn học sinh trên bục giảng: Bầu ban cán sự khác gì cử người đi khiêng sách?",
+        "duration": "4 - 5 phút",
+        "props": "Mời 4 học sinh đứng trước bảng; chuẩn bị 2 tấm thẻ ghi 'Lớp trưởng' và 'Lớp phó'",
+        "script": "Thầy mời $4$ bạn bước lên bục giảng làm mẫu trực quan nhé! Hoạt động 1: Xếp cả $4$ bạn đứng thành hàng ngang chụp ảnh lưu niệm, cứ hai bạn đổi chỗ là ra bức ảnh mới — theo quy tắc nhân có $4 \\times 3 \\times 2 \\times 1 = 24$ cách xếp! Giờ sang hoạt động gay cấn hơn, chỉ chọn $2$ bạn từ $4$ bạn này: Lần đầu, thầy trao thẻ 'Lớp trưởng' cho bạn A và 'Lớp phó' cho bạn B; nếu tráo ngược hai thẻ cho nhau thì ban cán sự có thay đổi không? Khác hoàn toàn! Nhưng lần sau, thầy chỉ gọi 'Hai em A và B ra thư viện khiêng giúp chồng sách nhé!' — đọc tên A trước B sau hay B trước A sau thì nhóm khiêng sách vẫn chỉ là một! Cùng chọn $2$ từ $4$, vì sao số cách lại chênh nhau gấp đôi?",
+        "tip": "Cho hai học sinh tráo đổi thẻ chức danh trực tiếp trên tay để cả lớp thấy tận mắt vai trò quyết định của 'thứ tự'. Chốt chuyển tiếp: \"Ba tình huống vừa diễn ra trên bục giảng — sắp xếp tất cả $n$ phần tử, chọn $k$ phần tử có phân biệt thứ tự, và chọn $k$ phần tử không phân biệt thứ tự — chính là ba khái niệm trụ cột của Bài 24: Hoán vị, chỉnh hợp và tổ hợp!\""
+      },
+      {
+        "type": "story",
+        "title": "Bí ẩn dấu chấm than $n!$ và bộ bài Tây 52 lá chưa từng lặp lại trong lịch sử",
+        "duration": "4 phút",
+        "props": "Một bộ bài 52 lá minh họa và con số $52! \\approx 8{,}06 \\times 10^{67}$ viết nổi bật trên bảng",
+        "script": "Các em có biết vì sao năm $1808$, nhà toán học Pháp Christian Kramp lại chọn dấu chấm than cảm thán để ký hiệu cho giai thừa $n! = 1 \\times 2 \\times \\dots \\times n$ không? Bởi tốc độ tăng vọt của nó gây sửng sốt vượt xa trí tưởng tượng! Hãy nhìn một bộ bài $52$ lá quen thuộc: khi xào kỹ $52$ lá bài thành một thứ tự ngẫu nhiên, tổng số thứ tự có thể xuất hiện là $52! \\approx 8{,}06 \\times 10^{67}$ — con số dài $68$ chữ số, lớn hơn cả tổng số nguyên tử cấu tạo nên Trái Đất! Điều đó dẫn tới sự thật gây choáng váng: mỗi khi em xào kỹ một bộ bài trên tay, gần như chắc chắn tuyệt đối thứ tự $52$ lá vừa tạo ra chưa từng xuất hiện lần nào trong lịch sử loài người! Sức mạnh của hoán vị đáng nể chưa nào?",
+        "tip": "Viết nhanh $3! = 6$, $5! = 120$, $10! = 3\\,628\\,800$ lên bảng để học sinh cảm nhận tốc độ tăng theo cấp số nhân dồn dập của giai thừa. Chốt chuyển tiếp: \"Con số giai thừa $n!$ đầy quyền năng ấy ra đời trực tiếp từ bài toán đổi chỗ $n$ phần tử khác nhau. Thầy trò mình cùng mở đầu Bài 24 với Mục 1: Hoán vị!\""
+      },
+      {
+        "type": "trap",
+        "title": "Mười điểm trên đường tròn: Nối đoạn thẳng và vẽ vectơ — Coi chừng nhầm $A_n^k$ với $C_n^k$!",
+        "duration": "4 phút",
+        "props": "Vẽ một đường tròn chấm 10 điểm phân biệt trên bảng, minh họa đoạn thẳng $AB$ và vectơ $\\overrightarrow{AB}$",
+        "script": "Trong các kỳ thi, điều khiến học sinh dễ mất điểm nhất không phải quên công thức, mà là phân vân 'Bài này dùng chỉnh hợp $A_n^k$ hay tổ hợp $C_n^k$?'. Cả lớp nhìn đường tròn có $10$ điểm phân biệt $A, B, C, \\dots$ trên bảng và phân xử cặp bài toán song sinh này nhé! Câu 1: Cứ nối $2$ điểm được một đoạn thẳng, hỏi có bao nhiêu đoạn thẳng? Câu 2: Cứ lấy $2$ điểm làm điểm đầu và điểm cuối tạo thành một vectơ khác $\\overrightarrow{0}$, hỏi có bao nhiêu vectơ? Bạn nào cho hai câu chung một đáp số là sập bẫy ngay! Nhìn hai điểm $A$ và $B$: đoạn thẳng $AB$ và $BA$ trùng khít làm một, nhưng vectơ $\\overrightarrow{AB}$ và $\\overrightarrow{BA}$ lại ngược hướng nhau! Một bên không tính thứ tự ($C_{10}^2 = 45$), một bên ẩn giấu thứ tự đầu - cuối ($A_{10}^2 = 90$)!",
+        "tip": "Dạy ngay phép thử 'Đổi chỗ 2 phần tử vừa chọn: nếu sinh ra đối tượng mới thì dùng Chỉnh hợp $A_n^k$, nếu vẫn là đối tượng cũ thì dùng Tổ hợp $C_n^k$'. Chốt chuyển tiếp: \"Để nắm trọn bí kíp bách phát bách trúng ấy cùng hệ thống công thức chuẩn xác, chúng ta lần lượt khám phá Hoán vị, Chỉnh hợp và Tổ hợp trong Bài 24!\""
+      },
+      {
+        "type": "tech",
+        "title": "Từ thuật toán tối ưu lộ trình Shipper giao hàng đến xác suất trúng độc đắc Vietlott",
+        "duration": "4 phút",
+        "props": "Sơ đồ mạng lưới 12 điểm giao hàng trên bản đồ số và vé mẫu chọn 6 số từ 01 đến 45",
+        "script": "Hai bài toán thực tế nổi tiếng bậc nhất thời đại số đều gắn chặt với bài học hôm nay! Thứ nhất là tối ưu Logistics của các hãng giao nhận như Shopee Express hay Grab: Một shipper nhận $12$ đơn hàng cần giao qua $12$ địa chỉ khác nhau, việc đi điểm nào trước điểm nào sau quyết định quãng đường ngắn nhất — máy chủ AI phải sàng lọc tối ưu giữa $12! = 479\\,001\\,600$ lộ trình hoán vị chỉ trong tích tắc! Thứ hai là xổ số tự chọn Mega $6/45$: người mua chọn một tập gồm $6$ số khác nhau từ $01$ đến $45$ mà không cần quan tâm lồng cầu quay ra số nào trước. Tổng số bộ vé khác nhau chính là tổ hợp $C_{45}^6 = 8\\,145\\,060$ — giải thích vì sao giải thưởng cộng dồn hàng trăm tỉ đồng mà xác suất trúng một vé lại hiếm đến thế!",
+        "tip": "Giới thiệu trước rằng cuối bài các em sẽ biết dùng phím `!`, `nPr`, `nCr` trên máy tính cầm tay để tính những con số hàng triệu này chỉ trong 1 giây. Chốt chuyển tiếp: \"Muốn hiểu cơ chế đằng sau các thuật toán tối ưu lộ trình và dữ liệu tổ hợp đó, ta cùng bước vào khái niệm đầu tiên của Bài 24: Hoán vị!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-25",
+    "grade": "Toán 10",
+    "chapter": "Chương VIII. Đại số tổ hợp",
+    "lessonTitle": "Bài 25: Nhị thức Newton",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách tốc độ 20 giây: Đua khai triển $(a + b)^5$ với thầy giáo!",
+        "duration": "4 phút",
+        "props": "Đồng hồ đếm ngược 20 giây và góc bảng trống để vẽ nhanh 6 dòng đầu Tam giác Pascal",
+        "script": "Hồi cấp hai các em đã thuộc làu $(a + b)^2 = a^2 + 2ab + b^2$ và $(a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$. Hôm nay thầy mở cuộc đua $20$ giây: Đố cả lớp khai triển thu gọn $(a + b)^5$! Nếu nhân đa thức thủ công từng ngoặc trên giấy nháp, hết $20$ giây chắc mới nhân xong mũ $4$ mà rất dễ cộng nhầm hệ số. Trong khi đó, nhìn thầy viết nhanh tháp số ở góc bảng: dòng $1 - 4 - 6 - 4 - 1$, rồi dòng $1 - 5 - 10 - 10 - 5 - 1$! Chưa đầy $10$ giây, thầy ghi một mạch: $(a + b)^5 = a^5 + 5a^4b + 10a^3b^2 + 10a^2b^3 + 5ab^4 + b^5$! Các em có nhận ra quy luật tăng giảm số mũ của $a, b$ và bí mật đằng sau dãy hệ số đối xứng $1, 5, 10, 10, 5, 1$ kia không?",
+        "tip": "Viết dãy hệ số bằng phấn màu vàng và số mũ bằng phấn trắng để học sinh tự nhận ra số mũ của $a$ giảm dần từ $5$ về $0$, số mũ của $b$ tăng dần từ $0$ lên $5$. Chốt chuyển tiếp: \"Bí kíp giúp thầy khai triển thần tốc mà không cần nhân phá ngoặc chính là sự kết hợp tuyệt đẹp giữa Tổ hợp $C_n^k$ và công thức Nhị thức Newton!\""
+      },
+      {
+        "type": "story",
+        "title": "Tháp số xuyên lục địa từ phương Đông cổ đại đến Blaise Pascal và Isaac Newton",
+        "duration": "4 phút",
+        "props": "Hình vẽ Tam giác Pascal (Tam giác Dương Huy) từ hàng $n = 0$ đến $n = 5$ trên bảng",
+        "script": "Hiếm có cấu trúc toán học nào được nhiều nền văn minh độc lập tìm ra như tháp số hình tam giác trên bảng! Từ thế kỷ X, nhà toán học Ba Tư Al-Karaji đã lập bảng hệ số nhị thức; đến năm $1261$ ở phương Đông, Dương Huy công bố trọn vẹn tam giác hệ số tới bậc $6$ để giải phương trình bậc cao. Năm $1654$ tại Pháp, thiên tài Blaise Pascal viết chuyên luận khám phá kho tàng tính chất đối xứng và xác suất ẩn giấu trong tam giác này, khiến hậu thế lấy tên ông đặt cho nó. Và mảnh ghép trọn vẹn thuộc về Isaac Newton khi kết nối trực tiếp từng con số trong tam giác với số tổ hợp $C_n^k$, đúc kết thành công thức Nhị thức Newton giúp tính ngay bất kỳ số hạng nào mà chẳng cần vẽ hết các dòng phía trên!",
+        "tip": "Mời học sinh bấm nhanh $C_4^0, C_4^1, C_4^2, C_4^3, C_4^4$ trên máy tính cầm tay để kiểm chứng chúng chính là dòng $1 - 4 - 6 - 4 - 1$ của Tam giác Pascal. Chốt chuyển tiếp: \"Vì sao phép đếm tổ hợp $C_n^k$ lại xuất hiện đúng làm hệ số của $a^{n-k}b^k$ trong phép nhân đại số? Chúng ta cùng giải mã ngay trong Bài 25: Nhị thức Newton!\""
+      },
+      {
+        "type": "trap",
+        "title": "'Hằng đẳng thức tự chế' $(a + b)^4 = a^4 + b^4$ và cú lừa đếm số hạng!",
+        "duration": "3 - 4 phút",
+        "props": "Viết lên bảng đẳng thức sai $(x + 1)^4 = x^4 + 1$ đóng khung kèm dấu chấm hỏi màu đỏ",
+        "script": "Mỗi mùa chấm thi Toán THPT, có một 'sáng tạo ngẫu hứng' khiến thầy cô vừa bật cười vừa tiếc điểm cho học trò, đó là hồn nhiên viết $(a + b)^4 = a^4 + b^4$, hay $(x + 1)^4 = x^4 + 1$! Kiểm chứng độ tai hại chỉ trong $3$ giây nhé: Thay $x = 1$ vào vế trái được $(1 + 1)^4 = 16$, còn vế phải $1^4 + 1 = 2$ — tới $14$ đơn vị ở giữa đã 'bốc hơi' đi đâu mất rồi các em? Chưa hết, thầy hỏi tiếp hai câu cực dễ sập bẫy: Khai triển thu gọn của $(2x - 1)^4$ có $4$ hay $5$ số hạng, và mọi hạng tử có mang dấu trừ hết không? Nhiều bạn thấy mũ $4$ liền đoán $4$ số hạng mà quên số mũ chạy từ $0$ đến $4$ nên phải có $5$ số hạng, kèm dấu cộng - trừ đan xen!",
+        "tip": "Dùng phấn đỏ gạch chéo dứt khoát lên đẳng thức sai $(a + b)^4 = a^4 + b^4$ ngay sau phép thử $x = 1$ để khắc ghi vĩnh viễn vào trí nhớ học sinh. Chốt chuyển tiếp: \"Để tìm lại đầy đủ những hạng tử bị bỏ sót và làm chủ dấu, hệ số chính xác tuyệt đối cho $(a + b)^4$ và $(a + b)^5$, thầy trò mình cùng vào nội dung Bài 25: Nhị thức Newton!\""
+      },
+      {
+        "type": "tech",
+        "title": "Nhẩm siêu tốc lãi suất kép ngân hàng sau 5 năm và phân bố di truyền học",
+        "duration": "4 phút",
+        "props": "Viết biểu thức lãi kép $100 \\times (1 + 0{,}06)^5$ (triệu đồng) và biểu thức $(\\frac{1}{2} + \\frac{1}{2})^4$ trên bảng",
+        "script": "Trong tài chính ngân hàng, giả sử gia đình gửi tiết kiệm $100$ triệu đồng với lãi suất kép $6\\%$ mỗi năm, sau $5$ năm tổng số tiền là $100 \\times (1 + 0{,}06)^5$ triệu đồng. Nếu đang đàm phán không cầm máy tính, làm sao chuyên gia tài chính nhẩm ra kết quả sát tới hàng trăm nghìn đồng chỉ trong $5$ giây? Họ bung $(1 + 0{,}06)^5$ bằng Nhị thức Newton: $1^5 + 5 \\times 0{,}06 + 10 \\times 0{,}06^2 + \\dots \\approx 1 + 0{,}30 + 0{,}036 = 1{,}336$, nhân với $100$ triệu ra ngay hơn $133{,}6$ triệu đồng — vượt hẳn mức $130$ triệu của lãi đơn! Không chỉ kinh tế đâu nhé, trong Di truyền học, khi tính xác suất gia đình sinh $4$ con có mấy trai mấy gái, các nhà sinh học cũng đọc trực tiếp từng hạng tử của khai triển $(\\frac{1}{2} + \\frac{1}{2})^4$!",
+        "tip": "Cho một học sinh bấm máy kiểm tra $100 \\times 1{,}06^5 \\approx 133{,}82$ triệu đồng để cả lớp trầm trồ trước sức mạnh xấp xỉ của 3 số hạng đầu tiên. Chốt chuyển tiếp: \"Công thức gọn nhẹ giúp kết nối Đại số, Tài chính và Sinh học ấy được xây dựng cụ thể ra sao? Chúng ta bắt đầu ngay Bài 25: Nhị thức Newton!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-26",
+    "grade": "Toán 10",
+    "chapter": "Chương IX. Tính xác suất theo định nghĩa cổ điển",
+    "lessonTitle": "Bài 26: Biến cố và định nghĩa cổ điển của xác suất",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Chiếc hộp bí ẩn 5 viên phấn màu và thước đo của sự tình cờ",
+        "duration": "4 phút",
+        "props": "Một hộp giấy kín đựng 4 viên phấn vàng và 1 viên phấn đỏ cùng kích thước, kèm 1 viên xúc xắc cân đối",
+        "script": "Trên tay thầy là chiếc hộp kín chứa $4$ viên phấn vàng và $1$ viên phấn đỏ giống hệt nhau về kích thước. Thầy lắc đều hộp rồi mời một bạn nhắm mắt lấy ngẫu nhiên $1$ viên phấn. Trước khi bạn mở tay, thầy hỏi cả lớp: Có ai dám cam đoan chắc chắn $100\\%$ bạn đang nắm phấn vàng không? Không thể chắc chắn được, vì hoàn toàn có thể bốc trúng viên phấn đỏ duy nhất kia! Đó là đặc trưng của phép thử ngẫu nhiên. Thế nhưng nếu phải dự đoán màu phấn để nhận thưởng, các em chọn màu vàng hay màu đỏ? Chắc chắn cả lớp đều chọn màu vàng! Vì sao trước sự việc ngẫu nhiên chưa ngã ngũ, lý trí lại đo được cơ hội màu vàng cao gấp $4$ lần màu đỏ ($\\frac{4}{5}$ so với $\\frac{1}{5}$)? Toán học đã thuần hóa sự ngẫu nhiên như thế đấy!",
+        "tip": "Cho học sinh mở tay kiểm chứng viên phấn vừa rút tạo sự hào hứng, rồi chỉ ra $5$ viên phấn đều có cơ hội được rút như nhau. Chốt chuyển tiếp: \"Để đo lường chính xác khả năng xảy ra của mọi hiện tượng ngẫu nhiên, trước hết ta cần trang bị bộ từ vựng cốt lõi mở đầu Chương IX — Bài 26: Phép thử ngẫu nhiên, không gian mẫu và biến cố!\""
+      },
+      {
+        "type": "story",
+        "title": "Mùa hè năm 1654: Ván cược dang dở khai sinh ra ngành Toán học của tương lai",
+        "duration": "4 phút",
+        "props": "Sơ đồ tỉ số ván đấu trên bảng: Kỳ thủ A ($2$ ván thắng) — Kỳ thủ B ($1$ ván thắng), chạm $3$ ăn trọn $64$ đồng vàng",
+        "script": "Các em có tin rằng nhánh Toán học làm trụ cột cho AI hôm nay lại chào đời từ một ván chơi dang dở mùa hè năm $1654$ không? Khi đó, Chevalier de Méré mang tới hỏi Blaise Pascal bài toán 'Chia tiền cược': Hai kỳ thủ ngang sức mỗi người góp $32$ đồng vàng vào quỹ thưởng $64$ đồng, giao kèo ai thắng trước $3$ ván sẽ ẵm trọn giải. Đang lúc A dẫn $2 - 1$ thì xảy ra việc khẩn cấp buộc phải dừng cuộc đấu! Chia $64$ đồng vàng sao cho công bằng đây? Chia đôi $32 - 32$ thì thiệt người đang dẫn, chia theo tỉ số $2 : 1$ cũng bất hợp lý vì A chỉ cần thắng $1$ ván nữa là dứt điểm! Loạt thư từ giữa Pascal và Pierre de Fermat phân tích các kịch bản tương lai (chia tỉ lệ $3 : 1$) đã khai sinh Lý thuyết Xác suất!",
+        "tip": "Vẽ nhanh 2 nhánh kịch bản tối đa 2 ván tiếp theo để học sinh thấy chỉ có 1 trường hợp B thắng liên tiếp 2 ván mới lật ngược thế cờ ($\\frac{1}{4}$). Chốt chuyển tiếp: \"Ý tưởng đếm mọi kịch bản đồng khả năng của tương lai mà Pascal và Fermat khởi xướng chính là Không gian mẫu $\\Omega$ và Định nghĩa cổ điển của xác suất trong Bài 26!\""
+      },
+      {
+        "type": "trap",
+        "title": "Ảo giác '50 - 50' và sai lầm lịch sử khi tung đồng thời hai đồng xu!",
+        "duration": "4 - 5 phút",
+        "props": "Hai đồng xu phân biệt (Xu 1 và Xu 2 khác màu) thực hành tung trực tiếp trên bàn giáo viên",
+        "script": "Các em hẳn từng nghe câu nói vui: 'Sáng mai ra đường xác suất gặp khủng long là $50\\%$, vì chỉ có hai khả năng: gặp hoặc không gặp!'. Nghe hài hước thế nhưng ngay cả nhà toán học danh tiếng thế kỷ XVIII D'Alembert cũng từng vấp phải bẫy tương tự khi xét phép thử tung đồng thời hai đồng xu cân đối! Ông đếm thấy $3$ trạng thái: hai mặt ngửa, hai mặt sấp, hoặc một sấp một ngửa — rồi kết luận xác suất cả hai cùng ngửa là $\\frac{1}{3}$! Lập luận này sai ở đâu các em? Hãy nhìn hai đồng xu khác màu trên tay thầy: trạng thái 'một sấp một ngửa' thực ra gộp tới $2$ kết quả rời nhau là $(S, N)$ và $(N, S)$, nên không gian mẫu $\\Omega$ có $4$ phần tử đồng khả năng chứ không phải $3$, và xác suất đúng phải là $\\frac{1}{4}$!",
+        "tip": "Tung thử hoặc xếp 4 trường hợp $(N, N), (N, S), (S, N), (S, S)$ ngay trên bàn để khắc sâu điều kiện tiên quyết: mọi kết quả trong $\\Omega$ phải 'đồng khả năng'. Chốt chuyển tiếp: \"Vậy làm sao xác định đúng không gian mẫu $\\Omega$, biến cố $A$, biến cố đối $\\overline{A}$ và điều kiện áp dụng công thức $P(A) = \\frac{n(A)}{n(\\Omega)}$? Ta vào ngay Bài 26!\""
+      },
+      {
+        "type": "tech",
+        "title": "Bản tin 'Xác suất mưa 80%' trên điện thoại và bài toán định phí Bảo hiểm, AI",
+        "duration": "4 phút",
+        "props": "Hình phác giao diện ứng dụng thời tiết báo 'Khả năng mưa 80%' và cơ chế dự đoán từ của AI",
+        "script": "Sáng nay mở ứng dụng thời tiết trên điện thoại, em thấy dòng chữ: 'Chiều nay tại khu vực trường học xác suất mưa là $80\\%$'. Nhiều người hiểu lầm rằng trời sẽ mưa suốt $80\\%$ thời gian buổi chiều, hoặc $80\\%$ sân trường bị mưa ướt còn $20\\%$ sân trường khô ráo! Thực chất trong khí tượng học, con số $80\\%$ (tức $P(A) = 0{,}8$) cho biết trong các kịch bản khí quyển tương đồng mà siêu máy tính mô phỏng, có $80\\%$ kịch bản xảy ra biến cố mưa tại điểm đo đó! Xa hơn nữa, ngành Bảo hiểm dùng xác suất rủi ro để tính phí bảo hiểm y tế; nhà máy bán dẫn dùng xác suất kiểm định lô chip; và ngay cả các mô hình AI như ChatGPT khi viết câu trả lời cũng đang tính xác suất chọn từ tiếp theo hợp ngữ cảnh nhất!",
+        "tip": "Cách giải nghĩa hóm hỉnh về '80% sân trường bị ướt' luôn giúp lớp học hào hứng và hiểu sâu bản chất xác suất của một biến cố. Chốt chuyển tiếp: \"Hành trình chinh phục ngôn ngữ của dữ liệu, tài chính và AI bắt đầu ngay từ những viên gạch đầu tiên hôm nay — Bài 26: Biến cố và định nghĩa cổ điển của xác suất!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-27",
+    "grade": "Toán 10",
+    "chapter": "Chương IX. Tính xác suất theo định nghĩa cổ điển",
+    "lessonTitle": "Bài 27: Thực hành tính xác suất theo định nghĩa cổ điển",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thương vụ khảo sát trực tiếp: Có cặp đôi nào trùng ngày sinh trong lớp mình?",
+        "duration": "4 - 5 phút",
+        "props": "Kẻ nhanh 12 cột từ Tháng 1 đến Tháng 12 trên bảng để học sinh đọc ngày sinh kiểm chứng tại chỗ",
+        "script": "Một năm thường có $365$ ngày, trong khi lớp chúng ta chỉ khoảng $40$ đến $45$ bạn — chưa bằng một phần tám số ngày trong năm. Trước khi khảo sát thật, thầy hỏi trực giác cả lớp nhé: Theo các em, xác suất trong phòng này có ít nhất hai bạn trùng cả ngày sinh lẫn tháng sinh liệu có vượt nổi $50\\%$ không? Đa số đều đoán chỉ tầm $15\\%$ thôi đúng không? Thế nhưng bằng công cụ của bài hôm nay, thầy khẳng định khả năng đó vượt trên $89\\%$! Kiểm chứng ngay nhé: các bạn sinh tháng $1$ đọc to ngày sinh, tiếp đến tháng $2$, tháng $3$... Đấy, mới dò vài tháng đã lộ diện cặp đôi trùng sinh nhật rồi! Vì sao đếm trực tiếp các cặp trùng thì rối như tơ vò, mà lật ngược sang đếm biến cố đối 'không ai trùng ai' lại ra ngay?",
+        "tip": "Thực hiện khảo sát ngày sinh thật của học sinh theo từng tháng (với lớp trên $40$ em, gần như $90\\%$ tiết dạy đều bắt gặp cặp trùng ngày sinh gây tiếng reo kinh ngạc!). Chốt chuyển tiếp: \"Chiến thuật 'đi đường vòng' qua công thức biến cố đối $P(\\overline{A}) = 1 - P(A)$ kết hợp sơ đồ hình cây và tổ hợp sẽ được thầy trò mình rèn luyện sắc bén trong Bài 27: Thực hành tính xác suất theo định nghĩa cổ điển!\""
+      },
+      {
+        "type": "story",
+        "title": "Canh bạc thua lỗ khó hiểu của Chevalier de Méré và sức mạnh của biến cố đối",
+        "duration": "4 phút",
+        "props": "Bảng so sánh hai trò chơi xúc xắc lịch sử: Trò 1 ($4$ lần gieo $1$ xúc xắc) và Trò 2 ($24$ lần gieo $2$ xúc xắc)",
+        "script": "Trở lại câu chuyện của hiệp sĩ Chevalier de Méré thế kỷ XVII: ông thắng lớn khi đặt cược 'Gieo $1$ xúc xắc $4$ lần liên tiếp sẽ xuất hiện ít nhất một lần mặt $6$ chấm'. Thừa thắng xông lên, ông suy luận theo tỉ lệ: một xúc xắc $6$ mặt cần $4$ lần gieo, vậy hai xúc xắc có $36$ kết quả thì gieo $24$ lần (do $\\frac{4}{6} = \\frac{24}{36}$) ắt hẳn cơ hội ra 'ít nhất một lần đôi $6$ chấm' phải y hệt nhau! Nào ngờ càng chơi trò thứ hai ông càng lỗ nặng, đành viết thư hỏi Blaise Pascal. Dùng biến cố đối $P(A) = 1 - P(\\overline{A})$, Pascal chỉ ra ngay: ở trò đầu xác suất thắng là $1 - (\\frac{5}{6})^4 \\approx 51{,}8\\%$ (trên $50\\%$), còn trò sau chỉ đạt $1 - (\\frac{35}{36})^{24} \\approx 49{,}1\\%$ (dưới $50\\%$)! Khoảng lệch nhỏ ấy đã đảo ngược thắng bại!",
+        "tip": "Cho học sinh thấy nếu đếm trực tiếp số lần xuất hiện đôi $6$ chấm trong $24$ lần gieo thì gần như bất khả thi bằng tay, nhưng dùng biến cố đối 'cả $24$ lần đều không ra đôi $6$' thì chỉ tốn một phép lũy thừa. Chốt chuyển tiếp: \"Đó chính là uy lực của phương pháp sử dụng biến cố đối và quy tắc đếm mà chúng ta sẽ thực hành chuyên sâu trong Bài 27!\""
+      },
+      {
+        "type": "trap",
+        "title": "Cái bẫy chữ 'Ít nhất một' và lỗi đếm chồng chéo làm xác suất vượt quá $1$!",
+        "duration": "4 phút",
+        "props": "Viết đề bài ngắn lên bảng: Hộp có 5 bi đỏ, 4 bi xanh; lấy ngẫu nhiên cùng lúc 3 viên. Tính xác suất có ít nhất 1 bi đỏ",
+        "script": "Trên bảng là bài toán kinh điển từng làm 'ngã ngựa' nhiều học sinh giỏi: Hộp gồm $5$ bi đỏ và $4$ bi xanh, lấy ngẫu nhiên đồng thời $3$ viên; tính xác suất lấy được ít nhất $1$ bi đỏ. Một bạn xung phong giải cực nhanh: 'Không gian mẫu $n(\\Omega) = C_9^3 = 84$. Để chắc chắn có ít nhất $1$ bi đỏ, bước một em chọn $1$ viên đỏ có $5$ cách, bước hai chọn $2$ viên tùy ý trong $8$ viên còn lại có $C_8^2 = 28$ cách; nhân lại tử số bằng $5 \\times 28 = 140$, suy ra xác suất $P = \\frac{140}{84} > 1$!'. Cả lớp bắt bệnh xem bạn sai ở đâu mà xác suất vượt cả $100\\%$ thế kia? Tách hai bước như vậy đã đếm lặp thứ tự giữa các viên bi đỏ trong khi mẫu số $C_9^3$ là tổ hợp không thứ tự!",
+        "tip": "Viết minh họa bộ $3$ viên gồm $2$ đỏ $1$ xanh $\\{R_1, R_2, B_1\\}$ bị đếm hai lần ở $(R_1; \\{R_2, B_1\\})$ và $(R_2; \\{R_1, B_1\\})$ để học sinh thấy rõ lỗi trùng lặp. Chốt chuyển tiếp: \"Để không bao giờ đếm trùng hay bỏ sót các trường hợp $1$ đỏ, $2$ đỏ, $3$ đỏ, chúng ta cùng nắm vững hai quy trình chuẩn mực trong Bài 27: dùng sơ đồ hình cây và dùng biến cố đối!\""
+      },
+      {
+        "type": "tech",
+        "title": "Kỹ thuật dự phòng an toàn máy bay thương mại: Con số $99{,}9999999\\%$ đến từ đâu?",
+        "duration": "4 phút",
+        "props": "Sơ đồ khối 3 máy tính điều khiển bay hoạt động song song độc lập $C_1, C_2, C_3$ trên máy bay hiện đại",
+        "script": "Vì sao máy bay thương mại là phương tiện giao thông an toàn bậc nhất thế giới dù mọi vi mạch điện tử đều có xác suất hỏng nhất định? Giả sử trên một chuyến bay, xác suất một máy tính điều khiển bay gặp sự cố là $0{,}001$ (cứ $1000$ chuyến có $1$ lần lỗi — vẫn quá nguy hiểm!). Thay vì chế tạo cỗ máy không bao giờ hỏng vốn bất khả thi, các kỹ sư hàng không lắp đặt $3$ hệ thống máy tính độc lập chạy song song dự phòng cho nhau: chuyến bay vẫn an toàn tuyệt đối chừng nào còn ít nhất $1$ trong $3$ hệ thống hoạt động bình thường! Nhờ biến cố đối 'cả $3$ máy tính đồng loạt hỏng cùng lúc' có xác suất $(0{,}001)^3 = 10^{-9}$, độ tin cậy an toàn vọt lên $1 - 10^{-9} = 99{,}9999999\\%$! Toán xác suất bảo vệ sinh mạng con người kỳ diệu thế đấy!",
+        "tip": "Vẽ nhanh sơ đồ hình cây nhánh 'Hoạt động tốt / Gặp lỗi' của 3 hệ thống độc lập để kết nối hai công cụ chủ đạo của bài học. Chốt chuyển tiếp: \"Từ sơ đồ hình cây trực quan đến công thức biến cố đối sắc sảo, thầy trò mình cùng bắt tay giải quyết trọn vẹn các bài toán thực hành trong Bài 27!\""
+      }
+    ]
+  }
+]

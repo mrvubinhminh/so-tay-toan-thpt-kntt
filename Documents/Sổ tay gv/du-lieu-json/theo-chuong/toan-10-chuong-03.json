@@ -1,0 +1,82 @@
+[
+  {
+    "lessonId": "10-05",
+    "grade": "Toán 10",
+    "chapter": "Chương III. Hệ thức lượng trong tam giác",
+    "lessonTitle": "Bài 5: Giá trị lượng giác của một góc từ $0^\\circ$ đến $180^\\circ$",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Chiếc thước mở quá góc vuông: Khi câu thần chú \"Tìm sin lấy đối chia huyền\" bất lực!",
+        "duration": "4 phút",
+        "props": "Đặt cây thước gỗ dài của giáo viên tựa trên mép bàn làm tia quay mở góc từ $0^\\circ$ đến $180^\\circ$.",
+        "script": "Cả lớp nhìn cây thước gỗ trên mép bàn giáo viên nhé! Khi thầy nâng thước tạo góc nhọn $\\alpha = 30^\\circ$ hay $60^\\circ$, các em đọc vanh vách câu thơ nằm lòng suốt năm lớp 9: *\"Tìm sin lấy đối chia huyền, côsin hai cạnh kề huyền chia nhau\"* vì ta luôn hạ được đường vuông góc ghép thành một tam giác vuông. Nhưng bây giờ nhìn kỹ tay thầy này: thầy mở cây thước vượt qua cột mốc thẳng đứng $90^\\circ$, ngả hẳn sang phía bên trái tạo thành góc tù $\\alpha = 135^\\circ$! Thầy thách cả lớp lên bảng vẽ được một **tam giác vuông** nào mà chứa góc nhọn bên trong bằng $135^\\circ$ đấy! Tổng ba góc tam giác chỉ vỏn vẹn $180^\\circ$, đã có một góc vuông $90^\\circ$ thì lấy đâu ra chỗ cho góc $135^\\circ$ nữa! Chẳng lẽ lên THPT, góc tù $135^\\circ$ hay góc bẹt $180^\\circ$ bị... tước quyền có $\\sin, \\cos$?",
+        "tip": "Tạo xung đột nhận thức trực diện với định nghĩa tỉ số lượng giác trong tam giác vuông ở THCS, rồi vẽ ngay nửa đường tròn đơn vị lên bảng và chốt: *\"Tam giác vuông đã quá chật hẹp rồi! Hôm nay Toán 10 mở ra một sân khấu mới rộng lớn hơn mang tên Nửa đường tròn đơn vị!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Vòm trời đêm của các nhà thiên văn cổ đại và Ý tưởng thu nhỏ bầu trời về bán kính $R = 1$",
+        "duration": "4 phút",
+        "props": "Vẽ nửa vòm tròn tượng trưng bầu trời từ chân trời Đông ($0^\\circ$), đỉnh đầu ($90^\\circ$) sang chân trời Tây ($180^\\circ$).",
+        "script": "Hơn $2.000$ năm trước, khi nhà thiên văn học Hy Lạp Hipparchus ngước nhìn bầu trời đêm để lập bản đồ sao, ông đứng ở tâm $O$ mặt đất quan sát hai ngôi sao: một ngôi sao vừa mọc ở sát chân trời hướng Đông và một ngôi sao khác đang lặn dần về phía chân trời hướng Tây, hợp với mắt người quan sát một góc tù tới $140^\\circ$! Nếu lượng giác chỉ giam mình trong những mảnh ruộng tam giác vuông dưới mặt đất thì nhân loại không bao giờ tính được quỹ đạo các hành tinh trên vòm trời $180^\\circ$. Các nhà toán học thế kỷ 17–18 đã hoàn thiện một cú đột phá tuyệt đẹp: thu nhỏ toàn bộ vòm trời thành **nửa đường tròn đơn vị** có bán kính đúng bằng $1$ đặt trên hệ trục $Oxy$, biến độ cao ngôi sao thành $\\sin\\alpha$ và vị trí ngang thành $\\cos\\alpha$!",
+        "tip": "Hình ảnh \"độ cao là tung độ $y_0 = \\sin\\alpha$, vị trí ngang là hoành độ $x_0 = \\cos\\alpha$\" giúp học sinh nhớ định nghĩa lượng giác trên nửa đường tròn đơn vị trọn đời mà không bao giờ tráo nhầm $\\sin$ với $\\cos$!"
+      },
+      {
+        "type": "trap",
+        "title": "Cú sốc máy tính Casio: Tại sao độ dài luôn dương mà $\\cos 120^\\circ$ lại ra $-0,5$?",
+        "duration": "3 - 4 phút",
+        "props": "Máy tính cầm tay Casio/Vinacal trên tay giáo viên, yêu cầu cả lớp cùng rút máy tính bấm trực tiếp.",
+        "script": "Cả lớp lấy máy tính cầm tay ra làm cùng thầy một phép thử $5$ giây nhé! Chuyển máy về đơn vị độ (**D**), bấm cho thầy $\\cos(120^\\circ)$ rồi ấn phím bằng! Đọc thật to con số hiện trên màn hình nào: **$-0,5$**! Khoan đã, máy tính cả lớp có bị lỗi chip đồng loạt không các em? Suốt năm lớp 9, các em được học $\\cos$ bằng cạnh kề chia cạnh huyền — độ dài đoạn thẳng dương chia độ dài đoạn thẳng dương thì đời nào lại nảy ra **dấu trừ**? Hấp dẫn hơn nữa, các em bấm tiếp $\\sin(120^\\circ)$ xem sao: kết quả lại dương $\\frac{\\sqrt{3}}{2} \\approx 0,866$! Tại sao cùng một góc tù $120^\\circ$ mà anh chàng $\\sin$ vẫn mang dấu dương, còn anh chàng $\\cos$ lại bất ngờ đảo sang dấu âm? Bí mật của dấu trừ ấy sẽ lộ diện ngay trong $3$ phút tới!",
+        "tip": "Cho học sinh tự tay bấm máy thấy số $-0,5$ tạo ấn tượng thị giác cực mạnh; từ câu hỏi \"vì sao $\\cos$ âm mà $\\sin$ dương\", dẫn thẳng vào việc gắn điểm $M(x_0; y_0)$ sang góc phần tư thứ hai (nơi $x_0 < 0, y_0 > 0$) ở Mục 1 SGK!"
+      },
+      {
+        "type": "tech",
+        "title": "Khớp cánh tay Robot hàn xe điện & Quỹ đạo tấm pin Mặt Trời tự xoay",
+        "duration": "3 - 4 phút",
+        "props": "Giáo viên dùng cánh tay và khuỷu tay gập – duỗi từ $0^\\circ$ sang $150^\\circ$ mô phỏng cánh tay Robot công nghiệp.",
+        "script": "Hãy nhìn vào dây chuyền sản xuất tự động của nhà máy ô tô điện hiện đại: một cánh tay Robot dài $R = 1\\text{ m}$ gắn cố định khớp xoay tại gốc $O$, có nhiệm vụ gắp linh kiện bên phải (ứng với góc $30^\\circ$) rồi vươn ngược qua đầu trục sang phía bên trái ở góc tù $\\alpha = 150^\\circ$ để chấm mối hàn chính xác tới phần mười milimét! Bộ vi xử lý điều khiển động cơ servo không thể ngồi kẻ từng tam giác vuông cho mỗi góc quay, mà nó dùng duy nhất bộ công thức tọa độ $x = R\\cos\\alpha$ và $y = R\\sin\\alpha$ cho toàn bộ dải góc từ $0^\\circ$ đến $180^\\circ$. Chính nhờ $\\cos 150^\\circ$ mang giá trị âm mà con chip nhận biết tức khắc đầu hàn đã vượt qua trục thẳng đứng sang miền tọa độ âm bên trái! Công nghệ thông minh đó vận hành bằng chính bài học hôm nay!",
+        "tip": "Kết nối mượt mà giữa góc quay cơ học liên tục $[0^\\circ; 180^\\circ]$ với tọa độ $(x_0; y_0)$ trên nửa đường tròn đơn vị, chốt ngay: *\"Vậy với mỗi góc $\\alpha$ từ $0^\\circ$ đến $180^\\circ$, các giá trị lượng giác được định nghĩa chính xác như thế nào? Ta vào Mục 1!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "10-06",
+    "grade": "Toán 10",
+    "chapter": "Chương III. Hệ thức lượng trong tam giác",
+    "lessonTitle": "Bài 6: Hệ thức lượng trong tam giác",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách bắc cầu qua hồ sâu: Đo khoảng cách mà không ai được lội xuống nước!",
+        "duration": "4 phút",
+        "props": "Vẽ trên bảng một hồ nước rộng chắn giữa hai mố cầu $B, C$ và một mốc ngắm $A$ trên bờ đất khô.",
+        "script": "Giả sử lớp 10 của chúng ta được giao nhiệm vụ khảo sát thực địa để xây một cây cầu đi bộ nối hai bờ $B$ và $C$ của một hồ nước rất sâu. Kẹt một nỗi: không chiếc thước cuộn nào căng nổi qua mặt hồ, thuyền cũng chưa có, vậy làm sao biết chính xác khoảng cách $BC = a$ dài bao nhiêu mét để đặt đúc dầm cầu? Một bạn kỹ sư nhí hiến kế: chọn một gốc cây $A$ trên bãi cỏ khô ráo nhìn thông suốt sang cả $B$ lẫn $C$; ta đi bộ trên bờ đo dễ dàng đoạn $AB = c$, đoạn $AC = b$, rồi đặt giác kế tại $A$ ngắm đo góc kẹp $\\widehat{BAC} = A$. Nhưng ngặt nỗi góc $A$ đo được lại là $72^\\circ$ chứ **không hề vuông**! Chỉ với hai cạnh và góc xen giữa của một tam giác thường, liệu Toán học có tính xuyên qua mặt hồ được không?",
+        "tip": "Đây đúng là bài toán mở đầu kinh điển gắn liền với thực tế trắc địa của SGK Kết nối tri thức; sau khi học sinh đoán hướng giải (kẻ đường cao chia thành tam giác vuông), chốt ngay: *\"Các nhà toán học đã đúc kết sẵn phép kẻ đường cao ấy thành một vũ khí siêu hạng mang tên Định lí Côsin — ta vào Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Al-Kashi — Nhà thiên văn Ba Tư \"vá lỗ hổng\" $2.000$ năm của Định lí Pythagore",
+        "duration": "4 phút",
+        "props": "Viết thật to đẳng thức $a^2 = b^2 + c^2$ lên bảng rồi điền thêm dấu $?$ màu đỏ vào phía sau.",
+        "script": "Nhìn lên bảng thấy $a^2 = b^2 + c^2$, chắc chắn $100\\%$ các em nhận ra ngay Định lí Pythagore huyền thoại! Suốt gần hai thiên niên kỷ, nhân loại tôn sùng công thức này, nhưng nó lại mang một nhược điểm chí mạng: chỉ cần người thợ xây đặt lệch góc vuông $90^\\circ$ đi đúng $1^\\circ$ thành $89^\\circ$ hay $91^\\circ$, đẳng thức $a^2 = b^2 + c^2$ lập tức sụp đổ hoàn toàn! Chẳng lẽ với hàng tỷ tam giác nhọn và tam giác tù ngoài tự nhiên, ta đành bó tay? Mãi đến thế kỷ 15 tại đài thiên văn Samarkand tráng lệ, nhà toán học Ba Tư **Jamshid al-Kashi** đã tìm ra \"mảnh ghép còn thiếu\" gắn thêm vào đuôi công thức Pythagore là $-2bc\\cos A$, hợp nhất mọi tam giác vào một quy luật duy nhất! Ở nước Pháp hôm nay, sách giáo khoa vẫn trang trọng gọi Định lí Côsin là *Định lí Al-Kashi*!",
+        "tip": "Cho học sinh thử nhẩm ngay khi $A = 90^\\circ$ thì $\\cos 90^\\circ = 0$ nên phần đuôi $-2bc\\cos A$ biến mất, trả lại đúng Pythagore $a^2 = b^2 + c^2$ — học sinh sẽ trầm trồ vì sự kế thừa tuyệt đẹp của Toán học!"
+      },
+      {
+        "type": "trap",
+        "title": "Cái bẫy phản xạ \"$3 - 4 - 5$\": Khi mở rộng góc kẹp, cạnh thứ ba vọt lên bao nhiêu?",
+        "duration": "3 - 4 phút",
+        "props": "Hai cây thước có độ dài tỉ lệ $3$ và $4$ ghép đầu mút tại $A$, khép mở góc từ $60^\\circ$ sang $120^\\circ$.",
+        "script": "Thầy đố phản xạ nhanh cả lớp trong $3$ giây nhé: Cho tam giác $ABC$ có cạnh $AC = 3\\text{ m}$ và cạnh $AB = 4\\text{ m}$, hỏi cạnh $BC$ dài bao nhiêu mét? Đấy, thầy vừa nghe ít nhất năm bạn buột miệng hô to *\"Bằng $5\\text{ m}$ ạ!\"*! Chậm lại một nhịp nào: đề bài của thầy có chữ nào nói tam giác $ABC$ vuông tại $A$ đâu! Hãy nhìn hai cây thước dài $3$ và $4$ trên tay thầy: chỉ tại góc vuông $90^\\circ$ khoảng cách hai đầu mút mới bằng $5$; nếu thầy khép hẹp góc $A$ xuống $60^\\circ$, hai đầu mút co gần nhau chỉ còn $\\sqrt{13} \\approx 3,6\\text{ m}$; ngược lại nếu thầy mở toạc góc $A$ thành góc tù $120^\\circ$, khoảng cách vọt lên tới $\\sqrt{37} \\approx 6,08\\text{ m}$! Đại lượng nào đóng vai \"lò xo điều chỉnh\" sự co giãn ấy?",
+        "tip": "Thao tác khép – mở hai cây thước giúp học sinh thấy bằng mắt thường sự tăng giảm của cạnh đối diện theo góc $A$ (và dấu âm của $\\cos 120^\\circ$ biến $-2bc\\cos A$ thành phép cộng!), từ đó bước thẳng vào phát biểu Định lí Côsin ở Mục 1."
+      },
+      {
+        "type": "tech",
+        "title": "Định vị cuộc gọi khẩn cấp qua trạm phát sóng 5G & Hải đồ cứu nạn trên biển",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ sơ đồ 2 trạm thu phát sóng $A, B$ cách nhau $4\\text{ km}$ cùng bắt tín hiệu chiếc điện thoại tại $C$.",
+        "script": "Một người đi leo núi gặp sương mù dày đặc bị lạc đường, điện thoại cạn pin GPS chỉ còn thực hiện được duy nhất một cuộc gọi cứu hộ khẩn cấp $114$. Làm sao đội cứu hộ xác định được vị trí người gặp nạn giữa rừng sâu? Ngay khoảnh khắc cuộc gọi kết nối, hai trạm phát sóng viễn thông 5G đặt tại hai đỉnh đồi $A$ và $B$ (đã biết trước khoảng cách $AB = 4\\text{ km}$ trên bản đồ số) sẽ đo chính xác góc hướng sóng truyền tới là góc $\\widehat{CAB}$ và góc $\\widehat{CBA}$ nhờ hệ thống ăng-ten mảng pha. Hai góc và một cạnh tạo thành một tam giác thường $ABC$ khổng lồ trên không trung! Chỉ trong phần trăm giây, thuật toán **Tam giác đạc (Triangulation)** dùng Định lí Sin và Định lí Côsin sẽ khóa chặt tọa độ điểm $C$ để trực thăng cất cánh cứu người!",
+        "tip": "Liên hệ công nghệ viễn thông cứu hộ thực tế tạo cảm hứng mạnh mẽ cho toàn bộ Chương III, sau đó chốt chuyển vào bài: *\"Những công thức vàng giúp giải trọn vẹn mọi yếu tố cạnh và góc của tam giác thường nằm trong Bài 6: Hệ thức lượng trong tam giác!\"*"
+      }
+    ]
+  }
+]

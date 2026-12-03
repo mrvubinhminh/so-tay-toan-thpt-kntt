@@ -1,0 +1,82 @@
+[
+  {
+    "lessonId": "10-01",
+    "grade": "Toán 10",
+    "chapter": "Chương I. Mệnh đề và tập hợp",
+    "lessonTitle": "Bài 1: Mệnh đề",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Bẫy 'Lời hứa của Thầy': Khi nào mệnh đề kéo theo $P \\Rightarrow Q$ bị coi là thất hứa?",
+        "duration": "4 phút",
+        "props": "Một chiếc bút bi hoặc phần quà nhỏ trên bàn giáo viên.",
+        "script": "Trước khi vào bài mới, thầy tuyên bố một lời hứa trước cả lớp: *'Nếu kiểm tra giữa kỳ cả lớp đều đạt từ $8$ điểm trở lên ($P$), thì thầy khao cả lớp trà sữa ($Q$)'*. Bây giờ các em làm quan tòa phán xử xem trường hợp nào thầy trở thành **người thất hứa (mệnh đề Sai)** nhé! Trường hợp 1: Cả lớp đạt $\\ge 8$ điểm và thầy mua trà sữa — Thầy giữ lời (Đúng!). Trường hợp 2: Cả lớp đạt $\\ge 8$ điểm nhưng thầy... lờ đi không mua — Chắc chắn thầy thất hứa (Sai!). Nhưng còn Trường hợp 3: Có bạn dưới $8$ điểm ($P$ sai), nhưng hôm đó vui quá thầy **vẫn mua trà sữa** cho cả lớp ($Q$ đúng) — Thầy có thất hứa không? Không hề! Thầy hào phóng đấy chứ! Vậy hóa ra mệnh đề kéo theo $P \\Rightarrow Q$ **chỉ Sai duy nhất khi $P$ Đúng mà $Q$ Sai**. Bí mật logic cực hay này nằm trọn trong **Bài 1: Mệnh đề**!",
+        "tip": "Ví dụ 'lời hứa trà sữa' giúp học sinh nhớ trọn đời bảng chân trị của mệnh đề kéo theo $P \\Rightarrow Q$ mà không bao giờ học vẹt."
+      },
+      {
+        "type": "story",
+        "title": "Nghịch lý Người thợ cạo thành Seville & Câu nói 'Tôi đang nói dối'",
+        "duration": "4 phút",
+        "props": "Viết to câu 'TÔI ĐANG NÓI DỐI' lên giữa bảng trước khi vào tiết.",
+        "script": "Chào mừng các em đến với tiết Toán đầu tiên của bậc THPT! Trước khi mở sách, thầy đố cả lớp một vụ án logic nổi tiếng của nhà toán học Bertrand Russell: Tại thị trấn Seville có một người thợ cạo treo biển tuyên bố: *'Tôi chỉ cạo râu cho tất cả những người đàn ông trong thị trấn KHÔNG tự cạo râu, và không cạo cho ai khác'*. Nghe rất hợp lý đúng không? Vậy thầy hỏi các em: **Ai cạo râu cho chính bác thợ cạo đó?** Nếu bác tự cạo thì vi phạm quy tắc chỉ cạo cho người không tự cạo; còn nếu bác không tự cạo thì theo biển hiệu bác lại bắt buộc phải cạo cho mình! Giống hệt câu trên bảng: *'Tôi đang nói dối'* — nếu câu này Đúng thì hóa ra người nói đang nói dối (tức là Sai); còn nếu câu này Sai thì người đó lại đang nói thật (tức là Đúng)! Trong Toán học, để không bao giờ rơi vào những vòng xoáy tự mâu thuẫn như vậy, chúng ta cần một viên gạch nền móng nghiêm ngặt đầu tiên mang tên: **Mệnh đề**!",
+        "tip": "Cho học sinh tranh luận 30 giây về bác thợ cạo để lớp học bùng nổ tiếng cười, sau đó chốt ngay: Một mệnh đề toán học bắt buộc phải hoặc Đúng, hoặc Sai — không thể vừa đúng vừa sai!"
+      },
+      {
+        "type": "trap",
+        "title": "Trò chơi phản xạ 30 giây: Tình huống giao tiếp đời thường",
+        "duration": "3 phút",
+        "props": "Không cần đạo cụ — sử dụng thẻ tay Đúng (giơ tay phải) / Sai (giơ tay trái) / Không giơ tay.",
+        "script": "Bây giờ cả lớp chơi nhanh trò phản xạ 5 giây cùng thầy nhé! Quy ước: Nếu câu thầy nói là **Đúng**, giơ tay phải; nếu **Sai**, giơ tay trái. Sẵn sàng chưa? Câu 1: *'Số $15$ chia hết cho $3$'* (Tốt lắm, tay phải!). Câu 2: *'Hà Nội là thủ đô của nước Pháp'* (Chính xác, tay trái!). Câu 3 — nghe kỹ nhé: *'Sáng nay em đã ăn sáng chưa?'*... Ơ kìa, sao có bạn khựng lại không biết giơ tay nào? Tiếp câu 4: *'Ôi, tiết Toán lớp 10 thú vị quá!'*... Đúng hay Sai? Không trả lời Đúng hay Sai được phải không các em! Trong tiếng Việt hàng ngày ta có câu hỏi, câu cảm thán, câu cầu khiến; nhưng bước vào thế giới tư duy Toán học, ta chỉ làm việc với những khẳng định phân định rạch ròi tính Đúng - Sai. Những câu như thế được gọi là gì và ký hiệu ra sao? Ta vào **Bài 1: Mệnh đề**!",
+        "tip": "Nhịp đọc câu 1, 2 thật nhanh để tạo quán tính, đến câu 3 đọc bất ngờ khiến vài học sinh giơ tay nhầm — tạo khoảnh khắc 'À há!' cực kỳ tự nhiên để phân biệt câu thông thường với mệnh đề."
+      },
+      {
+        "type": "tech",
+        "title": "Kết nối Lập trình & AI: Thế giới vận hành bằng 0 và 1 (True / False)",
+        "duration": "3 - 4 phút",
+        "props": "Điện thoại thông minh mở khóa bằng FaceID trên tay giáo viên.",
+        "script": "Các em nhìn chiếc điện thoại trên tay thầy nhé. Khi thầy đưa lên mặt mở khóa FaceID, chỉ trong $0,1$ giây con chip bên trong đã kiểm tra hàng loạt câu lệnh điều kiện `if ... else`: *'Khoảng cách hai mắt có khớp chủ nhân không?'* (`True` hay `False`?), *'Mắt có đang mở không?'* (`True` hay `False`?), *'Nếu $(P \\text{ đúng}) \\text{ VÀ } (Q \\text{ đúng}) \\Rightarrow \\text{Mở khóa}$'*. Toàn bộ siêu máy tính, trí tuệ nhân tạo ChatGPT, xe tự lái hay mọi trò chơi điện tử các em chơi mỗi ngày thực chất đều được xây dựng từ hàng tỷ phép toán Đúng ($1$) – Sai ($0$) ghép lại với nhau! Hôm nay, chúng ta sẽ học chính ngôn ngữ gốc điều khiển thế giới công nghệ đó qua **Bài 1: Mệnh đề**.",
+        "tip": "Rất hiệu quả với học sinh định hướng Tổ hợp Tự nhiên / Tin học; liên hệ tự nhiên sang mệnh đề kéo theo $P \\Rightarrow Q$ giống cấu trúc `if (P) then Q`."
+      }
+    ]
+  },
+  {
+    "lessonId": "10-02",
+    "grade": "Toán 10",
+    "chapter": "Chương I. Mệnh đề và tập hợp",
+    "lessonTitle": "Bài 2: Tập hợp và các phép toán trên tập hợp",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Vòng tròn phấn trên bục giảng: Bí ẩn phép cộng $4 + 3 = 5$!",
+        "duration": "4 phút",
+        "props": "Phấn hai màu vẽ 2 vòng tròn giao nhau trên sàn bục giảng (hoặc trên bảng), mời 5 học sinh lên tham gia.",
+        "script": "Thầy mời $5$ bạn lên bục giảng làm một thí nghiệm nhỏ nhé! Thầy vẽ hai vòng tròn lớn giao nhau: vòng $A$ cho các bạn thích Bóng đá, vòng $B$ cho các bạn thích Âm nhạc. Ai thích Bóng đá bước vào vòng $A$ — cả lớp đếm nào: $1, 2, 3, 4$ bạn! Ai thích Âm nhạc bước vào vòng $B$ — có $1, 2, 3$ bạn! Ơ kìa, $4$ cộng $3$ lẽ ra bằng $7$, tại sao trên bục giảng lúc này chỉ có đúng $5$ bạn học sinh? À, vì có $2$ bạn mê cả hai môn đang đứng ở phần chồng lấn giữa hai vòng tròn! Còn các bạn ngồi dưới lớp không chọn môn nào thì nằm ngoài cả hai vòng. Cách gom nhóm đối tượng rạch ròi như vậy chính là biểu đồ Venn và ngôn ngữ **Tập hợp** mà ta khám phá hôm nay!",
+        "tip": "Chỉ tay trực tiếp vào từng vị trí học sinh đang đứng để làm bật ký hiệu thuộc ($\\in$), không thuộc ($\\notin$) rồi chốt chuyển mượt vào Mục 1 SGK: *\"Mỗi nhóm đối tượng xác định rõ ràng như vòng tròn $A$, vòng tròn $B$ vừa rồi được Toán học định nghĩa chính xác là một Tập hợp — chúng ta cùng vào phần 1: Khái niệm tập hợp!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Khách sạn Vô cực và \"Thiên đường Toán học\" của Georg Cantor",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh dãy cửa phòng đánh số $1, 2, 3, \\dots$ kèm ký hiệu $\\infty$ lên góc bảng.",
+        "script": "Các em hãy tưởng tượng một khách sạn kỳ lạ có **vô số phòng** đánh số $1, 2, 3, \\dots$ kéo dài mãi mãi và tối nay đã kín sạch phòng! Nửa đêm, $1$ vị khách mới đến xin thuê chỗ nghỉ. Khách sạn thường thì hết cách rồi đúng không? Nhưng người quản lý mỉm cười bật loa thông báo: *\"Xin mời quý khách phòng số $n$ chuyển sang phòng số $n + 1$!\"*. Lập tức khách phòng $1$ sang phòng $2$, phòng $2$ sang phòng $3$... và kỳ diệu thay: phòng số $1$ trống ra cho khách mới! Thí nghiệm tư tưởng nổi tiếng này của David Hilbert lấy cảm hứng từ nhà toán học Georg Cantor cuối thế kỷ 19 — người đầu tiên gom cả hữu hạn lẫn vô hạn vào chung một khái niệm gốc rễ mà Hilbert ca ngợi là *\"Thiên đường Cantor tạo ra\"*!",
+        "tip": "Gợi sự tò mò về sự khác biệt giữa tập hữu hạn và tập vô hạn (như $\\mathbb{N}, \\mathbb{R}$), sau đó chốt ngay vào đầu bài: *\"Để bước vào thiên đường tư duy ấy mà không sập bẫy vô hạn, trước hết ta phải nắm thật chắc viên gạch đầu tiên: Khái niệm tập hợp và phần tử!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cái bẫy \"Bạn hát hay nhất lớp\" và chữ \"HOẶC\" gây tranh cãi",
+        "duration": "3 - 4 phút",
+        "props": "Ghi lên bảng hai dòng: (1) \"Các bạn hát hay lớp 10A\" và (2) \"Tuyển người biết bơi HOẶC biết võ\".",
+        "script": "Thầy có hai câu đố thử độ sắc bén của cả lớp trước khi mở sách! Câu thứ nhất: *\"Nhóm các bạn hát hay trong lớp 10A của chúng ta\"* có tạo thành một tập hợp toán học không? Nhiều bạn gật đầu ngay! Khoan đã: bạn Nam tự nhận mình hát rất truyền cảm, nhưng bạn ngồi cạnh lại bịt tai bảo chói quá — vậy Nam có nằm trong nhóm đó không? Tiêu chí mơ hồ không phân định nổi ai trong, ai ngoài thì **không thể** là tập hợp! Câu thứ hai: Đội cứu hộ trường tuyển thành viên *\"biết bơi HOẶC biết võ\"*. Một bạn vừa bơi giỏi vừa đai đen Taekwondo nộp đơn thì có bị loại không? Trong đời sống chữ \"hoặc\" hay ép chọn $1$ trong $2$, nhưng trong Toán học bạn ấy được tuyển thẳng! Tại sao ngôn ngữ tập hợp lại nghiêm ngặt và thú vị đến thế?",
+        "tip": "Cho học sinh tranh luận nhanh 20 giây ở từng câu để khắc sâu tính xác định rạch ròi ($\\in$ hoặc $\\notin$, không lưng chừng), rồi dẫn thẳng vào định nghĩa: *\"Vậy một tập hợp đòi hỏi tính xác định chặt chẽ ra sao và được mô tả bằng những cách nào, ta mở Bài 2: Tập hợp và các phép toán trên tập hợp!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Thuật toán lọc đơn hàng Shopee & Bộ truy vấn dữ liệu triệu người dùng",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ nhanh khung tìm kiếm thương mại điện tử gồm 3 ô tích chọn: \"Áo khoác\", \"Freeship\", \"Trừ màu trắng\".",
+        "script": "Mỗi lần các em mở Shopee tìm mua đồ hay lướt TikTok, có bao giờ các em tự hỏi làm sao ứng dụng lọc ra đúng thứ mình cần giữa $100$ triệu sản phẩm chỉ trong $0,2$ giây không? Hãy nhìn lên bảng: kho dữ liệu gom toàn bộ sản phẩm *\"Áo khoác\"* vào tập hợp $A$, toàn bộ sản phẩm *\"Miễn phí vận chuyển\"* vào tập hợp $B$, và các sản phẩm *\"Màu trắng\"* vào tập hợp $C$. Khi tay các em chạm nút lọc áo khoác có Freeship nhưng không lấy màu trắng, con chip máy chủ thực chất không hề \"đọc chữ\" như con người, mà nó thực thi tức khắc phép toán tập hợp $(A \\cap B) \\setminus C$! Toàn bộ ngôn ngữ truy vấn cơ sở dữ liệu SQL của Google, Facebook hay ngân hàng số đều chạy bằng giao ($\\cap$), hợp ($\\cup$) và hiệu ($\\setminus$) mà các em sắp làm chủ hôm nay!",
+        "tip": "Liên hệ gần gũi với thói quen mua sắm online giúp học sinh thấy Toán học cực kỳ thiết thực, rồi chuyển mượt: *\"Để hiểu cỗ máy dữ liệu gom nhóm từng đối tượng $x \\in A$ và kết hợp các tập hợp như thế nào, thầy trò mình bắt đầu từ khái niệm mở đầu: Tập hợp là gì?\"*"
+      }
+    ]
+  }
+]

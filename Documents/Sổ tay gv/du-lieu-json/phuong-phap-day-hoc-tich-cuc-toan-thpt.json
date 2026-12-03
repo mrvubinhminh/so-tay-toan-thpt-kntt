@@ -1,0 +1,362 @@
+[
+  {
+    "id": "M01",
+    "category": "thinking",
+    "emoji": "🧠",
+    "categoryLabel": "Tư duy & Khám phá",
+    "title": "Kỹ thuật 'Kẻ Lạc Loài' — Which One Doesn't Belong? (WODB)",
+    "duration": "4 - 6 phút",
+    "stage": "Khởi động / Hình thành khái niệm",
+    "bestTopics": "Hàm số và đồ thị, Nguyên hàm – Tích phân, Hình học tọa độ Oxy/Oxyz, Mẫu số liệu thống kê",
+    "summary": "Đặt 4 đối tượng Toán học vào bảng $2 \\times 2$ được thiết kế tinh tế sao cho mỗi ô đều có ít nhất một lý do chính xác để trở thành 'kẻ khác biệt' so với 3 ô còn lại. Kỹ thuật này xóa bỏ tâm lý sợ sai vì không có đáp án duy nhất, buộc học sinh phải huy động vốn từ vựng Toán học để lập luận và phân loại đa chiều.",
+    "steps": [
+      "Bước 1: Giáo viên chiếu hoặc kẻ nhanh bảng $2 \\times 2$ gồm 4 hàm số, 4 hình vẽ hoặc 4 biểu thức lên bảng mà không giải thích gì thêm.",
+      "Bước 2: Học sinh quan sát độc lập trong 45 giây, tự chọn ít nhất 1 ô 'lạc loài' kèm lập luận giải thích bằng thuật ngữ Toán học chuẩn xác.",
+      "Bước 3: Giáo viên gọi lần lượt đại diện bảo vệ quan điểm cho từng ô từ dấu hiệu trực quan đến tính chất giải tích sâu sắc.",
+      "Bước 4: Giáo viên chốt lại các tiêu chí phân loại vừa phát lộ trên bảng để dẫn dắt trực tiếp vào định nghĩa hoặc tính chất trọng tâm của bài mới."
+    ],
+    "mathExample": "Mở đầu bài Khảo sát hàm số (Toán 12 KNTT), thầy kẻ bảng $2 \\times 2$ gồm: $f(x) = x^2$, $g(x) = 2^x$, $h(x) = x^3$ và $k(x) = \\frac{1}{x}$. Lời thoại của thầy: 'Cả lớp nhìn 4 hàm số trên bảng! Trong 4 gương mặt này có một kẻ lạc loài. Thú vị ở chỗ: chọn ô nào các em cũng thắng nếu lập luận Toán học đủ sắc bén! Ai bảo vệ $f(x) = x^2$? Chính xác, đó là hàm chẵn duy nhất và có cực trị! Vì sao $g(x) = 2^x$ lạc loài? Vì biến nằm ở số mũ và $g(x) > 0, \\forall x \\in \\mathbb{R}$! Thế còn $h(x) = x^3$ và $k(x) = \\frac{1}{x}$ khác biệt ở điểm nào về tính đơn điệu và tiệm cận?'",
+    "proTip": "Với lớp 45 học sinh, hãy áp dụng quy tắc 'Cấm trùng lý do' và ưu tiên gọi học sinh trung bình – yếu ở 2 lượt đầu (các em dễ dàng nhận ra khác biệt bề mặt như phân thức hay mũ chẵn), dành 2 lượt sau cho học sinh khá giỏi khai thác sâu về tập giá trị, tính liên tục hay tiệm cận.",
+    "resourceUrl": "https://wodb.ca"
+  },
+  {
+    "id": "M02",
+    "category": "error",
+    "emoji": "🩺",
+    "categoryLabel": "Phản biện & Sửa sai",
+    "title": "Kỹ thuật 'Lỗi Sai Yêu Thích Của Thầy/Cô' — My Favorite No",
+    "duration": "5 - 7 phút",
+    "stage": "Củng cố khái niệm / Luyện tập chống bẫy",
+    "bestTopics": "Phương trình – Bất phương trình mũ và lôgarit, Nguyên hàm – Tích phân, Lượng giác, Cực trị hàm số",
+    "summary": "Thu nhanh phiếu nháp ẩn danh của cả lớp cho một câu hỏi chứa 'bẫy bản chất', lọc nhanh trong 30 giây và chọn ra một bài làm sai điển hình nhất để vinh danh là 'Lỗi sai yêu thích'. Việc giấu tên kết hợp khen ngợi những bước biến đổi đúng trước khi mổ xẻ chỗ sai giúp biến sai lầm cá nhân thành tài sản nhận thức chung của tập thể.",
+    "steps": [
+      "Bước 1: Phát giấy nháp nhỏ cỡ A6 (không ghi tên), chiếu 1 bài toán ngắn có cài bẫy điều kiện hoặc bản chất khái niệm trong đúng 2 phút.",
+      "Bước 2: Thu nhanh phiếu theo dãy bàn; giáo viên đứng trên bục giảng phân loại thần tốc thành hai xấp 'Đúng' – 'Sai' và chọn ra 1 tờ 'Sai đắt giá nhất'.",
+      "Bước 3: Giáo viên chép lại nguyên văn bài làm đó lên bảng (tuyệt đối không chiếu nét chữ thật để bảo mật danh tính), hỏi cả lớp: 'Bạn đã làm rất tốt ở bước nào?'.",
+      "Bước 4: Cả lớp đóng vai bác sĩ chẩn đoán chính xác dòng biến đổi bắt đầu rẽ chệch bản chất Toán học và tự rút ra quy tắc phòng tránh."
+    ],
+    "mathExample": "Bài Phương trình lôgarit (Toán 11 KNTT), thầy giao câu hỏi 2 phút: Giải $\\log_2(x - 1) + \\log_2(x - 3) = 3$. Lọc phiếu xong, thầy chép lại bài giải ra hai nghiệm $x = 5$ và $x = -1$ lên bảng rồi dẫn dắt: 'Đây là lỗi sai yêu thích nhất hôm nay của thầy! Trước hết, phải khen tác giả tờ phiếu vì bạn gộp tổng $\\log_2[(x - 1)(x - 3)] = 3$ và giải phương trình $x^2 - 4x - 5 = 0$ cực kỳ điêu luyện, không sai một dấu nào. Nhưng vì sao phiếu này vẫn nằm ở xấp Chưa Đúng? Thay $x = -1$ vào đề gốc, biểu thức $\\log_2(-2)$ gặp thảm họa gì? Chốt chặn nào bị bỏ quên ngay dòng đầu tiên?'",
+    "proTip": "Tuyệt đối chép lại bằng chữ viết của giáo viên thay vì chụp chiếu tờ giấy thật lên màn hình — chỉ một tiếng xì xào nhận ra nét chữ bạn cùng bàn sẽ phá hỏng sự an toàn tâm lý; đồng thời hãy cử 4 tổ trưởng thu phiếu từ cuối lớp lên đầu bàn để toàn bộ khâu thu bài chỉ mất đúng 20 giây.",
+    "resourceUrl": ""
+  },
+  {
+    "id": "M03",
+    "category": "thinking",
+    "emoji": "🧠",
+    "categoryLabel": "Tư duy & Khám phá",
+    "title": "Lớp Học Tư Duy Đứng Bảng Dọc & Chia Lát Mỏng — Building Thinking Classrooms (VNPS & Thin-Slicing)",
+    "duration": "15 - 20 phút",
+    "stage": "Hình thành kỹ năng mới / Giải quyết vấn đề",
+    "bestTopics": "Quy tắc tính đạo hàm, Phương trình mặt phẳng – đường thẳng Oxyz, Cấp số cộng – Cấp số nhân, Tổ hợp – Xác suất",
+    "summary": "Dựa trên nghiên cứu 15 năm của Giáo sư Peter Liljedahl, học sinh được chia nhóm 3 người hoàn toàn ngẫu nhiên, đứng làm việc trên các bảng dọc xóa được (bảng phụ, bìa mica A1 dán tường) với chuỗi bài tập chia lát mỏng tăng độ khó cực mịn. Tư thế đứng kết hợp bề mặt xóa được giúp học sinh nhập cuộc ngay trong 20 giây đầu tiên mà không còn tâm lý ngồi khoanh tay chờ chép bài.",
+    "steps": [
+      "Bước 1: Chia nhóm 3 học sinh công khai, ngẫu nhiên (rút thẻ bài hoặc quay số) và phân bổ mỗi nhóm về một bảng dọc dán quanh tường lớp kèm duy nhất 1 cây bút lông.",
+      "Bước 2: Áp dụng luật vàng 'Người cầm bút không được tự viết ý tưởng của mình mà chỉ ghi lại lập luận do 2 bạn trong nhóm đọc'.",
+      "Bước 3: Giao chuỗi câu hỏi chia lát mỏng (Thin-Slicing): câu sau chỉ thay đổi đúng 1 chi tiết nhỏ so với câu trước để nhóm tự khám phá quy luật tổng quát.",
+      "Bước 4: Nhóm hoàn thành một lát cắt gọi giáo viên kiểm tra nhanh hoặc đối chiếu ý tưởng với bảng kế bên khi bế tắc, cuối cùng tập trung quanh 2 bảng tiêu biểu để chốt kiến thức."
+    ],
+    "mathExample": "Bài Phương trình mặt phẳng (Toán 12 KNTT), thầy giao chuỗi lát cắt mỏng lập phương trình mặt phẳng $(P)$ qua $M(1; 2; 3)$ trên bảng dọc: Lát 1: $(P) \\perp Ox$; Lát 2: $(P)$ có pháp tuyến $\\overrightarrow{n} = (2; -1; 4)$; Lát 3: $(P)$ là mặt phẳng trung trực của $AB$ với $A(1; 0; 2), B(3; 2; 4)$; Lát 4: $(P)$ đi qua $M$ và có cặp vectơ chỉ phương $\\overrightarrow{u} = (1; 1; 0)$, $\\overrightarrow{v} = (0; 2; -1)$. Lời thoại của thầy: 'Nhóm 4 vượt Lát 3 rất mượt! Sang Lát 4 chưa có sẵn $\\overrightarrow{n}$, hai bạn không cầm bút hãy gợi ý xem phép toán nào sinh ra vectơ vuông góc với cả $\\overrightarrow{u}$ lẫn $\\overrightarrow{v}$? Đổi người cầm bút và tính tích có hướng ngay nào!'",
+    "proTip": "Với phòng học Việt Nam ít bảng trắng, thầy cô chỉ cần lồng tờ giấy trắng A1 vào túi bóng kính trong suốt hoặc cán màng bóng dán dọc quanh tường — học sinh viết bút lông bảng và xóa sạch bằng khăn giấy khô dùng lại cả năm học với chi phí chưa tới 100 nghìn đồng cho 15 nhóm.",
+    "resourceUrl": "https://buildingthinkingclassrooms.com"
+  },
+  {
+    "id": "M04",
+    "category": "collab",
+    "emoji": "🤝",
+    "categoryLabel": "Hợp tác nhóm",
+    "title": "Kỹ thuật Khăn Trải Bàn (Tablecloth)",
+    "duration": "10 - 12 phút",
+    "stage": "Vận dụng / Tổng hợp đa cách giải",
+    "bestTopics": "Khoảng cách và góc trong không gian, Hệ bất phương trình bậc nhất hai ẩn, Giải tam giác, Cực trị hàm hợp",
+    "summary": "Tờ giấy lớn đặt giữa bàn được kẻ thành 4 góc riêng biệt cho 4 cá nhân và 1 ô chữ nhật trung tâm dành cho kết luận chung của cả nhóm. Cấu trúc này giải quyết triệt để căn bệnh 'một học sinh giỏi gánh cả nhóm', bởi mọi thành viên buộc phải tư duy độc lập ở góc giấy của mình trước khi được phép thảo luận chung.",
+    "steps": [
+      "Bước 1: Chia nhóm 4 học sinh (2 bàn trên quay xuống bàn dưới), phát giấy A1 hoặc A2 kẻ sẵn 4 ô góc cá nhân bao quanh 1 ô trung tâm.",
+      "Bước 2: Pha Cá nhân (3 – 4 phút tuyệt đối im lặng): Mỗi học sinh tự phác thảo hướng giải, công thức hoặc hình vẽ của riêng mình vào góc phần tư trước mặt.",
+      "Bước 3: Pha Hợp tác (4 – 5 phút): Cả nhóm đọc chéo 4 góc, tranh biện tìm điểm chung, phát hiện lỗ hổng và chọn lọc lời giải tối ưu nhất ghi vào ô trung tâm.",
+      "Bước 4: Giáo viên gọi ngẫu nhiên 1 thành viên bất kỳ trong nhóm thuyết trình lời giải ở ô trung tâm và kiểm tra xác suất các góc cá nhân để tính điểm trách nhiệm."
+    ],
+    "mathExample": "Khi ôn tập Khoảng cách không gian kết hợp tọa độ (Toán 12 KNTT), thầy giao bài toán: Cho hình chóp $S.ABCD$ đáy hình vuông cạnh $a$, $SA \\perp (ABCD)$, $SA = a\\sqrt{3}$; tính $d(B, (SCD))$. Lời thoại của thầy: 'Ba phút tĩnh lặng bắt đầu! Góc số 1, 2 giải bằng hình học cổ điển qua chân đường cao $A$; góc số 3, 4 gắn hệ trục $Oxyz$ gốc $A(0; 0; 0)$. Chưa ai được trao đổi nhé!... Hết giờ cá nhân! Giờ hãy xoay khăn trải bàn: đối chiếu xem hai hướng có cùng khớp đáp số $\\frac{a\\sqrt{3}}{2}$ không, rồi đúc kết vào ô giữa tiêu chí chọn phương pháp cổ điển hay tọa độ $Oxyz$ nhanh gọn nhất!'",
+    "proTip": "Bí quyết giữ kỷ luật tuyệt đối ở Pha Cá nhân là bật đồng hồ đếm ngược không lời trên màn chiếu và quy ước 'Bút chạm góc riêng – Miệng khóa im lặng'; khi chấm bài, thầy cô tuyên bố chỉ cộng điểm thưởng nếu cả 4 góc cá nhân đều có dấu vết tư duy thực chất.",
+    "resourceUrl": ""
+  },
+  {
+    "id": "M05",
+    "category": "collab",
+    "emoji": "🤝",
+    "categoryLabel": "Hợp tác nhóm",
+    "title": "Kỹ thuật Suy Nghĩ – Ghép Đôi – Chia Sẻ (Think – Pair – Share / 1-2-4)",
+    "duration": "4 - 6 phút",
+    "stage": "Đặt vấn đề / Xử lý câu hỏi Đúng – Sai nhiều mệnh đề",
+    "bestTopics": "Đọc đồ thị đạo hàm $y = f'(x)$, Mệnh đề và Tập hợp, Tính chất hàm số lượng giác, Xác suất có điều kiện",
+    "summary": "Thay vì đặt câu hỏi khó rồi gọi ngay học sinh trả lời khiến cả lớp rơi vào im lặng căng thẳng, giáo viên tách quá trình tư duy thành 3 nhịp: tự nghĩ (Think) – trao đổi với bạn cùng bàn (Pair) – chia sẻ trước lớp (Share). Nhịp đệm trao đổi đôi giúp học sinh nhút nhát có cơ hội 'thử nghiệm câu trả lời' an toàn, đẩy tỷ lệ giơ tay phát biểu tăng vọt.",
+    "steps": [
+      "Bước 1: Giáo viên chiếu câu hỏi định tính sâu sắc hoặc câu trắc nghiệm Đúng/Sai 4 ý (theo cấu trúc đề thi tốt nghiệp THPT mới).",
+      "Bước 2: Nhịp Think (60 giây): Học sinh độc lập ghi nhanh đáp án Đ/S và gạch chân từ khóa lập luận ra lề vở nháp.",
+      "Bước 3: Nhịp Pair (90 giây): Hai bạn cùng bàn quay sang đối chiếu kết quả; ở ý nào lệch đáp án Đ/S thì phải thuyết phục nhau bằng định lý hoặc phản ví dụ.",
+      "Bước 4: Nhịp Share (2 phút): Giáo viên gọi 2 – 3 cặp đôi từng có sự bất đồng quan điểm chia sẻ quá trình 'bẻ lái' lập luận của cặp mình trước cả lớp."
+    ],
+    "mathExample": "Bài Tính đơn điệu và cực trị (Toán 12 KNTT), thầy chiếu đồ thị hàm đạo hàm $y = f'(x)$ cắt trục hoành tại $x = -1$, tiếp xúc trục hoành tại $x = 2$ và cắt lại tại $x = 4$, kèm 4 mệnh đề Đúng/Sai: a) $f(x)$ có $3$ điểm cực trị; b) $f(x)$ đồng biến trên $(2; 4)$; c) $f(-1) > f(2)$; d) $g(x) = f(x) - x$ nghịch biến trên $(0; 1)$ khi $f'(x) < 1$. Lời thoại của thầy: '60 giây tự chốt Đ-S vào nháp, coi chừng nhầm đồ thị $f'(x)$ với $f(x)$!... Giờ quay sang bạn cùng bàn trong 90 giây: cặp nào lệch đáp án ở ý a hoặc c thì hãy tranh luận xem qua nghiệm kép $x = 2$ dấu của $f'(x)$ có đổi không nhé!'",
+    "proTip": "Đừng hỏi câu chung chung 'Các em bàn với bạn đi', hãy phân vai rõ ngay từ đầu giờ: 'Bạn ngồi bên trái cửa sổ là A, bên phải là B; ở ý a và b, A giải thích trong 45 giây còn B phản biện, sang ý c và d đổi vai' — lớp 45 em sẽ hoạt động đều tăm tắp không ai ngồi chơi.",
+    "resourceUrl": ""
+  },
+  {
+    "id": "M06",
+    "category": "collab",
+    "emoji": "🤝",
+    "categoryLabel": "Hợp tác nhóm",
+    "title": "Kỹ thuật Mảnh Ghép (Jigsaw — Vòng Chuyên Gia & Vòng Nhóm Gốc)",
+    "duration": "20 - 25 phút",
+    "stage": "Hình thành kiến thức song song / Ôn tập hệ thống chương",
+    "bestTopics": "Ba đường conic (Elip, Hypebol, Parabol), Công thức lượng giác, Các số đặc trưng đo độ phân tán, Các khối tròn xoay",
+    "summary": "Học sinh rời 'Nhóm Gốc' để tập hợp vào các 'Nhóm Chuyên Gia' nghiên cứu sâu một mảnh kiến thức độc lập, sau đó quay trở về đóng vai người thầy truyền đạt lại cho đồng đội ở Nhóm Gốc. Khi mỗi thành viên nắm giữ một mảnh ghép không thể thay thế để giải bài toán tổng hợp cuối giờ, sự phụ thuộc tích cực sẽ kích hoạt mức độ ghi nhớ lên tới 90 phần trăm.",
+    "steps": [
+      "Bước 1: Lập Nhóm Gốc (mỗi nhóm 3 học sinh đánh mã số 1, 2, 3); giao mục tiêu tổng thể cần hoàn thành vào cuối tiết.",
+      "Bước 2: Tách sang Vòng Chuyên Gia (8 phút): Toàn bộ các số 1 gom về góc lớp A, số 2 về góc B, số 3 về góc C cùng giải mã phiếu hướng dẫn chuyên sâu kèm bảng kiểm chuẩn hóa.",
+      "Bước 3: Trở về Vòng Nhóm Gốc (10 phút): Lần lượt từng chuyên gia dạy lại mảnh kiến thức của mình trong 3 phút để cả nhóm hoàn thiện bảng tổng hợp so sánh.",
+      "Bước 4: Bài kiểm tra gắn kết (5 phút): Cả Nhóm Gốc cùng giải một bài toán liên hoàn bắt buộc phải vận dụng đồng thời cả 3 mảnh ghép kiến thức vừa học."
+    ],
+    "mathExample": "Chương Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm (Toán 12 KNTT), thầy lập 3 Nhóm Chuyên Gia: Chuyên gia 1 làm chủ Khoảng biến thiên $R$ và Khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1$; Chuyên gia 2 làm chủ Phương sai $s^2$ và Độ lệch chuẩn $s$; Chuyên gia 3 phân tích Ý nghĩa độ ổn định và giá trị ngoại lệ. Lời thoại của thầy khi chuyển vòng: 'Các chuyên gia đã được kiểm duyệt chuẩn kiến thức! Giờ hãy trở về Nhóm Gốc: trong 9 phút tới, mỗi chuyên gia có 3 phút giảng lại cho bạn để cả nhóm cùng phán quyết xem giữa hai giống lúa có cùng năng suất trung bình $\\bar{x} = 6{,}5$ tấn/ha, giống nào ổn định hơn!'",
+    "proTip": "Rủi ro lớn nhất của Jigsaw là 'chuyên gia truyền đạt sai làm hỏng cả nhóm gốc'; vì vậy trước khi cho tan Vòng Chuyên Gia, thầy cô bắt buộc phải chiếu đáp án chuẩn của từng chuyên đề trong 60 giây để mọi chuyên gia chỉnh sửa chuẩn xác tờ cẩm nang trong tay.",
+    "resourceUrl": ""
+  },
+  {
+    "id": "M07",
+    "category": "collab",
+    "emoji": "🤝",
+    "categoryLabel": "Hợp tác nhóm",
+    "title": "Kỹ thuật Trạm Học Tập Xoay Vòng (Station Rotation)",
+    "duration": "25 - 30 phút",
+    "stage": "Tiết luyện tập cuối chương / Ôn thi học kỳ & Tốt nghiệp",
+    "bestTopics": "Nguyên hàm – Tích phân và ứng dụng, Tổ hợp – Nhị thức Newton, Thống kê & Xác suất, Phương pháp tọa độ trong không gian",
+    "summary": "Biến 4 góc lớp học thành 4 'Trạm năng lực' đại diện cho các dạng thức tư duy khác nhau (Nhận diện đồ thị – Biến đổi tính toán – Toán thực tế – Gỡ bẫy Đúng/Sai) để các nhóm luân chuyển theo chiều kim đồng hồ sau mỗi hồi chuông. Sự dịch chuyển không gian định kỳ kết hợp thay đổi dạng thức nhiệm vụ giúp duy trì năng lượng tỉnh táo suốt 45 phút tiết luyện tập.",
+    "steps": [
+      "Bước 1: Bố trí 4 cụm bàn hoặc 4 góc tường làm 4 Trạm có biển tên rõ ràng; phát cho mỗi nhóm một tờ 'Hộ chiếu hành trình Toán học'.",
+      "Bước 2: Các nhóm xuất phát đồng thời từ các trạm khác nhau, giải quyết nhiệm vụ tại trạm trong đúng 6 phút dưới đồng hồ đếm ngược chung.",
+      "Bước 3: Khi chuông điểm hết 6 phút, nhóm kiểm tra nhanh mã khóa đáp án đóng dấu vào Hộ chiếu rồi di chuyển sang trạm kế tiếp theo chiều kim đồng hồ.",
+      "Bước 4: Sau 4 vòng xoay (24 phút), giáo viên tổng kết bảng điểm Hộ chiếu và chỉ chữa sâu 2 câu có tỷ lệ vướng mắc cao nhất toàn lớp."
+    ],
+    "mathExample": "Tiết Luyện tập chương Nguyên hàm và Tích phân (Toán 12 KNTT), thầy mở 4 trạm: Trạm 1 (Trực quan): Từ hình vẽ parabol $y = 4 - x^2$ và đường thẳng $y = x + 2$, lập tích phân diện tích $S = \\int_{-2}^{1} |2 - x - x^2|\\,\\mathrm{d}x$; Trạm 2 (Tốc độ): Giải mật mã ghép cặp 6 nguyên hàm; Trạm 3 (Thực tiễn): Cho vận tốc phanh xe $v(t) = 20 - 4t$ (m/s), tính quãng đường xe đi đến lúc dừng; Trạm 4 (Phản biện): Bắt lỗi 4 mệnh đề Đúng/Sai về tích phân. Lời thoại của thầy: 'Còn 30 giây lượt 2! Nhóm nào tìm ra quãng đường phanh bằng $50\\text{ m}$ ở Trạm 3 thì mở phong bì xanh đóng dấu Hộ chiếu rồi chuyển trạm nhé!'",
+    "proTip": "Với sĩ số 45 học sinh, nếu chỉ lập 4 trạm sẽ dẫn đến 11 em chen chúc một góc; mẹo thực chiến là nhân bản thành 'Hệ trạm kép' (Khu Đông gồm Trạm 1A–2A–3A–4A ở dãy trái, Khu Tây gồm Trạm 1B–2B–3B–4B ở dãy phải), mỗi trạm chỉ còn 5 – 6 học sinh cực kỳ trật tự và dễ di chuyển.",
+    "resourceUrl": ""
+  },
+  {
+    "id": "M08",
+    "category": "collab",
+    "emoji": "🤝",
+    "categoryLabel": "Hợp tác nhóm",
+    "title": "Kỹ thuật Phòng Tranh Toán Học (Gallery Walk & Đánh Giá Đồng Đẳng '2 Sao – 1 Điều Ước')",
+    "duration": "12 - 15 phút",
+    "stage": "Báo cáo sản phẩm nhóm / Hệ thống hóa kiến thức chương",
+    "bestTopics": "Sơ đồ tư duy tổng kết chương, Bài toán tối ưu thực tế, Hoạt động thực hành và trải nghiệm (Tài chính, Thiết kế hình học)",
+    "summary": "Thay vì mất 30 phút lê thê gọi từng nhóm lên bảng đọc lại báo cáo giống hệt nhau gây buồn ngủ, tất cả sản phẩm được treo dọc tường như một triển lãm nghệ thuật Toán học để học sinh đi tham quan và chấm chéo. Công thức phản hồi '2 Sao – 1 Điều Ước' trên giấy nhớ giúp học sinh rèn tư duy phản biện văn minh, sắc sảo và học hỏi cách trình bày chặt chẽ của nhóm bạn.",
+    "steps": [
+      "Bước 1: Các nhóm dán sản phẩm (lời giải bài toán lớn, biểu đồ thống kê hoặc sơ đồ hệ thống chương trên giấy A1) lên tường quanh lớp học.",
+      "Bước 2: Phân công tại mỗi 'bức tranh' có 1 thành viên đứng lại làm Thuyết minh viên bảo vệ tác phẩm, các thành viên còn lại cầm xấp giấy Note đi tham quan theo lộ trình.",
+      "Bước 3: Tại mỗi trạm dừng (3 phút), khách tham quan kiểm tra độ chặt chẽ của lập luận Toán học và dán giấy Note ghi '2 Sao' (2 điểm sáng) kèm '1 Điều Ước' (1 góp ý sửa điều kiện, ký hiệu hoặc trình bày).",
+      "Bước 4: Các nhóm quay về bức tranh của mình, đọc toàn bộ giấy Note phản biện từ bạn bè và dùng bút đỏ tự nâng cấp lời giải trong 2 phút cuối."
+    ],
+    "mathExample": "Bài Hệ bất phương trình bậc nhất hai ẩn (Toán 10 KNTT), các nhóm trưng bày bản vẽ miền nghiệm đa giác lồi tìm lợi nhuận cực đại $F(x, y) = 40x + 30y$ (triệu đồng). Lời thoại của thầy khi điều phối triển lãm: 'Phòng tranh Toán học chính thức mở cửa! Khi ghé thăm bản vẽ của nhóm bạn, các giám khảo hãy soi bằng con mắt Toán học khắt khe: Nhóm bạn đã ghi điều kiện tự nhiên $x \\ge 0, y \\ge 0$ chưa? Bờ của nửa mặt phẳng vẽ nét liền hay nét đứt có khớp dấu $\\le$ không? Tọa độ các đỉnh đa giác tính chuẩn chưa? Hãy dán giấy Note tặng bạn 2 Ngôi Sao khen ngợi và 1 Điều Ước cụ thể trước khi chuông chuyển lượt vang lên!'",
+    "proTip": "Hãy cấm tuyệt đối những tờ giấy Note vô thưởng vô phạt kiểu 'Chữ đẹp quá' hay 'Nhóm làm tốt lắm' bằng cách dán sẵn trên bảng 4 tiêu chí soi chuyên môn: (1) Tập xác định/Điều kiện biến, (2) Ký hiệu tương đương $\\Leftrightarrow$ hay suy ra $\\Rightarrow$, (3) Hình vẽ/Đồ thị, (4) Kết luận kèm đơn vị thực tế.",
+    "resourceUrl": ""
+  },
+  {
+    "id": "M09",
+    "category": "thinking",
+    "emoji": "🧠",
+    "categoryLabel": "Tư duy & Khám phá",
+    "title": "Mô Hình Frayer 4 Ô Vuông Khắc Sâu Định Nghĩa (Frayer Model)",
+    "duration": "7 - 10 phút",
+    "stage": "Hình thành khái niệm dễ nhầm lẫn / Chốt lý thuyết cốt lõi",
+    "bestTopics": "Biến cố độc lập vs Xung khắc, Cực trị vs GTLN/GTNN, Hàm số liên tục, Tiệm cận của đồ thị hàm số, Vectơ cùng phương",
+    "summary": "Đặt tên khái niệm Toán học vào vòng tròn trung tâm và mổ xẻ toàn diện qua 4 góc phần tư: Định nghĩa chuẩn xác, Đặc điểm nhận dạng cốt lõi, Ví dụ điển hình và đặc biệt là 'Phản ví dụ gây nhiễu' (Non-examples). Chính ô Phản ví dụ đóng vai trò như đường biên giới sắc nét giúp học sinh không bao giờ đánh đồng các khái niệm hao hao giống nhau trong đề trắc nghiệm lý thuyết.",
+    "steps": [
+      "Bước 1: Học sinh kẻ nhanh sơ đồ chữ thập 4 ô vuông vào vở hoặc phiếu học tập, ghi tên khái niệm trọng tâm vào ô tròn chính giữa.",
+      "Bước 2: Cùng hoàn thiện Ô 1 (Định nghĩa ký hiệu Toán học) và Ô 2 (Dấu hiệu/Bản chất bằng ngôn ngữ đời thường dễ nhớ).",
+      "Bước 3: Học sinh tự thiết kế ít nhất 2 trường hợp đúng cho Ô 3 (Ví dụ chuẩn) và thảo luận nhóm đôi để sáng tạo Ô 4 (Phản ví dụ rất dễ nhầm).",
+      "Bước 4: Giáo viên thu thập các 'Phản ví dụ đắt giá nhất' từ các nhóm để lập ngân hàng câu hỏi Đúng/Sai thử thách cả lớp."
+    ],
+    "mathExample": "Khi dạy Quy tắc nhân xác suất (Toán 11 KNTT), học sinh rất hay đánh đồng 'độc lập' với 'xung khắc'. Thầy vẽ sơ đồ Frayer với tâm 'Hai biến cố độc lập $A, B$': Ô 1 ghi $P(AB) = P(A) \\cdot P(B)$; Ô 2 ghi 'Việc $A$ xảy ra không làm đổi xác suất của $B$'. Lời thoại của thầy: 'Thử thách quyết định nằm ở Ô 3 và Ô 4! Gieo một xúc xắc cân đối một lần, gọi $A$: ra mặt chẵn $\\{2; 4; 6\\}$ và $B$: ra mặt lẻ $\\{1; 3; 5\\}$. Cặp $A, B$ này thuộc Ô Ví dụ hay Phản ví dụ? Thử so sánh $P(AB)$ với $P(A) \\cdot P(B)$ xem! Quá chuẩn: $A \\cap B = \\emptyset$ nên $P(AB) = 0 \\neq \\frac{1}{4}$, chúng xung khắc chứ KHÔNG độc lập!'",
+    "proTip": "Mẹo tiết kiệm thời gian trên lớp là thầy cô điền sẵn Ô 1 (Định nghĩa SGK) và để trống Ô 3 – Ô 4 dưới dạng 5 thẻ tình huống lộn xộn cho học sinh phân loại nhanh trong 3 phút, sau đó yêu cầu mỗi em tự nghĩ thêm đúng 1 phản ví dụ mới để đóng đinh kiến thức vào trí nhớ dài hạn.",
+    "resourceUrl": ""
+  },
+  {
+    "id": "M10",
+    "category": "error",
+    "emoji": "🩺",
+    "categoryLabel": "Phản biện & Sửa sai",
+    "title": "Kỹ thuật Đối Chiếu Cặp Lời Giải Mẫu (Contrasting Worked Examples)",
+    "duration": "8 - 10 phút",
+    "stage": "Rèn tư duy chiến thuật giải toán / Tối ưu hóa lời giải",
+    "bestTopics": "Phương trình chứa căn quy về bậc hai, Phương trình mũ – lôgarit đặt ẩn phụ, Tích phân từng phần vs Đổi biến, Bất đẳng thức",
+    "summary": "Chiếu song song hai lời giải hoàn chỉnh của hai nhân vật giả định ('Bạn An' và 'Bạn Bình') cho cùng một bài toán: hoặc đối chiếu một lời giải dính bẫy ngầm với một lời giải chặt chẽ, hoặc đối chiếu cách biến đổi cơ bắp dài dòng với cách đặt ẩn phụ thông minh. Nghiên cứu khoa học nhận thức chứng minh việc đặt cạnh nhau hai cấu trúc giải giúp học sinh hình thành 'nhãn quan chiến thuật' nhanh gấp đôi so với tự giải mò mẫm hàng chục bài lặp lại.",
+    "steps": [
+      "Bước 1: Trình chiếu bảng chia đôi màn hình đặt cạnh nhau 'Lời giải của An' và 'Lời giải của Bình' cho cùng một đề toán.",
+      "Bước 2: Học sinh đóng vai giám khảo chấm thi trong 2 phút, dùng 3 câu hỏi dẫn đường: Cả hai lời giải đều đúng hay có một bài sai? Khác biệt bắt đầu từ dòng thứ mấy? Vì sao?",
+      "Bước 3: Thảo luận cặp đôi để rút ra ưu – nhược điểm về độ an toàn điều kiện và tốc độ tính toán của từng phương pháp.",
+      "Bước 4: Giao ngay 1 bài toán tương tự để học sinh vận dụng ngay chiến thuật tối ưu vừa đúc kết trong 3 phút."
+    ],
+    "mathExample": "Bài Phương trình quy về phương trình bậc hai (Toán 10 KNTT), thầy đặt song song hai lời giải cho $\\sqrt{2x^2 - 3x + 1} = x - 1$: Cột Bạn An bình phương hai vế ra $x^2 - x = 0$, kết luận $S = \\{0; 1\\}$; cột Bạn Bình giải hệ tương đương $\\begin{cases} x - 1 \\ge 0 \\\\ 2x^2 - 3x + 1 = (x - 1)^2 \\end{cases}$ và kết luận nghiệm duy nhất $x = 1$. Lời thoại của thầy: 'Cả lớp làm trọng tài phân xử! Biến đổi $x^2 - x = 0$ của An không sai tính toán, sao $x = 0$ lại là nghiệm ngoại lai? Giữa cách dùng phép suy ra $\\Rightarrow$ kèm bước thử lại nghiệm của SGK KNTT với cách đặt điều kiện $x \\ge 1$ của Bình, bài nào dùng cách nào sẽ tối ưu hơn?'",
+    "proTip": "Luôn dùng tên nhân vật hư cấu ('Bạn An', 'Bạn Bình' từ trường khác) thay vì lấy vở thật của hai học sinh trong lớp đem ra so sánh công khai — điều đó giúp học sinh thoải mái mổ xẻ thẳng thắn ưu khuyết điểm của từng hướng đi mà không chạm tự ái bất kỳ ai.",
+    "resourceUrl": ""
+  },
+  {
+    "id": "M11",
+    "category": "visual",
+    "emoji": "💻",
+    "categoryLabel": "Trực quan & Công nghệ",
+    "title": "Chu Trình Dự Đoán – Quan Sát – Giải Thích Với Thanh Trượt Số (POE + GeoGebra/Desmos & Học Liệu Mở GitHub)",
+    "duration": "6 - 10 phút",
+    "stage": "Khám phá bài toán chứa tham số $m$ / Trực quan hóa Hình học 3D & Giải tích",
+    "bestTopics": "Tương giao đồ thị chứa tham số, Ứng dụng tích phân tính thể tích vật thể tròn xoay, Góc nhị diện, Định lý hàm số sin/cosin",
+    "summary": "Khắc phục triệt để lối 'trình chiếu công nghệ thụ động' (giáo viên chỉ bật hình động cho học sinh ngồi xem như xem phim) bằng quy trình 3 pha nghiêm ngặt: Dự đoán trước khi chạy mô phỏng (Predict) – Quan sát sự biến thiên (Observe) – Giải thích bằng đại số (Explain). Chính khoảnh khắc hồi hộp chờ kéo thanh trượt kiểm chứng dự đoán cá nhân tạo ra xung đột nhận thức cực mạnh giúp học sinh thấu hiểu bản chất hình học phía sau các công thức khô khan.",
+    "steps": [
+      "Bước 1: Pha Predict (Dự đoán – 90 giây): Giáo viên mở mô hình GeoGebra/Desmos ở trạng thái tĩnh (chưa kéo thanh trượt), yêu cầu học sinh viết dự đoán số giao điểm hoặc quỹ đạo biến thiên vào nháp.",
+      "Bước 2: Thống kê nhanh tỷ lệ dự đoán các phương án của lớp bằng giơ thẻ màu hoặc giơ ngón tay (1, 2, 3, 4) để tạo kịch tính.",
+      "Bước 3: Pha Observe (Quan sát – 60 giây): Giáo viên hoặc 1 học sinh kéo chậm thanh trượt tham số $m$ hay góc quay $3\\text{D}$, dừng lại ở các vị trí tới hạn tiếp xúc.",
+      "Bước 4: Pha Explain (Giải thích – 4 phút): Học sinh dùng công cụ đạo hàm, bảng biến thiên hoặc định lý hình học để chứng minh chặt chẽ hiện tượng vừa tận mắt chứng kiến."
+    ],
+    "mathExample": "Khi dạy Tương giao đồ thị (Toán 12 KNTT), thầy mở Desmos vẽ đường cong $y = x^3 - 3x + 1$ nhưng tạm ẩn đường thẳng $y = m$. Lời thoại của thầy: 'Khoan chạm vào chuột nhé! Trước khi cho đường thẳng $y = m$ quét từ $-\\infty$ đến $+\\infty$, các em hãy đoán ra nháp: Phương trình $x^3 - 3x + 1 = m$ có thể có mấy nghiệm? Có khi nào có đúng $2$ nghiệm phân biệt không? Giơ ngón tay biểu quyết nào!... Nhiều bạn đoán chỉ có $1$ hoặc $3$ nghiệm! Mời Lớp trưởng lên kéo chậm thanh trượt $m$ dừng đúng tại $m = 3$ và $m = -1$ xem hiện tượng gì xảy ra ở đỉnh cực trị? Hãy lập bảng biến thiên giải thích vì sao tiếp xúc lại sinh ra đúng $2$ nghiệm!'",
+    "proTip": "Nguyên tắc vàng là 'Chưa đặt cược dự đoán – Tuyệt đối chưa bấm Play thanh trượt'; thầy cô nên tải sẵn file `.ggb` ngoại tuyến hoặc lưu kho applet HTML5 mở từ GitHub về máy tính để chạy mượt 100 phần trăm ngay cả khi mạng Wi-Fi phòng học chập chờn.",
+    "resourceUrl": "https://github.com/topics/interactive-math"
+  },
+  {
+    "id": "M12",
+    "category": "visual",
+    "emoji": "💻",
+    "categoryLabel": "Trực quan & Công nghệ",
+    "title": "Dạy Học Kết Hợp Tư Duy Thuật Toán & Mô Phỏng Số (Computational Math Inquiry — GitHub Coding in Math)",
+    "duration": "8 - 12 phút",
+    "stage": "Kiểm chứng thực nghiệm Xác suất – Thống kê / Giới hạn dãy số & Lãi kép",
+    "bestTopics": "Xác suất thực nghiệm & Luật số lớn, Xác suất có điều kiện – Công thức Bayes, Giới hạn dãy số, Lãi kép liên tục & số $e$",
+    "summary": "Sử dụng vài dòng lệnh Python ngắn gọn (trên Google Colab/máy tính cầm tay/bảng tính) để mô phỏng hàng chục nghìn phép thử ngẫu nhiên hoặc vòng lặp hội tụ chỉ trong 2 giây ngay trên màn chiếu. Sự kết hợp giữa thực nghiệm số quy mô lớn và chứng minh lý thuyết chuẩn chương trình GDPT 2018 giúp học sinh tận mắt thấy các nghịch lý xác suất phản trực giác hiện nguyên hình thành con số sống động.",
+    "steps": [
+      "Bước 1: Đặt ra một bài toán xác suất thực tế dễ gây ngộ nhận trực giác (như bài toán xét nghiệm y tế Bayes hoặc bài toán tung xúc xắc kiểm chứng Luật số lớn).",
+      "Bước 2: Học sinh ước lượng cảm tính kết quả ban đầu, sau đó cùng giáo viên đọc hiểu kịch bản thuật toán mô phỏng gồm 5 – 8 dòng lệnh đơn giản.",
+      "Bước 3: Chạy mô phỏng tăng dần cỡ mẫu từ $N = 20 \\to 500 \\to 10\\,000$ lần thử, quan sát tần suất tương đối hội tụ ổn định về một hằng số.",
+      "Bước 4: Dùng công thức xác suất cổ điển hoặc công thức Bayes chứng minh chính xác con số lý thuyết khớp tuyệt đối với kết quả mô phỏng máy tính."
+    ],
+    "mathExample": "Bài Công thức Bayes (Toán 12 KNTT), thầy nêu bài toán: Một bệnh hiếm có tỷ lệ mắc $1\\%$ ($0{,}01$); xét nghiệm có độ nhạy $99\\%$ nhưng tỷ lệ dương tính giả ở người khỏe là $5\\%$. Một người nhận kết quả Dương tính, xác suất mắc bệnh thật là bao nhiêu? Đa số học sinh đoán 'khoảng $95\\%$!'. Thầy chạy ngay 6 dòng mô phỏng Python trên $10\\,000$ người: chỉ khoảng $16{,}7\\%$ ca dương tính là bệnh thật! Cả lớp sững sờ, thầy dẫn dắt: 'Trực giác vừa đánh lừa chúng ta! Hãy vẽ sơ đồ cây và lắp công thức Bayes $P(A|B) = \\frac{0{,}01 \\cdot 0{,}99}{0{,}01 \\cdot 0{,}99 + 0{,}99 \\cdot 0{,}05}$ xem có ra đúng $\\frac{1}{6} \\approx 16{,}67\\%$ như máy tính vừa mô phỏng không!'",
+    "proTip": "Đừng biến giờ Toán thành giờ dạy cú pháp lập trình: thầy cô hãy chuẩn bị sẵn file mô phỏng có ô nhập số trực quan (hoặc hàm `RANDBETWEEN` trên Excel nếu lớp không quen Python) để toàn bộ thời gian chạy thử nghiệm chỉ gói gọn trong 2 phút, nhường sân khấu chính cho lập luận Toán học.",
+    "resourceUrl": "https://github.com/rhelmstedter/coding-in-math-class"
+  },
+  {
+    "id": "M13",
+    "category": "thinking",
+    "emoji": "🧠",
+    "categoryLabel": "Tư duy & Khám phá",
+    "title": "Dạy Học Mô Hình Hóa Toán Học 4 Bước Thực Tiễn (Chuẩn Năng Lực GDPT 2018)",
+    "duration": "12 - 18 phút",
+    "stage": "Vận dụng cao / Giải quyết bài toán thực tiễn liên môn",
+    "bestTopics": "Ứng dụng đạo hàm giải bài toán tối ưu kinh tế – kỹ thuật, Hàm số bậc hai (cổng vòm Parabol), Hàm mũ – lôgarit (phóng xạ, dân số, pH)",
+    "summary": "Thay vì đưa sẵn hàm số $f(x)$ đã gọt giũa sạch sẽ, giáo viên trao cho học sinh một tình huống đời sống 'thô' để các em tự trải nghiệm trọn vẹn chu trình 4 bước của năng lực mô hình hóa Toán học cốt lõi trong Chương trình GDPT 2018. Học sinh học cách lọc bỏ nhiễu thông tin, tự đặt ẩn kèm miền ràng buộc thực tế, giải mô hình Toán học rồi quay lại kiểm chứng độ hợp lý với đời sống.",
+    "steps": [
+      "Bước 1: Hiểu tình huống thực tiễn & Đặt giả thiết đơn giản hóa — gạch chân đại lượng cần tối ưu và các ràng buộc vật lý/kinh tế.",
+      "Bước 2: Toán học hóa (Lập mô hình) — chọn biến số $x$, xác định chặt chẽ miền giá trị thực tế của $x$ và thiết lập hàm mục tiêu $f(x)$, phương trình hoặc bất phương trình.",
+      "Bước 3: Giải bài toán trong mô hình Toán học — sử dụng công cụ đạo hàm, tam thức bậc hai hoặc giải tích để tìm nghiệm tối ưu $x_0$.",
+      "Bước 4: Phiên dịch & Kiểm chứng thực tế — đối chiếu $x_0$ với điều kiện thi công/nguyên dương của đời sống (làm tròn, kiểm tra biên) và đề xuất quyết định."
+    ],
+    "mathExample": "Bài Ứng dụng đạo hàm giải toán thực tiễn (Toán 12 KNTT), thầy nêu tình huống: Trạm điện $A$ trên bờ biển thẳng, đảo $B$ cách bờ đoạn $BH = 3\\text{ km}$ và $HA = 6\\text{ km}$. Chi phí kéo cáp ngầm dưới nước là $500$ triệu đồng/km, trên bờ là $300$ triệu đồng/km. Đặt trạm nối $M$ trên đoạn $AH$ ở đâu để chi phí nhỏ nhất? Lời thoại của thầy: 'Đề bài chưa hề có chữ $x$! Các nhóm hãy tự mô hình hóa: Nếu đặt $HM = x\\text{ (km)}$ thì miền ràng buộc thực tế của $x$ là $[0; 6]$ hay $(0; +\\infty)$? Hãy lập hàm chi phí $C(x) = 500\\sqrt{x^2 + 9} + 300(6 - x)$, tìm cực tiểu bằng đạo hàm và kiểm tra cả hai mút biên nhé!'",
+    "proTip": "Học sinh THPT thường mắc kẹt nhất ở khâu chuyển lời văn dài sang biểu thức; hãy dạy các em mẹo 'Vẽ hình sơ đồ hóa + Bảng 3 dòng (Đại lượng gọi ẩn $x$ – Miền ràng buộc của $x$ – Biểu diễn các đại lượng còn lại theo $x$)' trước khi viết bất kỳ dấu đạo hàm nào.",
+    "resourceUrl": "https://github.com/charlesxjyang/Summer_HS_Math_Problems"
+  },
+  {
+    "id": "M14",
+    "category": "error",
+    "emoji": "🩺",
+    "categoryLabel": "Phản biện & Sửa sai",
+    "title": "Lớp Học Đảo Ngược Vi Mô & Vé Vào/Ra Cửa (Micro-Flipped & Entry/Exit Ticket 3-2-1)",
+    "duration": "2 phút đầu giờ + 3 phút cuối giờ",
+    "stage": "Giao việc trước giờ học & Đánh giá chẩn đoán cuối tiết",
+    "bestTopics": "Áp dụng linh hoạt cho toàn bộ các bài học Toán 10, 11, 12 bộ sách Kết nối tri thức với cuộc sống",
+    "summary": "Tinh giản mô hình Lớp học đảo ngược thành nhiệm vụ vi mô đúng 5 phút ở nhà (đọc 1 Hoạt động khám phá trong SGK KNTT hoặc xem clip 3 phút kèm 'Vé vào cửa') để dành trọn thời gian trên lớp cho thảo luận sâu và gỡ khó. Cuối tiết học, chiếc 'Vé ra cửa 3-2-1' thu trong 2 phút đóng vai trò như tấm phim X-quang giúp giáo viên biết chính xác bao nhiêu phần trăm lớp đã hiểu thực chất thay vì tin vào lời đồng thanh 'Hiểu rồi ạ!'.",
+    "steps": [
+      "Bước 1: Trước tiết học, giao nhiệm vụ Micro-Flipped cực ngắn (không quá 5 phút): đọc mục Khám phá mở đầu SGK kèm 1 câu hỏi 'Vé vào cửa' cơ bản.",
+      "Bước 2: Hai phút đầu giờ trên lớp, kiểm tra nhanh Vé vào cửa (bằng giơ thẻ đáp án A-B-C-D hoặc thu ngẫu nhiên 5 phiếu) để bỏ qua phần chép lại lý thuyết sơ đẳng, đi thẳng vào điểm nghẽn.",
+      "Bước 3: Ba phút trước khi trống tan tiết, phát/chiếu 'Vé ra cửa' gồm 1 câu hỏi bản chất (Hinge Question) + phản hồi nhanh cấu trúc 3-2-1 hoặc mức độ tự tin.",
+      "Bước 4: Giáo viên lướt nhanh xấp Vé ra cửa trong 3 phút giờ ra chơi, phân thành 3 tệp (Vững vàng – Còn nhầm nhẹ – Chưa hiểu) để điều chỉnh ngay 5 phút mở đầu tiết kế tiếp."
+    ],
+    "mathExample": "Bài Cấp số nhân (Toán 11 KNTT), tối hôm trước thầy giao nhiệm vụ 4 phút đọc bài toán hạt thóc trên bàn cờ vua ở mở đầu SGK kèm Vé vào cửa: 'Tính số hạt thóc ở ô thứ $6$ và nêu quy luật nhân'. Đầu tiết, chỉ mất 90 giây đối chiếu là cả lớp tự rút ra $u_n = u_1 \\cdot q^{n-1}$! Ba phút cuối tiết, thầy chiếu Vé ra cửa: '1) Tìm $u_1$ và công bội $q$ của dãy $u_n = 3 \\cdot 2^{n+1}$; 2) Ghi 1 điều em còn phân vân giữa cấp số cộng và cấp số nhân'. Lời thoại của thầy: 'Các em nộp mảnh vé nhỏ ở bàn đầu dãy khi ra cửa nhé — vé không lấy điểm sổ cái mà giúp thầy biết tiết sau cần gỡ rối điểm nào cho lớp!'",
+    "proTip": "Bí quyết để 100 phần trăm học sinh tự giác làm nhiệm vụ đảo ngược ở nhà mà không thấy áp lực là cam kết 'Quy tắc 5 phút tối đa' (không bao giờ giao video dài 20 phút hay 10 bài tập nặng trước bài mới) và biến câu hỏi Vé vào cửa thành điểm cộng khởi động đầy hứng khởi cho các tổ.",
+    "resourceUrl": ""
+  },
+  {
+    "id": "M15",
+    "category": "thinking",
+    "emoji": "🔓",
+    "categoryLabel": "Tư duy & Khám phá",
+    "title": "Bài Toán \"Đầu Đóng – Giữa Mở\" (Open Middle — Robert Kaplinsky)",
+    "duration": "8 - 12 phút",
+    "stage": "Luyện tập nâng cao tư duy / Vận dụng cuối bài học",
+    "bestTopics": "Đạo hàm và cực trị (Toán 11 & 12), Tích phân (Toán 12), Lôgarit (Toán 11), Hệ phương trình và Vectơ (Toán 10)",
+    "summary": "Thay vì giao 10 câu bài tập thay số lặp đi lặp lại khiến học sinh làm như cái máy, giáo viên chỉ đưa ra MỘT biểu thức duy nhất có các ô vuông trống $\\square$ và yêu cầu điền các chữ số từ $1$ đến $9$ (hoặc $0$ đến $9$) không lặp lại để tối ưu hóa kết quả (lớn nhất, nhỏ nhất, gần một hằng số nhất). Bài toán có 'Đầu đóng' (mục tiêu tối ưu rõ ràng), 'Đuôi đóng' (một giá trị cực trị xác định), nhưng 'Khúc giữa mở toang': một học sinh có thể giải tới 7–8 lần tự nguyện để phá kỷ lục của bạn bên cạnh và tự phát hiện quy luật cấu trúc đại số.",
+    "steps": [
+      "Bước 1: Giáo viên viết lên bảng 1 khung biểu thức chứa 3 đến 4 ô vuông $\\square$ kèm luật cấm lặp lại các chữ số từ $1$ đến $9$ và mục tiêu tối ưu rõ ràng (ví dụ: đạt giá trị dương nhỏ nhất).",
+      "Bước 2: Vòng 1 (2 phút cá nhân — 'Thử nghiệm tự do'): Mọi học sinh đều điền nhanh 1 bộ chữ số hợp lệ bất kỳ để tính ra một 'kỷ lục khởi điểm' ghi lên góc bảng, đảm bảo 100% học sinh trung bình cũng tham gia được ngay.",
+      "Bước 3: Vòng 2 (5 phút cặp đôi — 'Phá kỷ lục'): Các cặp phân tích vai trò của từng vị trí hệ số (hệ số nào mang dấu cộng, hệ số nào nhân bội lớn, tính chẵn lẻ ra sao) để tìm phương án đánh bại kỷ lục đang giữ trên bảng.",
+      "Bước 4: Vòng 3 (3 phút chốt chiến lược): Thay vì chỉ hỏi đáp số cuối, giáo viên mời nhóm giữ kỷ lục chứng minh vì sao KHÔNG THỂ tồn tại kết quả tốt hơn nữa và khái quát hóa bản chất toán học."
+    ],
+    "mathExample": "Toán 12 KNTT — Bài 1: Tính đơn điệu và cực trị của hàm số. GV viết lên bảng: 'Cho hàm số $f(x) = x^3 - 3\\cdot\\square x^2 + 3\\cdot\\square x + \\square$. Hãy điền 3 chữ số khác nhau từ $1$ đến $9$ vào các ô trống sao cho hàm số có 2 điểm cực trị $x_1, x_2$ và độ dài khoảng nghịch biến $|x_2 - x_1|$ là một SỐ NGUYÊN LỚN NHẤT!'. Lời thoại GV: 'Tổ 1 chọn ngay chữ số to nhất $9$ vào ô đầu tiên được $f(x) = x^3 - 27x^2 + 3x + 2$, nhưng $\\Delta\\prime = 81 - 1 = 80$ không khai căn nguyên được! Vì sao cứ tham điền $9, 8, 7, 6$ vào ô đầu lại thất bại?'. Cả lớp bừng tỉnh khi biến đổi $f'(x) = 3(x^2 - 2ax + b) \\Rightarrow |x_2 - x_1| = 2\\sqrt{a^2 - b}$. Muốn biểu thức nguyên thì $a^2 - b = k^2 \\le (a - 1)^2 \\Rightarrow b \\ge 2a - 1$. Vì $b \\le 9$ nên $2a - 1 \\le 9 \\Leftrightarrow a \\le 5$! Lập tức cả lớp vỡ òa tìm ra bộ tối ưu duy nhất $a = 5, b = 9$ (ô hằng số cuối điền chữ số bất kỳ như $1$ vì đạo hàm bằng $0$), đạt kỷ lục tuyệt đối $|x_2 - x_1| = 2\\sqrt{5^2 - 9} = 8$!",
+    "proTip": "Hãy dán 1 bảng xếp hạng 'Kỷ lục Lớp học' (Bảng Vàng Tối Ưu) ở góc bảng phụ: không xóa phương án chưa tối ưu mà ghi nối tiếp quá trình phá kỷ lục (ví dụ: $4 \\to 6 \\to 8$) để tôn vinh tiến trình tư duy của cả lớp.",
+    "resourceUrl": "https://www.openmiddle.com"
+  },
+  {
+    "id": "M16",
+    "category": "visual",
+    "emoji": "📈",
+    "categoryLabel": "Trực quan & Công nghệ",
+    "title": "Kể Chuyện Bằng Đồ Thị Thực Tế (Graphing Stories — Dan Meyer & 3-Act Math)",
+    "duration": "10 - 15 phút",
+    "stage": "Khởi động đặt vấn đề (Hoạt động mở đầu) / Hình thành khái niệm",
+    "bestTopics": "Khái niệm hàm số và đồ thị (Toán 10), Đạo hàm — ý nghĩa cơ học (Toán 11), Tính đơn điệu, cực trị và tốc độ biến thiên (Toán 12)",
+    "summary": "Kết hợp tinh hoa 'Graphing Stories' và cấu trúc kịch bản điện ảnh 3 Hồi (3-Act Math) của Dan Meyer: học sinh quan sát một đoạn video thực tế đúng 15 giây (rót nước vào bình thắt cổ chai, người trượt cầu thang, quả bóng nảy, cabin vòng quay Mặt Trời) bị dừng lại đúng lúc cao trào để tự phác thảo đồ thị đại lượng theo thời gian $t$. Sự va chạm giữa đường thẳng ngây thơ do học sinh vẽ với đường cong thực nghiệm tạo ra 'cơn khát tri thức' tự nhiên nhất để dẫn vào đạo hàm $f'(t)$.",
+    "steps": [
+      "Bước 1 — Hồi 1 (Act 1: Gây tò mò — 2 phút): Chiếu video 15 giây một hiện tượng biến thiên thực tế (không kèm số liệu, dừng hình ở giây thứ 8) và yêu cầu học sinh vẽ phác nhanh bằng tay đồ thị đại lượng phụ thuộc theo thời gian $t \\in [0; 15]$ vào phiếu nháp.",
+      "Bước 2 — Dự đoán cực đoan (2 phút): Yêu cầu học sinh tự đặt 1 cận dưới (ước lượng chắc chắn quá thấp) và 1 cận trên (chắc chắn quá cao), sau đó giơ phiếu phác thảo để giáo viên chọn 2 đồ thị trái ngược nhau chiếu lên bảng (ví dụ: đường gấp khúc thẳng vs đường cong lõm).",
+      "Bước 3 — Hồi 2 (Act 2: Tìm công cụ Toán học — 6 phút): Học sinh chủ động hỏi giáo viên các thông số kích thước còn thiếu; dùng mối liên hệ giữa tốc độ thay đổi tức thời (hệ số góc tiếp tuyến $h'(t)$) và hình dạng vật lý để hiệu chỉnh lại đồ thị của mình.",
+      "Bước 4 — Hồi 3 (Act 3: Cao trào kiểm chứng — 3 phút): Chiếu trọn vẹn 15 giây video ở chế độ tua chậm có phủ lưới trục tọa độ thực tế lên màn hình; đối chiếu với đồ thị lý thuyết và chốt định lý SGK."
+    ],
+    "mathExample": "Toán 12 KNTT — Bài 1: Tính đơn điệu và cực trị của hàm số. Hồi 1: GV chiếu cảnh vòi nước chảy đều (lưu lượng không đổi $v_0$) vào một chiếc bình thủy tinh có phần thân dưới hình nón cụt thu hẹp dần lên trên nối tiếp với phần cổ bình hình trụ đứng trong $15$ giây. GV hỏi: 'Hãy phác thảo đồ thị chiều cao mực nước $h(t)$ theo thời gian $t$!'. Hơn nửa lớp vẽ một đoạn thẳng đi lên đều đặn! GV mỉm cười hỏi xoáy (Hồi 2): 'Nước chảy đều nghĩa là THỂ TÍCH $V(t) = v_0 t$ tăng đều, nhưng khi bình càng lên cao càng hẹp ngang — tiết diện $S(h)$ nhỏ đi — thì mực nước sẽ dâng lên nhanh hơn hay chậm đi?'. Học sinh lập tức nhận ra từ $\\mathrm{d}V = S(h)\\,\\mathrm{d}h = v_0\\,\\mathrm{d}t \\Rightarrow h'(t) = \\frac{v_0}{S(h)} > 0$: ở phần nón cụt thu hẹp, $S(h)$ giảm nên đạo hàm $h'(t)$ TĂNG dần (đồ thị cong dốc đứng dần lên); sang phần cổ hình trụ có $S(h)$ không đổi thì $h'(t)$ mới là hằng số và đồ thị mới hóa thành đoạn thẳng! Khi chiếu Hồi 3 kiểm chứng, cả lớp vỗ tay rần rần vì hiểu thấu bản chất đạo hàm không cần học vẹt.",
+    "proTip": "Không cần tải video phức tạp: giáo viên có thể tự quay bằng điện thoại ngay tại bàn giáo viên (rót nước màu vào chai trà sữa/bình tam giác Hóa học trong 15 giây) — học sinh cực kỳ phấn khích khi thấy chính đồ vật thật trên bàn thầy cô biến thành đồ thị Giải tích!",
+    "resourceUrl": "http://www.graphingstories.com"
+  },
+  {
+    "id": "M17",
+    "category": "thinking",
+    "emoji": "💬",
+    "categoryLabel": "Tư duy & Khám phá",
+    "title": "Đối Thoại Tư Duy Nhẩm Đại Số & Giải Tích Không Bút Nháp (High School Math Talks / Number Talks)",
+    "duration": "5 - 7 phút đầu tiết",
+    "stage": "Khởi động tư duy cấu trúc (Warm-up) / Chống lạm dụng máy tính cầm tay",
+    "bestTopics": "Biến đổi lượng giác (Toán 11), Lũy thừa & Lôgarit (Toán 11), Tích phân đối xứng & ý nghĩa hình học (Toán 12), Tích vô hướng vectơ (Toán 10)",
+    "summary": "Phát triển từ phương pháp Number Talks nổi tiếng của Đại học Stanford (Jo Boaler — YouCubed) lên bậc THPT: cả lớp cất hoàn toàn bút, nháp và máy tính Casio trong đúng 5 phút đầu giờ để nhìn thấu cấu trúc ngầm (tính đối xứng, chẵn lẻ, hình học, hằng đẳng thức) của một biểu thức trên bảng. Ký hiệu 'ngón tay đặt trước ngực' xóa bỏ hoàn toàn áp lực giơ tay nhanh – chậm, giúp những học sinh trầm tính vẫn tự tin đóng góp nhiều chiến lược giải độc đáo.",
+    "steps": [
+      "Bước 1: Giáo viên tuyên bố '5 phút Không Casio – Không Bút Nháp', viết 1 biểu thức Toán THPT có cấu trúc đẹp lên giữa bảng và dành 60 giây im lặng tuyệt đối cho toàn lớp quan sát.",
+      "Bước 2: Quy ước tín hiệu thầm trước ngực (không giơ cao tay gây áp lực cho bạn): nắm đấm trước ngực = đang suy nghĩ; bật 1 ngón cái = đã tìm ra kết quả bằng 1 cách; bật thêm ngón trỏ, ngón giữa = tìm được cách nhẩm thứ 2, thứ 3 hoàn toàn khác.",
+      "Bước 3: Giáo viên thu thập tất cả các đáp số khác nhau xuất hiện trong lớp viết lên góc bảng (tuyệt đối giữ mặt lạnh, không gật đầu khen đúng hay lắc đầu chê sai ngay).",
+      "Bước 4: Mời 2–3 học sinh diễn đạt bằng lời mạch suy nghĩ của mình; giáo viên vừa nghe vừa ghi chép trực quan hóa tư duy của học sinh bằng phấn màu lên bảng và để cả lớp tự đối chiếu chốt đáp án."
+    ],
+    "mathExample": "Toán 12 KNTT — Bài 12: Tích phân. Vừa vào lớp, GV yêu cầu úp máy tính Casio và viết lên bảng: 'Tính nhẩm chính xác $I = \\int_{-2}^{2} \\left(x^3 \\cos x + \\sqrt{4 - x^2}\\right)\\mathrm{d}x$'. Nhiều em ban đầu hoảng hốt vì không biết nguyên hàm từng phần của $x^3 \\cos x$ lẫn phép đặt $x = 2\\sin t$! Sau 45 giây tĩnh lặng, những ngón cái bắt đầu bật lên trước ngực. GV mời HS A: 'Thưa thầy, em tách tổng làm hai tích phân: trên đoạn đối xứng $[-2; 2]$, hàm $g(x) = x^3 \\cos x$ là tích của hàm lẻ $x^3$ với hàm chẵn $\\cos x$ nên là hàm lẻ, diện tích âm dương tự triệt tiêu bằng $0$! Còn $y = \\sqrt{4 - x^2} \\Leftrightarrow x^2 + y^2 = 4\\ (y \\ge 0)$ chính là nửa hình tròn tâm $O$ bán kính $R = 2$, nên tích phân bằng nửa diện tích hình tròn là $\\frac{1}{2}\\pi \\cdot 2^2 = 2\\pi$!'. GV hỏi tiếp: 'Ai giơ 2 ngón tay có cách chứng minh phần đầu bằng $0$ mà không cần nhớ thuật ngữ hàm lẻ?'. HS B: 'Em hình dung đổi biến $t = -x$ thì $I + I$ triệt tiêu ngay phần $x^3 \\cos x$ ạ!'. Chỉ 5 phút nhưng tháo gỡ hoàn toàn thói quen gặp tích phân là bấm máy vô hồn.",
+    "proTip": "Tuyệt đối giữ 'khuôn mặt Poker' khi ghi các đáp số khác nhau của học sinh lên bảng: khoảnh khắc thầy giáo gật đầu ở đáp số đầu tiên, toàn bộ hoạt động tư duy phản biện của lớp sẽ tắt phụt ngay lập tức.",
+    "resourceUrl": "https://www.youcubed.org/resources/stanford-onlines-how-to-learn-math-for-teachers-and-parents-number-talks/"
+  },
+  {
+    "id": "M18",
+    "category": "collab",
+    "emoji": "🐝",
+    "categoryLabel": "Hợp tác nhóm",
+    "title": "Mạng Lưới Tổ Ong Kết Nối Khái Niệm (Hexagonal Thinking Concept Mapping)",
+    "duration": "12 - 15 phút",
+    "stage": "Ôn tập tổng kết chương / Hệ thống hóa kiến thức trước kỳ thi",
+    "bestTopics": "Tổng kết chương Khảo sát hàm số (Toán 12), Hình học không gian $Oxyz$ (Toán 12), Quan hệ vuông góc trong không gian (Toán 11), Thống kê & Xác suất (Toán 10–12)",
+    "summary": "Khác với sơ đồ tư duy hình cây truyền thống vốn phân nhánh một chiều rời rạc, phương pháp Tư duy Lục giác (dựa trên thang nhận thức SOLO của Pam Hook) phát cho mỗi nhóm 10–15 thẻ hình lục giác đều ghi các khái niệm, công thức, định lý và bài toán thực tế. Quy tắc vàng là hai lục giác chỉ được đặt kề chung cạnh khi nhóm chứng minh được mối liên hệ toán học chặt chẽ giữa chúng; đặc biệt các 'nút giao chữ Y' nơi 3 lục giác chụm đầu vào nhau đòi hỏi tư duy tổng hợp bậc cao nhất.",
+    "steps": [
+      "Bước 1: Giáo viên phát cho mỗi nhóm (4–5 học sinh) một phong bì gồm 12 thẻ giấy hình lục giác đều in sẵn các khái niệm cốt lõi của chương và 1 tờ giấy A3 làm nền tổ ong.",
+      "Bước 2: Nhóm thảo luận sắp xếp các thẻ lục giác thành một mạng lưới tổ ong liên thông trên giấy A3 (không dán keo ngay trong 5 phút đầu để tự do tranh luận, xoay chuyển vị trí tối ưu).",
+      "Bước 3: Nhóm đánh dấu sao vào đúng 3 mối nối cạnh hoặc nút giao 3 lục giác mà nhóm tâm đắc nhất, viết ngắn gọn mệnh đề Toán học giải thích 'vì sao hai/ba thẻ này chạm nhau' ngay bên cạnh.",
+      "Bước 4: Tổ chức 'Tham quan phòng tranh tốc độ' (Gallery Walk 3 phút): nhận xét vì sao cùng 12 khái niệm giống hệt nhau nhưng mỗi tổ lại kiến tạo một cấu trúc tổ ong hoàn toàn khác biệt và hợp lý."
+    ],
+    "mathExample": "Toán 12 KNTT — Bài tập cuối chương V (Phương pháp tọa độ trong không gian $Oxyz$). GV phát 12 thẻ lục giác gồm: `Vectơ pháp tuyến $\\vec{n}$`, `Vectơ chỉ phương $\\vec{u}$`, `Tích có hướng $[\\vec{a}, \\vec{b}]$`, `Tích vô hướng $\\vec{a}\\cdot\\vec{b}$`, `Phương trình mặt phẳng`, `Phương trình đường thẳng`, `Mặt cầu $(S)$`, `Góc trong không gian`, `Khoảng cách`, `Vị trí tương đối`... Tổ 2 đặt thẻ `Tích có hướng $[\\vec{a}, \\vec{b}]$` ở chính giữa chạm đồng thời 3 thẻ `Vectơ pháp tuyến $\\vec{n}$`, `Vectơ chỉ phương $\\vec{u}$` và `Khoảng cách`. Khi bảo vệ trước lớp, đại diện tổ chỉ vào nút giao chữ Y thuyết trình cực kỳ sắc sảo: 'Tích có hướng là chiếc cầu nối vạn năng chuyển đổi qua lại giữa $\\vec{n}$ và $\\vec{u}$: muốn tìm VTPT $\\vec{n}_P$ của mặt phẳng chứa hai đường cắt nhau ta lấy $[\\vec{u}_1, \\vec{u}_2]$; ngược lại muốn tìm VTCP $\\vec{u}_\\Delta$ của giao tuyến hai mặt phẳng ta lấy $[\\vec{n}_P, \\vec{n}_Q]$; đồng thời độ dài $|[\\overrightarrow{AM}, \\vec{u}]|$ chia cho $|\\vec{u}|$ cho ngay công thức khoảng cách từ điểm $M$ đến đường thẳng!'.",
+    "proTip": "Hãy chừa lại đúng 2 thẻ lục giác TRẮNG (không in chữ) trong mỗi phong bì để nhóm tự đề xuất thêm 2 khái niệm/dạng bẫy quan trọng và cài vào vị trí hiểm yếu nhất trên bản đồ tổ ong của nhóm mình.",
+    "resourceUrl": "https://github.com/pamhook/solo-hexagons"
+  }
+]

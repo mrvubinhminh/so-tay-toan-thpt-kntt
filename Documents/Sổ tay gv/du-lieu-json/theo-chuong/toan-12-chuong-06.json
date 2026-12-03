@@ -1,0 +1,82 @@
+[
+  {
+    "lessonId": "12-18",
+    "grade": "Toán 12",
+    "chapter": "Chương VI. Xác suất có điều kiện",
+    "lessonTitle": "Bài 18: Xác suất có điều kiện",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Bốc thăm lì xì không hoàn lại: Thông tin rò rỉ làm thay đổi cuộc chơi thế nào?",
+        "duration": "3 - 4 phút",
+        "props": "3 phong bao lì xì (1 bao có mệnh giá lớn, 2 bao kẹo vui) cầm trên tay.",
+        "script": "Đầu xuân thầy có $3$ phong bao lì xì giống hệt nhau, chỉ có $1$ bao chứa tờ $100.000$ đồng. Bạn lớp trưởng lên bốc trước $1$ bao (chưa mở), thầy hỏi bạn bốc thứ hai ngồi dưới: cơ hội trúng thưởng của em lúc chưa biết gì là bao nhiêu? Vẫn là $\\frac{1}{3}$ công bằng! Nhưng giả sử lớp trưởng vừa hé mắt nhìn trộm bao của mình rồi thở dài thất vọng *(tức biến cố $B$: lớp trưởng trượt đã xảy ra)*! Ngay lập tức, xác suất trúng tờ $100.000$ đồng của người bốc thứ hai từ $\\frac{1}{3}$ nhảy vọt lên bao nhiêu các em? Lên **$\\frac{1}{2}$**! Cùng một hành động bốc thăm, nhưng **khi không gian mẫu bị thu hẹp bởi một điều kiện đã biết**, con số xác suất lập tức được cập nhật mới! Ta vào **Bài 18: Xác suất có điều kiện**!",
+        "tip": "Giúp học sinh hiểu ngay bản chất công thức $P(A \\mid B) = \\frac{n(A \\cap B)}{n(B)} = \\frac{P(A \\cap B)}{P(B)}$ chính là thu hẹp không gian mẫu từ $\\Omega$ về $B$."
+      },
+      {
+        "type": "story",
+        "title": "Ván bài bỏ dở năm 1654 của Hiệp sĩ de Méré & Cột mốc tiên đề Kolmogorov",
+        "duration": "3 - 4 phút",
+        "props": "Viết sơ đồ tỉ số ván thắng 2 - 1 trên bảng (ai chạm 3 ván trước thắng cuộc).",
+        "script": "Mùa hè năm $1654$, nhà quý tộc Pháp Hiệp sĩ de Méré gửi cho Blaise Pascal bài toán chia tiền thưởng làm khai sinh cả ngành Lý thuyết Xác suất: Hai kiếm thủ đặt cược tổng cộng $64$ đồng vàng, quy ước ai thắng đủ $3$ ván trước sẽ ẵm trọn giải. Đang đấu dở ở tỉ số người $A$ thắng $2$ ván, người $B$ mới thắng $1$ ván thì trời đổ bão phải hủy trận! Nếu chia theo tỉ lệ số ván đã thắng $2 : 1$ thì quá bất công, vì xác suất thắng chung cuộc của $A$ **với điều kiện đang dẫn trước $2 - 1$** đã vọt lên tới $\\frac{3}{4}$, còn $B$ chỉ còn $\\frac{1}{4}$ (phải thắng liền $2$ ván nữa)! Mãi đến năm $1933$, nhà toán học vĩ đại người Nga Andrei Kolmogorov mới đóng đinh khái niệm ấy bằng công thức tiên đề gọn đẹp $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}$ với $P(B) > 0$. Hôm nay chúng ta chính thức làm chủ công thức lịch sử đó trong **Bài 18: Xác suất có điều kiện**!",
+        "tip": "Chuyển tiếp trực tiếp từ sự thay đổi cơ hội thắng khi đã biết tỉ số $2 - 1$ (biến cố điều kiện $B$ đã xảy ra) sang Định nghĩa Xác suất có điều kiện $P(A \\mid B)$ ở Mục 1 SGK."
+      },
+      {
+        "type": "trap",
+        "title": "Bài toán 3 cánh cửa Monty Hall: Giữ nguyên hay Đổi cửa để trúng siêu xe?",
+        "duration": "4 phút",
+        "props": "Vẽ 3 cánh cửa số 1, 2, 3 lên bảng (hoặc úp 3 chiếc cốc giấy trên bàn giáo viên).",
+        "script": "Chào mừng cả lớp đến với gameshow gây tranh cãi nhất lịch sử Toán học thế kỷ XX: **Monty Hall**! Trước mặt em là $3$ cánh cửa đóng kín: sau $1$ cửa là chiếc siêu xe Porsche, sau $2$ cửa còn lại là $2$ con dê. Em chọn Cửa số 1 — lúc này xác suất trúng xe của em là $\\frac{1}{3}$. Nhưng khoan mở! MC của chương trình (người **biết rõ** xe ở đâu) bước tới mở toang Cửa số 3 ra — đằng sau là một con dê! Bây giờ trên sân khấu chỉ còn Cửa 1 (em đang giữ) và Cửa 2. MC mỉm cười hỏi: *'Em có muốn ĐỔI sang Cửa số 2 không?'* Cả lớp giơ tay nào: Ai nghĩ đổi hay không đổi cũng $50 - 50$ như nhau? Ai chọn ĐỔI? Tin chấn động đây: Ngay cả hàng trăm tiến sĩ từng viết thư phản đối, nhưng Toán học chứng minh nếu **ĐỔI cửa**, xác suất trúng siêu xe của em tăng gấp đôi từ $\\frac{1}{3}$ vọt lên **$\\frac{2}{3}$**! Tại sao một thông tin mới xuất hiện lại bẻ cong xác suất đến vậy? Đó là quyền năng của **Xác suất có điều kiện $P(A \\mid B)$**!",
+        "tip": "Giải thích nhanh trực giác: Ban đầu Cửa 1 có $\\frac{1}{3}$, nhóm (Cửa 2 + Cửa 3) nắm $\\frac{2}{3}$; khi MC loại bỏ Cửa 3 chắc chắn là dê, toàn bộ $\\frac{2}{3}$ dồn sang Cửa 2!"
+      },
+      {
+        "type": "tech",
+        "title": "Thuật toán gợi ý TikTok / Shopee: AI đoán trúng tim đen nhờ Xác suất có điều kiện",
+        "duration": "3 phút",
+        "props": "Không cần đạo cụ.",
+        "script": "Có bao giờ các em vừa dừng lại xem hết một video đánh cầu lông $15$ giây trên TikTok hay bấm xem một đôi giày trên Shopee, chỉ $2$ phút sau lướt tiếp thấy hàng loạt video và quảng cáo liên quan hiện ra chuẩn đến giật mình không? Máy chủ của họ không hề 'nghe lén suy nghĩ' đâu, mà nó liên tục tính **Xác suất có điều kiện**: xác suất một người ngẫu nhiên mua vợt cầu lông $P(A)$ có thể chỉ là $2\\%$, nhưng xác suất người đó mua vợt **với điều kiện vừa xem trọn $3$ video hướng dẫn đập cầu** $P(A \\mid B)$ tăng vọt lên $45\\%$! Toàn bộ nền kinh tế số hàng nghìn tỷ USD hôm nay vận hành trên công thức các em sắp viết vào vở: **$P(A \\mid B)$**!",
+        "tip": "Tạo cầu nối hiện đại, trực tiếp chuẩn bị tư duy cho các bài toán bảng dữ liệu thống kê $2 \\times 2$ trong đề thi THPT."
+      }
+    ]
+  },
+  {
+    "lessonId": "12-19",
+    "grade": "Toán 12",
+    "chapter": "Chương VI. Xác suất có điều kiện",
+    "lessonTitle": "Bài 19: Công thức xác suất toàn phần và công thức Bayes",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thám tử truy tìm nguồn gốc: Viên bi Đỏ vừa rút ra đến từ chiếc hộp nào?",
+        "duration": "4 phút",
+        "props": "Vẽ (hoặc đặt) 2 chiếc hộp kín: Hộp I (9 Đỏ, 1 Trắng) và Hộp II (1 Đỏ, 9 Trắng).",
+        "script": "Cả lớp hóa thân thành thám tử Sherlock Holmes cùng thầy trong 2 phút nhé! Trên bàn có hai chiếc hộp giống hệt nhau bên ngoài: **Hộp I** chứa $9$ bi Đỏ, $1$ bi Trắng; **Hộp II** chứa $1$ bi Đỏ, $9$ bi Trắng. Một bạn nhắm mắt chọn ngẫu nhiên $1$ hộp (cơ hội mỗi hộp đang là $50\\% - 50\\%$), thò tay rút ra $1$ viên bi và giơ cao cho cả lớp thấy: **Viên bi màu ĐỎ!** Bây giờ thầy hỏi hai câu theo hai chiều thời gian: Câu 1 (*Chiều thuận — Từ Nguyên nhân suy ra Kết quả*): Trước khi rút, khả năng rút được bi Đỏ nói chung tính gộp cả hai hộp là bao nhiêu? Đó là **Xác suất toàn phần**! Câu 2 (*Chiều nghịch — Biết Kết quả truy ngược Nguyên nhân*): Khi đã tận mắt thấy viên bi màu Đỏ rồi, em đặt cược nó vừa được rút ra từ Hộp I hay Hộp II, với độ tin cậy bao nhiêu phần trăm? Chắc chắn nghiêng hẳn về Hộp I tới $\\frac{9}{10} = 90\\%$! Chiều suy luận thám tử từ Kết quả ngược về Nguyên nhân ấy chính là **Công thức Bayes**!",
+        "tip": "Cặp từ khóa vàng giúp học sinh phân biệt trọn đời: 'Chiều thuận (Nguyên nhân $\\to$ Kết quả) = Xác suất toàn phần' và 'Chiều ngược (Biết Kết quả $\\to$ Truy tìm Nguyên nhân) = Công thức Bayes'."
+      },
+      {
+        "type": "story",
+        "title": "Tìm tàu ngầm mất tích dưới đáy Đại dương & Công thức ngủ yên trong ngăn kéo",
+        "duration": "3 phút",
+        "props": "Không cần đạo cụ.",
+        "script": "Các em có biết Mục sư – nhà toán học người Anh **Thomas Bayes** khi viết ra ý tưởng định lý mang tên ông vào thế kỷ XVIII đã khiêm tốn cất bản thảo trong ngăn kéo bàn đến tận lúc qua đời (năm 1761) chưa từng công bố không? Vậy mà hai thế kỷ sau, chính công thức vài dòng ấy đã giúp Alan Turing giải mã cỗ máy Enigma trong Thế chiến II, giúp Hải quân Mỹ năm 1968 định vị thành công tàu ngầm hạt nhân USS Scorpion mất tích giữa Đại Tây Dương mênh mông, và ngày nay giúp xe tự lái cập nhật vị trí từng mili-giây! Tại sao một công thức viết bằng phấn trắng lại có sức mạnh định vị giữa đại dương như thế? Ta cùng bước vào bài học cuối cùng và đỉnh cao của chương trình Toán phổ thông: **Bài 19: Công thức xác suất toàn phần và công thức Bayes**!",
+        "tip": "Truyền cảm hứng cực lớn vì Bài 19 là bài học khép lại toàn bộ hành trình 12 năm học Toán phổ thông của học sinh."
+      },
+      {
+        "type": "trap",
+        "title": "Nghịch lý Xét nghiệm Y khoa 99%: Dương tính nhưng 91% là... KHÔNG mắc bệnh!",
+        "duration": "4 - 5 phút",
+        "props": "Viết to con số 'Độ chính xác 99% — Dương tính (+) => Tỉ lệ mắc bệnh thật = ?' lên bảng.",
+        "script": "Thầy có một tình huống y khoa có thật từng làm cả các bác sĩ trẻ cũng giật mình đoán sai! Giả sử có một căn bệnh hiếm gặp trong cộng đồng với tỉ lệ người mắc là $0,1\\%$ (tức cứ $1.000$ người thì có $1$ người mắc). Một bộ kit xét nghiệm hiện đại có độ chính xác **99%**: nghĩa là nếu có bệnh thì $99\\%$ máy báo Dương tính, và nếu khỏe mạnh thì $99\\%$ máy báo Âm tính (chỉ có $1\\%$ dương tính giả). Hôm nay, anh Nam đi khám định kỳ ngẫu nhiên và bàng hoàng nhận tờ giấy kết quả: **DƯƠNG TÍNH (+)**! Cả lớp đoán nhanh xem: Khả năng anh Nam thực sự mắc bệnh là bao nhiêu phần trăm? $99\\%$? $90\\%$? Hay $50\\%$? *(Chờ học sinh đoán)*. Câu trả lời của Toán học khiến ai cũng sững sờ: Xác suất anh Nam thật sự mắc bệnh chỉ khoảng **$9\\%$** (chính xác là $\\frac{99}{1098} \\approx 9,02\\%$) — tức hơn **$90\\%$ khả năng anh Nam hoàn toàn khỏe mạnh**! Tại sao trong $10.000$ người có khoảng $10$ người bệnh thật ($\\approx 10$ ca dương tính thật), nhưng trong $9.990$ người khỏe lại lọt ra tới $\\approx 100$ ca dương tính giả áp đảo! Công thức thần kỳ lật ngược chiều suy luận để cứu anh Nam khỏi cơn hoảng loạn chính là **Công thức xác suất toàn phần và Công thức Bayes**!",
+        "tip": "Vẽ sơ đồ hình cây với $10.000$ người ngay trên bảng: nhánh Bệnh ($10$ người $\\to 9,9$ dương tính) và nhánh Khỏe ($9.990$ người $\\to 99,9$ dương tính giả). Học sinh hiểu bản chất Bayes ngay tức khắc!"
+      },
+      {
+        "type": "tech",
+        "title": "Bộ lọc Email rác (Spam Filter) & Chặn tin nhắn lừa đảo bằng AI Bayes",
+        "duration": "3 - 4 phút",
+        "props": "Viết cụm từ 'TRÚNG THƯỞNG 100 TRIỆU - BẤM LINK NGAY' lên bảng.",
+        "script": "Mỗi ngày Gmail và điện thoại của chúng ta âm thầm chặn hàng tỷ email rác, tin nhắn lừa đảo trúng thưởng trước khi nó kịp làm phiền các em. Các kỹ sư phần mềm đã dạy máy tính phân biệt thư thật và thư rác bằng cách nào? Họ dùng chính **Bộ lọc Naive Bayes** (đặt theo tên nhà toán học Thomas Bayes)! Máy tính thống kê theo chiều thuận rất dễ: Trong các email rác ($B_1$), có tới $80\\%$ chứa chữ *'Trúng thưởng'*; còn trong email công việc bình thường ($B_2$), chỉ có $0,5\\%$ chứa chữ đó. Bây giờ có một email mới tinh vừa gửi tới hộp thư của em và thấy xuất hiện chữ *'Trúng thưởng'* (biến cố $A$ đã xảy ra) — máy tính lập tức dùng **Công thức Bayes** tính ngược lại xác suất $P(B_1 \\mid A)$ xem khả năng nó là thư rác cao bao nhiêu phần trăm để tống thẳng vào mục Spam! Hôm nay, chính các em sẽ làm chủ thuật toán cốt lõi của Trí tuệ nhân tạo đó!",
+        "tip": "Rất sát với dạng bài toán phân loại tin nhắn / sản phẩm lỗi từ nhiều nhà máy trong SGK Toán 12 Tập 2 Kết nối tri thức."
+      }
+    ]
+  }
+]

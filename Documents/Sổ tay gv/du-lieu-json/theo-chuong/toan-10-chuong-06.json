@@ -1,0 +1,162 @@
+[
+  {
+    "lessonId": "10-15",
+    "grade": "Toán 10",
+    "chapter": "Chương VI. Hàm số, đồ thị và ứng dụng",
+    "lessonTitle": "Bài 15: Hàm số",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Chiếc máy bán nước tự động 'ngoan' và 'hỏng'",
+        "duration": "3 phút",
+        "props": "Vẽ sơ đồ chiếc máy bán nước có nút bấm A1, A2, A3 trên bảng.",
+        "script": "Hãy tưởng tượng trước cổng trường đặt một máy bán nước tự động. Nút `A1` là Nước cam, nút `A2` cũng là Nước cam (vì bán chạy nên xếp 2 khay), nút `A3` là Trà đào. Khi em bấm một mã nút đầu vào $x$, máy nhả ra đúng một lon nước đầu ra $y$ đã định sẵn — đó là một chiếc máy hoạt động chuẩn xác! Nhưng chuyện gì xảy ra nếu chiếc máy bị **chập mạch**: cùng bấm nút `A1`, lúc nó nhả Nước cam, lúc lại nhả... Nước khoáng mặn không đoán trước được? Chiếc máy đó bị coi là hỏng! Hàm số $y = f(x)$ trong Toán học chính là một 'cỗ máy quy tắc chuẩn xác': hai nút khác nhau (`A1`, `A2`) có quyền ra cùng một loại nước ($y$ bằng nhau), nhưng **một đầu vào $x$ tuyệt đối chỉ được phép cho ra duy nhất một đầu ra $y$**!",
+        "tip": "Ẩn dụ 'nút bấm = tập xác định $\\mathscr{D}$' và 'các loại nước nhả ra = tập giá trị' giúp học sinh yếu – trung bình nắm khái niệm Tập xác định và Tập giá trị trong vòng 1 phút."
+      },
+      {
+        "type": "story",
+        "title": "Biểu đồ nhịp nhiệt độ Đà Lạt 24h mà không cần phương trình",
+        "duration": "3 phút",
+        "props": "Mở ứng dụng Thời tiết trên điện thoại cho học sinh hàng đầu quan sát đường cong nhiệt độ theo giờ.",
+        "script": "Các em có biết ở cấp 2, nhắc tới hàm số là ta nghĩ ngay đến công thức kiểu $y = 2x + 1$ hay $y = ax^2$. Nhưng tự nhiên đâu phải lúc nào cũng chiều lòng con người bằng một công thức gọn đẹp! Nhìn vào đường cong dự báo nhiệt độ 24 giờ hôm nay trên điện thoại của thầy: lúc $6$ giờ sáng là $19^\\circ\\text{C}$, $13$ giờ trưa vọt lên $28^\\circ\\text{C}$, tối giảm dần... Không một nhà khí tượng nào viết nổi một đa thức đơn giản cho đường ngoằn ngoèo đó, nhưng các nhà toán học từ thời Euler và Dirichlet khẳng định: **Đó vẫn là một Hàm số hoàn chỉnh!** Vậy bản chất thực sự của Hàm số, Tập xác định, Tập giá trị và Đồ thị là gì? Chúng ta cùng khám phá **Bài 15: Hàm số**.",
+        "tip": "Kết nối trực tiếp với Ví dụ mở đầu về bảng và biểu đồ nhiệt độ/dân số trong SGK Toán 10 Tập 2 Kết nối tri thức."
+      },
+      {
+        "type": "trap",
+        "title": "Bảng giá cước Taxi công nghệ bậc thang: Đi thêm 200m sao tiền nhảy vọt?",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh 3 mức giá mở cửa / km tiếp theo lên góc bảng.",
+        "script": "Cuối tuần đi chơi bằng xe công nghệ hoặc taxi, có bao giờ các em thắc mắc cách ứng dụng tính tiền chưa? Giả sử hãng xe niêm yết: Giá mở cửa $2\\text{ km}$ đầu tiên đồng giá $25.000$ đồng; từ km thứ $2$ đến km thứ $10$ tính $14.000\\text{ đ/km}$; từ trên $10\\text{ km}$ trở đi giảm còn $11.000\\text{ đ/km}$. Thầy đố cả lớp hai câu: Thứ nhất, bạn An đi $0,8\\text{ km}$ và bạn Bình đi $1,9\\text{ km}$ đều trả đúng $25.000$ đồng — vậy số tiền cước $T$ có phải là hàm số theo quãng đường $x$ không? Thứ hai, tại sao không có công thức đơn lẻ kiểu $y = ax + b$ như cấp THCS mà vẫn gọi là một hàm số? Hôm nay lên lớp 10, khái niệm **Hàm số** của chúng ta sẽ rộng lớn và thực tế hơn cấp 2 rất nhiều!",
+        "tip": "Mở đường cực mượt cho cả 3 dạng biểu diễn hàm số trong SGK Kết nối tri thức (bằng bảng, bằng biểu đồ, và bằng công thức cho từng khoảng)."
+      },
+      {
+        "type": "tech",
+        "title": "Quỹ đạo cú lốp bóng Pickleball / Ném bóng rổ theo thời gian",
+        "duration": "3 - 4 phút",
+        "props": "Một quả bóng nhỏ (bóng Pickleball hoặc bóng bàn) tung nhẹ trên bục giảng.",
+        "script": "Các em nhìn kỹ quả bóng Pickleball trên tay thầy nhé! *(Tung nhẹ quả bóng theo đường cong sang tay kia)*. Toàn bộ cú bay vừa rồi chỉ diễn ra trong khoảng $1,2$ giây. Hãy tưởng tượng ta quay chậm bằng camera Slow-Motion trên điện thoại: ứng với **mỗi thời điểm** $t$ bất kỳ trong khoảng từ $0$ đến $1,2$ giây — ví dụ tại $t = 0,5$ giây — quả bóng có thể cùng lúc lơ lửng ở **hai độ cao $h$ khác nhau** được không? Chắc chắn không! Tại mỗi thời điểm $t$ xác định, luôn tồn tại **duy nhất một** độ cao $h$ tương ứng, chẳng hạn $h(t) = -4,9t^2 + 6t + 1,5$. Ngược lại, một độ cao $h$ có thể xuất hiện hai lần (lúc bóng bay lên và lúc bóng rơi xuống). Quy tắc gắn mỗi giá trị đầu vào $t$ với **duy nhất** một đầu ra $h$ chính là linh hồn của khái niệm quan trọng bậc nhất Toán THPT: **Hàm số**!",
+        "tip": "Nhấn mạnh sự bất đối xứng cực đắt giá: 1 thời điểm $t$ chỉ có 1 độ cao $h$, nhưng 1 độ cao $h$ có thể ứng với 2 thời điểm $t_1, t_2$ — giúp xóa sạch nhầm lẫn khi xét ánh xạ 1 chiều của hàm số."
+      }
+    ]
+  },
+  {
+    "lessonId": "10-16",
+    "grade": "Toán 10",
+    "chapter": "Chương VI. Hàm số, đồ thị và ứng dụng",
+    "lessonTitle": "Bài 16: Hàm số bậc hai",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Đường bay viên phấn màu và vệt sáng đèn pin kỳ diệu ngay trên bảng lớp",
+        "duration": "3 - 4 phút",
+        "props": "Một viên phấn màu và đèn flash điện thoại chiếu chếch góc sát vào mặt bảng phẳng.",
+        "script": "Các em hướng mắt lên bục giảng xem hai màn trình diễn trong $10$ giây nhé! Đầu tiên, thầy tung nhẹ viên phấn màu từ tay trái sang tay phải trước mặt bảng: quỹ đạo viên phấn vút lên tới một **đỉnh cao nhất** rồi rơi xuống đối xứng tuyệt đẹp. Tiếp theo, thầy áp nghiêng chiếc đèn flash điện thoại sát vào mặt bảng đen: đường viền ranh giới giữa vùng sáng và vùng tối trên bảng lại hiện ra đúng hình dáng đường cong uyển chuyển vừa rồi! Năm lớp $9$, các em mới chỉ làm quen với đường cong đặc biệt có đỉnh nằm chết cứng ngay tại gốc tọa độ $O(0; 0)$ là $y = ax^2$. Nhưng viên phấn thầy vừa tung có đỉnh nằm lơ lửng ở tọa độ bất kỳ cơ mà! Vậy công thức tổng quát nào mô tả trọn vẹn mọi đường **Parabol** tự do như thế?",
+        "tip": "Màn chiếu nghiêng đèn flash điện thoại lên bảng tạo hình nón cắt mặt phẳng ra đường Parabol rất sắc nét và gây trầm trồ ngay lập tức. Chốt chuyển tiếp: \"Để mở rộng từ đường cong $y = ax^2$ ở THCS lên mọi đường Parabol trong đời sống, chúng ta bước vào Bài 16: Hàm số bậc hai!\""
+      },
+      {
+        "type": "story",
+        "title": "Galileo Galilei và cuộc lật đổ ngộ nhận $2.000$ năm về đường bay đạn đại bác",
+        "duration": "4 phút",
+        "props": "Vẽ hai đường bay trên bảng: đường gãy khúc kỳ quặc thời Trung cổ và đường Parabol của Galileo.",
+        "script": "Các em có tin nổi không, suốt gần hai nghìn năm kể từ thời triết gia Aristotle cho tới tận thời Phục Hưng, các pháo thủ châu Âu vẫn đinh ninh rằng: viên đạn đại bác bắn ra sẽ bay thẳng tắp theo một đoạn xiên, đến khi \"hết đà\" thì đột ngột rơi thẳng đứng $90^\\circ$ xuống đất! Vì niềm tin sai lầm ấy mà việc căn góc bắn pháo cực kỳ may rủi. Đầu thế kỷ XVII, nhà bác học **Galileo Galilei** đã nảy ra thí nghiệm thiên tài: ông tẩm mực vào viên bi đồng rồi cho lăn xiên trên tấm bảng nghiêng. Vệt mực để lại không phải đường gãy khúc, mà là một đường **Parabol** hoàn mỹ dạng $y = ax^2 + bx + c$! Nhờ tìm ra tọa độ đỉnh của nó, Galileo đã chỉ cho nhân loại cách tính tầm cao cực đại. Bí quyết tìm đỉnh ấy là gì?",
+        "tip": "Vẽ đối chiếu nét đứt gãy khúc của Aristotle với nét cong mượt của Galileo trên bảng tạo hiệu ứng thị giác và lịch sử cực kỳ cuốn hút. Chốt chuyển tiếp: \"Hôm nay thầy trò mình sẽ nắm trọn công cụ toán học từng làm thay đổi lịch sử vật lý của Galileo qua mục 1: Khái niệm hàm số bậc hai!\""
+      },
+      {
+        "type": "trap",
+        "title": "Bài toán chủ quán trà sữa: Tăng giá thì vắng khách, hạ giá thì mỏng lời — Đâu mới là đỉnh vàng?",
+        "duration": "4 - 5 phút",
+        "props": "Viết đề bài toán định giá ly trà sữa (giá gốc $30$ nghìn bán $200$ ly/ngày) lên góc bảng.",
+        "script": "Giả sử lớp mình mở một gian hàng trà sữa hội trại: nếu bán $30$ nghìn đồng một ly thì bán được $200$ ly, thu về $6$ triệu đồng. Khảo sát cho thấy cứ tăng giá mỗi lần $2$ nghìn đồng thì mất đi $10$ khách, nhưng nếu giữ giá thấp thì bán mỏi tay doanh thu vẫn lẹt đẹt! Nhiều người làm kinh doanh theo cảm tính hay mắc một cái bẫy cực lớn: tưởng rằng \"cứ tăng giá cao mãi là thu về nhiều tiền hơn\" giống như hàm bậc nhất đi lên mãi! Nhưng các em nhìn kỹ nhé: gọi $x$ là số lần tăng giá, doanh thu sẽ là tích $(30 + 2x)(200 - 10x) = -20x^2 + 100x + 6000$! Xuất hiện anh chàng $-20x^2$ kéo đồ thị vòng ngược xuống rồi! Vậy tăng đúng mấy nghìn đồng thì chạm **đỉnh doanh thu cao nhất**, trước khi khách bỏ đi hết làm tiền thu về tụt dốc?",
+        "tip": "Cho học sinh dự đoán cảm tính trước rồi hé lộ biểu thức bậc hai có hệ số $a = -20 < 0$ để thấy sức mạnh của tọa độ đỉnh $I\\left(-\\frac{b}{2a}; -\\frac{\\Delta}{4a}\\right)$. Chốt chuyển tiếp: \"Chìa khóa tìm điểm tối ưu trong kinh doanh cũng chính là đối tượng trung tâm của Bài 16: Hàm số bậc hai $y = ax^2 + bx + c$ ($a \\ne 0$)!\""
+      },
+      {
+        "type": "tech",
+        "title": "Chảo thu sóng vệ tinh Internet không gian, đèn pha ô tô và kiến trúc vòm cầu thế kỷ",
+        "duration": "4 phút",
+        "props": "Vẽ mặt cắt chảo ăng-ten Parabol hội tụ các tia sóng song song về đúng một tiêu điểm thu sóng.",
+        "script": "Có bao giờ các em tự hỏi vì sao từ chiếc chảo thu sóng vệ tinh viễn thông Starlink hướng lên bầu trời, gương phản xạ trong đèn pha LED ô tô, cho đến những vòm cầu thép nhịp lớn bắc qua sông đều nhất loạt mang hình dáng đường cong của **hàm số bậc hai** chứ không phải một cung tròn vẽ bằng compa? Bởi vì Parabol sở hữu hai siêu năng lực vật lý độc nhất vô nhị! Thứ nhất, mọi tia sóng điện từ yếu ớt từ vệ tinh cách hàng nghìn kilômét chiếu song song với trục đối xứng vào mặt chảo Parabol đều phản xạ hội tụ chính xác về đúng một đầu thu duy nhất. Thứ hai, vòm cầu hình Parabol phân tán trọng lực mặt cầu xuống hai chân trụ cực kỳ bền vững! Muốn thiết kế độ mở và chiều cao đỉnh vòm cầu $I\\left(-\\frac{b}{2a}; -\\frac{\\Delta}{4a}\\right)$, các kỹ sư phải bắt đầu từ đâu?",
+        "tip": "Nhấn mạnh sự phân biệt thú vị: vòm cầu treo chịu tải đều và chóa đèn pha có mặt cắt là Parabol chứ không phải nửa đường tròn. Chốt chuyển tiếp: \"Để hiểu rõ cấu trúc đại số và hình dáng đồ thị đứng sau những kỳ quan kỹ thuật ấy, ta vào ngay định nghĩa Hàm số bậc hai!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-17",
+    "grade": "Toán 10",
+    "chapter": "Chương VI. Hàm số, đồ thị và ứng dụng",
+    "lessonTitle": "Bài 17: Dấu của tam thức bậc hai",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Sợi dây uốn Parabol nhúng qua 'mặt nước' bàn giáo viên: Nhìn thấu dấu chỉ trong 5 giây!",
+        "duration": "4 phút",
+        "props": "Một sợi dây sạc cứng (hoặc dây thép mềm) uốn hình chữ U và mép ngang của bàn giáo viên.",
+        "script": "Các em hãy tưởng tượng mép ngang mặt bàn giáo viên chính là trục hoành $Ox$ — giống mặt nước hồ có độ cao $y = 0$: phần nhô lên trên mặt bàn mang dấu dương ($> 0$), phần chìm dưới mặt bàn mang dấu âm ($< 0$). Trên tay thầy là sợi dây uốn thành Parabol bề lõm quay lên ($a > 0$). Cả lớp quan sát ba vị trí nhé! Vị trí $1$: thầy nâng cả sợi dây lơ lửng hoàn toàn phía trên mặt bàn — có khúc nào bị ướt âm không? Không hề! Vị trí $2$: đáy Parabol vừa khít chạm mặt nước tại đúng một điểm. Vị trí $3$: thầy nhúng đáy chìm xuống dưới mặt bàn, cắt mặt nước tại hai điểm $x_1, x_2$! Các em thấy chưa: chỉ cần biết Parabol cắt mặt nước mấy lần và quay lên hay úp xuống là đọc vanh vách dấu của nó!",
+        "tip": "Thao tác nâng – chạm – nhúng sợi dây chữ U rồi lật ngược thành chữ U úp ($a < 0$) giúp học sinh tự suy ra toàn bộ định lí dấu mà không cần học thuộc lòng! Chốt chuyển tiếp: \"Để dịch màn thí nghiệm mặt nước vừa rồi sang ngôn ngữ đại số chính xác, chúng ta bước vào Bài 17: Dấu của tam thức bậc hai!\""
+      },
+      {
+        "type": "story",
+        "title": "Từ bài toán rào đất cổ đại đến bí kíp 'Trong trái – Ngoài cùng' của bao thế hệ học trò",
+        "duration": "4 phút",
+        "props": "Viết biểu thức $ax^2 + bx + c$ và cụm từ khóa ẩn số $\\Delta = b^2 - 4ac$ trên bảng.",
+        "script": "Ngày xưa ở Lưỡng Hà và Hy Lạp cổ đại, khi người nông dân dùng một cuộn dây rào dài cố định quây mảnh vườn hình chữ nhật sao cho diện tích thu hoạch phải **vượt mức tối thiểu** để nuôi sống gia đình, họ đã chạm trán thử thách vượt xa phương trình thông thường: không phải tìm một con số đơn lẻ, mà phải tìm **cả một khoảng kích thước** làm biểu thức bậc hai mang dấu dương! Hàng thế kỷ sau, khi đồ thị tọa độ kết hợp với biệt thức $\\Delta = b^2 - 4ac$, các nhà sư phạm toán học đã đúc kết mối liên hệ tuyệt đẹp giữa hệ số $a$ và hai nghiệm thành câu khẩu quyết truyền qua bao thế hệ học sinh Việt Nam. Hôm nay, thầy trò mình sẽ giải mã tận gốc cơ sở khoa học của quy tắc lừng danh đó!",
+        "tip": "Gợi sự tò mò về quy tắc xét dấu nhanh nhưng nhấn mạnh hiểu bản chất đồ thị Parabol của chương trình GDPT 2018 mới giúp nhớ bền vững. Chốt chuyển tiếp: \"Trước khi khám phá định lí xét dấu thần tốc ấy, ta cùng gọi tên chính xác đối tượng nghiên cứu ở mục 1: Tam thức bậc hai!\""
+      },
+      {
+        "type": "trap",
+        "title": "Thấy $\\Delta < 0$ liền phán ngay biểu thức luôn âm — Cái bẫy hạ gục một nửa học sinh lớp 10!",
+        "duration": "4 phút",
+        "props": "Viết thật to tam thức $f(x) = x^2 - 2x + 5$ lên chính giữa bảng.",
+        "script": "Thầy có bài kiểm tra phản xạ $15$ giây cho cả lớp với biểu thức $f(x) = x^2 - 2x + 5$. Nào, các em nhẩm nhanh biệt thức $\\Delta = (-2)^2 - 4 \\cdot 1 \\cdot 5 = -16 < 0$. Thấy $\\Delta$ âm rành rành rồi, bạn nào đồng ý với nhận định: \"Vì $\\Delta < 0$ nên $f(x) < 0$ với mọi $x \\in \\mathbb{R}$\" thì giơ tay? Ái chà, khá nhiều cánh tay vừa đưa lên! Bây giờ thầy mời một bạn thay thử số dễ nhất là $x = 0$ vào $f(x)$ giúp thầy nào: $f(0) = 0^2 - 2 \\cdot 0 + 5 = 5 > 0$! Ồ, sao $\\Delta$ âm tận $-16$ mà $f(x)$ lại dương rực rỡ thế kia? Hóa ra $\\Delta < 0$ không hề có nghĩa là biểu thức âm! Vậy $\\Delta$ thực chất điều khiển điều gì, còn ai mới là \"ông chủ\" quyết định dấu?",
+        "tip": "Cú phản đòn bằng phép thay $x = 0 \\Rightarrow f(0) = 5 > 0$ tạo ấn tượng cực mạnh, trị dứt điểm căn bệnh đánh đồng dấu của $\\Delta$ với dấu của $f(x)$. Chốt chuyển tiếp: \"Để hiểu rõ vai trò của biệt thức $\\Delta$ và 'ông chủ' hệ số $a$, chúng ta vào ngay khái niệm Tam thức bậc hai và Định lí về dấu!\""
+      },
+      {
+        "type": "tech",
+        "title": "Khung giờ 'vàng' của pháo sáng cứu hộ trên biển và liều thuốc kháng sinh trong máu",
+        "duration": "4 phút",
+        "props": "Vẽ đường cong độ cao quả pháo sáng $h(t)$ cắt ngang vạch mây $45\\text{ m}$ tạo khoảng thời gian phát tín hiệu.",
+        "script": "Hãy đặt mình vào vị trí thủy thủ đoàn gặp nạn ban đêm ngoài khơi nhé! Em bắn một quả pháo sáng cứu hộ thẳng đứng lên trời với độ cao theo thời gian $t$ giây là $h(t) = -5t^2 + 30t + 5$. Trực thăng ở xa chỉ nhìn thấy ánh pháo khi nó vượt lên trên tầng sương mù dày đặc cao $45\\text{ m}$, tức là $h(t) \\ge 45$, tương đương $-5t^2 + 30t - 40 \\ge 0$. Tương tự trong y học, nồng độ một liều kháng sinh trong máu bệnh nhân tăng rồi giảm theo đường cong bậc hai và chỉ diệt được vi khuẩn khi vượt ngưỡng tối thiểu! Trực thăng có đúng **mấy giây ngắn ngủi** để bắt tín hiệu pháo sáng từ lúc vượt mây đến trước khi chìm lại vào sương mù? Công cụ giải cứu tình huống ấy chính là xét dấu tam thức bậc hai!",
+        "tip": "Bài toán pháo sáng vượt tầng mây $45\\text{ m}$ minh họa cực kỳ trực quan ý nghĩa hình học của bất phương trình bậc hai $f(t) \\ge 0$. Chốt chuyển tiếp: \"Muốn tìm chính xác khoảng thời gian vàng từ giây thứ mấy đến giây thứ mấy, ta bắt đầu xây dựng nền tảng từ mục 1: Dấu của tam thức bậc hai!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-18",
+    "grade": "Toán 10",
+    "chapter": "Chương VI. Hàm số, đồ thị và ứng dụng",
+    "lessonTitle": "Bài 18: Phương trình quy về phương trình bậc hai",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Cánh cổng 'Bình phương' xóa sạch dấu vết: Vì sao $-3$ và $3$ bỗng hóa anh em sinh đôi?",
+        "duration": "3 - 4 phút",
+        "props": "Hai tờ giấy A4 ghi thật đậm số $-3$ và số $3$ phát cho hai học sinh cầm trước lớp.",
+        "script": "Thầy mời hai bạn lên bục giảng cầm hai tấm bảng ghi số $-3$ và số $3$. Cả lớp làm chứng giúp thầy: lúc đầu $-3$ có bằng $3$ không? Tất nhiên là khác nhau một trời một vực, một âm một dương! Thế nhưng bây giờ thầy cho cả hai con số này bước qua một \"chiếc máy giặt\" mang tên **phép bình phương hai vế**: $(-3)^2$ ra $9$, và $3^2$ cũng ra đúng số $9$! Nhìn từ phía sau cánh cổng bình phương, hai kẻ vốn đối lập nhau bỗng biến thành hai kết quả bằng nhau y hệt! Vậy thầy đố các em suy luận ngược lại nhé: khi giải một phương trình chứa căn thức mà ta lỡ tay bình phương hai vế lên để làm mất dấu căn, liệu có kẻ \"âm mưu giả danh\" nào vốn làm hai vế trái dấu nhau lại lọt lưới chui vào tập nghiệm không?",
+        "tip": "Hình ảnh \"chiếc máy giặt bình phương xóa sạch dấu âm\" giúp học sinh hiểu thấu tận gốc vì sao phép bình phương không phải lúc nào cũng là phép biến đổi tương đương. Chốt chuyển tiếp: \"Để tóm gọn mọi 'kẻ giả danh' khi khử căn thức, chúng ta bước vào Bài 18: Phương trình quy về phương trình bậc hai!\""
+      },
+      {
+        "type": "story",
+        "title": "Những 'nghiệm ma' làm đau đầu các nhà đại số thời Phục Hưng và chữ $r$ hóa thành dấu căn",
+        "duration": "4 phút",
+        "props": "Viết tiến trình biến đổi chữ $r$ (radix) thành ký hiệu $\\sqrt{\\phantom{x}}$ hiện đại trên bảng.",
+        "script": "Các em viết dấu căn $\\sqrt{\\phantom{x}}$ suốt từ lớp $7$, nhưng có biết ký hiệu ấy thực chất là chữ $r$ viết thường cách điệu từ chữ Latinh *radix* (nghĩa là rễ cây) xuất hiện ở châu Âu thế kỷ XVI không? Thời ấy, khi các nhà đại số như François Viète hay René Descartes tìm cách \"nhổ rễ căn\" khỏi phương trình bằng phép bình phương hai vế để quy về phương trình bậc hai quen thuộc, họ sững sờ phát hiện một hiện tượng kỳ quái! Có những phương trình gốc rõ ràng vô nghiệm, nhưng sau khi bình phương lại nhả ra nghiệm dương hẳn hoi; khi thay ngược vào đề bài thì hai vế lệch nhau hoàn toàn! Giới toán học gọi những vị khách không mời sinh ra do phép biến đổi không tương đương đó là **nghiệm ngoại lai**. Làm sao khử căn mà trị sạch nghiệm ngoại lai?",
+        "tip": "Chi tiết nguồn gốc dấu căn từ chữ *radix* (rễ cây) luôn làm học sinh thích thú và nhớ lâu thuật ngữ căn thức. Chốt chuyển tiếp: \"Hôm nay chúng ta sẽ làm chủ hai quy trình giải phương trình chứa căn gọn gàng, an toàn tuyệt đối ngay từ dạng đầu tiên của Bài 18!\""
+      },
+      {
+        "type": "trap",
+        "title": "Bài giải 4 dòng ra nghiệm nguyên cực đẹp — Tại sao thầy vẫn gạch đỏ trừ nửa số điểm?",
+        "duration": "4 phút",
+        "props": "Chép sẵn lời giải 'bẫy' của phương trình $\\sqrt{x + 2} = x - 4$ ra tập nghiệm $\\{2; 7\\}$ lên bảng.",
+        "script": "Trên bảng là bài kiểm tra giải phương trình $\\sqrt{x + 2} = x - 4$, cả lớp làm giám khảo chấm điểm cùng thầy nhé! Dòng $1$: bình phương hai vế được $x + 2 = (x - 4)^2$. Dòng $2$: thu gọn thành $x^2 - 9x + 14 = 0$. Dòng $3$: bấm máy tính ra hai nghiệm nguyên đẹp như mơ là $x = 7$ và $x = 2$. Dòng $4$: kết luận tập nghiệm $S = \\{2; 7\\}$! Chữ viết sạch đẹp, biến đổi hằng đẳng thức chuẩn không sai một dấu nào, vậy mà bài này vẫn bị gạch đỏ trừ nửa số điểm! Mời cả lớp thay thử $x = 2$ ngược lên đề bài xem chuyện động trời gì vừa xảy ra: vế trái là $\\sqrt{2 + 2} = 2$, còn vế phải là $2 - 4 = -2$! Lẽ nào $2 = -2$? Lời giải trên đã bỏ quên chốt chặn sinh tử nào?",
+        "tip": "Gợi mở hai lối thoát chuẩn mực của SGK Kết nối tri thức: hoặc đặt điều kiện $g(x) \\ge 0$ trước, hoặc biến đổi hệ quả rồi bắt buộc thử lại nghiệm vào phương trình đầu! Chốt chuyển tiếp: \"Để không bao giờ rơi vào cái bẫy đáng tiếc vừa rồi, ta cùng phân tích kỹ hai dạng phương trình quy về phương trình bậc hai ngay sau đây!\""
+      },
+      {
+        "type": "tech",
+        "title": "Bài toán đặt tuyến cáp quang biển chữ L triệu đô của kỹ sư viễn thông",
+        "duration": "4 - 5 phút",
+        "props": "Vẽ sơ đồ đảo $A$ ngoài khơi cách bờ $3\\text{ km}$, trạm $B$ trên bờ và đường cáp gấp khúc $A \\to M \\to B$.",
+        "script": "Phương trình chứa căn không chỉ nằm trên trang giấy thi đâu nhé, nó chính là bài toán tiền tỷ của các kỹ sư viễn thông biển đấy! Nhìn sơ đồ trên bảng: cần kéo cáp quang từ đảo $A$ cách bờ biển thẳng góc $3\\text{ km}$ về trung tâm dữ liệu $B$ nằm dọc trên bờ cách điểm đối diện $6\\text{ km}$. Ngặt nỗi chi phí rải cáp ngầm dưới đáy biển đắt gấp đôi chi phí chôn cáp trên đất liền! Vì thế kỹ sư không kéo thẳng một mạch dưới nước cũng chẳng đi vuông góc, mà cho cáp chạy chéo dưới biển theo cạnh huyền dài $\\sqrt{x^2 + 9}\\text{ km}$ cập bờ tại điểm $M$, rồi đi tiếp đoạn $6 - x$ trên bờ. Để tổng kinh phí khớp đúng gói thầu cho trước, người kỹ sư bắt buộc phải giải phương trình dạng $\\sqrt{f(x)} = g(x)$! Chúng ta chinh phục công cụ ấy thế nào?",
+        "tip": "Chỉ vào tam giác vuông trên biển để học sinh thấy định lí Pythagore $\\sqrt{x^2 + 9}$ chính là nguồn gốc tự nhiên nhất sinh ra phương trình chứa căn trong kỹ thuật. Chốt chuyển tiếp: \"Nào, hãy trang bị ngay kỹ năng giải hai dạng phương trình chứa căn cốt lõi của Bài 18 để giải quyết những bài toán thực tiễn như thế!\""
+      }
+    ]
+  }
+]

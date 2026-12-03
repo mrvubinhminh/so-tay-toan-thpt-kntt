@@ -1,0 +1,762 @@
+[
+  {
+    "lessonId": "12-01",
+    "grade": "Toán 12",
+    "chapter": "Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số",
+    "lessonTitle": "Bài 1: Tính đơn điệu và cực trị của hàm số",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách Kỹ sư Bao bì: Cùng 1 tấm bìa vuông, cắt góc bao nhiêu để hộp đựng được nhiều nhất?",
+        "duration": "4 phút",
+        "props": "Một tờ bìa cứng hình vuông cạnh $20\\text{ cm}$ đã cắt hờ 4 góc vuông nhỏ cạnh $x$, gấp thử thành hộp ngay trên tay.",
+        "script": "Thầy mang đến lớp một bài toán trị giá hàng tỷ đồng của các nhà máy sản xuất vỏ hộp sữa và thùng carton! Trên tay thầy là tấm bìa hình vuông cạnh $20\\text{ cm}$. Để làm một khay đựng quà không nắp, người ta cắt bỏ $4$ hình vuông nhỏ cạnh $x$ ở $4$ góc rồi gập bốn mép lên *(gập trực tiếp cho học sinh xem)*. Nhìn nhé: nếu thầy cắt góc $x$ quá nhỏ ($x = 1\\text{ cm}$), đáy hộp rất rộng nhưng thành hộp nông choẹt, đựng chẳng được bao nhiêu! Ngược lại, nếu cắt $x$ quá to ($x = 9\\text{ cm}$), hộp cao vút nhưng đáy bé tí như hộp bút, thể tích cũng rất nhỏ! Thể tích hộp là $V(x) = x(20 - 2x)^2$ với $0 < x < 10$. Rõ ràng khi $x$ tăng từ $0$ đến $10$, thể tích $V(x)$ lúc đầu **tăng lên**, đạt một **đỉnh cao nhất** ở vị trí vàng nào đó rồi **giảm xuống**! Làm sao tìm chính xác $x$ đến từng milimet chỉ trong $30$ giây mà không phải ngồi mò thử từng tấm bìa? Công cụ tối thượng đó chính là **Tính đơn điệu và cực trị của hàm số**!",
+        "tip": "Đạo cụ gấp tờ giấy mất 15 giây chuẩn bị nhưng hiệu ứng thị giác trên bục giảng đạt điểm 10 tuyệt đối; kết quả $x = \\frac{10}{3} \\approx 3,33\\text{ cm}$ sẽ được giải ngay ở phần luyện tập."
+      },
+      {
+        "type": "story",
+        "title": "Khoảnh khắc quả bóng 'đứng yên trên không trung' của Pierre de Fermat",
+        "duration": "3 phút",
+        "props": "Tung viên phấn thẳng đứng lên cao rồi bắt gọn.",
+        "script": "Nhìn viên phấn thầy tung thẳng đứng lên cao nhé! *(Tung và bắt)*. Lúc rời tay thầy, vận tốc $v(t) > 0$ (bay lên); lúc rơi xuống tay thầy, vận tốc $v(t) < 0$ (rơi xuống). Vào thế kỷ XVII, nhà toán học thiên tài người Pháp Pierre de Fermat — trước cả khi Newton và Leibniz hoàn thiện Giải tích — đã đặt câu hỏi: *'Điều gì xảy ra tại đúng đỉnh cao nhất của quỹ đạo?'* Muốn chuyển từ bay lên ($+$) sang rơi xuống ($-$) một cách trơn tru, viên phấn bắt buộc phải **đứng yên trong một khoảnh khắc tức thời**, tức là vận tốc tức thời $v(t) = h'(t) = 0$! Ý tưởng thiên tài về sự đổi dấu của tốc độ biến thiên đó chính là cội nguồn khai sinh ra lý thuyết **Đơn điệu và Cực trị** mà các em học hôm nay!",
+        "tip": "Ngắn gọn, giàu chất thơ khoa học, kết nối mượt từ ý nghĩa vật lý của đạo hàm lớp 11 sang Giải tích 12."
+      },
+      {
+        "type": "trap",
+        "title": "Tàu lượn siêu tốc & 2 cái bẫy kinh điển: 'Đỉnh đồi địa phương' và hàm $y = x^3$",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ nhanh đường ray tàu lượn có 2 đỉnh cao thấp khác nhau và 1 bậc nghỉ ngang giữa dốc.",
+        "script": "Khi đi tàu lượn siêu tốc ở công viên giải trí, đường ray có những ngọn đồi nhỏ cao $15\\text{ m}$ rồi đến ngọn đồi lớn cao $40\\text{ m}$, xen giữa là các thung lũng cao $20\\text{ m}$. Thầy đố cả lớp hai cái bẫy mà đề thi THPT rất hay gài: **Bẫy 1:** Có thể nào một điểm **Cực tiểu** (đáy thung lũng trên núi cao $20\\text{ m}$) lại có giá trị **lớn hơn** một điểm **Cực đại** (đỉnh ngọn đồi nhỏ dưới chân núi cao $15\\text{ m}$) không? Hoàn toàn CÓ! Vì cực trị là tính chất *địa phương* quanh lân cận điểm đó! **Bẫy 2:** Cứ hễ đạo hàm $f'(x_0) = 0$ thì chắc chắn đó là đỉnh hay đáy (cực trị) đúng hay sai? Khoan vội gật đầu! Giống xe đang leo dốc dừng nghỉ ở chiếu nghỉ bằng phẳng 1 giây rồi... leo dốc tiếp (như hàm $y = x^3$ có $y'(0) = 0$ nhưng luôn đi lên)! Muốn không sập bẫy đề thi năm nay, ta vào ngay **Bài 1: Tính đơn điệu và cực trị của hàm số**!",
+        "tip": "Đánh trúng 2 lỗi sai phổ biến nhất của học sinh lớp 12 trong các câu hỏi Đúng/Sai định dạng đề thi mới từ 2025 trở đi."
+      },
+      {
+        "type": "tech",
+        "title": "Chinh phục đỉnh đèo Hải Vân & Biểu đồ Chứng khoán 'Bắt đáy – Chốt lời'",
+        "duration": "4 phút",
+        "props": "Vẽ đường cong mặt cắt đèo (lên dốc – đỉnh đèo – xuống dốc – thung lũng – lên dốc) kèm véc-tơ tiếp tuyến.",
+        "script": "Chào mừng các anh chị lớp 12 bước vào bài học mở màn quan trọng nhất của kỳ thi Tốt nghiệp THPT! Hãy tưởng tượng các em đang lái xe vượt đèo Hải Vân, hoặc đang nhìn vào bảng điện tử chứng khoán VN-Index nhảy múa. Khi xe đang **leo dốc** (đồ thị đi lên — hàm số đồng biến), mũi xe hướng chếch lên trên, hệ số góc tiếp tuyến $f'(x)$ mang dấu gì các em? Mang dấu **Dương ($> 0$)**! Khi xe **đổ dốc** (đồ thị đi xuống — hàm số nghịch biến), mũi xe chúc xuống, $f'(x)$ mang dấu **Âm ($< 0$)**! Vậy khoảnh khắc vàng ngay tại **đỉnh đèo** (Cực đại — điểm chốt lời mơ ước) hay dưới **đáy thung lũng** (Cực tiểu — điểm bắt đáy), chiếc xe nằm ngang trong tích tắc, nghĩa là $f'(x)$ đổi dấu đi qua số $0$! Chỉ cần nắm được dấu của đạo hàm $f'(x)$, dù hàm số phức tạp đến đâu ta cũng 'nhìn xuyên thấu' mọi đỉnh cao và vực sâu của nó mà chưa cần vẽ hình!",
+        "tip": "Hình ảnh 'mũi xe ô tô = tiếp tuyến đồ thị' giúp học sinh khắc sâu mối liên hệ $f'(x) > 0 \\Rightarrow$ đi lên, $f'(x) < 0 \\Rightarrow$ đi xuống và điều kiện đổi dấu của cực trị."
+      }
+    ]
+  },
+  {
+    "lessonId": "12-02",
+    "grade": "Toán 12",
+    "chapter": "Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số",
+    "lessonTitle": "Bài 2: Giá trị lớn nhất và giá trị nhỏ nhất của hàm số",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Cuộc đọ sức chiều cao tại lớp: \"Quán quân của tổ\" chưa chắc là \"Người cao nhất lớp\"!",
+        "duration": "4 phút",
+        "props": "Mời $5$ học sinh đứng thành một hàng ngang trước bục giảng (sắp xếp có $1$ bạn nhô cao ở giữa hàng nhưng thấp hơn bạn đứng ngoài cùng bìa phải).",
+        "script": "Thầy mời $5$ bạn lên đứng thành một hàng ngang từ vị trí $x = 1$ đến $x = 5$ nhé! Ở Bài $1$, ta đã học về **cực đại**: nhìn bạn số $3$ đứng giữa hàng kìa, bạn ấy cao $1,72\\text{ m}$ — cao hơn hẳn hai bạn đứng kề sát hai bên ($1,65\\text{ m}$ và $1,66\\text{ m}$), nên bạn số $3$ chính là một \"đỉnh cực đại địa phương\", giống như người cao nhất trong một nhóm nhỏ! Nhưng bây giờ thầy hỏi trên toàn tập hợp $D = [1; 5]$: Ai mới là người cao nhất **cả hàng**? Cả lớp nhìn sang đầu mút phải $x = 5$: bạn ấy cao tới $1,81\\text{ m}$! Tại sao \"đỉnh cực đại\" ở giữa lại thua người đứng ngay rìa biên? Từ hình ảnh trực quan này, muốn tìm **giá trị lớn nhất** trên đoạn $[a; b]$, chỉ tìm cực trị thôi đã đủ chưa các em?",
+        "tip": "Phác nhanh đường nối đỉnh đầu $5$ học sinh lên bảng tạo thành đồ thị trên đoạn $[a; b]$ để học sinh phân biệt rạch ròi \"cực trị địa phương\" (Bài $1$) với \"GTLN/GTNN toàn cục\" và vai trò sống còn của hai đầu mút $f(a), f(b)$, rồi dẫn thẳng vào bài: *\"Để định nghĩa chuẩn xác khái niệm $\\max_D f(x)$ và $\\min_D f(x)$ trên một tập hợp $D$, thầy trò ta bước vào Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Từ tấm da bò của Nữ hoàng Dido thành Carthage đến phát kiến năm $1629$ của Fermat",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh đường bờ biển thẳng cùng sợi dây da bò vây quanh vùng đất ven biển Carthage trên góc bảng.",
+        "script": "Ngược dòng lịch sử gần $3.000$ năm về bờ Địa Trung Hải, truyền thuyết kể rằng công chúa Dido chạy nạn đến Bắc Phi chỉ được nhà vua bản địa cho mảnh đất *\"vừa đúng một tấm da bò bao phủ\"*. Thông minh tuyệt đỉnh, bà cho thái tấm da bò thành sợi chỉ mảnh nối dài hàng cây số, rồi giải bài toán tối ưu đầu tiên của nhân loại: với chu vi dây cố định tựa vào bờ biển, căng hình gì để diện tích vương quốc Carthage đạt **giá trị lớn nhất**? Suốt hai thiên niên kỷ sau đó, con người vẫn phải mò mẫm từng hình riêng lẻ, cho đến năm $1629$, Pierre de Fermat phát hiện ra bí mật chấn động: tại đỉnh lớn nhất hoặc đáy nhỏ nhất bên trong miền xác định, tốc độ biến thiên tức thời khựng lại bằng $0$! Ý tưởng thiên tài ấy đã mở đường cho bài học hôm nay!",
+        "tip": "Nhấn mạnh câu chuyện lịch sử nối liền trực giác tối ưu cổ đại với công cụ đạo hàm hiện đại $f'(x) = 0$, sau đó chốt chuyển mượt mà vào đầu bài SGK: *\"Trước khi dùng công cụ của Fermat tìm đỉnh cao nhất và đáy thấp nhất trên đoạn $[a; b]$, ta cùng thiết lập Định nghĩa nghiêm ngặt ở Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú bẫy \"Giải $f'(x) = 0$ rồi kết luận ngay\": Bỏ quên hai đầu mút $f(a), f(b)$ mất sạch điểm!",
+        "duration": "3 - 4 phút",
+        "props": "Viết to bài toán tìm $\\max_{[-1; 3]} f(x)$ với $f(x) = x^3 - 3x$ và lời giải \"ngây thơ\" kết luận $\\max = 2$ lên bảng.",
+        "script": "Thầy có lời giải cực nhanh của một anh khóa trước cho bài toán: *\"Tìm giá trị lớn nhất của $f(x) = x^3 - 3x$ trên đoạn $[-1; 3]$\"*. Anh ấy giải $f'(x) = 3x^2 - 3 = 0 \\Leftrightarrow x = \\pm 1$, thấy ngay giá trị cực đại $f(-1) = 2$ và cực tiểu $f(1) = -2$, rồi tự tin khoanh đáp án $\\max_{[-1; 3]} f(x) = 2$! Bao nhiêu bạn trong lớp đồng ý với con số $2$ này? Khoan vội gật đầu — hãy thay thử đầu mút bên phải $x = 3$ vào hàm số xem: $f(3) = 3^3 - 3 \\cdot 3 = 18$! Giá trị tại biên bằng $18$, cao gấp **$9$ lần** cái đỉnh cực đại $f(-1) = 2$ kia! Chưa kể trên khoảng mở $(0; 3)$, hàm số thậm chí chẳng có giá trị lớn nhất! Tại sao cực đại lại thua xa giá trị đầu mút, và quy tắc nào bảo vệ ta khỏi cú lừa này?",
+        "tip": "Ghi thật đậm con số $f(3) = 18 > 2$ bằng phấn đỏ bên cạnh lời giải sai để khắc sâu nguyên tắc \"bắt buộc kiểm tra $f(a), f(b)$ và điều kiện tập xác định $D$\", rồi chuyển vào Mục 1 SGK: *\"Để không bao giờ nhầm lẫn cực trị với GTLN - GTNN và hiểu rõ điều kiện tồn tại của chúng, ta vào Mục 1: Định nghĩa!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Bài toán triệu USD trong lon nước ngọt $330\\text{ ml}$: Vì sao lon Coca không quá lùn cũng chẳng quá cao?",
+        "duration": "4 phút",
+        "props": "Một vỏ lon nước giải khát bằng nhôm $330\\text{ ml}$ đặt trên bàn giáo viên cùng công thức diện tích toàn phần $S(r) = 2\\pi r^2 + \\frac{660}{r}$.",
+        "script": "Các em hãy nhìn vỏ lon nước ngọt dung tích $V = 330\\text{ ml}$ quen thuộc trên tay thầy! Có bao giờ các em tự hỏi: tại sao các hãng đồ uống toàn cầu không thiết kế chiếc lon thật dẹt như hộp cá ngừ, hay thật mảnh và cao vút như ống tre cho lạ mắt? Với thể tích cố định $330\\text{ cm}^3$, diện tích nhôm toàn phần để dập một vỏ lon bán kính đáy $r \\in [2; 6]\\text{ (cm)}$ là hàm số $S(r) = 2\\pi r^2 + \\frac{660}{r}$. Trên dây chuyền sản xuất $10\\text{ tỉ}$ vỏ lon mỗi năm, chỉ cần tìm đúng bán kính $r$ để $S(r)$ đạt **giá trị nhỏ nhất** $\\min_{[2; 6]} S(r)$, doanh nghiệp tiết kiệm hàng chục nghìn tấn nhôm, tương đương hàng chục triệu USD và giảm hàng vạn tấn khí thải $\\text{CO}_2$! Làm sao Toán học tìm ra kích thước \"vàng\" ấy chỉ trong vài dòng tính?",
+        "tip": "Cho học sinh cầm thử vỏ lon và nhận xét độ dày nắp lon (thực tế nắp dày gấp $3$ lần thành lon nên lon thương mại hơi thon cao hơn hình trụ lý tưởng $h = 2r$), tạo hứng thú liên môn Kinh tế - Kỹ thuật rồi chốt: *\"Công cụ giải quyết mọi bài toán tối ưu sản xuất ấy bắt đầu từ khái niệm Giá trị lớn nhất và giá trị nhỏ nhất của hàm số — ta mở Bài 2!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-03",
+    "grade": "Toán 12",
+    "chapter": "Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số",
+    "lessonTitle": "Bài 3: Đường tiệm cận của đồ thị hàm số",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thí nghiệm \"Cốc nước muối pha loãng vô tận\": Tiến sát vạch $2\\text{ g/l}$ nhưng muôn đời không chạm!",
+        "duration": "4 phút",
+        "props": "Một cốc thủy tinh trong suốt trên bục giảng và hình phác trục tọa độ hiển thị nồng độ $C(x) = \\frac{2x + 10}{x + 1}$ theo số lít pha thêm $x$.",
+        "script": "Trên tay thầy là cốc nước hòa tan sẵn $10\\text{ gam}$ muối trong $1\\text{ lít}$ nước, tức nồng độ đầu là $10\\text{ g/l}$. Bây giờ thầy rót thêm vào bình chứa $x\\text{ lít}$ nước muối loãng có nồng độ chuẩn $2\\text{ g/l}$. Khi đó, nồng độ mới của hỗn hợp là hàm số $C(x) = \\frac{2x + 10}{x + 1}\\text{ (g/l)}$ với $x \\ge 0$. Cả lớp nhẩm nhanh nhé: rót $x = 9\\text{ lít}$ thì $C = 2,8$; rót $x = 99\\text{ lít}$ thì $C = 2,08$; rót cả bể bơi $x = 9.999\\text{ lít}$ thì $C = 2,0008\\text{ g/l}$! Các em thấy điều gì kỳ lạ khi $x \\to +\\infty$? Đồ thị nồng độ cứ hạ dần, ép sát sạt vào đường nằm ngang $y = 2$, nhưng vì $10\\text{ gam}$ muối đặc ban đầu vẫn còn đó nên $C(x)$ **không bao giờ bằng đúng $2$**! Đường chuẩn vô hình $y = 2$ ấy gọi là gì?",
+        "tip": "Viết tách $C(x) = 2 + \\frac{8}{x + 1} > 2$ trên bảng để học sinh nhìn tận mắt phần dư $\\frac{8}{x + 1} \\to 0$ khi $x \\to +\\infty$, từ đó chuyển mượt mà vào định nghĩa đầu tiên của Bài $3$: *\"Đường thẳng $y = 2$ định hướng dáng điệu đồ thị ở vô cực chính là Đường tiệm cận ngang — thầy trò ta vào ngay Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Từ thuật ngữ Hy Lạp cổ \"Asymptotos\" của Apollonius đến \"Mối tình đơn phương đi tới vô cùng\"",
+        "duration": "4 phút",
+        "props": "Phác nhanh một nhánh đường cong tiến sát dần vào đường thẳng nét đứt khi kéo dài mãi về phía chân trời bên phải bảng.",
+        "script": "Trong tiếng Anh, đường tiệm cận là *Asymptote* — bắt nguồn từ tiếng Hy Lạp cổ *Asymptotos* do nhà hình học Apollonius xứ Perga đặt ra từ thế kỷ $\\text{III}$ trước Công nguyên khi nghiên cứu đường cônic, mang nghĩa gốc đầy gợi hình: *\"không rơi chập vào nhau\"*. Suốt hai nghìn năm qua, biết bao thế hệ học trò yêu Toán vẫn ví đường cong đồ thị $(C)$ và đường tiệm cận như **\"mối tình đơn phương bền bỉ nhất vũ trụ\"**: khi điểm $M$ chạy dọc đồ thị ra mãi chân trời vô cực, khoảng cách từ $M$ đến đường thẳng thu hẹp dần về $0$ — từ $0,1$ xuống $0,001$ rồi $0,000001$ — gần đến nghẹt thở tưởng chừng đã hòa làm một, nhưng đi hết cả vô cùng vẫn cách nhau một khe hở vi phân! Hôm nay, ngôn ngữ Giới hạn sẽ giúp ta định nghĩa trọn vẹn vẻ đẹp ấy!",
+        "tip": "Dùng hình ảnh khoảng cách $MH \\to 0$ khi $x \\to +\\infty$ (hoặc $y \\to +\\infty$) làm sợi chỉ đỏ xuyên suốt cả $3$ loại tiệm cận (ngang, đứng, xiên), rồi dẫn thẳng vào Mục 1 SGK: *\"Loại đường tiệm cận đầu tiên và gần gũi nhất khi $x \\to \\pm\\infty$ được định nghĩa ra sao? Chúng ta cùng mở Mục 1: Đường tiệm cận ngang!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Bẫy nhận thức kinh điển: \"Đường tiệm cận là đường mà đồ thị KHÔNG BAO GIỜ cắt\" — Đúng hay Sai?",
+        "duration": "3 - 4 phút",
+        "props": "Viết mệnh đề biểu quyết lên bảng: *\"Đồ thị hàm số không bao giờ có điểm chung với đường tiệm cận của nó\"* cùng hàm $y = \\frac{x}{x^2 + 1}$.",
+        "script": "Trước khi vào bài, thầy khảo sát trực giác cả lớp bằng câu Đúng - Sai: *\"Đã là đường tiệm cận thì đồ thị hàm số tuyệt đối không bao giờ cắt đường thẳng đó\"* — ai chọn **Đúng** giơ tay nào? Hơn nửa lớp giơ tay vì quen nhìn hình vẽ hàm phân thức bậc nhất! Chuẩn bị đón cú lật ngược bất ngờ nhé: xét hàm số $y = \\frac{x}{x^2 + 1}$. Khi $x \\to \\pm\\infty$, ta có $\\lim_{x \\to \\pm\\infty} \\frac{x}{x^2 + 1} = 0$, nên trục hoành $y = 0$ chắc chắn là đường tiệm cận ngang! Thế nhưng thay ngay $x = 0$ vào hàm số xem: ta được $y = 0$ — đồ thị đâm xuyên qua tiệm cận ngang ngay tại gốc tọa độ $O(0; 0)$! Thậm chí đồ thị $y = \\frac{\\sin x}{x}$ còn cắt tiệm cận ngang $y = 0$ **vô số lần**! Vậy bản chất thật sự của tiệm cận nằm ở đâu?",
+        "tip": "Vẽ nhanh đường cong lượn sóng tắt dần $y = \\frac{\\sin x}{x}$ ôm sát trục $Ox$ khi $x \\to +\\infty$ để đập tan định kiến \"không được cắt ở miền hữu hạn\", nhấn mạnh tiệm cận chỉ mô tả hành vi ở **lân cận vô cực** (hoặc điểm kỳ dị), rồi chốt vào Mục 1: *\"Để nắm định nghĩa chính xác tuyệt đối bằng giới hạn mà không bị hình vẽ đánh lừa, ta vào Mục 1: Đường tiệm cận ngang!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Kinh tế học quy mô lớn của nhà máy chip AI & \"Bức tường ánh sáng\" $v = c$ của Einstein",
+        "duration": "4 phút",
+        "props": "Ghi hai mô hình thực tiễn lên bảng: chi phí bình quân $\\overline{C}(x) = 0,5 + \\frac{10000}{x}$ và khối lượng tương đối tính $m(v) = \\frac{m_0}{\\sqrt{1 - v^2/c^2}}$.",
+        "script": "Đường tiệm cận không nằm yên trên giấy thi, mà đang chi phối cả nền công nghiệp bán dẫn lẫn định luật vũ trụ! Giả sử một tập đoàn chi $10.000\\text{ tỉ đồng}$ xây nhà máy đúc chip AI, còn nguyên liệu sản xuất mỗi con chip chỉ tốn $0,5\\text{ triệu đồng}$. Khi xuất xưởng $x$ triệu chip, chi phí bình quân mỗi chip là $\\overline{C}(x) = \\frac{10000}{x} + 0,5\\text{ (triệu đồng)}$: sản lượng $x \\to +\\infty$ càng lớn, giá thành càng trượt sát về \"đường sàn tiệm cận ngang\" $y = 0,5\\text{ triệu}$ — giải thích vì sao sản xuất hàng loạt lại rẻ đến thế! Ngược lại, trong Thuyết tương đối Einstein, khi tàu vũ trụ tăng tốc $v \\to c^-$ tiến sát vận tốc ánh sáng $c$, năng lượng cần thiết vọt thẳng lên $+\\infty$, dựng nên \"bức tường tiệm cận đứng\" bất khả xâm phạm $v = c$! Toán học gọi tên những ranh giới ấy thế nào?",
+        "tip": "Liên hệ hai ví dụ đối lập cực ấn tượng ($x \\to +\\infty \\Rightarrow y \\to 0,5$ là tiệm cận ngang; $v \\to c^- \\Rightarrow m \\to +\\infty$ là tiệm cận đứng) giúp học sinh cảm nhận trọn vẹn ý nghĩa thực tiễn của tiệm cận trước khi mở SGK: *\"Ta hãy bắt đầu giải mã ranh giới đầu tiên — Mục 1: Đường tiệm cận ngang!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-04",
+    "grade": "Toán 12",
+    "chapter": "Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số",
+    "lessonTitle": "Bài 4: Khảo sát sự biến thiên và vẽ đồ thị của hàm số",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Trò chơi \"Thám tử dựng chân dung bí ẩn\": Vẽ chuẩn đường cong trong $60\\text{ giây}$ từ $4$ mảnh manh mối!",
+        "duration": "4 phút",
+        "props": "Một tờ bìa A3 che kín đồ thị mẫu và $4$ tấm thẻ từ khóa dán lên bảng: Tập xác định, Đạo hàm $y'$, Cực trị, Tiệm cận.",
+        "script": "Hôm nay cả lớp sẽ hóa thân thành những thám tử hình học! Sau tấm bìa A3 trên tay thầy là chân dung một đường cong hàm số đang giấu mặt. Hồi cấp $2$, muốn vẽ một đường cong lạ, các em phải cặm cụi thay hàng chục giá trị $x = -3, -2, -1, 0, 1, 2, 3$ rồi chấm từng điểm cầu may. Nhưng qua $3$ bài đầu lớp $12$, các thám tử đã nắm giữ $4$ siêu manh mối: (1) Lãnh thổ hoạt động — Tập xác định $D$; (2) Chiều lên xuống — dấu đạo hàm $y'$; (3) Các đỉnh rẽ ngoặt — Cực trị; và (4) Khung ranh giới ở chân trời — các đường Tiệm cận! Thầy đố cả lớp: Làm sao kết nối $4$ mảnh ghép rời rạc ấy thành một quy trình chuẩn để phác họa trúng phóc dáng điệu và tâm đối xứng của đồ thị chỉ trong $60\\text{ giây}$?",
+        "tip": "Lật tấm bìa A3 sau khi học sinh nêu thứ tự suy luận để tạo hiệu ứng \"À!\" sảng khoái khi thấy mọi kiến thức Bài $1, 2, 3$ hội tụ hoàn hảo tại Bài $4$, rồi chốt: *\"Quy trình tổng hợp toàn bộ sức mạnh giải tích ấy chính là Mục 1: Sơ đồ khảo sát hàm số!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Cuộc cách mạng \"Chiếc kính X-quang Giải tích\": Tạm biệt thời kỳ vẽ đồ thị mù quáng bằng cách chấm điểm!",
+        "duration": "4 phút",
+        "props": "Phác nhanh trên góc bảng vài chấm điểm rời rạc đối lập với một bảng biến thiên có mũi tên lên - xuống sắc nét.",
+        "script": "Khi René Descartes mới phát minh hệ trục tọa độ năm $1637$, các nhà toán học muốn biết hình dạng một phương trình đại số phức tạp đã phải tính tay hàng chục điểm rời rạc rồi... đoán mò nét nối ở giữa! Cách làm \"mò kim đáy bể\" ấy liên tục sập bẫy: chỉ cần giữa $x = 1$ và $x = 2$ hàm số bất ngờ vọt lên đỉnh cực đại rồi tụt sâu xuống vực thẳm tiệm cận đứng tại $x = 1,5$, phép chấm điểm nguyên sẽ bỏ sót hoàn toàn! Chỉ khi phép tính vi phân của Newton, Leibniz và ký hiệu hàm của Euler ra đời, nhân loại mới sở hữu **\"chiếc máy chụp X-quang toán học\"**: chưa cần chấm vội điểm nào lên trục, chỉ nhìn dấu đạo hàm $f'(x)$ và giới hạn là đọc xuyên thấu mọi khúc uốn lượn của đồ thị trên toàn tập $\\mathbb{R}$!",
+        "tip": "Ví bảng biến thiên như \"tấm phim X-quang tổng quát\" của hàm số giúp học sinh hiểu vì sao bước lập Bảng biến thiên lại là trái tim của bài toán khảo sát, từ đó dẫn vào bài: *\"Để cầm chắc chiếc máy X-quang ấy theo đúng chuẩn Toán học hiện đại, thầy trò ta vào Mục 1: Sơ đồ khảo sát hàm số!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú lừa \"Ba điểm thẳng hàng\": Chấm $3$ nghiệm trên trục hoành rồi lấy thước kẻ nối thẳng băng!",
+        "duration": "3 - 4 phút",
+        "props": "Ghi hàm số $y = x^3 - 3x^2 + 2x$ lên bảng, chấm đậm $3$ điểm $(0; 0), (1; 0), (2; 0)$ thẳng hàng trên trục $Ox$.",
+        "script": "Thầy đố cả lớp bắt lỗi cách vẽ đồ thị \"siêu tốc\" này nhé! Đề yêu cầu vẽ đồ thị hàm bậc ba $y = x^3 - 3x^2 + 2x$. Một bạn lười tính đạo hàm, chỉ thay $3$ số nguyên quen thuộc: $x = 0 \\Rightarrow y = 0$; $x = 1 \\Rightarrow y = 1 - 3 + 2 = 0$; và $x = 2 \\Rightarrow y = 8 - 12 + 4 = 0$! Thấy cả $3$ điểm $(0; 0), (1; 0), (2; 0)$ nằm thẳng tắp trên trục hoành $Ox$, bạn ấy hí hửng đặt thước kẻ kéo roẹt một đường thẳng trùng khít trục $Ox$! Cả lớp thấy nguy hiểm chưa? Hay với hàm phân thức $y = \\frac{x + 1}{x - 1}$, có bạn chấm điểm hai bên $x = 1$ rồi nối xuyên thủng qua cả đường đứt gãy tiệm cận đứng! Vì sao vẽ đồ thị mà bỏ qua bước khảo sát biến thiên lại gây ra thảm họa ấy?",
+        "tip": "Dùng phấn màu vàng vẽ đường cong chữ $\\text{N}$ thật sự uốn lên cực đại tại $x = 1 - \\frac{\\sqrt{3}}{3}$ rồi lặn xuống cực tiểu tại $x = 1 + \\frac{\\sqrt{3}}{3}$ đè lên $3$ điểm thẳng hàng để cả lớp bật cười thấm thía, rồi chốt: *\"Muốn không bao giờ vẽ mù quáng, ta phải tuân thủ nghiêm ngặt $4$ bước vàng trong Mục 1: Sơ đồ khảo sát hàm số!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Đường cong Spline bậc ba trên tàu lượn siêu tốc & Thiết kế khí động học siêu xe thể thao",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh dáng đường ray tàu lượn dạng hàm bậc ba mềm mại có tâm đối xứng $I$ tại điểm chuyển tiếp độ cong.",
+        "script": "Khi ngồi tàu lượn siêu tốc lao từ đỉnh dốc xuống thung lũng rồi vút ngược lên cao, hay khi ngắm đường vuốt mui xe điện khí động học và nét chữ mượt mà trên màn hình điện thoại, các em đang nhìn thấy trực tiếp đồ thị **hàm đa thức bậc ba** $y = ax^3 + bx^2 + cx + d$! Tại sao các kỹ sư phần mềm đồ họa CAD và cầu đường lại chuộng hàm bậc ba đến thế mà không ghép đoạn thẳng hay parabol? Bởi đồ thị bậc ba là đường đa thức đơn giản nhất vừa sở hữu cả đỉnh cực đại lẫn đáy cực tiểu, vừa có **tâm đối xứng** giúp chuyển tiếp gia tốc đổi chiều êm ái tuyệt đối, không làm hành khách bị giật cục! Muốn làm chủ trọn vẹn dáng điệu của họ hàm bậc ba và hàm phân thức hữu tỉ này, ta cần quy trình tổng quát nào?",
+        "tip": "Chỉ vào điểm chuyển giao độ cong (tâm đối xứng $I$) của đường tàu lượn trên bảng để gieo sự tò mò về tính chất đối xứng đặc sắc của đồ thị bậc ba và phân thức, sau đó mở ngay đầu bài: *\"Chìa khóa giải mã trọn vẹn các họ đồ thị này nằm ở Mục 1: Sơ đồ khảo sát hàm số!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-05",
+    "grade": "Toán 12",
+    "chapter": "Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số",
+    "lessonTitle": "Bài 5: Ứng dụng đạo hàm để giải quyết một số vấn đề liên quan đến thực tiễn",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Bài toán sinh tử trên bãi biển: Tại sao nhân viên cứu hộ giỏi KHÔNG chạy thẳng một mạch tới người đuối nước?",
+        "duration": "4 - 5 phút",
+        "props": "Vẽ đường bờ biển ngang bảng, chấm tháp canh $A$ trên cát, người gặp nạn $B$ dưới biển và lộ trình gãy khúc qua $M(x)$.",
+        "script": "Cả lớp quyết định nhanh tình huống sinh tử này trong $30\\text{ giây}$ nhé! Từ tháp canh $A$ trên bãi cát, nhân viên cứu hộ thấy du khách gặp nạn tại điểm $B$ chéo góc ngoài biển. Anh cứu hộ chạy nước rút trên cát đạt $6\\text{ m/s}$, nhưng xuống nước biển cản mạnh chỉ bơi được $2\\text{ m/s}$ — chậm hơn gấp $3$ lần! Giữa hai cách: **Phương án $1$** lao theo đường thẳng nối trực tiếp $AB$ (quãng đường ngắn nhất nhưng đoạn bơi dưới nước rất dài); **Phương án $2$** chạy sải dài hơn trên cát tới điểm gãy khúc $M(x)$ rồi mới nhảy xuống bơi chéo ngắn hơn tới $B$ — phương án nào cứu người tốn **ít giây nhất**? Tại sao \"đường thẳng ngắn nhất về khoảng cách\" lại thua \"đường gấp khúc tối ưu bằng đạo hàm\" khi chạy đua với thời gian?",
+        "tip": "Cho học sinh tranh luận sôi nổi rồi viết nhanh biểu thức tổng thời gian $T(x) = \\frac{AM}{6} + \\frac{MB}{2}$ để thấy vai trò của đạo hàm $T'(x)$ trong thực tiễn, từ đó dẫn vào Mục 1 SGK: *\"Từ tốc độ biến thiên tức thời đến các bài toán tối ưu hóa đời sống đều là sức mạnh của đạo hàm — ta khám phá ngay Bài 5, Mục 1: Tốc độ thay đổi của một đại lượng!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Nguyên lý thời gian tối thiểu năm $1662$ của Fermat: Tia sáng \"biết tính đạo hàm\" giỏi hơn con người!",
+        "duration": "4 phút",
+        "props": "Phác nhanh tia sáng truyền từ không khí vào mặt nước bị khúc xạ gãy góc tại điểm tới $I(x)$ trên bảng.",
+        "script": "Khi cắm chiếc ống hút vào ly nước lọc, ta thấy ống hút như bị bẻ gãy tại mặt nước do khúc xạ ánh sáng. Suốt hơn $1.500$ năm từ thời Ptolemy đến Snell, các nhà vật lý đo đạc được công thức $\\frac{\\sin i}{\\sin r} = \\frac{v_1}{v_2}$, nhưng không ai giải thích nổi câu hỏi triết học sâu thẳm: *Làm thế nào hạt ánh sáng vô tri bay từ không khí (nhanh) chạm mặt nước (chậm hơn) lại \"biết\" bẻ lái chuẩn xác góc $r$ ấy?* Năm $1662$, Pierre de Fermat làm cả giới khoa học sững sờ khi lập hàm thời gian truyền sáng $T(x)$ rồi cho đạo hàm bằng $0$: hóa ra tự nhiên vận hành theo **Nguyên lý thời gian tối thiểu** — tia sáng tự động chọn lộ trình tốn ít thời gian nhất, giống hệt anh cứu hộ thông thái trên bãi biển! Đạo hàm chính là mật mã tối ưu của vũ trụ!",
+        "tip": "Sự giao thoa tuyệt đẹp giữa Lịch sử Vật lý quang học và Giải tích luôn khiến học sinh lớp $12$ trầm trồ; từ đó giáo viên chuyển mượt sang cấu trúc SGK: *\"Để vận dụng ngôn ngữ đạo hàm giải mã Vật lý, Hóa học, Sinh học và Kinh tế, trước hết ta làm chủ khái niệm gốc ở Mục 1: Tốc độ thay đổi của một đại lượng!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú lừa thương trường: \"Bán càng nhiều hàng thì lãi càng to\" và cái bẫy Chi phí biên $C'(x)$!",
+        "duration": "4 phút",
+        "props": "Ghi hai ký hiệu kinh tế học lên bảng: Doanh thu biên $R'(x)$ và Chi phí biên $C'(x)$ khi nhà máy chạy quá tải công suất.",
+        "script": "Giả sử các em làm Giám đốc nhà máy xe máy điện có công suất tối đa $1.000\\text{ chiếc/tháng}$. Nhiều người chưa học Giải tích tin vào trực giác ngây thơ: *\"Cứ ép xưởng sản xuất kịch kim $1.000$ chiếc bán sạch là thu lợi nhuận cao nhất!\"* — Đúng hay Sai các em? Coi chừng lỗ nặng đấy nhé! Khi vượt ngưỡng $700$ chiếc, máy móc quá tải hao điện gấp đôi, lương ca đêm tăng $200\\%$, tỷ lệ lỗi vọt lên theo hàm bậc ba khiến **tốc độ tăng chi phí** cho chiếc xe thứ $x + 1$ — kinh tế học gọi là **chi phí biên** $C'(x)$ — cao vượt cả **doanh thu biên** $R'(x)$ thu về từ chiếc xe đó! Nghĩa là từ chiếc $701$ trở đi, càng làm thêm mỗi chiếc càng tự cắn lẹm vào tiền lãi! Vậy làm sao dùng đạo hàm chốt đúng sản lượng vàng?",
+        "tip": "Giải thích trực quan \"biên\" (*marginal*) trong kinh tế học chính là đạo hàm $C'(x), R'(x)$ — tốc độ thay đổi tức thời của chi phí và doanh thu theo sản lượng $x$, khớp hoàn hảo với ví dụ mở đầu SGK Kết nối tri thức: *\"Đó chính xác là nội dung Mục 1 của bài học hôm nay: Tốc độ thay đổi của một đại lượng!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Từ nhịp độ phân hủy thuốc kháng sinh trong máu $C'(t)$ đến tuyến cáp ngầm triệu đô ngoài giàn khoan",
+        "duration": "3 - 4 phút",
+        "props": "Phác đồ thị nồng độ thuốc trong máu $C(t) = \\frac{5t}{t^2 + 4}$ sau mũi tiêm và sơ đồ giàn khoan nối cáp vào đất liền.",
+        "script": "Trong Y học lâm sàng, sau khi tiêm một liều kháng sinh vào tĩnh mạch, nồng độ thuốc trong máu bệnh nhân theo giờ $t$ biến thiên theo hàm $C(t) = \\frac{5t}{t^2 + 4}\\text{ (mg/l)}$. Bác sĩ không chỉ cần biết đỉnh nồng độ cực đại, mà sống còn hơn là phải đọc chuẩn **tốc độ thay đổi tức thời** $C'(t)$ tại giờ thứ $1$ (thuốc đang ngấm vọt lên với $C'(1) > 0$) hay giờ thứ $4$ (gan thận đang đào thải với $C'(4) < 0$) để canh đúng giờ tiêm liều tiếp theo mà không gây sốc quá liều! Cùng chiếc chìa khóa đạo hàm ấy, sang kỹ thuật Dầu khí, các kỹ sư tính điểm rẽ cáp ngầm từ giàn khoan ngoài biển vào bờ giúp tiết kiệm hàng triệu USD kinh phí! Hãy xem đạo hàm hóa giải các bài toán thực tiễn ấy như thế nào nhé!",
+        "tip": "Nhấn mạnh ý nghĩa dấu của tốc độ tức thời $C'(t) > 0$ (đang tăng) và $C'(t) < 0$ (đang giảm) gắn liền với Mục 1 SGK, sau đó dẫn dắt vào bài mới: *\"Tất cả bắt đầu từ việc định lượng tốc độ biến thiên tức thời của bất kỳ đại lượng nào qua đạo hàm — thầy trò ta mở Mục 1: Tốc độ thay đổi của một đại lượng!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-06",
+    "grade": "Toán 12",
+    "chapter": "Chương II. Vectơ và hệ trục tọa độ trong không gian",
+    "lessonTitle": "Bài 6: Vectơ trong không gian",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thí nghiệm \"Hộp phấn & Chú ong bay 3 chiều\": Khám phá Quy tắc hình hộp ngay trên bục giảng!",
+        "duration": "4 phút",
+        "props": "Một chiếc hộp phấn hình hộp chữ nhật lớn (hoặc thùng carton nhỏ) có đánh dấu đỉnh gốc $A$ và đỉnh đối diện xuyên tâm $C'$.",
+        "script": "Các em quan sát chiếc hộp chữ nhật trên tay thầy nhé — thầy gọi góc dưới phía trước bên trái là đỉnh $A$. Hồi lớp $10$, thế giới vectơ của ta giống như một chú kiến chỉ bò trên mặt đáy $(ABCD)$: đi ngang theo $\\overrightarrow{AB}$ rồi đi sâu vào theo $\\overrightarrow{AD}$, tổng $\\overrightarrow{AB} + \\overrightarrow{AD}$ đưa chú kiến tới đỉnh chéo mặt đáy $\\overrightarrow{AC}$. Nhưng lên lớp $12$, chú kiến mọc cánh hóa thành chú ong bay vọt thẳng đứng lên không trung thêm vectơ chiều cao $\\overrightarrow{AA'}$! Thầy đố cả lớp nhìn vào chiếc hộp: Tổng hợp cả ba chuyển động dài - rộng - cao $\\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA'}$ sẽ đưa chú ong bay xuyên tâm hộp tới đúng đỉnh nào? Chính là đường chéo không gian $\\overrightarrow{AC'}$! Khi bước từ mặt phẳng $2\\text{D}$ lên không gian $3\\text{D}$, vectơ mở rộng thêm những quyền năng gì?",
+        "tip": "Dùng que chỉ (hoặc cây bút dài) đặt xuyên bên trong hộp nối từ đỉnh $A$ tới đỉnh $C'$ để học sinh nhìn tận mắt đường chéo hình hộp trong không gian $3$ chiều, rồi dẫn thẳng vào Mục 1 SGK: *\"Để định nghĩa bài bản các mũi tên định hướng lơ lửng trong vũ trụ $3$ chiều ấy, ta mở Chương II - Bài 6, Mục 1: Vectơ trong không gian!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Vết khắc lịch sử trên thành cầu Brougham năm $1843$: Cuộc vượt ngục khỏi \"Vương quốc Phẳng\" 2D!",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh ba mũi tên lực tỏa ra không gian $3$ chiều từ một chất điểm lơ lửng đối chiếu với mặt trang giấy phẳng.",
+        "script": "Suốt hơn hai thiên niên kỷ từ bộ *Cơ sở* của Euclid, hình học phẳng thống trị mạnh đến mức việc tính toán lực và chuyển động trong không gian $3$ chiều vô cùng cồng kềnh vì thiếu một ngôn ngữ ký hiệu gọn nhẹ. Chiều ngày $16$ tháng $10$ năm $1843$, nhà toán học Ireland William Rowan Hamilton đang đi dạo dọc kênh đào ở Dublin bỗng lóe lên quy tắc đại số cho không gian đa chiều; sợ đánh mất tia chớp thiên tài ấy, ông rút dao nhỏ khắc ngay hệ ký hiệu $\\vec{i}, \\vec{j}, \\vec{k}$ lên đá thành cầu Brougham! Cùng thời điểm năm $1844$, Hermann Grassmann đặt nền móng cho giải tích vectơ hiện đại với thuật ngữ **Vectơ** (*Vector* — tiếng Latin nghĩa là *\"người mang / vật dẫn truyền\"*), chính thức giải phóng Toán học và Vật lý bay bổng tự do trong không gian $3$ chiều!",
+        "tip": "Giải nghĩa từ gốc Latin *Vector* (\"người mang\" một điểm $A$ dịch chuyển tới điểm $B$ trong không gian) giúp học sinh nhớ sâu bản chất đoạn thẳng có hướng $\\overrightarrow{AB}$, từ đó chốt vào đầu bài: *\"Hãy xem khái niệm Vectơ khi bước ra không gian $3$ chiều được định nghĩa ra sao tại Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Hai cú bẫy \"Quen tay lớp 10\": Cùng vuông góc có song song không & Hai đường chéo nhau lấy đâu ra góc?",
+        "duration": "4 phút",
+        "props": "Ba cây bút dạ khác màu (xanh, đỏ, đen) cầm chụm đầu đôi một vuông góc như ba mép góc tường trước mặt cả lớp.",
+        "script": "Trước khi bước vào không gian $3\\text{D}$, thầy thử xem bao nhiêu bạn bị \"thói quen phẳng lớp $10$\" đánh lừa nhé! **Câu $1$**: Ở lớp $10$, hai vectơ khác $\\vec{0}$ cùng vuông góc với vectơ thứ ba thì chắc chắn cùng phương. Lên không gian lớp $12$ còn đúng không? Nhìn $3$ cây bút trên tay thầy kìa: bút xanh và bút đỏ cùng vuông góc bút đen thẳng đứng, nhưng bút xanh và bút đỏ lại vuông góc nhau chứ chẳng hề song song! **Câu $2$**: Nhìn mép bảng nằm ngang phía trước lớp (chứa $\\vec{u}$) và mép xà trần chạy dọc cửa sổ (chứa $\\vec{v}$) — hai đường ấy **chéo nhau**, không hề cắt nhau! Vậy làm thế nào người ta vẫn định nghĩa được góc $(\\vec{u}, \\vec{v})$ và tích vô hướng $\\vec{u} \\cdot \\vec{v}$ của hai vectơ chẳng bao giờ chạm mặt nhau?",
+        "tip": "Thực hiện động tác \"tịnh tiến cây bút trên không trung về chung một điểm gốc $O$\" ngay trước mắt học sinh để hóa giải thắc mắc về vectơ tự do trong không gian, rồi chuyển mượt vào Mục 1: *\"Mọi bí mật ấy nằm ở tính 'tự do không phụ thuộc vị trí điểm đặt' của vectơ — thầy trò ta vào ngay Mục 1: Vectơ trong không gian!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Cơ học hệ cáp treo camera bay Spidercam sân cỏ World Cup & Drone giao hàng $3$ chiều",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh chiếc camera bay Spidercam treo lơ lửng giữa sân vận động nhờ các sợi dây cáp xiên chéo nối lên đỉnh khán đài.",
+        "script": "Khi xem truyền hình trực tiếp chung kết World Cup hay Champions League, các em có ấn tượng với những góc quay bay là là ngay trên đầu cầu thủ không? Đó là **Spidercam** — chiếc máy quay nặng hàng chục kilôgam treo lơ lửng giữa không trung nhờ các sợi cáp kéo căng về $4$ góc mái vòm sân vận động, giống hệt bài toán mở đầu SGK về chiếc đèn chùm treo bằng $3$ sợi xích không đồng phẳng! Các lực căng dây $\\overrightarrow{F_1}, \\overrightarrow{F_2}, \\overrightarrow{F_3}$ tỏa xiên ra $3$ chiều không gian khác nhau; máy tính điều khiển phải liên tục giải phương trình cân bằng vectơ $\\overrightarrow{F_1} + \\overrightarrow{F_2} + \\overrightarrow{F_3} + \\overrightarrow{P} = \\vec{0}$ hàng trăm lần mỗi giây để cáp không đứt khi camera tăng tốc! Muốn lập trình hệ thống ấy, viên gạch đầu tiên ta cần là gì?",
+        "tip": "Gắn kết trực tiếp với bài toán mở đầu về các lực căng dây treo vật nặng trong SGK Kết nối tri thức Toán $12$ để tạo mạch dẫn tự nhiên nhất: *\"Muốn cộng hợp các lực không đồng phẳng như Spidercam hay đèn chùm, ta bắt đầu làm chủ Chương II - Bài 6, Mục 1: Vectơ trong không gian!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-07",
+    "grade": "Toán 12",
+    "chapter": "Chương II. Vectơ và hệ trục tọa độ trong không gian",
+    "lessonTitle": "Bài 7: Hệ trục tọa độ trong không gian",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách \"Đọc mật mã $3$ con số\": Định vị chính xác viên phấn lơ lửng giữa góc phòng học!",
+        "duration": "4 phút",
+        "props": "Bước tới góc phòng học (nơi $2$ bức tường giao với sàn nhà tại góc $O$), cầm $1$ viên phấn màu giơ lơ lửng giữa không trung.",
+        "script": "Cả lớp hướng mắt về góc phòng học nơi thầy đang đứng nhé! Điểm chụm nhau dưới sàn của hai bức tường thầy gọi là gốc $O$; mép chân tường dọc bảng là trục chuẩn thứ nhất, mép chân tường dọc hành lang là trục thứ hai, còn đường gờ góc tường chạy thẳng tắp lên trần nhà là trục thứ ba — cả ba đường đôi một vuông góc! Bây giờ thầy giữ nguyên viên phấn vàng lơ lửng tại điểm $M$ giữa không trung. Giả sử một bạn đứng ngoài cửa bịt mắt, thầy chỉ được nhắn qua bộ đàm **tối thiểu mấy con số** để bạn ấy bước vào đặt đầu ngón tay chạm trúng phóc viên phấn $M$? Hai con số dài - rộng dưới sàn đã đủ chưa, hay bắt buộc phải có con số thứ ba chỉ độ cao $z$?",
+        "tip": "Dùng thước mét (hoặc sải bước) minh họa ngay $3$ bước đi dọc $Ox \\to$ rẽ ngang song song $Oy \\to$ nâng thẳng đứng song song $Oz$ chạm đúng viên phấn $M(x; y; z)$, rồi chốt vào Mục 1 SGK: *\"Ba mép góc tường vừa biến lớp học của chúng ta thành Hệ trục tọa độ Descartes $Oxyz$ — thầy trò ta mở ngay Bài 7, Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Buổi sáng định mệnh của René Descartes: Nhìn chú ruồi bay trên góc trần nhà khai sinh tọa độ $Oxyz$!",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh góc phòng $3$ mặt phẳng vuông góc và chấm một chú ruồi nhỏ tại điểm $M(x; y; z)$ kèm $3$ đoạn gióng nét đứt.",
+        "script": "Một trong những giai thoại đẹp nhất lịch sử khoa học nhân loại bắt đầu ngay trên... chiếc giường ngủ của triết gia – nhà toán học Pháp René Descartes vào thế kỷ $\\text{XVII}$! Vốn có thể trạng yếu từ nhỏ, Descartes thường nằm trầm tư suy ngẫm trên giường mỗi sáng. Một hôm, ánh mắt ông cuốn theo chú ruồi đang bay vo ve lúc cao lúc thấp gần góc phòng. Descartes tự hỏi: *Làm sao ghi lại lên trang giấy vị trí chính xác của chú ruồi đang lơ lửng giữa không trung ở từng khoảnh khắc?* Nhìn ba mặt phẳng vuông góc nơi hai bức tường gặp trần nhà, ông chợt ngộ ra chân lý vĩ đại: chỉ cần đo ba khoảng cách vuông góc tới ba bức vách, mọi điểm vô hình trong không gian lập tức hóa thành bộ ba số thực $(x; y; z)$! **Hệ trục tọa độ trong không gian** ra đời từ đó!",
+        "tip": "Nhấn mạnh ý nghĩa cách mạng của Descartes: xây chiếc cầu nối liền Hình học không gian (điểm, đường, mặt) với Đại số (bộ ba số $(x; y; z)$), sau đó dẫn vào định nghĩa đầu tiên: *\"Cấu trúc chính xác của hệ trục $Oxyz$ với ba vectơ đơn vị $\\vec{i}, \\vec{j}, \\vec{k}$ được quy ước ra sao? Ta vào Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Hai cú lừa \"bay màu điểm số\": Quên thành phần thứ $3$ và tìm sai hình chiếu vuông góc lên trục $Oz$!",
+        "duration": "3 - 4 phút",
+        "props": "Ghi nhanh đề trắc nghiệm $10\\text{ giây}$ lên bảng: Cho $M(2; 3; 5)$, tìm hình chiếu của $M$ trên mặt phẳng $(Oxy)$ và trên trục $Oz$.",
+        "script": "Thầy có $2$ câu hỏi phản xạ $5\\text{ giây}$ từng đánh gục không ít sĩ tử thi Tốt nghiệp THPT vì chủ quan! Trong không gian $Oxyz$, cho điểm $M(2; 3; 5)$. **Câu $1$**: Hình chiếu vuông góc của $M$ xuống mặt sàn $(Oxy)$ có tọa độ là $(2; 3)$ — Đúng hay Sai? Nhiều bạn quen mặt phẳng lớp $10$ gật đầu ngay! Sai nhé: đã ở trong không gian $Oxyz$ thì **mọi điểm và vectơ bắt buộc có đủ $3$ tọa độ**, nằm trên sàn $(Oxy)$ tức cao độ bằng $0$, phải viết $(2; 3; 0)$! **Câu $2$** hiểm hơn: Thế hình chiếu vuông góc của $M(2; 3; 5)$ lên trục cao độ $Oz$ là $(2; 3; 0)$ hay $(0; 0; 5)$? Khối bạn cuống quýt xóa nhầm thành phần $z$, trong khi chiếu vuông góc lên trục nào thì giữ nguyên tọa độ tên trục đó! Vì sao lại thế?",
+        "tip": "Chỉ lại vào góc tường phòng học: gióng ngang từ viên phấn $M$ vào gờ góc tường thẳng đứng $Oz$ để cả lớp thấy tận mắt độ cao $z = 5$ giữ nguyên còn $x = y = 0$, rồi chuyển vào Mục 1: *\"Muốn nắm lòng gốc rễ các mặt phẳng tọa độ và bộ ba vectơ đơn vị $\\vec{i}, \\vec{j}, \\vec{k}$, ta vào Mục 1: Hệ trục tọa độ trong không gian!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Đài kiểm soát không lưu 3D ngăn máy bay va chạm & Mã lệnh \"G-code\" của máy in $3\\text{D}$ hiện đại",
+        "duration": "3 - 4 phút",
+        "props": "Ghi hai dữ liệu thực tế lên bảng: Tọa độ radar hai máy bay $A(12; 8; 10), B(12; 8; 11)$ và dòng lệnh máy in $3\\text{D}$ `G1 X120 Y85 Z42`.",
+        "script": "Hãy tưởng tượng các em đang trực trước màn hình radar Đài kiểm soát không lưu sân bay Nội Bài! Nếu màn hình chỉ có bản đồ phẳng $2\\text{D}$ như Google Maps, bất ngờ hai chấm sáng của hai chiếc Boeing chở $600$ hành khách tiến lại trùng khít nhau tại $(12; 8)$ — cả đài chỉ huy chắc chắn báo động khẩn cấp! Nhưng nhờ hệ tọa độ không gian $3\\text{D}$ (lấy đài radar làm gốc $O$, hướng Đông - Bắc - Độ cao làm $Ox, Oy, Oz$), kiểm soát viên hoàn toàn yên tâm vì máy bay $A$ đang ở $(12; 8; 10\\text{ km})$ còn máy bay $B$ ở $(12; 8; 11\\text{ km})$, chênh nhau an toàn đúng $1.000\\text{ m}$ độ cao! Từ đầu phun máy in $3\\text{D}$ chạy lệnh `X120 Y85 Z42`, robot phẫu thuật đến từng khối vuông trong game *Minecraft* đều vận hành trên hệ trục $Oxyz$ hôm nay!",
+        "tip": "Kết nối trực tiếp ví dụ Đài kiểm soát không lưu (trùng khớp tinh thần thực tiễn trong SGK Kết nối tri thức Bài $7$) để học sinh thấy tính cấp thiết của trục cao độ $Oz$, rồi dẫn vào bài: *\"Hệ quy chiếu $3$ chiều định vị bầu trời ấy được Toán học xây dựng chuẩn mực như thế nào? Ta mở Mục 1!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-08",
+    "grade": "Toán 12",
+    "chapter": "Chương II. Vectơ và hệ trục tọa độ trong không gian",
+    "lessonTitle": "Bài 8: Biểu thức tọa độ của các phép toán vectơ",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Cuộc đua \"Hình không gian cổ điển lớp 11 vs Tuyệt chiêu tọa độ lớp 12\": Giải xong trong $45\\text{ giây}$!",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh hình lập phương $ABCD.A'B'C'D'$ cạnh $1$ trên bảng, chấm trung điểm $M$ của $AB$ và trung điểm $N$ của $CC'$.",
+        "script": "Thầy mở màn bằng một cuộc so găng tốc độ cực thú vị! Trên bảng là hình lập phương $ABCD.A'B'C'D'$ cạnh $1$, với $M$ là trung điểm $AB$ và $N$ là trung điểm cạnh bên $CC'$. Đề yêu cầu: *\"Tính độ dài $MN$ và góc giữa hai đường chéo nhau $MN, AC'$\"*! Nếu giải bằng Hình học không gian thuần túy lớp $11$, các em phải vất vả dựng đường phụ song song, tìm hình chiếu, dùng chồng chất định lý Pythagore và định lý côsin — nhanh tay cũng mất $10\\text{ phút}$ mà rất dễ nhìn nhầm hình! Nhưng hôm nay, chỉ cần gắn gốc tọa độ $Oxyz$ vào đỉnh $A$, mọi nét vẽ phụ biến mất: $M, N, C'$ hóa thành các con số, và cả bài toán hóc búa được giải gọn bằng phép cộng - trừ - nhân lớp $6$ trong đúng $45\\text{ giây}$! Các em muốn sở hữu \"vũ khí tối thượng\" ấy không?",
+        "tip": "Ghi nhanh tọa độ $M\\left(\\frac{1}{2}; 0; 0\\right), N\\left(1; 1; \\frac{1}{2}\\right)$ ở góc bảng để hứa hẹn quay lại giải trọn vẹn bài toán này ở cuối tiết chỉ trong $3$ dòng, tạo động lực cực lớn trước khi vào Mục 1: *\"Bộ công thức biến hình học thành phép tính số học ấy bắt đầu ngay tại Mục 1: Biểu thức tọa độ của phép cộng, trừ, nhân một số với vectơ!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Giấc mơ \"Cỗ máy đại số hóa hình học\" của Descartes & Leibniz: Xóa bỏ nỗi ám ảnh kẻ thêm đường phụ!",
+        "duration": "4 phút",
+        "props": "Viết hai cột đối lập trên bảng: cột trái \"Trực giác kẻ đường phụ $\\perp, \\parallel$\" $\\longrightarrow$ cột phải \"Công thức số $x_1x_2 + y_1y_2 + z_1z_2$\".",
+        "script": "Trong các bức thư toán học thế kỷ $\\text{XVII}$, cả René Descartes và Gottfried Wilhelm Leibniz đều trăn trở trước một rào cản kéo dài hàng nghìn năm: Hình học cổ điển Hy Lạp rất đẹp nhưng lại đòi hỏi sự lóe sáng may rủi — đứng trước một khối chóp hay lăng trụ rối rắm, nếu không nghĩ ra cách \"kẻ thêm đường phụ thần sầu\" thì học trò giỏi cũng đành bó tay! Leibniz mơ ước tạo ra một *\"cỗ máy tư duy đại số\"* nơi mọi quan hệ vuông góc, độ dài, trung điểm, trọng tâm đều dịch thẳng sang phép tính con số rành mạch, để khi gặp bài khó ta chỉ cần mỉm cười ngồi xuống nói: *\"Calculemus — Nào, chúng ta hãy tính toán!\"*. Hôm nay, giấc mơ giải phóng hình học không gian ấy nằm trọn trong tay các em qua các biểu thức tọa độ!",
+        "tip": "Câu nói bất hủ *\"Calculemus! — Nào, chúng ta hãy tính toán!\"* của Leibniz truyền cảm hứng rất mạnh cho những học sinh từng \"sợ hình không gian lớp $11$\", giúp các em tự tin bước vào bài: *\"Hãy cùng lắp ráp cỗ máy tính toán tự động ấy từ những phép toán đầu tiên ở Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Hai cú sẩy chân kinh điển: Lấy \"đầu trừ cuối\" khi tính $\\overrightarrow{AB}$ và nhân vô hướng ra... một vectơ!",
+        "duration": "3 - 4 phút",
+        "props": "Viết hai lỗi sai \"kinh điển\" bằng phấn vàng lên bảng: $\\overrightarrow{AB} \\stackrel{?}{=} (x_A - x_B; \\dots)$ và $\\vec{a} \\cdot \\vec{b} \\stackrel{?}{=} (x_1x_2; y_1y_2; z_1z_2)$.",
+        "script": "Công thức bài hôm nay rất đẹp, nhưng lại ẩn chứa **hai cái bẫy tâm lý** lấy đi hàng vạn điểm số mỗi mùa thi! **Bẫy số $1$**: Cho $A(5; 2; 1)$ và $B(1; 4; -3)$, tính tọa độ $\\overrightarrow{AB}$. Vì chữ $A$ viết trước chữ $B$, tay ta rất hay phản bội não bộ mà lấy tọa độ $A$ trừ tọa độ $B$ ra $(4; -2; 4)$ — ngược dấu hoàn toàn với quy tắc vàng **\"Lấy điểm cuối trừ điểm đầu\"**! **Bẫy số $2$** còn hiểm hơn: Thấy cộng hai vectơ là cộng từng thành phần tạo ra vectơ mới, đến khi tính **tích vô hướng** của $\\vec{a} = (1; 2; 3)$ và $\\vec{b} = (4; 5; 6)$, nhiều bạn hồn nhiên ghi đáp số là bộ ba $(4; 10; 18)$! Sai bản chất nhé: \"vô hướng\" nghĩa là kết quả bắt buộc phải là **một con số thực duy nhất**! Tại sao lại là tổng $x_1x_2 + y_1y_2 + z_1z_2$?",
+        "tip": "Gạch chéo thật dứt khoát cặp ngoặc tròn sai $(x_1x_2; y_1y_2; z_1z_2)$ để tạo ấn tượng thị giác không thể quên về chữ \"vô hướng = con số\", rồi dẫn thẳng vào mạch chứng minh của SGK: *\"Để hiểu tận gốc từ đâu sinh ra bộ công thức chuẩn xác ấy nhờ $\\vec{i}, \\vec{j}, \\vec{k}$, ta vào ngay Mục 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Thuật toán đổ bóng ánh sáng $\\vec{n} \\cdot \\vec{l}$ trong Engine Game $3\\text{D}$ (Unreal / Unity) & Kỹ xảo Pixar",
+        "duration": "4 phút",
+        "props": "Phác nhanh một mặt đa giác nhỏ trên nhân vật $3\\text{D}$ có vectơ pháp tuyến $\\vec{n}$ và tia sáng mặt trời chiếu tới theo vectơ $\\vec{l}$.",
+        "script": "Khi chơi game đồ họa $3\\text{D}$ hay xem phim hoạt hình Pixar, các em có tự hỏi làm sao card đồ họa GPU biết chính xác gò má nhân vật phải rực sáng dưới nắng, phần cằm tối mờ, còn sau lưng đổ bóng đen — tính cho hàng triệu tam giác suốt $60$ khung hình mỗi giây? Bí mật triệu USD của mọi kỹ sư đồ họa gói gọn trong đúng hàm **tích vô hướng tọa độ** `dot(n, l)` tính độ sáng $\\max(0,\\, x_1x_2 + y_1y_2 + z_1z_2)$! Tại mỗi mảnh bề mặt có vectơ pháp tuyến đơn vị $\\vec{n} = (x_1; y_1; z_1)$ và hướng tia sáng $\\vec{l} = (x_2; y_2; z_2)$. Vì $|\\vec{n}| = |\\vec{l}| = 1$ nên phép tính $x_1x_2 + y_1y_2 + z_1z_2$ cho ra ngay $\\cos(\\vec{n}, \\vec{l})$ chỉ trong một xung nhịp chip mà chẳng cần thước đo góc nào! Cùng thầy mở khóa bộ phép toán quyền năng đứng sau thế giới $3\\text{D}$ này nhé!",
+        "tip": "Học sinh yêu thích công nghệ và lập trình cực kỳ hào hứng khi thấy công thức sách giáo khoa chính là hàm `Vector3.Dot` chạy hàng tỉ lần mỗi giây trong GPU máy tính; từ đó chốt vào đầu bài: *\"Nền tảng của toàn bộ hệ thống tính toán đồ họa $3\\text{D}$ ấy bắt đầu từ Mục 1: Biểu thức tọa độ của phép cộng, trừ và nhân vectơ với một số!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-09",
+    "grade": "Toán 12",
+    "chapter": "Chương III. Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm",
+    "lessonTitle": "Bài 9: Khoảng biến thiên và khoảng tứ phân vị",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Tình huống \"Xách vali đi du lịch nhầm\": Hai thành phố cùng nhiệt độ trung bình $24^\\circ\\text{C}$ nhưng một nơi đóng băng!",
+        "duration": "4 phút",
+        "props": "Kẻ nhanh bảng tần số ghép nhóm nhiệt độ $365$ ngày của hai thành phố $A$ (tập trung ở $[20; 28)$) và $B$ (trải rộng từ $[0; 10)$ đến $[38; 48)$).",
+        "script": "Giả sử kỳ nghỉ tới cả lớp chọn đi du lịch ở thành phố $A$ hoặc $B$. Cẩm nang du lịch chỉ ghi đúng một dòng: *\"Nhiệt độ trung bình năm của cả hai nơi đều lý tưởng: $\\overline{x} = 24^\\circ\\text{C}$!\"*. Tin lời số trung bình, một bạn chỉ mang áo sơ mi mỏng bay tới thành phố $B$ — và lập tức run cầm cập giữa trời tuyết $2^\\circ\\text{C}$ mùa đông, hoặc cháy nắng $45^\\circ\\text{C}$ mùa hè! Nhìn bảng ghép nhóm nhiệt độ trên bảng kìa: thành phố $A$ ôn hòa nằm gọn trong $[20; 24)$ và $[24; 28)$, còn thành phố $B$ giằng xé dữ dội từ nhóm $[0; 10)$ tới tận $[38; 48)$! Giống câu chuyện *\"chết đuối ở con sông có độ sâu trung bình $1\\text{ m}$\"*, rõ ràng số trung bình là chưa đủ! Ta cần thước đo nào để định lượng **độ phân tán** của bảng số liệu ghép nhóm?",
+        "tip": "Đối chiếu trực diện hai bảng ghép nhóm có cùng trung bình $\\overline{x}$ nhưng biên độ trải rộng hoàn toàn trái ngược để học sinh thấy nhu cầu tất yếu của Chương III, rồi dẫn thẳng vào Mục 1 SGK: *\"Hai thước đo độ phân tán đầu tiên cho bảng ghép nhóm sẽ xuất hiện hôm nay — mở đầu là Mục 1: Khoảng biến thiên!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Phát kiến \"Tứ phân vị\" năm $1882$ của Francis Galton: Chặt bỏ hai rìa nhiễu loạn để bảo vệ vùng lõi $50\\%$!",
+        "duration": "4 phút",
+        "props": "Vẽ một dải băng dữ liệu từ $0\\%$ đến $100\\%$, tô màu nổi bật khúc giữa từ $Q_1$ ($25\\%$) đến $Q_3$ ($75\\%$) trên bảng.",
+        "script": "Cuối thế kỷ $\\text{XIX}$, nhà bác học Anh Francis Galton khảo sát chiều cao của hơn $9.000$ người tại triển lãm London dưới dạng bảng tần số ghép nhóm. Ban đầu, để đo độ chênh lệch của đám đông, người ta chỉ lấy cực đại trừ cực tiểu — tức **khoảng biến thiên** $R$. Nhưng Galton sớm nhận ra một tử huyệt: chỉ cần trong $9.000$ người tình cờ xuất hiện $1$ diễn viên xiếc khổng lồ cao $2,35\\text{ m}$ hoặc $1$ dòng ghi chép nhầm, chỉ số $R$ lập tức phình to méo mó dù $8.999$ người còn lại hoàn toàn bình thường! Năm $1882$, Galton nảy ra ý tưởng thiên tài: cắt bỏ $25\\%$ đuôi thấp nhất và $25\\%$ đuôi cao nhất chứa đầy nhiễu loạn, chỉ đo độ rộng **vùng lõi $50\\%$ trung tâm** từ $Q_1$ đến $Q_3$! Đó chính là sự khai sinh của **Khoảng tứ phân vị** $\\Delta_Q = Q_3 - Q_1$!",
+        "tip": "Hình ảnh \"cắt hai rìa cực đoan $25\\%$ để giữ trái tim dữ liệu $50\\%$ ở giữa\" giúp học sinh hiểu ngay bản chất ưu việt của $\\Delta_Q$ so với $R$ mà không cần học vẹt lý thuyết, sau đó chốt vào đầu bài: *\"Ta sẽ lần lượt làm chủ cả hai thước đo lịch sử ấy cho mẫu ghép nhóm — bắt đầu từ Mục 1: Khoảng biến thiên!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú lừa \"Biên độ lương $190\\text{ triệu}$\" khi xin việc & Bẫy tính $R$ khi không biết số lớn nhất thật sự trong nhóm!",
+        "duration": "4 phút",
+        "props": "Ghi bảng ghép nhóm lương của $100$ nhân viên: $99$ người ở nhóm $[10; 15), [15; 20)$ và đúng $1$ Sếp tổng ở nhóm $[195; 200)$ (triệu đồng).",
+        "script": "Cả lớp tỉnh táo bắt bài mẩu tin tuyển dụng \"hào nhoáng\" này nhé! Một công ty quảng cáo: *\"Thu nhập nhân viên trải rộng từ $10$ đến $200\\text{ triệu đồng/tháng}$, khoảng biến thiên đạt $R = 190\\text{ triệu}$!\"*. Nhưng khi mở bảng tần số ghép nhóm của $100$ nhân sự ra xem: có tới $99$ người nằm chụm ở hai nhóm đầu $[10; 15)$ và $[15; 20)$, các nhóm giữa bằng $0$, và có duy nhất **$1$ Tổng giám đốc** ở nhóm $[195; 200)$! Một giá trị ngoại lai duy nhất đã thổi phồng khoảng biến thiên $R$ gấp gần $20$ lần thực tế số đông! Kèm thêm một bẫy kỹ thuật: nếu bảng ghép nhóm chỉ ghi nhóm đầu $[10; 15)$ và nhóm cuối $[25; 30)$ mà không có danh sách lẻ từng người, ta lấy đâu ra $x_{\\max}, x_{\\min}$ để trừ nhau? Toán học quy ước xử lý thế nào?",
+        "tip": "Chỉ rõ cách quy ước lấy đầu mút phải nhóm cuối trừ đầu mút trái nhóm đầu $R = a_{k+1} - a_1$ cho bảng ghép nhóm và vì sao phải dùng thêm $\\Delta_Q$ để trị \"sếp tổng ngoại lai\", rồi dẫn thẳng vào bài: *\"Câu trả lời chuẩn xác nằm ngay tại Chương III - Bài 9, Mục 1: Khoảng biến thiên!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Phân tích phổ điểm thi Tốt nghiệp THPT của $1\\text{ triệu}$ thí sinh & Thuật toán lọc nhiễu cảm biến xe tự lái",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ nhanh biểu đồ cột phổ điểm môn Toán ghép theo các nửa khoảng $[0; 1), [1; 2), \\dots, [9; 10]$ trên bảng.",
+        "script": "Chỉ vài tháng nữa thôi, chính các em sẽ bước vào kỳ thi Tốt nghiệp THPT cùng hơn **$1\\text{ triệu}$ thí sinh**! Đêm công bố điểm, Bộ Giáo dục và báo chí đều xuất bản bảng ghép nhóm điểm Toán theo các nửa khoảng $[0; 1), [1; 2), \\dots, [9; 10]$. Các chuyên gia khảo thí đánh giá đề thi phân hóa tốt hay chụm điểm bằng cách nào? Họ không thể nhìn khoảng biến thiên $R = 10 - 0 = 10$ — vì năm nào giữa triệu bài thi chẳng có bài điểm $0$ và bài điểm $10$! Thay vào đó, máy tính nội suy ngay $Q_1, Q_3$ trên bảng ghép nhóm để tính **khoảng tứ phân vị** $\\Delta_Q = Q_3 - Q_1$, đo chính xác độ trải điểm của $500.000$ thí sinh tốp giữa! Thậm chí cảm biến LiDAR trên xe tự lái cũng dùng đúng $\\Delta_Q$ này để lọc bỏ tia phản xạ nhiễu do hạt mưa!",
+        "tip": "Gắn bài học với chính phổ điểm thi Tốt nghiệp THPT sắp tới của học sinh lớp $12$ luôn tạo sự tập trung tuyệt đối; từ đó giáo viên mở bài đầy hứng khởi: *\"Hôm nay chính các em sẽ tự tay đọc vị bảng số liệu ghép nhóm như một chuyên gia dữ liệu thực thụ — ta vào Mục 1: Khoảng biến thiên!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-10",
+    "grade": "Toán 12",
+    "chapter": "Chương III. Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm",
+    "lessonTitle": "Bài 10: Phương sai và độ lệch chuẩn",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách hai dây chuyền đóng gói cà phê: Trung bình bằng nhau nhưng bạn chọn mua lô hàng nào?",
+        "duration": "4 phút",
+        "props": "Bảng phụ (hoặc kẻ nhanh trên bảng) khối lượng $50$ gói cà phê ghép thành $5$ nhóm từ $[195; 197)$ đến $[203; 205)$ của hai dây chuyền $A$ và $B$.",
+        "script": "Giả sử các em là Giám đốc chất lượng của nhà máy cà phê xuất khẩu loại $200\\text{ g}$ mỗi gói. Trên bảng thầy có bảng thống kê ghép nhóm khối lượng $50$ gói lấy ngẫu nhiên từ hai dây chuyền $A$ và $B$ theo $5$ khoảng từ $[195; 197)$ đến $[203; 205)$. Điều thú vị là cả hai dây chuyền đều có khối lượng trung bình bằng đúng $\\bar{x} = 200\\text{ g}$, thậm chí khoảng biến thiên đều từ $195\\text{ g}$ đến $205\\text{ g}$! Nhưng nhìn kĩ tần số nhé: ở dây chuyền $A$, tới $40$ gói tụ tập sát nhóm giữa $[199; 201)$; còn ở dây chuyền $B$, các gói lại dạt mạnh ra hai đầu $[195; 197)$ và $[203; 205)$. Theo các em, dây chuyền nào hoạt động phập phù hơn? Và khi dữ liệu đã ghép thành từng khoảng, không còn số liệu lẻ, ta lấy giá trị nào đại diện cho mỗi nhóm để đo độ phân tán quanh $\\bar{x}$?",
+        "tip": "Khoanh phấn màu vào tần số tập trung ở giữa của dây chuyền $A$ đối lập với hai rìa của dây chuyền $B$ để học sinh nảy ra ý tưởng dùng trung điểm $c_i$ của mỗi nhóm, rồi dẫn thẳng vào Mục 1 SGK: *\"Cách chọn giá trị đại diện $c_i$ để định lượng độ lệch quanh số trung bình chính là Phương sai và độ lệch chuẩn của mẫu số liệu ghép nhóm — ta vào Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Nghịch lý dòng sông sâu trung bình $1,2\\text{ m}$ và cuộc cách mạng \"Độ lệch chuẩn\" của Karl Pearson",
+        "duration": "4 phút",
+        "props": "Phác nhanh mặt cắt lòng sông chỗ nông $0,4\\text{ m}$ nhưng giữa sông hõm sâu $2,4\\text{ m}$ cùng mốc chiều cao người $1,7\\text{ m}$.",
+        "script": "Trong lịch sử thống kê có một giai thoại kinh điển: Một nhà thống kê cao $1,70\\text{ m}$ tự tin lội qua con sông có biển báo \"độ sâu trung bình $\\bar{x} = 1,20\\text{ m}$\" và... suýt chết đuối ở hố trũng sâu $2,40\\text{ m}$ giữa dòng! Con số trung bình rõ ràng đã che giấu sự biến động nguy hiểm của dữ liệu. Cuối thế kỷ XIX, khi nghiên cứu sinh trắc học hàng nghìn cá thể ghép theo nhóm kích thước, nhà toán học Anh Karl Pearson muốn tính độ lệch trung bình khỏi $\\bar{x}$. Nhưng nếu cộng trực tiếp các độ lệch $(c_i - \\bar{x})$ thì phần dương và phần âm luôn tự triệt tiêu sạch về $0$! Năm $1894$, Pearson giải quyết triệt để bằng cách bình phương mọi độ lệch để khử dấu âm, rồi khai căn bậc hai trả lại đúng đơn vị gốc — khai sinh thuật ngữ **Độ lệch chuẩn** (*Standard Deviation*) nổi tiếng toàn cầu!",
+        "tip": "Nhấn mạnh chi tiết lịch sử \"bình phương để khử dấu âm rồi khai căn để trả lại đơn vị gốc\" giúp học sinh hiểu tận gốc cấu trúc công thức, sau đó chuyển mượt: *\"Để xem ý tưởng của Karl Pearson được viết thành công thức toán học cho mẫu số liệu ghép nhóm như thế nào, thầy trò ta mở ngay Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Ba cú bẫy chết người khi tính phương sai ghép nhóm: Chia cho số nhóm $k$, đơn vị \"$\\text{s}^2$\" và ngộ nhận giá trị đúng!",
+        "duration": "3 - 4 phút",
+        "props": "Viết to lên bảng câu hỏi tranh luận: \"Có $100$ học sinh chia làm $5$ nhóm thời gian tự học, tính phương sai $s^2$ ta chia cho $5$ hay chia cho $100$?\".",
+        "script": "Trước khi chạm vào công thức mới, thầy thả ba chiếc \"bẫy ngầm\" xem tổ nào tỉnh táo nhất nhé! Khảo sát thời gian chạy cự ly ngắn (đơn vị: giây, ký hiệu $\\text{s}$) của $100$ vận động viên được ghép thành $5$ nhóm. Bẫy thứ nhất: Khi tính trung bình các bình phương độ lệch để tìm phương sai $s^2$, một bạn thấy bảng có $5$ cột nhóm liền đem chia cho $5$ thay vì chia cho $100$ — đúng hay sai? Bẫy thứ hai: Giả sử tính ra phương sai $s^2 = 4$, đơn vị của $s^2$ lúc này là \"$4\\text{ s}$\" hay \"$4\\text{ s}^2$\" (giây bình phương) nghe cực kỳ lạ lẫm ngoài đời thực? Và bẫy thứ ba: Phương sai tính từ bảng ghép nhóm có bằng **chính xác tuyệt đối** phương sai của $100$ số liệu gốc ban đầu không, hay chỉ là xấp xỉ? Cả lớp thảo luận nhanh $30$ giây rồi phản biện nào!",
+        "tip": "Gỡ nhanh từng bẫy: phải chia cho cỡ mẫu $n = 100$, đơn vị bình phương buộc ta phải lấy căn $s = \\sqrt{s^2}$, và dùng giá trị đại diện $c_i$ nên $s^2, s$ là giá trị xấp xỉ; rồi chốt vào bài: *\"Để không bao giờ sập ba cái bẫy này trong phòng thi, ta xây dựng chuẩn xác định nghĩa và công thức tại Mục 1: Phương sai và độ lệch chuẩn!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Từ dây chuyền pin xe điện đến Phố Wall: Đo lường rủi ro cổ phiếu và kiểm soát chất lượng công nghiệp",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh biểu đồ hai mã cổ phiếu có cùng kỳ vọng lãi $12\\%$ mỗi năm: mã $X$ đi êm đềm, mã $Y$ giật sóng dữ dội.",
+        "script": "Các em có biết trên thị trường chứng khoán hiện đại, hai mã cổ phiếu $X$ và $Y$ cùng mang lại mức sinh lời trung bình $12\\%$ một năm nhưng các quỹ đầu tư AI lại định giá rủi ro của chúng khác một trời một vực không? Bí quyết đoạt giải Nobel Kinh tế của Harry Markowitz nằm ở chỗ: trong tài chính định lượng, **rủi ro** không phải cảm tính mà được đo trực tiếp bằng **độ lệch chuẩn** $s$ của biên độ lợi nhuận ghép nhóm! Cùng nguyên lý đó, trong nhà máy sản xuất pin Lithium-ion cho xe điện, hàng vạn viên pin thành phẩm được phân nhóm theo dung lượng. Nếu độ lệch chuẩn $s$ vượt ngưỡng cho phép, chỉ vài viên pin lệch chuẩn cũng khiến cả khối pin nóng bất thường và giảm tuổi thọ! Hôm nay, chúng ta sẽ làm chủ chính công cụ thống kê quyền năng ấy!",
+        "tip": "Kết nối ý nghĩa thực tế \"độ lệch chuẩn $s$ càng nhỏ thì dây chuyền càng đồng đều, đầu tư càng ít rủi ro\" với câu hỏi mở đầu SGK, rồi dẫn vào bài: *\"Vậy công thức tính $s^2$ và $s$ cho bảng tần số ghép nhóm vận hành cụ thể ra sao? Thầy trò mình vào ngay Bài 10!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-11",
+    "grade": "Toán 12",
+    "chapter": "Chương IV. Nguyên hàm và tích phân",
+    "lessonTitle": "Bài 11: Nguyên hàm",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách \"Chiếc công-tơ-mét bị dán kín ODO\": Biết vận tốc tức thời, khôi phục quãng đường thế nào?",
+        "duration": "4 phút",
+        "props": "Vẽ mặt đồng hồ xe máy trên bảng: kim tốc độ chỉ $v(t) = 2t\\text{ (m/s)}$, còn ô hiển thị vị trí $s(t)$ bị dán giấy nhớ che kín.",
+        "script": "Các em nhìn lên mặt đồng hồ xe máy đặc biệt trên bảng: ô báo vị trí $s(t)$ đã bị thầy dán giấy che kín, chỉ còn kim vận tốc hoạt động và cho biết tại mỗi thời điểm $t$ giây, vận tốc tức thời là $v(t) = 2t\\text{ (m/s)}$. Năm lớp 11, bài toán đi xuôi quá quen thuộc: biết vị trí $s(t)$, lấy đạo hàm $s'(t)$ là ra vận tốc $v(t)$. Hôm nay thầy lật ngược bài toán lại: Biết $s'(t) = 2t$, đố cả lớp lột miếng giấy che ra để khôi phục hàm vị trí $s(t)$! Bạn bàn đầu đoán $s(t) = t^2$; bạn bàn cuối bảo xe xuất phát cách cổng trường $5\\text{ m}$ nên $s(t) = t^2 + 5$; bạn khác bảo $t^2 + 100$! Kiểm tra đạo hàm thì tất cả đều ra đúng $2t$! Tại sao đi xuôi chỉ có một đạo hàm, mà đi ngược lại mọc ra cả một \"đại gia đình\" hàm số?",
+        "tip": "Ghi dọc ba đáp án $t^2$, $t^2 + 5$, $t^2 + 100$ trên bảng rồi lấy đạo hàm mũi tên chụm về chung $2t$ để học sinh tự ngộ ra vai trò của hằng số $C$, rồi chuyển mượt: *\"Phép toán lội ngược dòng đạo hàm để tìm lại cả họ hàm số gốc kèm hằng số $C$ ấy mang tên Nguyên hàm — ta mở Mục 1: Nguyên hàm của một hàm số!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Dấu chân trên tuyết, cuộc chiến Newton – Leibniz và bí ẩn ký hiệu chữ $S$ kéo dài $\\int$",
+        "duration": "4 phút",
+        "props": "Viết ký hiệu cổ $\\int f(x)\\,\\mathrm{d}x$ thật lớn, nghệ thuật như nét bút lông thế kỷ XVII ở chính giữa bảng.",
+        "script": "Hãy tưởng tượng sáng mùa đông thức dậy, thám tử Sherlock Holmes thấy hàng dấu chân in trên tuyết. Nhìn độ sải bước và độ lún tại mỗi thời điểm, ông tính được ngay vận tốc chạy của kẻ trộm — đó là phép **vi phân** (đạo hàm). Nhưng muốn dựng lại toàn bộ hành trình kẻ trộm đi từ đâu tới đâu dựa trên vận tốc ấy, nhân loại đã phải chờ tới cuối thế kỷ XVII với hai bộ óc vĩ đại độc lập nhau: Isaac Newton ở Anh và Gottfried Leibniz ở Đức! Ngày $29/10/1675$, trong bản thảo viết tay dưới ánh nến, Leibniz lần đầu tiên kéo dài chữ cái $S$ đầu của từ Latinh *Summa* thành ký hiệu thanh mảnh $\\int$ ghép với vi phân $\\mathrm{d}x$ để chỉ phép toán ngược của đạo hàm! Ký hiệu $\\int f(x)\\,\\mathrm{d}x$ các em viết hôm nay chính là di sản $350$ năm tuổi mở ra kỷ nguyên Giải tích hiện đại!",
+        "tip": "Vừa kể vừa tô đậm nét uốn chữ $S$ thành dấu $\\int$ để học sinh không còn thấy ký hiệu mới xa lạ mà hiểu rõ nguồn gốc lịch sử của nó, rồi dẫn vào bài: *\"Hàm số $F(x)$ tìm được từ bài toán ngược của Newton và Leibniz được định nghĩa chặt chẽ ra sao? Thầy trò ta vào ngay Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Màn ảo thuật chứng minh \"$0 = 1$\" làm cả lớp sững sờ và cú bẫy kinh điển bỏ quên hằng số $+C$!",
+        "duration": "4 phút",
+        "props": "Viết song song hai hàm số $F_1(x) = \\sin^2 x$ và $F_2(x) = -\\cos^2 x$ lên bảng để gài bẫy tranh luận.",
+        "script": "Cả lớp nhìn kĩ màn \"ảo thuật Toán học\" trên bảng xem thầy đánh tráo ở dòng nào nhé! Xét hai hàm số $F_1(x) = \\sin^2 x$ và $F_2(x) = -\\cos^2 x$. Ta lấy đạo hàm kiểm tra nào: $(\\sin^2 x)' = 2\\sin x \\cos x = \\sin 2x$; còn $(-\\cos^2 x)' = -2\\cos x(-\\sin x) = \\sin 2x$! Cả hai cùng có đạo hàm bằng đúng $\\sin 2x$. Một bạn lập luận rất \"hợp lý\": Vì cả $F_1(x)$ và $F_2(x)$ đều là kết quả đi ngược đạo hàm của $\\sin 2x$, nên chắc chắn chúng phải bằng nhau: $\\sin^2 x = -\\cos^2 x \\Leftrightarrow \\sin^2 x + \\cos^2 x = 0 \\Leftrightarrow 1 = 0$! Ơ kìa, hằng đẳng thức lượng giác sụp đổ sao?! Ai phát hiện ra \"kẻ tàng hình\" đã bị phép đạo hàm xóa sạch dấu vết khiến $1$ biến thành $0$? Chính việc quên hằng số $+C$ sẽ khiến các em mất điểm oan đấy!",
+        "tip": "Để học sinh reo lên khi phát hiện $\\sin^2 x - (-\\cos^2 x) = 1$ chính là hằng số $C = 1$ bị đạo hàm biến thành $0$, khắc sâu phản xạ \"họ nguyên hàm phải có $+C$\", rồi chốt vào Mục 1 SGK: *\"Tại sao hai nguyên hàm bất kỳ của cùng một hàm số trên khoảng $K$ chỉ sai khác nhau một hằng số $C$? Ta vào Định nghĩa và Định lí 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Tàu ngầm hạt nhân dưới đáy đại dương & Xe tự hành trong hầm núi định vị thế nào khi mất sạch GPS?",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ sơ đồ chuỗi chip dẫn đường quán tính: Cảm biến gia tốc $a(t) \\to v(t) \\to s(t)$ bằng hai lần lấy nguyên hàm trên bảng.",
+        "script": "Khi tàu ngầm lặn sâu $300\\text{ m}$ dưới mặt biển hay xe ô tô tự hành lao vào hầm Hải Vân dài hơn $6\\text{ km}$, toàn bộ tín hiệu vệ tinh GPS lập tức tắt ngúm! Vậy máy tính trên tàu làm cách nào vẫn biết chính xác mình đang ở tọa độ nào từng giây một? Bí mật nằm ở **Hệ thống dẫn đường quán tính INS** (*Inertial Navigation System*): bên trong con chip có cảm biến gia tốc kế liên tục đo gia tốc $a(t)$. Vì $a(t) = v'(t)$ và $v(t) = s'(t)$, vi xử lý phải thực hiện liên tiếp hai phép **nguyên hàm**: từ $a(t)$ khôi phục vận tốc $v(t)$, rồi từ $v(t)$ khôi phục vị trí $s(t)$! Đặc biệt, nếu trước khi lặn tàu không nạp chuẩn tọa độ xuất phát ban đầu để khóa chặt hằng số $+C$, tàu ngầm sẽ trôi lệch hàng chục kilômét và đâm vào núi ngầm ngay!",
+        "tip": "Liên hệ chuỗi $s(t) \\to v(t) \\to a(t)$ bằng đạo hàm của Vật lý với chuỗi ngược lại bằng nguyên hàm kèm điều kiện đầu tìm $C$, rồi dẫn thẳng vào đầu Bài 11: *\"Chìa khóa toán học đứng sau mọi hệ thống dẫn đường quán tính ấy chính là khái niệm Nguyên hàm — chúng ta bắt đầu Mục 1!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-12",
+    "grade": "Toán 12",
+    "chapter": "Chương IV. Nguyên hàm và tích phân",
+    "lessonTitle": "Bài 12: Tích phân",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thí nghiệm xấp thẻ giấy trên bảng: Đo diện tích mảnh đất ven sông uốn lượn chỉ bằng các hình chữ nhật!",
+        "duration": "4 phút",
+        "props": "Một tấm bìa cắt hình thang cong dưới parabol gắn nam châm lên bảng và các dải bìa hình chữ nhật rộng bằng nhau.",
+        "script": "Trên bảng thầy gắn một mô hình mảnh đất ven sông: ba cạnh là đoạn thẳng vuông góc rất đẹp, nhưng cạnh bờ sông phía trên lại uốn cong mềm mại theo hàm số $y = f(x)$ từ mốc $x = a$ đến $x = b$. Mọi công thức diện tích tam giác, hình thang thời cấp hai đều bó tay vì cạnh trên bị cong! Thầy đố cả lớp dùng chính những dải giấy hình chữ nhật phẳng phiu trên tay thầy để đo diện tích mảnh đất này. Nếu thầy chia đáy $[a; b]$ thành $4$ phần và ghép $4$ cột chữ nhật lên, phần mép trên vẫn lồi lõm hình bậc thang sai số khá lớn. Vậy nếu thầy chẻ nhỏ thành $20$ cột, $1.000$ cột, rồi cho số cột $n \\to +\\infty$ mảnh như sợi tơ thì sao? Những bậc thang răng cưa biến mất, ôm khít lấy đường cong một cách hoàn hảo!",
+        "tip": "Đặt trực tiếp $4$ dải chữ nhật lên hình thang cong rồi vẽ thêm vạch chia đôi liên tiếp để học sinh thấy trực quan giới hạn diện tích $S$, sau đó chuyển thẳng vào Mục 1a SGK: *\"Hình phẳng đặc biệt vừa xuất hiện gọi là hình thang cong, và giới hạn tổng diện tích các dải chữ nhật ấy dẫn ta tới Khái niệm tích phân — mời cả lớp mở Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Cây cầu thế kỷ Newton – Leibniz: Biến phép cộng vô hạn lát cắt thành phép trừ vỏn vẹn hai con số $F(b) - F(a)$!",
+        "duration": "4 - 5 phút",
+        "props": "Vẽ đối xứng hai bên bảng: Bên trái là Archimedes cộng hàng trăm mảnh nhỏ; bên phải là biểu thức gọn ghẽ $F(b) - F(a)$.",
+        "script": "Hơn $2.200$ năm trước, thiên tài Archimedes xứ Syracuse đã dùng \"phương pháp vét cạn\" chia nhỏ hình parabol thành vô hạn mảnh để tính diện tích — một kỳ công tốn hàng tuần lễ tính toán cực nhọc cho mỗi hình riêng lẻ! Suốt gần hai thiên niên kỷ, nhân loại tin rằng bài toán vẽ tiếp tuyến (đạo hàm) và bài toán tính diện tích hình cong là hai ốc đảo xa lạ chẳng hề liên quan. Cho đến cuối thế kỷ XVII, Isaac Newton và Gottfried Leibniz đã bắc một cây cầu kỳ diệu chấn động lịch sử Toán học: Thay vì phải cộng giới hạn hàng triệu hình chữ nhật hẹp, ta chỉ cần tìm một nguyên hàm $F(x)$ của $f(x)$ rồi lấy giá trị đầu mút cuối trừ đầu mút đầu $F(b) - F(a)$! Đáng kinh ngạc hơn, mọi hằng số $+C$ đều tự động triệt tiêu sạch: $(F(b) + C) - (F(a) + C) = F(b) - F(a)$!",
+        "tip": "Viết rõ phép trừ $(F(b) + C) - (F(a) + C)$ rồi gạch chéo hai chữ $C$ trên bảng để học sinh vỡ òa vì sao tích phân không phụ thuộc cách chọn nguyên hàm, rồi dẫn vào bài: *\"Định lí cơ bản nối liền diện tích hình thang cong với nguyên hàm ấy được xây dựng như thế nào? Ta vào Mục 1: Khái niệm tích phân!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Chiếc drone bay suốt $4$ giây mà tích phân vận tốc bằng $0$?! Cú lừa \"Tích phân lúc nào cũng dương\"",
+        "duration": "4 phút",
+        "props": "Vẽ trục tọa độ thẳng đứng và đồ thị vận tốc $v(t) = 4 - 2t$ cắt trục hoành tại $t = 2$ trên đoạn $[0; 4]$.",
+        "script": "Nhiều bạn vừa nghe tích phân xuất phát từ bài toán diện tích hình thang cong liền đinh ninh trong đầu: *\"Đã là diện tích thì tích phân $\\int_a^b f(x)\\,\\mathrm{d}x$ lúc nào cũng phải ra số dương!\"* Cẩn thận sập bẫy lớn nhé! Hãy xét một chiếc flycam bay thẳng đứng theo vận tốc $v(t) = 4 - 2t\\text{ (m/s)}$ từ $t = 0$ đến $t = 4$ giây. Một nguyên hàm của $4 - 2t$ là $F(t) = 4t - t^2$. Khi lấy $F(4) - F(0)$, kết quả ra tròn trĩnh số $0$! Thậm chí xét từ $t = 2$ đến $t = 4$, kết quả còn ra $-4$ âm hẳn hoi! Ủa, chiếc flycam quay cánh quạt vù vù suốt $4$ giây, rõ ràng đi lên $4\\text{ m}$ rồi lùi xuống $4\\text{ m}$ tổng quãng đường $8\\text{ m}$, sao tích phân lại báo bằng $0$? Sự khác biệt sinh tử giữa **độ dịch chuyển** và **quãng đường** nằm ở đâu?",
+        "tip": "Tô phấn xanh tam giác phía trên trục hoành ($+4$) và phấn đỏ tam giác phía dưới trục hoành ($-4$) để học sinh phân biệt rạch ròi tích phân có dấu với diện tích/quãng đường có trị tuyệt đối, rồi chốt vào bài: *\"Để nắm thật chắc bản chất định nghĩa $\\int_a^b f(x)\\,\\mathrm{d}x$ với hàm $f(x)$ bất kỳ âm hay dương, thầy trò ta vào ngay Mục 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Từ công tơ điện tử EVN trong nhà bạn đến chỉ số sống còn $\\text{AUC}$ định liều thuốc kháng sinh trong Y học",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh đường cong nồng độ thuốc trong máu $C(t)$ tăng vọt sau khi tiêm rồi giảm dần trong $24$ giờ.",
+        "script": "Tích phân không hề nằm yên trong sách vở mà đang âm thầm vận hành ngay trong ngôi nhà và cơ thể các em! Mỗi tối gia đình em bật điều hòa, bếp từ, bình nóng lạnh làm công suất tiêu thụ điện $P(t)$ nhảy múa liên tục từng giây; chiếc công tơ điện tử thông minh đầu ngõ chính là một máy tính **tích phân** $\\int_{t_1}^{t_2} P(t)\\,\\mathrm{d}t$ để chốt ra số chữ điện $\\text{kWh}$ cuối tháng! Trong Y học lâm sàng còn gay cấn hơn: khi tiêm thuốc đặc trị cho bệnh nhân, nồng độ thuốc trong máu $C(t)$ tăng lên đỉnh rồi đào thải dần. Các bác sĩ dược động học bắt buộc phải tính tích phân $\\int_0^{24} C(t)\\,\\mathrm{d}t$ — gọi là chỉ số **$\\text{AUC}$** (*Area Under the Curve*) — để đảm bảo tổng lượng thuốc tiếp xúc đủ tiêu diệt vi khuẩn mà không vượt ngưỡng gây suy thận!",
+        "tip": "Nhấn mạnh quy luật vàng của khoa học \"khi đại lượng thay đổi liên tục theo thời gian, phép nhân thông thường phải nhường chỗ cho phép tích phân\", rồi chuyển mượt: *\"Công cụ toán học vạn năng tính tổng tích lũy liên tục ấy bắt đầu từ bài toán diện tích hình thang cong — ta mở Bài 12: Tích phân!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-13",
+    "grade": "Toán 12",
+    "chapter": "Chương IV. Nguyên hàm và tích phân",
+    "lessonTitle": "Bài 13: Ứng dụng hình học của tích phân",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Màn biến hóa $360^\\circ$ trên bục giảng: Từ mảnh bìa phẳng xoay vút thành chiếc bình gốm Bát Tràng!",
+        "duration": "4 phút",
+        "props": "Một mảnh bìa cứng cắt theo đường cong dáng bình gốm dán cố định vào thân cây bút bi (hoặc chiếc đèn lồng giấy xếp mở tròn $360^\\circ$).",
+        "script": "Cả lớp hướng mắt lên đạo cụ nhỏ trên tay thầy nhé! Lúc đứng yên, mảnh bìa gắn dọc thân cây bút này chỉ là một hình phẳng hai chiều giới hạn bởi đường cong $y = f(x)$ và trục bút $Ox$. Nhưng bây giờ thầy đặt thân bút giữa hai lòng bàn tay và vê tròn thật nhanh $360^\\circ$ — nhìn kìa, trước mắt chúng ta vừa hiện lên không ảnh của một chiếc **bình gốm Bát Tràng** tròn xoay ba chiều tuyệt đẹp! Nếu tưởng tượng chiếc bình đặc này được ghép từ hàng trăm lát cắt đĩa tròn mỏng dính xếp chồng lên nhau dọc theo trục bút, mỗi lát cắt tại hoành độ $x$ là một hình tròn có bán kính chính bằng tung độ $|f(x)|$! Từ diện tích hình phẳng hai chiều đến thể tích chiếc bình ba chiều, tích phân sẽ giải quyết gọn đẹp chỉ trong một dòng công thức như thế nào?",
+        "tip": "Xoay nhanh cây bút gắn bìa cong (hoặc mở bung đèn lồng giấy xếp $360^\\circ$) tạo hiệu ứng thị giác ấn tượng về mặt cắt và khối tròn xoay, rồi dẫn thẳng vào Mục 1 SGK: *\"Hành trình chinh phục hình học bằng tích phân của Bài 13 bắt đầu từ viên gạch đầu tiên — Mục 1: Ứng dụng tích phân để tính diện tích hình phẳng!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Đám cưới nhà thiên văn Johannes Kepler năm $1613$ và vụ tranh cãi thùng rượu vang khai sinh hình học tích phân!",
+        "duration": "4 phút",
+        "props": "Phác nhanh chiếc thùng gỗ ủ rượu vang bụng phình cong ở Áo và cây thước sắt cắm xiên qua lỗ rót giữa thùng.",
+        "script": "Tháng $10$ năm $1613$ tại thành phố Linz nước Áo, nhà thiên văn học lừng danh **Johannes Kepler** đặt mua mấy thùng rượu vang cho lễ cưới của mình. Khi tính tiền, tay lái buôn làm một động tác khiến Kepler sững sờ: ông ta chẳng đo chiều cao hay độ phình của thùng gỗ, mà chỉ thọc xiên một thanh sắt qua lỗ rót rượu giữa bụng thùng chạm tới góc đáy, nhìn vạch ướt rồi phán số lít rượu như nhau cho mọi kiểu thùng! Nghi ngờ cách đo gian lận trực giác ấy, ngay sau tuần trăng mật, Kepler lao vào mổ xẻ toán học: ông tưởng tượng cắt dọc thùng rượu thành vô số lát tròn mỏng để cộng thể tích, và năm $1615$ xuất bản kiệt tác *Hình học không gian mới về các thùng rượu vang*! Từ một đám cưới và thùng rượu gỗ, phép tính thể tích khối tròn xoay bằng tích phân đã chào đời!",
+        "tip": "Gợi học sinh mỉm cười trước óc quan sát thực tiễn sắc sảo của Kepler ngay trong đám cưới của mình, rồi kết nối mạch bài học: *\"Ngày nay với công thức tích phân trong tay, bài toán khiến Kepler trăn trở suốt hai năm sẽ được giải trong $2$ phút — trước hết ta vào Mục 1: Tính diện tích hình phẳng!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "\"Hai cánh bướm rõ mồn một mà diện tích bằng $0$\" & Cái giá đắt của việc quên trị tuyệt đối hay quên chữ $\\pi$!",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ đồ thị hàm bậc ba $y = x^3 - x$ cắt trục $Ox$ tại $-1; 0; 1$ tạo thành hai miền gạch chéo cân xứng như hai cánh bướm.",
+        "script": "Nhìn lên hình vẽ \"đôi cánh bướm\" giới hạn bởi đường cong $y = x^3 - x$ và trục hoành từ $x = -1$ đến $x = 1$ trên bảng: diện tích phần gạch chéo này hiển nhiên lớn hơn $0$ đúng không các em? Ấy thế mà trong đề thi thử năm ngoái, gần một phần ba phòng thi hồn nhiên bấm máy $\\int_{-1}^1 (x^3 - x)\\,\\mathrm{d}x$ và khoanh đáp án... bằng $0$! Tại sao một miền hình học hiện hữu sờ sờ trên mặt giấy lại bị máy tính phán diện tích bằng $0$? Chưa hết, sang phần thể tích khối tròn xoay, hai lỗi \"tử huyệt\" khác lại rình rập: quên nhân hằng số $\\pi$ ở đầu công thức, hoặc lấy nhầm $\\pi\\int_a^b [f(x) - g(x)]^2\\,\\mathrm{d}x$ thay vì hiệu hai bình phương! Ai chỉ ra ngay thủ phạm làm diện tích cánh bướm triệt tiêu về $0$ nào?",
+        "tip": "Dùng phấn vàng viết thật to cặp dấu giá trị tuyệt đối $|f(x)|$ bao lấy biểu thức dưới dấu tích phân ngay khi học sinh phát hiện nhánh âm bù trừ nhánh dương, rồi chốt vào Mục 1 SGK: *\"Chính dấu giá trị tuyệt đối là lá chắn bảo vệ diện tích hình phẳng luôn dương — ta ghi ngay công thức tổng quát ở Mục 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Kiến trúc Cổng Parabol Đại học Bách khoa Hà Nội & Thuật toán dựng thể tích khối u $3\\text{D}$ trên máy CT-Scan",
+        "duration": "4 phút",
+        "props": "Vẽ phác dáng vòm Cổng Parabol ĐH Bách khoa Hà Nội và lát cắt ngang $S(x)$ của máy chụp cắt lớp vi tính CT-Scan.",
+        "script": "Đi dọc đường Giải Phóng (Hà Nội), hẳn nhiều em từng trầm trồ trước biểu tượng kiến trúc **Cổng Parabol Đại học Bách khoa** uốn cong thanh thoát giữa bầu trời! Khi thiết kế công trình năm $1969$, để tính chính xác diện tích vòm mặt tiền và khối lượng bê tông cốt thép cho hai dải parabol lồng nhau, các kỹ sư không thể dùng thước dây đo thủ công mà phải dùng **ứng dụng hình học của tích phân** $\\int_a^b |f(x) - g(x)|\\,\\mathrm{d}x$! Bước vào bệnh viện hiện đại, công nghệ chụp cắt lớp **CT-Scan** còn kỳ diệu hơn: chùm tia X quét qua cơ thể bệnh nhân thu về hàng trăm bức ảnh lát cắt tiết diện $S(x)$ cách nhau từng milimét của một khối u hình thù bất kỳ; phần mềm AI lập tức tính tích phân $\\int_a^b S(x)\\,\\mathrm{d}x$ để báo cho bác sĩ xạ trị chính xác thể tích khối u tới từng $\\text{mm}^3$!",
+        "tip": "Cho học sinh thấy sức mạnh thực tiễn của tích phân từ kiến trúc biểu tượng Việt Nam đến chẩn đoán hình ảnh y khoa, rồi dẫn thẳng vào bài: *\"Để tự tay giải được bài toán Cổng Parabol và lát cắt vật thể ấy, thầy trò ta bước ngay vào Bài 13 — Mục 1: Tính diện tích hình phẳng!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-14",
+    "grade": "Toán 12",
+    "chapter": "Chương V. Phương pháp tọa độ trong không gian",
+    "lessonTitle": "Bài 14: Phương trình mặt phẳng",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thí nghiệm \"Một cây bút khóa cứng cả mặt bàn\": Tại sao mặt phẳng không gian lại chọn vectơ vuông góc làm đại diện?",
+        "duration": "4 phút",
+        "props": "Một tấm bìa cứng phẳng (hoặc bìa kẹp hồ sơ A4) và một cây bút dạ cắm vuông góc tại tâm $M_0$ của tấm bìa.",
+        "script": "Các em quan sát thí nghiệm trực quan ngay trên tay thầy nhé! Thầy có tấm bìa phẳng đóng vai mặt phẳng $(\\alpha)$ đi qua điểm cố định $M_0$. Đầu tiên, thầy đặt cây bút dạ nằm áp sát **song song** trên mặt bìa để giữ cố định hướng cây bút — thử nhìn xem tấm bìa đã đứng yên chưa? Chưa hề! Tấm bìa vẫn xoay vòng vòng quanh thân bút như cánh cửa quay! Nhưng bây giờ, thầy dựng cây bút **vuông góc** $90^\\circ$ với mặt bìa tại điểm $M_0$ và giữ chặt hướng cây bút trong không trung: lập tức cả tấm bìa bị \"khóa cứng\" hoàn toàn, không thể nghiêng ngả đi đâu nữa! Thầy nghiêng cây bút đi đâu, mặt phẳng buộc phải nghiêng theo đúng một tư thế duy nhất! Các em thấy điều kỳ diệu chưa: Chỉ cần điểm $M_0$ và **một vectơ vuông góc** $\\vec{n}$ là định vị trọn vẹn cả mặt phẳng mênh mông!",
+        "tip": "Xoay tấm bìa quanh cây bút nằm ngang rồi chuyển sang dựng cây bút vuông góc khóa chặt mặt bìa để học sinh khắc sâu trực giác hình học, sau đó dẫn thẳng vào Mục 1 SGK: *\"Cây bút vuông góc quyền năng khóa cứng độ nghiêng của mặt phẳng ấy mang tên Vectơ pháp tuyến — thầy trò ta mở ngay Bài 14, Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Bí mật chiếc kiềng ba chân ngàn đời không cập kênh & Giấc mơ mã hóa bầu trời bằng đại số của Descartes – Clairaut",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh kiềng $3$ chân (hoặc chân máy ảnh Tripod $A, B, C$) tạo thành cặp vectơ $\\overrightarrow{AB}, \\overrightarrow{AC}$ không cùng phương trên bảng.",
+        "script": "Ông bà ta có câu ca dao quen thuộc: *\"Dù ai nói ngả nói nghiêng / Lòng ta vẫn vững như kiềng ba chân\"*. Các em có bao giờ thắc mắc dưới góc nhìn Toán học: Tại sao chiếc bàn $4$ chân đặt trên sân gạch hơi lồi lõm là cập kênh ngay, còn chiếc kiềng $3$ chân hay chân máy ảnh **Tripod** đặt lên sỏi đá gồ ghề kiểu gì cả $3$ chân $A, B, C$ cũng chạm đất êm ru không bao giờ cập kênh? Bởi vì qua $3$ điểm không thẳng hàng $A, B, C$ luôn xác định **duy nhất** một mặt phẳng chứa hai vectơ không cùng phương $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$! Năm $1731$, nhà toán học thần đồng người Pháp Alexis Clairaut — khi mới $18$ tuổi — đã mở rộng tọa độ phẳng của Descartes lên không gian $Oxyz$, biến mọi mặt phẳng nghiêng ngả trong vũ trụ thành một phương trình đại số bậc nhất tuyệt đẹp!",
+        "tip": "Từ hình ảnh ba chân kiềng $A, B, C$ vẽ hai mũi tên $\\overrightarrow{AB}, \\overrightarrow{AC}$ và dựng vectơ pháp tuyến vuông góc với cả hai, rồi chuyển mượt vào đầu bài: *\"Mối liên hệ giữa cặp vectơ nằm trên mặt phẳng với vectơ pháp tuyến vuông góc mặt phẳng được định nghĩa ra sao? Ta vào Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú sốc vượt chiều không gian: Phương trình $2x + 3y - 6 = 0$ trong phòng học $Oxyz$ là đường thẳng hay bức tường?",
+        "duration": "3 - 4 phút",
+        "props": "Viết thật to phương trình $2x + 3y - 6 = 0$ ở giữa bảng và vẽ góc phòng học làm hệ trục $Oxyz$.",
+        "script": "Thầy có một câu đố gài bẫy \"vượt chiều không gian\" cực gắt cho cả lớp! Nhìn lên bảng: $2x + 3y - 6 = 0$. Hồi lớp 10, ai cũng trả lời ngay: *\"Thưa thầy, đó là phương trình tổng quát của đường thẳng!\"* Chính xác... nhưng là trong mặt phẳng hai chiều $Oxy$! Hôm nay ta đã bước sang không gian ba chiều $Oxyz$ của phòng học này, với sàn nhà là $(Oxy)$ và mép tường góc bảng là trục cao $Oz$. Thầy giữ nguyên phương trình $2x + 3y - 6 = 0$ — thực chất là $2x + 3y + 0z - 6 = 0$. Đố cả lớp: Tập hợp mọi điểm $M(x; y; z)$ thỏa mãn nó vẫn là đường thẳng dưới sàn nhà, hay đã mọc vút lên theo mọi cao độ $z$ thành hình gì khác hẳn? Ai đoán đường thẳng giơ tay, ai phản biện nào!",
+        "tip": "Chỉ ra vì hệ số của $z$ bằng $0$ nên $z$ nhận mọi giá trị tùy ý từ sàn lên trần nhà, kéo vệt đường thẳng dưới sàn vút cao thành cả một **mặt phẳng thẳng đứng**, rồi chốt vào bài: *\"Trong không gian $Oxyz$, phương trình bậc nhất $Ax + By + Cz + D = 0$ chính là diện mạo đại số của mặt phẳng — ta khám phá ngay từ Mục 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Đồ họa $3\\text{D}$ Ray Tracing trong Game Engine & Cách card đồ họa NVIDIA tính ánh sáng nhờ \"Normal Vector\"",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh lưới đa giác tam giác (Polygon Mesh) của một mô hình $3\\text{D}$ kèm mũi tên pháp tuyến $\\vec{n}$ phản xạ tia sáng.",
+        "script": "Lớp mình có bạn nào mê kỹ xảo điện ảnh *Avatar*, đồ họa game $3\\text{D}$ Unreal Engine hay thiết kế kiến trúc SketchUp không? Khi nhìn mặt nước lung linh hay bộ giáp kim loại phản chiếu ánh nắng chân thực trên màn hình, thực chất không có vật thể cong nào trong bộ nhớ máy tính cả: mọi nhân vật và tòa nhà đều được ghép từ hàng triệu **mặt phẳng tam giác** siêu nhỏ gọi là *Polygon Mesh*! Làm sao card đồ họa GPU tính được mặt nào sáng rực, mặt nào đổ bóng tối chỉ trong $\\frac{1}{120}$ giây mỗi khung hình? Bí mật cốt lõi của công nghệ **Ray Tracing** nằm ở chỗ: tại mỗi mặt phẳng tam giác, máy tính chỉ lưu đúng một **Normal Vector** — tiếng Việt chính là **vectơ pháp tuyến** $\\vec{n} = (A; B; C)$ — để tính góc phản xạ tia sáng với tốc độ chớp nhoáng!",
+        "tip": "Ghi thuật ngữ quốc tế *Normal Vector* ($\\vec{n}$, viết tắt chữ $n$ từ *normal*) lên bảng để học sinh hiểu luôn vì sao SGK ký hiệu vectơ pháp tuyến là $\\vec{n}$, rồi dẫn thẳng vào bài: *\"Để làm chủ ngôn ngữ tọa độ $3\\text{D}$ như một kỹ sư đồ họa thực thụ, thầy trò ta vào Mục 1: Vectơ pháp tuyến và cặp vectơ chỉ phương của mặt phẳng!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-15",
+    "grade": "Toán 12",
+    "chapter": "Chương V. Phương pháp tọa độ trong không gian",
+    "lessonTitle": "Bài 15: Phương trình đường thẳng trong không gian",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách \"Khóa cứng tia laser trong phòng học\": Tại sao vectơ pháp tuyến bất lực trước đường thẳng không gian?",
+        "duration": "4 phút",
+        "props": "Một cây bút dựng đứng làm vectơ $\\vec{n}$ và một cây thước dài xoay vòng như cánh quạt trực thăng quanh đầu bút.",
+        "script": "Ở Bài 14 hôm trước, chỉ cần một điểm $M_0$ và một cây bút vuông góc $\\vec{n}$ là ta khóa cứng hoàn toàn cả mặt phẳng. Hôm nay thầy thử áp dụng đúng chiêu đó cho **đường thẳng** trong không gian xem có ăn thua không nhé! Thầy giữ điểm $M_0$ ở đầu ngón tay, dựng đứng cây bút $\\vec{n}$ và yêu cầu tìm đường thẳng $\\Delta$ đi qua $M_0$ đồng thời vuông góc với $\\vec{n}$. Cả lớp nhìn cây thước dài trên tay thầy này: hướng ra cửa lớp cũng vuông góc với $\\vec{n}$, quay sang bảng đen cũng vuông góc, xoay $360^\\circ$ như cánh quạt trực thăng trực tiếp tạo ra **vô số** đường thẳng! Vậy trong không gian $3\\text{D}$, muốn khóa cứng duy nhất hướng đi của một tia laser qua $M_0$, thay vì đặt vectơ vuông góc, ta phải đặt vectơ theo tư thế nào so với đường thẳng?",
+        "tip": "Quay cây thước như cánh quạt trực thăng quanh cây bút dựng đứng rồi đặt chồng cây bút dọc theo cây thước để học sinh tự rút ra kết luận phải dùng vectơ giá song song/trùng, sau đó dẫn vào Mục 1 SGK: *\"Vectơ dẫn hướng trực tiếp cho tia laser ấy chính là Vectơ chỉ phương của đường thẳng — ta mở Bài 15, Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Vụ mất tích bí ẩn của \"phương trình tổng quát đường thẳng\" khi bước từ mặt phẳng $2\\text{D}$ lên không gian $3\\text{D}$!",
+        "duration": "4 phút",
+        "props": "Kẻ bảng so sánh nhanh hai dòng: $Oxy \\to ax + by + c = 0$ (Đường thẳng) và $Oxyz \\to Ax + By + Cz + D = 0$ (Mặt phẳng!).",
+        "script": "Trong lịch sử Hình học giải tích thế kỷ XVIII, khi Gaspard Monge và Joseph-Louis Lagrange đưa đường thẳng từ mặt phẳng $Oxy$ lên không gian $Oxyz$, một cú đảo lộn thú vị đã xảy ra: Đường thẳng bỗng dưng **đánh mất** phương trình tổng quát một dòng quen thuộc! Tại sao vậy? Hãy đếm \"bậc tự do\" cùng thầy: Trong mặt phẳng $2$ chiều, một phương trình $ax + by + c = 0$ ràng buộc bớt $1$ chiều, còn $2 - 1 = 1$ chiều nên ra đường thẳng. Nhưng lên không gian $3$ chiều, một phương trình $Ax + By + Cz + D = 0$ chỉ hạ xuống $3 - 1 = 2$ chiều — tức mặt phẳng! Muốn biểu diễn gọn đường thẳng $1$ chiều trong $Oxyz$, các nhà toán học đã mượn tư duy động học: cho điểm xuất phát $M_0$ trôi thẳng theo vectơ vận tốc $\\vec{u}$ cùng tham số thời gian $t$!",
+        "tip": "Dùng phép đếm bậc tự do \"$3 - 1 = 2$ chiều\" cực kỳ súc tích giúp học sinh thông suốt bản chất vì sao đường thẳng không gian dùng phương trình tham số và chính tắc, rồi chuyển mượt: *\"Cách mô tả đường thẳng bằng điểm đi qua, vectơ chỉ phương $\\vec{u}$ và tham số $t$ được viết cụ thể thế nào? Ta vào Mục 1!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Hai cú lừa kinh điển ở $Oxyz$: \"Không cắt nhau thì song song\" và dấu trừ ẩn nấp trong biểu thức $\\frac{2 - y}{3}$!",
+        "duration": "3 - 4 phút",
+        "props": "Viết lên bảng phương trình $\\frac{x - 1}{2} = \\frac{2 - y}{3} = \\frac{z + 4}{5}$ và chỉ tay vào mép bảng ngang với mép tường đứng góc lớp.",
+        "script": "Thầy cảnh báo sớm hai cái bẫy khiến cực nhiều anh chị lớp 12 trượt chân ở bài Đường thẳng không gian! Bẫy thứ nhất đến từ quán tính hình học phẳng: *\"Hai đường thẳng phân biệt không có điểm chung nào thì chắc chắn song song với nhau\"* — Đúng hay Sai? Nhìn ngay mép dưới của bảng đen nằm ngang và đường gáy tường thẳng đứng ở cuối lớp kìa: kéo dài tới vô tận chúng có cắt nhau không? Không! Có song song không? Cũng không nốt — chúng **chéo nhau**! Bẫy thứ hai còn hiểm hơn trong bài thi trắc nghiệm: Nhìn phương trình $\\frac{x - 1}{2} = \\frac{2 - y}{3} = \\frac{z + 4}{5}$, tới $70\\%$ học sinh vội vàng chép ba mẫu số kết luận vectơ chỉ phương là $(2; 3; 5)$! Ai tinh mắt phát hiện \"sát thủ giấu mặt\" nằm trên tử số phân thức ở giữa làm đổi dấu đáp án nào?",
+        "tip": "Khoanh phấn đỏ vào cụm $2 - y = -(y - 2)$ đẩy dấu trừ xuống mẫu thành $-3$ để rèn phản xạ cẩn thận cho học sinh ngay từ đầu giờ, rồi dẫn thẳng vào bài: *\"Để hiểu rõ cấu trúc chuẩn mực của phương trình tham số, phương trình chính tắc và $4$ vị trí tương đối trong không gian, thầy trò ta vào ngay Mục 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Radar Kiểm soát không lưu $3\\text{D}$: Hai đường bay cắt nhau trên bầu trời có chắc chắn gây va chạm máy bay?",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh hai quỹ đạo đường bay thẳng trong không gian $Oxyz$ cùng đi qua điểm giao $I$ nhưng gắn mốc thời gian $t$ khác nhau.",
+        "script": "Tại đài Kiểm soát không lưu Nội Bài hay Tân Sơn Nhất, trên màn hình $Oxyz$, hàng chục máy bay thương mại đang lao đi ở tốc độ $850\\text{ km/h}$ theo các hành trình thẳng mô hình hóa bởi phương trình tham số $x = x_0 + at,\\; y = y_0 + bt,\\; z = z_0 + ct$. Giả sử hệ thống cảnh báo va chạm tự động **TCAS** phát hiện đường thẳng quỹ đạo của chuyến bay Hà Nội – Đà Nẵng và chuyến Bangkok – Tokyo **cắt nhau** đúng tại tọa độ $I$ ở độ cao $10.000\\text{ m}$! Thầy đố các kiểm soát viên tương lai: Hai máy bay đó có chắc chắn đâm vào nhau không? Chưa chắc nhé: nếu chiếc thứ nhất bay qua $I$ lúc $t = 10$ phút còn chiếc thứ hai qua $I$ lúc $t = 25$ phút thì hoàn toàn an toàn! Tham số $t$ chính là sinh mệnh của hàng trăm hành khách!",
+        "tip": "Nhấn mạnh sự khác biệt thú vị giữa \"hai đường thẳng hình học cắt nhau\" ($t \\ne t'$) và \"hai chuyển động va chạm\" ($t = t'$) để học sinh thấy ý nghĩa sống động của tham số, rồi chốt vào Mục 1 SGK: *\"Ngôn ngữ tọa độ đứng sau mọi hệ thống dẫn đường không lưu $3\\text{D}$ ấy bắt đầu từ Mục 1: Phương trình đường thẳng!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-16",
+    "grade": "Toán 12",
+    "chapter": "Chương V. Phương pháp tọa độ trong không gian",
+    "lessonTitle": "Bài 16: Công thức tính góc trong không gian",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Hai cây thước lơ lửng chéo nhau giữa không trung: Đặt thước đo độ vào đâu và lấy góc nhọn hay góc tù?",
+        "duration": "3 - 4 phút",
+        "props": "Hai cây thước kẻ dài cầm tách rời chéo nhau trong không trung trước bảng đen và một chiếc thước đo góc nửa hình tròn.",
+        "script": "Thầy đang cầm hai cây thước dài đại diện cho hai đường thẳng $\\Delta_1$ và $\\Delta_2$ chéo nhau lơ lửng giữa không trung, cách xa nhau cả nửa mét. Thầy mời một bạn cầm chiếc thước đo độ lên đo góc giữa hai đường thẳng này giúp thầy — ơ kìa, chúng chẳng hề chạm vào nhau thì đặt tâm thước đo độ vào đâu bây giờ? À, ta phải tịnh tiến hai vectơ chỉ phương $\\vec{u}_1$ và $\\vec{u}_2$ về chung một gốc! Nhưng khoan đã: khi hai đường thẳng cắt nhau tạo thành $4$ góc — hai góc nhọn $60^\\circ$ và hai góc tù kề bù $120^\\circ$ — trong khi góc giữa hai vectơ $(\\vec{u}_1, \\vec{u}_2)$ có thể ra $120^\\circ$ làm $\\cos 120^\\circ = -\\frac{1}{2}$ mang dấu âm, thì **góc giữa hai đường thẳng** được quy ước là $60^\\circ$ hay $120^\\circ$? Và làm sao sửa công thức tích vô hướng để kết quả luôn ra góc không vượt quá $90^\\circ$?",
+        "tip": "Ghép hai cây thước về chung điểm giao tạo hình chữ X có góc $60^\\circ$ và $120^\\circ$ để học sinh tự nêu quy ước góc hai đường thẳng thuộc $[0^\\circ; 90^\\circ]$ nên phải lấy giá trị tuyệt đối $|\\cos(\\vec{u}_1, \\vec{u}_2)|$, rồi dẫn vào Mục 1 SGK: *\"Từ phát hiện trực quan ấy, thầy trò ta viết ngay Công thức tính góc giữa hai đường thẳng ở Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Từ nỗi ám ảnh \"kẻ thêm đường phụ\" thời Euclid đến sức mạnh bấm máy tọa độ của giải tích vectơ hiện đại",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh hình chóp rối rắm chằng chịt đường kẻ phụ đặt cạnh công thức tích vô hướng gọn gàng một dòng.",
+        "script": "Cả lớp còn nhớ cảm giác \"toát mồ hôi\" hồi lớp 11 khi gặp bài toán tính góc giữa hai đường thẳng chéo nhau hay góc nhị diện trong hình chóp cổ điển không? Nào là phải mò mẫm dựng đường song song, hạ đường cao, tìm hình chiếu vuông góc, rồi áp định lý côsin qua ba bốn tam giác chồng chéo — chỉ kẻ sai một nét hình phụ là bế tắc cả bài! Suốt hơn $2.000$ năm kể từ thời Euclid, hình học không gian luôn đòi hỏi những nhát dựng hình tài hoa như thế. Cho đến cuối thế kỷ XIX, khi nhà bác học Mỹ Josiah Willard Gibbs hoàn thiện **giải tích vectơ tọa độ** trên nền tảng của Descartes, một phép màu đã xuất hiện: Không cần kẻ thêm bất kỳ đường phụ nào, mọi góc hóc búa nhất trong không gian đều quy về phép nhân cộng các con số tọa độ chính xác tuyệt đối!",
+        "tip": "Khơi gợi sự đồng cảm của học sinh với nỗi vất vả tìm hình chiếu ở lớp 11 để tạo tâm thế hào hứng đón nhận \"vũ khí tối thượng\" tọa độ $Oxyz$, rồi chuyển mượt: *\"Bộ ba công thức giải phóng hoàn toàn việc kẻ hình phụ tính góc bắt đầu từ Mục 1: Công thức tính góc giữa hai đường thẳng!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cái bẫy sinh tử số $1$ chương $Oxyz$: Tại sao hai công thức dùng $\\cos$, riêng góc đường với mặt lại đổi sang $\\sin$?!",
+        "duration": "4 phút",
+        "props": "Vẽ mặt phẳng $(P)$ nằm ngang, vectơ pháp tuyến $\\vec{n}$ dựng đứng $90^\\circ$ và đường thẳng $\\Delta$ cắm xiên tạo góc $\\varphi$ với mặt bàn.",
+        "script": "Nếu hỏi các anh chị khóa trước câu trắc nghiệm nào gây \"rơi nước mắt\" nhiều nhất chương $Oxyz$, câu trả lời số một chính là **nhầm lẫn giữa $\\cos$ và $\\sin$** khi tính góc! Các em nghe kĩ nghịch lý này nhé: Góc giữa đường thẳng với đường thẳng — ta tính $\\cos$; góc giữa mặt phẳng với mặt phẳng — ta cũng tính $\\cos$. Theo quán tính thuận miệng, đến khi tính góc $\\varphi$ giữa **đường thẳng $\\Delta$ và mặt phẳng $(P)$**, rất nhiều bạn lại viết luôn $\\cos\\varphi = \\frac{|\\vec{u}\\cdot\\vec{n}|}{|\\vec{u}|\\cdot|\\vec{n}|}$ và... sai mất sạch điểm! Nhìn hình vẽ trên bảng để bắt quả tang kẻ đánh tráo nào: Mặt phẳng $(P)$ không có vectơ chỉ phương riêng mà cử \"người gác cổng\" pháp tuyến $\\vec{n}$ đứng vuông góc $90^\\circ$ với nó! Vậy góc hợp bởi $\\vec{u}$ và $\\vec{n}$ có phải góc $\\varphi$ không, hay là góc phụ $90^\\circ - \\varphi$?",
+        "tip": "Vẽ cung góc vuông gồm góc $\\varphi$ (dưới mặt bàn) và góc $90^\\circ - \\varphi$ (cạnh cây bút pháp tuyến $\\vec{n}$) rồi nhắc công thức phụ chéo $\\cos(90^\\circ - \\varphi) = \\sin\\varphi$ để học sinh nhớ suốt đời không bao giờ nhầm, sau đó chốt vào bài: *\"Để hệ thống trọn vẹn và phân biệt rạch ròi cả ba công thức góc trong $Oxyz$, ta lần lượt đi từ Mục 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Tối ưu hiệu suất cánh đồng điện mặt trời Ninh Thuận & Góc trượt hạ cánh chuẩn $3^\\circ$ của máy bay dân dụng",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh tấm pin năng lượng mặt trời nghiêng có vectơ pháp tuyến $\\vec{n}$ đón chùm tia nắng mặt trời có vectơ $\\vec{u}$.",
+        "script": "Tại các cánh đồng điện mặt trời khổng lồ ở Ninh Thuận, hàng vạn tấm pin quang năng không hề lắp cố định mà được robot xoay nghiêng tự động theo hành trình Mặt Trời từ sáng đến chiều! Trong Vật lý năng lượng, chùm tia nắng chiếu theo đường thẳng có vectơ chỉ phương $\\vec{u}$, còn bề mặt tấm pin là mặt phẳng có vectơ pháp tuyến $\\vec{n}$; công suất thu điện đạt cực đại khi tia nắng chiếu vuông góc mặt pin — tức góc giữa đường thẳng tia sáng và mặt phẳng tấm pin bằng $90^\\circ$! Hay trong hàng không quốc tế, mọi máy bay chở khách khi tiếp cận đường băng đều phải giữ chuẩn **góc trượt hạ cánh** (*Glide Slope*) khoảng $3^\\circ$ so với mặt sân bay: dốc quá $5^\\circ$ dễ gãy càng đáp, thấp quá dễ vướng tòa nhà! Mọi bài toán kỹ thuật ấy đều giải trực tiếp bằng công thức Bài 16 hôm nay!",
+        "tip": "Gắn bài toán thực tế góc chiếu sáng tấm pin mặt trời (cũng chính là dạng toán thực tế trọng tâm trong đề thi THPT theo chương trình 2018) với bài học, rồi dẫn vào Mục 1: *\"Chúng ta cùng làm chủ bộ công thức tính góc trong không gian ngay từ Mục 1!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-17",
+    "grade": "Toán 12",
+    "chapter": "Chương V. Phương pháp tọa độ trong không gian",
+    "lessonTitle": "Bài 17: Phương trình mặt cầu",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Sợi dây căng $40\\text{ cm}$ từ mặt bảng phẳng bung ra không trung: Đọc phương trình mặt cầu chỉ trong $5$ giây!",
+        "duration": "3 - 4 phút",
+        "props": "Một sợi dây dù dài $40\\text{ cm}$ buộc viên phấn ở đầu (hoặc mô hình quả địa cầu trên bàn giáo viên).",
+        "script": "Thầy giữ chặt một đầu sợi dây dài $R = 40\\text{ cm}$ tại điểm $I$ áp sát mặt bảng: khi kéo căng đầu dây quay một vòng trên mặt bảng phẳng $Oxy$, ta thu được đường tròn $(x - a)^2 + (y - b)^2 = R^2$ quen thuộc từ lớp 10. Bây giờ thầy nhấc ngón tay đưa tâm $I(a; b; c)$ ra lơ lửng giữa không trung trong hệ trục $Oxyz$ của phòng học, rồi cho đầu dây căng $R$ quét bung ra khắp mọi hướng — lên trên, xuống dưới, sang trái, ra phía các em! Tập hợp mọi điểm $M(x; y; z)$ ở đầu dây cách tâm $I$ đúng một khoảng không đổi $IM = R$ vừa dệt nên bề mặt hình gì trong không gian? Nhớ lại công thức khoảng cách $IM = \\sqrt{(x - a)^2 + (y - b)^2 + (z - c)^2}$, ai bình phương hai vế đọc to phương trình của nó ngay tại chỗ nào!",
+        "tip": "Kéo căng sợi dây quét rộng ra không gian 3D trước mặt học sinh rồi ghi liền mạch $IM = R \\Leftrightarrow IM^2 = R^2$ lên bảng để học sinh tự kiến tạo công thức mà không cần học vẹt, sau đó chuyển mượt: *\"Đó chính là phương trình chính tắc của Mặt cầu trong không gian $Oxyz$ — thầy trò ta mở ngay Bài 17, Mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Hình khối hoàn mỹ nhất vũ trụ trên bia mộ Archimedes & Câu hỏi tại sao giọt nước ngoài vũ trụ luôn tròn xoe",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh biểu tượng lịch sử hình cầu nội tiếp hình trụ của Archimedes cạnh hệ trục tọa độ $Oxyz$ xuyên tâm cầu.",
+        "script": "Các em từng xem video phi hành gia trên Trạm vũ trụ Quốc tế ISS vắt khăn ướt chưa? Trong môi trường không trọng lực, mọi giọt nước lơ lửng đều tự co tròn lại thành một **khối cầu** hoàn hảo, giống hệt bong bóng xà phòng hay các hành tinh và ngôi sao trong vũ trụ! Lý do vật lý - toán học sâu xa là: trong mọi hình khối có cùng thể tích, mặt cầu có **diện tích bề mặt nhỏ nhất**, giúp năng lượng sức căng bề mặt đạt cực tiểu bền vững! Hơn $2.200$ năm trước, Archimedes say mê vẻ đẹp của hình cầu đến mức di nguyện khắc hình cầu nội tiếp hình trụ lên chính bia mộ của mình tại Syracuse. Hôm nay, khép lại chương trình Hình học THPT, thầy trò ta sẽ mã hóa hình khối hoàn mỹ nhất vũ trụ ấy thành một phương trình đại số trong $Oxyz$!",
+        "tip": "Truyền cảm hứng tự hào vì Bài 17 cũng là mảnh ghép hình học cuối cùng khép lại hành trình tọa độ không gian phổ thông, rồi dẫn thẳng vào đầu bài: *\"Mặt cầu tâm $I(a; b; c)$ bán kính $R$ được định nghĩa và viết phương trình trong $Oxyz$ như thế nào? Ta vào Mục 1: Phương trình mặt cầu!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "\"Cứ thấy $x^2 + y^2 + z^2$ là mặt cầu?!\" — Cảnh giác mặt cầu ảo bán kính âm và bẫy đổi dấu tọa độ tâm!",
+        "duration": "4 phút",
+        "props": "Viết $3$ phương trình thử thách lên bảng: $(E_1): (x+2)^2 + (y-3)^2 + z^2 = 9$; $(E_2): x^2 + y^2 + z^2 + 4 = 0$; $(E_3): 2x^2 + 2y^2 + z^2 = 4$.",
+        "script": "Đừng thấy phương trình mặt cầu giống đường tròn lớp 10 mà chủ quan nhé — thầy đặt sẵn $3$ \"bãi mìn\" trên bảng xem ai gỡ sạch cả ba! Ở $(E_1): (x + 2)^2 + (y - 3)^2 + z^2 = 9$, một bạn đọc vội: *\"Tâm $I(2; -3; 0)$, bán kính $R = 9$\"* — bạn vừa mắc liền hai lỗi sai kinh điển nào nhỉ? Sang $(E_2): x^2 + y^2 + z^2 + 4 = 0$, có đủ $x^2, y^2, z^2$ hệ số bằng $1$, nhưng chuyển vế thì $x^2 + y^2 + z^2 = -4 < 0$ — làm gì có tổng ba bình phương thực nào âm, đây là \"mặt cầu ảo\" rỗng tuếch! Còn $(E_3): 2x^2 + 2y^2 + z^2 = 4$, hệ số của $z^2$ lệch chuẩn biến nó thành quả bóng bầu dục mất rồi! Vậy điều kiện sống còn để một phương trình thực sự là mặt cầu là gì?",
+        "tip": "Gạch chân hai điều kiện vàng \"hệ số $x^2, y^2, z^2$ phải bằng nhau\" và \"$a^2 + b^2 + c^2 - d > 0$\" ngay sau phần phản biện sôi nổi của lớp, rồi chốt vào Mục 1 SGK: *\"Để nhận diện trăm trận trăm thắng mọi dạng phương trình mặt cầu, tâm $I$ và bán kính $R$, thầy trò ta vào ngay Mục 1!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Giải mã bí mật định vị toàn cầu GPS: Giao của $4$ mặt cầu vệ tinh tìm ra chiếc điện thoại của em giữa Trái Đất!",
+        "duration": "4 phút",
+        "props": "Phác nhanh $3$ mặt cầu tâm là các vệ tinh giao nhau thu hẹp từ đường tròn xuống điểm vị trí smartphone trên mặt đất.",
+        "script": "Mỗi sáng các em mở Google Maps hay đặt xe công nghệ, chỉ $1$ giây là chấm xanh hiện đúng vị trí em đứng sai số dưới $3\\text{ m}$ trên cả hành tinh! Đố biết con chip **GPS** trong điện thoại vừa giải bài toán gì của lớp 12? Ở độ cao $20.200\\text{ km}$, vệ tinh thứ nhất phát tín hiệu mang tọa độ tâm $I_1(a_1; b_1; c_1)$ và thời gian truyền sóng giúp tính khoảng cách $R_1$ — nghĩa là điện thoại nằm trên **mặt cầu** thứ nhất! Thêm mặt cầu vệ tinh thứ hai cắt mặt cầu đầu, vị trí thu hẹp thành một đường tròn; thêm mặt cầu thứ ba cắt đường tròn tại $2$ điểm (một điểm ngoài vũ trụ bị loại, còn đúng $1$ điểm trên mặt đất); và vệ tinh thứ tư hiệu chỉnh đồng hồ nguyên tử! Mỗi lần bật định vị là một lần giải hệ **phương trình mặt cầu** đấy!",
+        "tip": "Vẽ nhanh quá trình thu hẹp giao điểm \"$2$ mặt cầu $\\to$ đường tròn, $3$ mặt cầu $\\to$ điểm trên mặt đất\" gắn thẳng với ứng dụng thực tế nổi bật ngay trong SGK Kết nối tri thức Bài 17, rồi dẫn vào bài: *\"Để hiểu trọn vẹn toán học đứng sau công nghệ định vị vệ tinh toàn cầu GPS, chúng ta bắt đầu Bài 17: Phương trình mặt cầu!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "12-18",
+    "grade": "Toán 12",
+    "chapter": "Chương VI. Xác suất có điều kiện",
+    "lessonTitle": "Bài 18: Xác suất có điều kiện",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Bốc thăm lì xì không hoàn lại: Thông tin rò rỉ làm thay đổi cuộc chơi thế nào?",
+        "duration": "3 - 4 phút",
+        "props": "3 phong bao lì xì (1 bao có mệnh giá lớn, 2 bao kẹo vui) cầm trên tay.",
+        "script": "Đầu xuân thầy có $3$ phong bao lì xì giống hệt nhau, chỉ có $1$ bao chứa tờ $100.000$ đồng. Bạn lớp trưởng lên bốc trước $1$ bao (chưa mở), thầy hỏi bạn bốc thứ hai ngồi dưới: cơ hội trúng thưởng của em lúc chưa biết gì là bao nhiêu? Vẫn là $\\frac{1}{3}$ công bằng! Nhưng giả sử lớp trưởng vừa hé mắt nhìn trộm bao của mình rồi thở dài thất vọng *(tức biến cố $B$: lớp trưởng trượt đã xảy ra)*! Ngay lập tức, xác suất trúng tờ $100.000$ đồng của người bốc thứ hai từ $\\frac{1}{3}$ nhảy vọt lên bao nhiêu các em? Lên **$\\frac{1}{2}$**! Cùng một hành động bốc thăm, nhưng **khi không gian mẫu bị thu hẹp bởi một điều kiện đã biết**, con số xác suất lập tức được cập nhật mới! Ta vào **Bài 18: Xác suất có điều kiện**!",
+        "tip": "Giúp học sinh hiểu ngay bản chất công thức $P(A \\mid B) = \\frac{n(A \\cap B)}{n(B)} = \\frac{P(A \\cap B)}{P(B)}$ chính là thu hẹp không gian mẫu từ $\\Omega$ về $B$."
+      },
+      {
+        "type": "story",
+        "title": "Ván bài bỏ dở năm 1654 của Hiệp sĩ de Méré & Cột mốc tiên đề Kolmogorov",
+        "duration": "3 - 4 phút",
+        "props": "Viết sơ đồ tỉ số ván thắng 2 - 1 trên bảng (ai chạm 3 ván trước thắng cuộc).",
+        "script": "Mùa hè năm $1654$, nhà quý tộc Pháp Hiệp sĩ de Méré gửi cho Blaise Pascal bài toán chia tiền thưởng làm khai sinh cả ngành Lý thuyết Xác suất: Hai kiếm thủ đặt cược tổng cộng $64$ đồng vàng, quy ước ai thắng đủ $3$ ván trước sẽ ẵm trọn giải. Đang đấu dở ở tỉ số người $A$ thắng $2$ ván, người $B$ mới thắng $1$ ván thì trời đổ bão phải hủy trận! Nếu chia theo tỉ lệ số ván đã thắng $2 : 1$ thì quá bất công, vì xác suất thắng chung cuộc của $A$ **với điều kiện đang dẫn trước $2 - 1$** đã vọt lên tới $\\frac{3}{4}$, còn $B$ chỉ còn $\\frac{1}{4}$ (phải thắng liền $2$ ván nữa)! Mãi đến năm $1933$, nhà toán học vĩ đại người Nga Andrei Kolmogorov mới đóng đinh khái niệm ấy bằng công thức tiên đề gọn đẹp $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}$ với $P(B) > 0$. Hôm nay chúng ta chính thức làm chủ công thức lịch sử đó trong **Bài 18: Xác suất có điều kiện**!",
+        "tip": "Chuyển tiếp trực tiếp từ sự thay đổi cơ hội thắng khi đã biết tỉ số $2 - 1$ (biến cố điều kiện $B$ đã xảy ra) sang Định nghĩa Xác suất có điều kiện $P(A \\mid B)$ ở Mục 1 SGK."
+      },
+      {
+        "type": "trap",
+        "title": "Bài toán 3 cánh cửa Monty Hall: Giữ nguyên hay Đổi cửa để trúng siêu xe?",
+        "duration": "4 phút",
+        "props": "Vẽ 3 cánh cửa số 1, 2, 3 lên bảng (hoặc úp 3 chiếc cốc giấy trên bàn giáo viên).",
+        "script": "Chào mừng cả lớp đến với gameshow gây tranh cãi nhất lịch sử Toán học thế kỷ XX: **Monty Hall**! Trước mặt em là $3$ cánh cửa đóng kín: sau $1$ cửa là chiếc siêu xe Porsche, sau $2$ cửa còn lại là $2$ con dê. Em chọn Cửa số 1 — lúc này xác suất trúng xe của em là $\\frac{1}{3}$. Nhưng khoan mở! MC của chương trình (người **biết rõ** xe ở đâu) bước tới mở toang Cửa số 3 ra — đằng sau là một con dê! Bây giờ trên sân khấu chỉ còn Cửa 1 (em đang giữ) và Cửa 2. MC mỉm cười hỏi: *'Em có muốn ĐỔI sang Cửa số 2 không?'* Cả lớp giơ tay nào: Ai nghĩ đổi hay không đổi cũng $50 - 50$ như nhau? Ai chọn ĐỔI? Tin chấn động đây: Ngay cả hàng trăm tiến sĩ từng viết thư phản đối, nhưng Toán học chứng minh nếu **ĐỔI cửa**, xác suất trúng siêu xe của em tăng gấp đôi từ $\\frac{1}{3}$ vọt lên **$\\frac{2}{3}$**! Tại sao một thông tin mới xuất hiện lại bẻ cong xác suất đến vậy? Đó là quyền năng của **Xác suất có điều kiện $P(A \\mid B)$**!",
+        "tip": "Giải thích nhanh trực giác: Ban đầu Cửa 1 có $\\frac{1}{3}$, nhóm (Cửa 2 + Cửa 3) nắm $\\frac{2}{3}$; khi MC loại bỏ Cửa 3 chắc chắn là dê, toàn bộ $\\frac{2}{3}$ dồn sang Cửa 2!"
+      },
+      {
+        "type": "tech",
+        "title": "Thuật toán gợi ý TikTok / Shopee: AI đoán trúng tim đen nhờ Xác suất có điều kiện",
+        "duration": "3 phút",
+        "props": "Không cần đạo cụ.",
+        "script": "Có bao giờ các em vừa dừng lại xem hết một video đánh cầu lông $15$ giây trên TikTok hay bấm xem một đôi giày trên Shopee, chỉ $2$ phút sau lướt tiếp thấy hàng loạt video và quảng cáo liên quan hiện ra chuẩn đến giật mình không? Máy chủ của họ không hề 'nghe lén suy nghĩ' đâu, mà nó liên tục tính **Xác suất có điều kiện**: xác suất một người ngẫu nhiên mua vợt cầu lông $P(A)$ có thể chỉ là $2\\%$, nhưng xác suất người đó mua vợt **với điều kiện vừa xem trọn $3$ video hướng dẫn đập cầu** $P(A \\mid B)$ tăng vọt lên $45\\%$! Toàn bộ nền kinh tế số hàng nghìn tỷ USD hôm nay vận hành trên công thức các em sắp viết vào vở: **$P(A \\mid B)$**!",
+        "tip": "Tạo cầu nối hiện đại, trực tiếp chuẩn bị tư duy cho các bài toán bảng dữ liệu thống kê $2 \\times 2$ trong đề thi THPT."
+      }
+    ]
+  },
+  {
+    "lessonId": "12-19",
+    "grade": "Toán 12",
+    "chapter": "Chương VI. Xác suất có điều kiện",
+    "lessonTitle": "Bài 19: Công thức xác suất toàn phần và công thức Bayes",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thám tử truy tìm nguồn gốc: Viên bi Đỏ vừa rút ra đến từ chiếc hộp nào?",
+        "duration": "4 phút",
+        "props": "Vẽ (hoặc đặt) 2 chiếc hộp kín: Hộp I (9 Đỏ, 1 Trắng) và Hộp II (1 Đỏ, 9 Trắng).",
+        "script": "Cả lớp hóa thân thành thám tử Sherlock Holmes cùng thầy trong 2 phút nhé! Trên bàn có hai chiếc hộp giống hệt nhau bên ngoài: **Hộp I** chứa $9$ bi Đỏ, $1$ bi Trắng; **Hộp II** chứa $1$ bi Đỏ, $9$ bi Trắng. Một bạn nhắm mắt chọn ngẫu nhiên $1$ hộp (cơ hội mỗi hộp đang là $50\\% - 50\\%$), thò tay rút ra $1$ viên bi và giơ cao cho cả lớp thấy: **Viên bi màu ĐỎ!** Bây giờ thầy hỏi hai câu theo hai chiều thời gian: Câu 1 (*Chiều thuận — Từ Nguyên nhân suy ra Kết quả*): Trước khi rút, khả năng rút được bi Đỏ nói chung tính gộp cả hai hộp là bao nhiêu? Đó là **Xác suất toàn phần**! Câu 2 (*Chiều nghịch — Biết Kết quả truy ngược Nguyên nhân*): Khi đã tận mắt thấy viên bi màu Đỏ rồi, em đặt cược nó vừa được rút ra từ Hộp I hay Hộp II, với độ tin cậy bao nhiêu phần trăm? Chắc chắn nghiêng hẳn về Hộp I tới $\\frac{9}{10} = 90\\%$! Chiều suy luận thám tử từ Kết quả ngược về Nguyên nhân ấy chính là **Công thức Bayes**!",
+        "tip": "Cặp từ khóa vàng giúp học sinh phân biệt trọn đời: 'Chiều thuận (Nguyên nhân $\\to$ Kết quả) = Xác suất toàn phần' và 'Chiều ngược (Biết Kết quả $\\to$ Truy tìm Nguyên nhân) = Công thức Bayes'."
+      },
+      {
+        "type": "story",
+        "title": "Tìm tàu ngầm mất tích dưới đáy Đại dương & Công thức ngủ yên trong ngăn kéo",
+        "duration": "3 phút",
+        "props": "Không cần đạo cụ.",
+        "script": "Các em có biết Mục sư – nhà toán học người Anh **Thomas Bayes** khi viết ra ý tưởng định lý mang tên ông vào thế kỷ XVIII đã khiêm tốn cất bản thảo trong ngăn kéo bàn đến tận lúc qua đời (năm 1761) chưa từng công bố không? Vậy mà hai thế kỷ sau, chính công thức vài dòng ấy đã giúp Alan Turing giải mã cỗ máy Enigma trong Thế chiến II, giúp Hải quân Mỹ năm 1968 định vị thành công tàu ngầm hạt nhân USS Scorpion mất tích giữa Đại Tây Dương mênh mông, và ngày nay giúp xe tự lái cập nhật vị trí từng mili-giây! Tại sao một công thức viết bằng phấn trắng lại có sức mạnh định vị giữa đại dương như thế? Ta cùng bước vào bài học cuối cùng và đỉnh cao của chương trình Toán phổ thông: **Bài 19: Công thức xác suất toàn phần và công thức Bayes**!",
+        "tip": "Truyền cảm hứng cực lớn vì Bài 19 là bài học khép lại toàn bộ hành trình 12 năm học Toán phổ thông của học sinh."
+      },
+      {
+        "type": "trap",
+        "title": "Nghịch lý Xét nghiệm Y khoa 99%: Dương tính nhưng 91% là... KHÔNG mắc bệnh!",
+        "duration": "4 - 5 phút",
+        "props": "Viết to con số 'Độ chính xác 99% — Dương tính (+) => Tỉ lệ mắc bệnh thật = ?' lên bảng.",
+        "script": "Thầy có một tình huống y khoa có thật từng làm cả các bác sĩ trẻ cũng giật mình đoán sai! Giả sử có một căn bệnh hiếm gặp trong cộng đồng với tỉ lệ người mắc là $0,1\\%$ (tức cứ $1.000$ người thì có $1$ người mắc). Một bộ kit xét nghiệm hiện đại có độ chính xác **99%**: nghĩa là nếu có bệnh thì $99\\%$ máy báo Dương tính, và nếu khỏe mạnh thì $99\\%$ máy báo Âm tính (chỉ có $1\\%$ dương tính giả). Hôm nay, anh Nam đi khám định kỳ ngẫu nhiên và bàng hoàng nhận tờ giấy kết quả: **DƯƠNG TÍNH (+)**! Cả lớp đoán nhanh xem: Khả năng anh Nam thực sự mắc bệnh là bao nhiêu phần trăm? $99\\%$? $90\\%$? Hay $50\\%$? *(Chờ học sinh đoán)*. Câu trả lời của Toán học khiến ai cũng sững sờ: Xác suất anh Nam thật sự mắc bệnh chỉ khoảng **$9\\%$** (chính xác là $\\frac{99}{1098} \\approx 9,02\\%$) — tức hơn **$90\\%$ khả năng anh Nam hoàn toàn khỏe mạnh**! Tại sao trong $10.000$ người có khoảng $10$ người bệnh thật ($\\approx 10$ ca dương tính thật), nhưng trong $9.990$ người khỏe lại lọt ra tới $\\approx 100$ ca dương tính giả áp đảo! Công thức thần kỳ lật ngược chiều suy luận để cứu anh Nam khỏi cơn hoảng loạn chính là **Công thức xác suất toàn phần và Công thức Bayes**!",
+        "tip": "Vẽ sơ đồ hình cây với $10.000$ người ngay trên bảng: nhánh Bệnh ($10$ người $\\to 9,9$ dương tính) và nhánh Khỏe ($9.990$ người $\\to 99,9$ dương tính giả). Học sinh hiểu bản chất Bayes ngay tức khắc!"
+      },
+      {
+        "type": "tech",
+        "title": "Bộ lọc Email rác (Spam Filter) & Chặn tin nhắn lừa đảo bằng AI Bayes",
+        "duration": "3 - 4 phút",
+        "props": "Viết cụm từ 'TRÚNG THƯỞNG 100 TRIỆU - BẤM LINK NGAY' lên bảng.",
+        "script": "Mỗi ngày Gmail và điện thoại của chúng ta âm thầm chặn hàng tỷ email rác, tin nhắn lừa đảo trúng thưởng trước khi nó kịp làm phiền các em. Các kỹ sư phần mềm đã dạy máy tính phân biệt thư thật và thư rác bằng cách nào? Họ dùng chính **Bộ lọc Naive Bayes** (đặt theo tên nhà toán học Thomas Bayes)! Máy tính thống kê theo chiều thuận rất dễ: Trong các email rác ($B_1$), có tới $80\\%$ chứa chữ *'Trúng thưởng'*; còn trong email công việc bình thường ($B_2$), chỉ có $0,5\\%$ chứa chữ đó. Bây giờ có một email mới tinh vừa gửi tới hộp thư của em và thấy xuất hiện chữ *'Trúng thưởng'* (biến cố $A$ đã xảy ra) — máy tính lập tức dùng **Công thức Bayes** tính ngược lại xác suất $P(B_1 \\mid A)$ xem khả năng nó là thư rác cao bao nhiêu phần trăm để tống thẳng vào mục Spam! Hôm nay, chính các em sẽ làm chủ thuật toán cốt lõi của Trí tuệ nhân tạo đó!",
+        "tip": "Rất sát với dạng bài toán phân loại tin nhắn / sản phẩm lỗi từ nhiều nhà máy trong SGK Toán 12 Tập 2 Kết nối tri thức."
+      }
+    ]
+  }
+]

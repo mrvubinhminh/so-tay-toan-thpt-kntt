@@ -1,0 +1,82 @@
+[
+  {
+    "lessonId": "10-03",
+    "grade": "Toán 10",
+    "chapter": "Chương II. Bất phương trình và hệ bất phương trình bậc nhất hai ẩn",
+    "lessonTitle": "Bài 3: Bất phương trình bậc nhất hai ẩn",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách $100.000$ đồng đi căn-tin: Bao nhiêu kịch bản mua trà sữa và bánh mì?",
+        "duration": "4 phút",
+        "props": "Tờ tiền $100.000$ đồng (hoặc vẽ nhanh ly trà sữa $25\\text{k}$ và ổ bánh mì $15\\text{k}$ trên bảng).",
+        "script": "Giờ ra chơi hôm nay, thầy đưa cho lớp trưởng đúng một tờ $100.000$ đồng chạy xuống căn-tin mua $x$ ly trà sữa giá $25.000$ đồng/ly và $y$ ổ bánh mì giá $15.000$ đồng/ổ khao tổ trực nhật. Ở lớp 9, bài toán luôn ép các em phải tiêu **vừa hết sạch** $100.000$ đồng để lập phương trình $25x + 15y = 100$. Nhưng ngoài đời thực, cô bán hàng chỉ cần tổng tiền các em mua **không vượt quá** tờ tiền trên tay, tức là $25x + 15y \\le 100$! Nào, cả lớp đọc nhanh cho thầy vài cặp $(x; y)$ mua được mà không bị thiếu tiền: $(2; 2)$ hết $80\\text{ nghìn}$ — dư sức! $(1; 4)$ hết $85\\text{ nghìn}$ — hợp lệ luôn! Còn $(3; 3)$ hết $120\\text{ nghìn}$ — thiếu tiền rồi! Nếu $x, y$ là hai đại lượng thực bất kỳ, hàng vạn cặp nghiệm $(x; y)$ ấy sẽ phủ thành hình gì trên mặt phẳng tọa độ $Oxy$?",
+        "tip": "Ghi nhanh các cặp đúng màu xanh, cặp sai màu đỏ lên bảng để học sinh cảm nhận trực tiếp khái niệm \"cặp nghiệm $(x_0; y_0)$\", rồi chốt vào định nghĩa đầu tiên: *\"Hệ thức $25x + 15y \\le 100$ vừa xuất hiện chính là một Bất phương trình bậc nhất hai ẩn — ta vào ngay Định nghĩa mục 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Đường biên giới trên bản đồ Descartes và Tuyệt chiêu \"Điểm trinh sát\"",
+        "duration": "4 phút",
+        "props": "Vẽ hệ trục tọa độ $Oxy$ và một đường thẳng $d$ cắt chéo bảng chia bảng thành hai miền rõ rệt.",
+        "script": "Thế kỷ 17, khi René Descartes phát minh ra hệ trục tọa độ $Oxy$, ông đã biến mỗi đường thẳng $d: ax + by = c$ thành một \"hàng rào biên giới\" kéo dài vô tận, chia mặt phẳng thành đúng **hai vùng lãnh thổ** đối diện nhau. Suốt những năm cấp 2, các em mới chỉ tập đi thăng bằng *trên đúng sợi dây biên giới* $ax + by = c$ ấy thôi! Nhưng các nhà toán học đặt câu hỏi táo bạo hơn: toàn bộ vùng đất mênh mông bên trái hàng rào và vùng đất bên phải hàng rào ẩn chứa quy luật đại số gì? Điều kỳ diệu là không cần thử cả vạn điểm, chỉ cần cử duy nhất **một điểm trinh sát** — thường là gốc tọa độ $O(0; 0)$ — bước vào thử phép tính, ta lập tức biết ngay nửa mặt phẳng nào là \"miền đất nghiệm\"!",
+        "tip": "Hình ảnh \"hàng rào biên giới $d$\" và \"điểm trinh sát $O(0; 0)$\" giúp học sinh nhớ quy tắc biểu diễn miền nghiệm cực nhanh và không bao giờ nhầm bờ; dẫn thẳng vào bài: *\"Để chinh phục hai miền lãnh thổ ấy, trước tiên ta định nghĩa chính xác Bất phương trình bậc nhất hai ẩn dạng $ax + by < c$!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Cú lừa kinh điển: \"Dấu lớn hơn ($>$) thì miền nghiệm chắc chắn nằm phía trên!\"",
+        "duration": "3 - 4 phút",
+        "props": "Viết to bất phương trình $2x - 3y > 6$ kèm đường thẳng bờ $2x - 3y = 6$ lên giữa bảng.",
+        "script": "Thầy khảo sát trực giác cả lớp trong $10$ giây với bất phương trình trên bảng: $2x - 3y > 6$. Có một \"mẹo truyền miệng\" nhiều anh chị khóa trên hay rỉ tai nhau: *\"Thấy dấu lớn hơn ($>$) thì tô miền nghiệm ở nửa PHÍA TRÊN đường thẳng, dấu nhỏ hơn ($<$) thì tô PHÍA DƯỚI!\"*. Ai tin mẹo này giơ tay nào? Khá nhiều cánh tay đấy! Ta kiểm chứng ngay bằng điểm $A(0; 5)$ nằm tít phía trên trục tung nhé: thay $x = 0, y = 5$ vào vế trái ta được $2 \\cdot 0 - 3 \\cdot 5 = -15 > 6$ — Sai bét! Trong khi điểm $B(0; -5)$ nằm tuốt phía dưới lại cho $-3 \\cdot (-5) = 15 > 6$ — Đúng hoàn toàn! Tại sao dấu $>$ mà nghiệm lại tụ hết xuống nửa dưới? Thủ phạm chính là dấu âm của hệ số $b = -3$ đã lật ngược mặt phẳng!",
+        "tip": "Khoảnh khắc $-15 > 6$ (vô lý) sẽ dập tắt hoàn toàn thói quen học vẹt nhìn dấu đoán trên/dưới của học sinh; từ đó chốt mượt mà: *\"Trực giác mắt thường rất dễ mắc bẫy, vì vậy chúng ta cần nắm vững khái niệm Bất phương trình bậc nhất hai ẩn và quy tắc xác định nghiệm chuẩn xác ngay từ đầu bài!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Hàng rào ảo Geofencing của Drone giao hàng & Bài toán giới hạn pin bay",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh sơ đồ trạm điều khiển Drone tại $O(0; 0)$ và vạch ranh giới cấm bay gần sân bay.",
+        "script": "Các em biết những chiếc máy bay không người lái (Drone) giao hàng tự động của Amazon hay thiết bị bay quay phim Flycam hiện nay làm sao để không vô tình bay lạc vào đường băng sân bay quân sự không? Các kỹ sư hàng không lập trình sẵn trong con chip điều khiển một \"bức tường vô hình\" gọi là công nghệ **Geofencing** (hàng rào địa lý). Trên bản đồ số hóa $Oxy$, ranh giới an toàn được nạp bằng bất phương trình bậc nhất $ax + by < c$. Đồng thời, viên pin trên Drone tiêu tốn $3\\%$ mỗi km bay ngược gió ($x$) và $1,5\\%$ mỗi km bay xuôi gió ($y$); để chừa tối thiểu $20\\%$ pin hạ cánh khẩn cấp, máy tính liên tục khóa điều kiện $3x + 1,5y \\le 80$! Cứ mỗi phần nghìn giây, tọa độ $(x; y)$ thỏa mãn bất phương trình thì đèn xanh, chạm vạch là Drone tự động lùi lại!",
+        "tip": "Khơi dậy hứng thú liên môn Tin học – Hàng không hiện đại, sau đó kết nối trực tiếp vào định nghĩa SGK: *\"Ngôn ngữ toán học đứng sau hàng rào ảo thông minh ấy có cấu trúc tổng quát ra sao? Thầy trò ta cùng mở Bài 3: Bất phương trình bậc nhất hai ẩn!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "10-04",
+    "grade": "Toán 10",
+    "chapter": "Chương II. Bất phương trình và hệ bất phương trình bậc nhất hai ẩn",
+    "lessonTitle": "Bài 4: Hệ bất phương trình bậc nhất hai ẩn",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Bản đồ kho báu và $3$ nhát phấn gạch bỏ \"vùng đất cấm\"",
+        "duration": "4 phút",
+        "props": "Phấn 3 màu (trắng, vàng, đỏ) thực hiện gạch chéo lần lượt trên hệ trục tọa độ $Oxy$ giữa bảng.",
+        "script": "Ở Bài 3, mỗi bất phương trình cho ta một nửa mặt phẳng. Hôm nay cả lớp cùng giải mã một bản đồ kho báu có **ba mật thư khóa chồng lên nhau** nhé! Nhìn lên hệ trục $Oxy$: Mật thư số $1$ báo $x \\ge 0$ — thầy gạch bỏ nửa bên trái trục tung! Mật thư số $2$ báo $y \\ge 0$ — thầy gạch bỏ tiếp nửa bên dưới trục hoành! Mật thư số $3$ báo $x + y \\le 4$ — thầy gạch bỏ nốt vùng phía ngoài đường thẳng $x + y = 4$! Cả lớp quan sát xem: sau ba nhát gạch dứt khoát bằng ba màu phấn, phần bảng sạch duy nhất còn sót lại có hình gì? Một **miền tam giác vuông** gọn gàng! Việc buộc cặp số $(x; y)$ thỏa mãn đồng thời nhiều điều kiện như vậy đưa ta tới khái niệm mới hôm nay!",
+        "tip": "Thao tác gạch bỏ vùng sai (chừa lại miền đúng sạch trắng ở giữa) là kỹ năng sống còn giúp hình vẽ không bị rối nát khi giao 3–4 nửa mặt phẳng; chốt ngay vào mục 1 SGK: *\"Tập hợp các điều kiện đồng thời vừa rồi chính là một Hệ bất phương trình bậc nhất hai ẩn — chúng ta vào phần 1!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Leonid Kantorovich, Nhà máy gỗ dán thời chiến và Giải Nobel Kinh tế duy nhất",
+        "duration": "4 - 5 phút",
+        "props": "Vẽ nhanh một miền đa giác lồi tứ giác $ABCD$ trên bảng và khoanh tròn nổi bật 4 đỉnh góc.",
+        "script": "Giải Nobel danh giá vốn không có hạng mục Toán học, thế nhưng năm 1975 nhà toán học Liên Xô **Leonid Kantorovich** đã bước lên bục nhận giải Nobel Kinh tế! Câu chuyện bắt đầu năm 1939 tại một nhà máy gỗ dán ở Leningrad: ban giám đốc đau đầu vì có $8$ loại máy bóc gỗ năng suất khác nhau, lượng gỗ, keo dán và giờ công đều bị giới hạn ngặt nghèo — phân bổ thế nào để sản lượng đạt tối đa? Khi Kantorovich viết mọi giới hạn nguyên liệu thành một hệ bất phương trình bậc nhất, ông phát hiện miền phương án khả thi ghép thành một khối đa diện lồi; và định lý chấn động của ông chỉ ra rằng: **giá trị tối ưu luôn nằm ngay tại một trong các đỉnh nhọn ở góc**, không bao giờ nằm lơ lửng ở giữa!",
+        "tip": "Câu chuyện giải Nobel tạo động lực cực lớn vì cho học sinh thấy trước ý nghĩa của việc tìm tọa độ các đỉnh đa giác miền nghiệm; dẫn dắt mượt mà: *\"Hôm nay chúng ta sẽ học chính công cụ đoạt giải Nobel ấy qua Bài 4: Hệ bất phương trình bậc nhất hai ẩn!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Nghịch lý Xưởng bánh Trung thu: Sao không dồn $100\\%$ vốn làm loại bánh lãi cao nhất?",
+        "duration": "4 phút",
+        "props": "Viết nhanh bảng so sánh lên góc bảng: Bánh nướng lãi $50\\text{k}$/hộp | Bánh dẻo lãi $35\\text{k}$/hộp.",
+        "script": "Mùa Trung thu tới, gia đình bạn An mở xưởng làm hai dòng bánh: mỗi hộp Bánh nướng bán lãi $50.000$ đồng, còn mỗi hộp Bánh dẻo chỉ lãi $35.000$ đồng. Thầy hỏi nhanh các \"nhà kinh doanh tương lai\" lớp 10: muốn thu về tổng tiền lãi cao nhất mỗi ngày, có phải cứ dồn toàn bộ bột đường làm $100\\%$ Bánh nướng, dẹp luôn Bánh dẻo không? Rất nhiều bạn gật đầu cái rụp vì $50$ lớn hơn $35$ rõ rệt! Nhưng coi chừng sập bẫy thực tế nhé: mỗi mẻ Bánh nướng chiếm lò nướng suốt $45$ phút mà lò chỉ chạy tối đa $12$ tiếng/ngày; nếu chỉ làm Bánh nướng thì lò cháy công suất rất sớm trong khi $40\\text{ kg}$ đường và nhân đậu xanh trong kho nằm đắp chiếu lãng phí! Phối hợp khéo cả $x$ hộp nướng lẫn $y$ hộp dẻo mới chạm đỉnh lợi nhuận!",
+        "tip": "Phá vỡ tư duy tuyến tính đơn biến \"cái gì lãi to thì làm tất\" của học sinh, làm nổi bật sự kiềm chế lẫn nhau giữa nhiều điều kiện ràng buộc, rồi chốt: *\"Để giải bài toán cân đối nhiều nguồn lực giới hạn cùng lúc, Toán học trang bị cho ta Hệ bất phương trình bậc nhất hai ẩn!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "AI thiết kế thực đơn Olympic & Thuật toán điều phối đội bay hàng không",
+        "duration": "3 - 4 phút",
+        "props": "Ghi nhanh 3 ngưỡng dinh dưỡng mẫu lên bảng: $\\text{Protein} \\ge 45\\text{ g}$, $\\text{Tinh bột} \\ge 70\\text{ g}$, $\\text{Chất béo} \\le 15\\text{ g}$.",
+        "script": "Trước mỗi kỳ Thế vận hội Olympic, phần mềm trí tuệ nhân tạo dinh dưỡng phải thiết kế khẩu phần ăn từng bữa gồm $x$ trăm gam ức gà và $y$ trăm gam yến mạch cho vận động viên bơi lội sao cho vượt qua một \"ma trận điều kiện\" cực gắt: lượng đạm $\\ge 45\\text{ g}$ để phục hồi cơ bắp, tinh bột $\\ge 70\\text{ g}$ để nạp năng lượng, tổng chất béo $\\le 15\\text{ g}$ để giữ thể trạng săn chắc, tổng khối lượng bữa ăn $\\le 500\\text{ g}$ để không tức bụng khi xuống hồ, đồng thời chi phí hoặc lượng calo dư thừa phải nhỏ nhất! Ở quy mô lớn hơn, các hãng hàng không như Vietnam Airlines dùng chính hệ hàng nghìn bất phương trình bậc nhất để xếp lịch bay tiết kiệm hàng triệu lít nhiên liệu mỗi năm. Tất cả đều khởi nguồn từ bài học hôm nay của các em!",
+        "tip": "Nhấn mạnh các từ khóa thực tế \"tối thiểu\" ($\\ge$), \"tối đa\" ($\\le$), \"không vượt quá\" ($\\le$) để học sinh quen dịch đề toán thực tiễn sang ký hiệu đại số, rồi mở ngay mục 1: *\"Vậy hệ bất phương trình bậc nhất hai ẩn có dạng tổng quát và nghiệm hiểu thế nào, ta vào phần 1!\"*"
+      }
+    ]
+  }
+]

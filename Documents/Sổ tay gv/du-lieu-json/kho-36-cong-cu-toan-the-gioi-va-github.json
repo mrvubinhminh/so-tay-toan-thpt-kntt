@@ -1,0 +1,897 @@
+[
+  {
+    "id": "T01",
+    "category": "graph3d",
+    "categoryLabel": "Đồ thị 2D/3D & Hình học động",
+    "emoji": "📐",
+    "name": "GeoGebra 3D & Classic Suite",
+    "creator": "Markus Hohenwarter & Cộng đồng GeoGebra Quốc tế",
+    "licenseBadge": "Miễn phí Giáo dục • Có SDK GitHub",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://www.geogebra.org/3d",
+    "githubUrl": "https://github.com/geogebra/geogebra",
+    "knttMapping": "Toán 10 (Chuyên đề Ba đường conic, Vectơ), Toán 11 (Chương IV & VII: Quan hệ song song, vuông góc không gian, Thiết diện), Toán 12 (Chương I: Khảo sát hàm số; Chương IV: Khối tròn xoay; Chương V: Phương pháp tọa độ $Oxyz$)",
+    "summary": "Hệ sinh thái toán học động toàn diện nhất thế giới kết hợp chặt chẽ Đại số, Giải tích, Bảng tính và Không gian 3D trong cùng một giao diện trực quan. Học sinh có thể xoay khối chóp, lăng trụ, mặt cầu từ mọi góc nhìn để phá bỏ rào cản tưởng tượng không gian và quan sát trực tiếp sự biến thiên của thiết diện khi dịch chuyển mặt phẳng cắt.",
+    "classroomSteps": [
+      "Bước 1: Truy cập GeoGebra 3D, bật hệ trục $Oxyz$ hoặc ẩn trục khi dạy hình học không gian tổng hợp lớp 11, sau đó dựng hình chóp $S.ABCD$ bằng công cụ Pyramid.",
+      "Bước 2: Tạo thanh trượt tham số $m \\in [-5; 5]$ để biểu diễn họ mặt phẳng $(P_m): x + 2y - z + m = 0$ hoặc họ đồ thị hàm bậc ba $y = x^3 - 3mx + 2$.",
+      "Bước 3: Dùng công cụ Intersect Two Surfaces để tô màu giao tuyến/thiết diện động, yêu cầu học sinh kéo thanh trượt $m$ và dự đoán điều kiện tiếp xúc hoặc cực trị hình học."
+    ],
+    "proTip": "Bật chế độ AR (Thực tế tăng cường) trên điện thoại/máy tính bảng để đặt khối đa diện hoặc mặt tròn xoay $V = \\pi \\int_a^b [f(x)]^2\\,dx$ ngay trên mặt bàn học sinh, hoặc gõ lệnh `Surface(u, f(u)*cos(v), f(u)*sin(v), u, a, b, v, 0, 2*pi)` để tạo hiệu ứng quét khối tròn xoay cực mượt trên máy chiếu.",
+    "sharePrompt": "📐 Các em mở GeoGebra 3D tại https://www.geogebra.org/3d, nhập phương trình mặt cầu $(x-1)^2 + (y+2)^2 + z^2 = 9$ và mặt phẳng $x + y + z - m = 0$, kéo thanh trượt $m$ để tìm các giá trị giúp mặt phẳng tiếp xúc mặt cầu nhé!"
+  },
+  {
+    "id": "T02",
+    "category": "graph3d",
+    "categoryLabel": "Đồ thị 2D/3D & Hình học động",
+    "emoji": "📐",
+    "name": "Desmos Graphing & Desmos 3D",
+    "creator": "Eli Luberoff & Desmos Studio PBC",
+    "licenseBadge": "Miễn phí 100% • Có API Nhúng Web",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://www.desmos.com/3d",
+    "githubUrl": "",
+    "knttMapping": "Toán 10 (Chương II: Hệ bất phương trình bậc nhất hai ẩn; Chương VI: Hàm số bậc hai), Toán 11 (Chương I: Hàm số lượng giác; Chương VI: Hàm số mũ và lôgarit), Toán 12 (Chương I: Tiệm cận & Khảo sát hàm phân thức; Chương V: Mặt phẳng, Đường thẳng, Mặt cầu $Oxyz$)",
+    "summary": "Công cụ vẽ đồ thị 2D và 3D có tốc độ phản hồi thời gian thực mượt mà nhất hiện nay, cho phép nhập công thức tự nhiên như viết tay trên giấy. Đặc biệt mạnh khi biểu diễn miền nghiệm hệ bất phương trình quy hoạch tuyến tính, khảo sát sự dịch chuyển đồ thị chứa tham số và dựng mặt cong giải tích trong không gian.",
+    "classroomSteps": [
+      "Bước 1: Mở Desmos Graphing (2D) hoặc Desmos 3D, gõ trực tiếp hệ bất phương trình miền đa giác $x + 2y \\le 10$, $3x + y \\le 15$, $x \\ge 0$, $y \\ge 0$ để máy tự động tô miền giao.",
+      "Bước 2: Nhập biểu thức hàm mục tiêu $F = 4x + 3y = k$, bấm tạo thanh trượt $k$ để dịch chuyển đường thẳng mức đi qua các đỉnh đa giác miền nghiệm.",
+      "Bước 3: Nhấp chuột vào các giao điểm màu xám do Desmos tự bắt điểm (auto-snap) để học sinh đọc tọa độ đỉnh tối ưu và kiểm chứng kết quả giải tay."
+    ],
+    "proTip": "Sử dụng tính năng danh sách tham số như `a = [-3, -2, ..., 3]` để vẽ đồng thời cả một họ 7 đường cong $y = \\frac{x^2 + ax + 1}{x - 1}$ trên cùng hệ trục, giúp học sinh lớp 12 nhận ra ngay tâm đối xứng và tiệm cận xiên bất biến.",
+    "sharePrompt": "📐 Thử thách tối nay: Các em truy cập https://www.desmos.com/3d, vẽ giao tuyến của mặt trụ $x^2 + y^2 = 4$ với mặt phẳng $z = x + y$, chụp ảnh góc nhìn đẹp nhất gửi vào nhóm lớp nhé!"
+  },
+  {
+    "id": "T03",
+    "category": "graph3d",
+    "categoryLabel": "Đồ thị 2D/3D & Hình học động",
+    "emoji": "📐",
+    "name": "Math3d.org — Dựng Hình & Vectơ Không Gian Oxyz Hiện Đại",
+    "creator": "Christopher Chudzicki (MIT)",
+    "licenseBadge": "Mã nguồn mở MIT • GitHub",
+    "grades": [
+      "10",
+      "12"
+    ],
+    "webUrl": "https://www.math3d.org",
+    "githubUrl": "https://github.com/ChristopherChudzicki/math3d-next",
+    "knttMapping": "Toán 10 (Chương IV: Vectơ — Tổng, hiệu, tích vô hướng), Toán 12 (Chương II: Vectơ và hệ trục tọa độ trong không gian; Chương V: Phương trình mặt phẳng, đường thẳng, mặt cầu và tích có hướng)",
+    "summary": "Nền tảng dựng hình giải tích không gian $Oxyz$ mã nguồn mở lấy cảm hứng từ sự tối giản của Desmos kết hợp sức mạnh kết xuất WebGL của MathBox. Math3d xử lý cực kỳ sắc nét các đối tượng vectơ không gian, đường thẳng tham số, mặt ẩn $F(x,y,z)=0$ và phép biến đổi vectơ pháp tuyến, chỉ phương.",
+    "classroomSteps": [
+      "Bước 1: Mở Math3d.org, chọn Add Object -> Vector để khai báo hai vectơ không gian $\\vec{u} = (2, -1, 3)$ và $\\vec{v} = (1, 4, -2)$ xuất phát từ cùng một điểm $A$.",
+      "Bước 2: Thêm đối tượng Vector thứ ba với biểu thức tích có hướng `cross(u, v)` để hiển thị trực quan vectơ pháp tuyến $\\vec{n} = [\\vec{u}, \\vec{v}]$ vuông góc với cả hai vectơ ban đầu.",
+      "Bước 3: Chọn Implicit Surface để vẽ mặt phẳng $\\vec{n} \\cdot (x - x_A, y - y_A, z - z_A) = 0$ đi qua $A$ và chứa hai giá của $\\vec{u}, \\vec{v}$, sau đó lưu URL chia sẻ cảnh 3D."
+    ],
+    "proTip": "Khi dạy bài toán khoảng cách chéo nhau giữa hai đường thẳng $d_1, d_2$ trong Toán 12 KNTT, hãy dùng đối tượng `Line` và `Segment` nối đoạn vuông góc chung kèm nhãn tọa độ động để học sinh thấy rõ hình chiếu vuông góc từ mọi góc xoay.",
+    "sharePrompt": "📐 Khám phá không gian $Oxyz$ siêu mượt tại https://www.math3d.org! Các em hãy dựng hai vectơ $\\vec{a}=(1,2,0)$, $\\vec{b}=(0,2,3)$ và kiểm tra xem vectơ tích có hướng `[a, b]` hướng lên trên hay xuống dưới theo quy tắc bàn tay phải nhé!"
+  },
+  {
+    "id": "T04",
+    "category": "graph3d",
+    "categoryLabel": "Đồ thị 2D/3D & Hình học động",
+    "emoji": "📐",
+    "name": "JSXGraph — Thư Viện Hình Học Động & Hàm Số Mã Nguồn Mở",
+    "creator": "Đại học Bayreuth (CHLB Đức)",
+    "licenseBadge": "Mã nguồn mở LGPL/MIT • Nhẹ & Offline",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://jsxgraph.org",
+    "githubUrl": "https://github.com/jsxgraph/jsxgraph",
+    "knttMapping": "Toán 10 (Chương VII: Phương pháp tọa độ trong mặt phẳng — Đường thẳng, Đường tròn, Ba đường conic), Toán 11 (Chương IX: Đạo hàm và tiếp tuyến), Toán 12 (Chương IV: Tích phân & Tổng Riemann diện tích hình phẳng)",
+    "summary": "Thư viện JavaScript thuần túy siêu nhẹ (không phụ thuộc bên thứ ba) do Đại học Bayreuth phát triển, chuyên tạo các mô hình hình học phẳng tương tác, đường conic, tiếp tuyến đạo hàm và tổng tích phân Riemann nhúng trực tiếp vào phiếu học tập HTML, Moodle hoặc Sổ tay Giáo viên chạy offline.",
+    "classroomSteps": [
+      "Bước 1: Truy cập kho ví dụ mẫu (Share & Examples) trên JSXGraph.org, chọn mô hình Tổng Riemann (`riemannsum`) hoặc Định nghĩa Conic (Elip, Hypebol, Parabol).",
+      "Bước 2: Cho học sinh kéo tiêu điểm $F_1, F_2$ của Elip $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ và điểm $M$ chạy trên đường cong để kiểm chứng tổng khoảng cách $MF_1 + MF_2 = 2a$ luôn không đổi.",
+      "Bước 3: Trong bài Tích phân lớp 12, tăng thanh trượt số hình chữ nhật $n$ từ $4$ lên $100$ để học sinh quan sát tổng diện tích bậc thang hội tụ về $\\int_a^b f(x)\\,dx$."
+    ],
+    "proTip": "Nếu thầy cô dùng Moodle hoặc tự tạo trang HTML bài giảng, chỉ cần chèn 1 file `jsxgraphcore.js` duy nhất là học sinh vùng thiếu Internet vẫn kéo thả hình động mượt trên điện thoại cấu hình thấp mà không bị giật lag.",
+    "sharePrompt": "📐 Mời các em trải nghiệm mô phỏng Tổng Riemann và Ba đường Conic tương tác của Đại học Bayreuth tại https://jsxgraph.org — hãy kéo điểm $M$ trên Elip để kiểm chứng tính chất tâm sai $e = \\frac{c}{a}$ nhé!"
+  },
+  {
+    "id": "T05",
+    "category": "graph3d",
+    "categoryLabel": "Đồ thị 2D/3D & Hình học động",
+    "emoji": "📐",
+    "name": "CindyJS — Mô Phỏng Hình Học Tương Tác & Vật Lý Toán",
+    "creator": "Jürgen Richter-Gebert (ĐH Kỹ thuật München - TUM)",
+    "licenseBadge": "Mã nguồn mở Apache 2.0 • WebGL Tăng tốc",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://cindyjs.org",
+    "githubUrl": "https://github.com/CindyJS/CindyJS",
+    "knttMapping": "Toán 10 (Chuyên đề Ba đường conic & Ứng dụng quang học Parabol/Elip), Toán 11 (Chuyên đề Phép biến hình trong mặt phẳng; Dao động điều hòa lượng giác), Toán 12 (Ứng dụng đạo hàm & Tối ưu hóa thực tiễn)",
+    "summary": "Khung mô phỏng toán học tương tác kế thừa phần mềm huyền thoại Cinderella, tích hợp bộ giải vật lý (CindyLab) và kết xuất GPU (CindyGL) thời gian thực. Công cụ đặc biệt xuất sắc để minh họa tính chất phản xạ tiêu điểm của gương Parabol, bàn bida Elip, quỹ tích hình học liên tục và giao thoa sóng lượng giác.",
+    "classroomSteps": [
+      "Bước 1: Mở trang Gallery của CindyJS (`https://cindyjs.org/gallery/main/`), chọn các mô phỏng quang hình học Conic, phép biến hình hoặc hệ con lắc lò xo điều hòa.",
+      "Bước 2: Chiếu mô hình chùm tia sáng song song trục đối xứng đập vào gương Parabol $y^2 = 2px$, cho học sinh dịch chuyển nguồn sáng để thấy mọi tia phản xạ đều hội tụ tại đúng tiêu điểm $F\\left(\\frac{p}{2}; 0\\right)$.",
+      "Bước 3: Liên hệ ngay bài toán thực tế thiết kế chảo thu sóng vệ tinh và pha đèn ô tô trong SGK Toán 10 Kết nối tri thức."
+    ],
+    "proTip": "Dùng CindyJS ở phần Đặt vấn đề đầu tiết học (3 phút Warm-up): bật hiệu ứng tia sáng hoặc quỹ đạo hạt chuyển động để kích thích tò mò 'Tại sao mọi đường đi đều hội tụ về một điểm?' trước khi chứng minh bằng phương pháp tọa độ.",
+    "sharePrompt": "📐 Khám phá vẻ đẹp Toán học giao thoa Vật lý từ ĐH Kỹ thuật München tại https://cindyjs.org/gallery/main/ — các em hãy thử tương tác với mô phỏng phản xạ tiêu điểm Elip và Parabol xem điều kỳ diệu gì xảy ra nhé!"
+  },
+  {
+    "id": "T06",
+    "category": "graph3d",
+    "categoryLabel": "Đồ thị 2D/3D & Hình học động",
+    "emoji": "📐",
+    "name": "Mathigon Euclid.js & Geometry Playground",
+    "creator": "Philipp Legner & Dự án Mã nguồn mở Mathigon",
+    "licenseBadge": "Mã nguồn mở MIT • Thay thế Sketchpad/Cabri",
+    "grades": [
+      "10",
+      "11"
+    ],
+    "webUrl": "https://www.geogebra.org/geometry",
+    "githubUrl": "https://github.com/mathigon/euclid.js",
+    "knttMapping": "Toán 10 (Chương III: Hệ thức lượng trong tam giác — Định lý Côsin, Định lý Sin, Bán kính $R, r$, Đường tròn Euler), Toán 11 (Chuyên đề Phép dời hình và phép đồng dạng trong mặt phẳng)",
+    "summary": "Giải pháp hình học phẳng trên nền Web hiện đại thay thế hoàn hảo cho Geometer's Sketchpad và Cabri II Plus truyền thống mà không cần cài đặt phần mềm bản quyền. Bộ thư viện mở `euclid.js` và môi trường Geometry Playground tập trung tối đa vào thao tác dựng hình chuẩn mực, đo góc, đo độ dài và tìm quỹ tích.",
+    "classroomSteps": [
+      "Bước 1: Mở giao diện dựng hình phẳng, dựng tam giác $ABC$ bất kỳ và xác định trực tâm $H$, trọng tâm $G$, tâm đường tròn ngoại tiếp $O$ bằng các công cụ trung trực và đường cao.",
+      "Bước 2: Nối đoạn thẳng $OH$ và hiển thị độ dài $OG$, $GH$ để học sinh kéo đỉnh $A$ chạy tự do trên mặt phẳng mà vẫn thấy ba điểm $O, G, H$ thẳng hàng (đường thẳng Euler) với $\\overrightarrow{OH} = 3\\overrightarrow{OG}$.",
+      "Bước 3: Bật chế độ Trace (Vết điểm) cho trọng tâm $G$ hoặc trực tâm $H$ khi đỉnh $A$ chạy trên đường tròn cố định $(O; R)$ để học sinh tự phát hiện quỹ tích."
+    ],
+    "proTip": "Khi dạy Định lý Sin $\\frac{a}{\\sin A} = 2R$ lớp 10 KNTT, hãy ghim cố định đường tròn ngoại tiếp $(O; R)$ rồi kéo đỉnh $A$ chạy dọc cung lớn $BC$: góc $\\widehat{BAC}$ giữ nguyên độ lớn giúp học sinh hiểu sâu bản chất hình học của công thức.",
+    "sharePrompt": "📐 Thực hành dựng đường thẳng Euler và đường tròn 9 điểm ngay trên trình duyệt tại https://www.geogebra.org/geometry (mã nguồn mở tham khảo https://github.com/mathigon/euclid.js). Thử kéo đỉnh $A$ xem tỷ số $\\frac{GH}{GO}$ luôn bằng bao nhiêu nhé!"
+  },
+  {
+    "id": "T07",
+    "category": "manipulatives",
+    "categoryLabel": "Học cụ ảo & Phòng thí nghiệm trực quan",
+    "emoji": "🧱",
+    "name": "Mathigon Polypad — Sân Chơi Học Cụ Ảo Đỉnh Cao",
+    "creator": "Philipp Legner (Mathigon / Amplify)",
+    "licenseBadge": "Miễn phí Giáo dục • Thư viện Mã nguồn mở",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://polypad.amplify.com",
+    "githubUrl": "https://github.com/mathigon/textbooks",
+    "knttMapping": "Toán 10 (Chương I: Tập hợp & Biểu đồ Ven; Chương VIII: Đại số tổ hợp — Hoán vị, Chỉnh hợp, Tổ hợp), Toán 11 (Chương II: Dãy số, Cấp số cộng, Cấp số nhân; Hình lăng trụ & Hình chóp trải phẳng), Toán 12 (Xác suất có điều kiện)",
+    "summary": "Bảng tương tác học cụ ảo đẹp và giàu tính sư phạm bậc nhất thế giới với hàng chục nhóm gạch đại số (Algebra Tiles), lưới trải phẳng khối đa diện 3D (3D Polyhedra Nets), xúc xắc, thẻ bài, cân thăng bằng đại số và máy phát nhạc toán học. Biến những khái niệm trừu tượng thành đối tượng cầm nắm, cắt ghép và gấp mở trực tiếp trên màn hình.",
+    "classroomSteps": [
+      "Bước 1: Mở Polypad -> mục Geometry -> 3D Solids, kéo các lưới đa diện phẳng (hình chóp tứ giác đều, lăng trụ tam giác, bát diện đều) ra bảng trắng.",
+      "Bước 2: Kéo thanh trượt Fold/Unfold để gấp tấm bìa 2D thành khối 3D hoàn chỉnh và ngược lại, giúp học sinh lớp 11 tự thiết lập công thức diện tích xung quanh và tìm đường đi ngắn nhất của con kiến bò trên mặt bên.",
+      "Bước 3: Chuyển sang mục Algebra Tiles hoặc Visual Number Cards để xếp hình minh họa công thức tổng cấp số cộng $S_n = \\frac{n(u_1 + u_n)}{2}$ và tổng bình phương $\\sum_{k=1}^n k^2$."
+    ],
+    "proTip": "Dùng công cụ Custom Polygon cắt đôi hình chữ nhật diện tích $n(n+1)$ thành hai bậc thang bằng nhau trên Polypad khi dạy bài Cấp số cộng Toán 11 KNTT — học sinh sẽ nhớ công thức tổng Gauss suốt đời mà không cần học vẹt!",
+    "sharePrompt": "🧱 Trải nghiệm gấp-mở khối đa diện 3D cực đỉnh trên Polypad tại https://polypad.amplify.com! Các em thử tìm xem có tất cả bao nhiêu lưới phẳng khác nhau có thể gấp thành một hình lập phương cạnh $a$ nhé!"
+  },
+  {
+    "id": "T08",
+    "category": "manipulatives",
+    "categoryLabel": "Học cụ ảo & Phòng thí nghiệm trực quan",
+    "emoji": "🧱",
+    "name": "PhET Interactive Math Simulations (ĐH Colorado Boulder)",
+    "creator": "Carl Wieman (Nobel Vật lý) & ĐH Colorado Boulder",
+    "licenseBadge": "Mã nguồn mở GPLv3/MIT • Hỗ trợ Tiếng Việt",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://phet.colorado.edu/vi/simulations/filter?subjects=math",
+    "githubUrl": "https://github.com/phetsims",
+    "knttMapping": "Toán 10 (Chương IV: Tổng & Phân tích Vectơ; Chương VI: Hàm số bậc hai & Đường đi vật ném xiên), Toán 11 (Chương I: Đường tròn lượng giác; Chương IX: Đạo hàm), Toán 12 (Chương IV: Nguyên hàm - Tích phân)",
+    "summary": "Dự án phòng thí nghiệm ảo HTML5 danh tiếng toàn cầu do chủ nhân giải Nobel Carl Wieman sáng lập, đã được Việt hóa đầy đủ giao diện. Các mô phỏng như Cộng Vectơ (Vector Addition), Chuyển động Ném xiên (Projectile Motion), Vòng tròn Lượng giác (Trig Tour) và Đồ thị Giải tích (Calculus Grapher) kết nối chặt chẽ Toán học với thực tiễn liên môn STEM.",
+    "classroomSteps": [
+      "Bước 1: Mở mô phỏng 'Chuyển động của vật bị ném' (Projectile Motion) khi dạy bài Hàm số bậc hai Toán 10 KNTT, chỉnh góc bắn $\\alpha = 45^\\circ$ và vận tốc đầu $v_0 = 18\\text{ m/s}$.",
+      "Bước 2: Bấm nút Bắn đại bác để hiển thị quỹ đạo Parabol $y = x\\tan\\alpha - \\frac{g}{2v_0^2\\cos^2\\alpha}x^2$, sau đó kéo thước đo đặt vào đỉnh cao nhất và tầm bay xa.",
+      "Bước 3: Trong lớp 11 - 12, mở 'Đồ thị Giải tích' (Calculus Grapher), cho học sinh dùng chuột uốn cong đồ thị $y = f(x)$ và quan sát đồ thị đạo hàm $y = f'(x)$ cùng diện tích tích phân $\\int_0^x f(t)\\,dt$ biến đổi đồng thời."
+    ],
+    "proTip": "Tải sẵn file `.html` độc lập (nút Download trên PhET) lưu vào USB: mỗi mô phỏng chỉ nặng khoảng 2MB, mở trực tiếp bằng Chrome trên tivi phòng học không có mạng Wi-Fi vẫn hoạt động trơn tru 100%.",
+    "sharePrompt": "🧱 Mời các em làm kỹ sư pháo binh với phòng thí nghiệm PhET Tiếng Việt tại https://phet.colorado.edu/vi/simulations/filter?subjects=math — hãy tìm góc bắn $\\alpha$ để quả bóng rơi trúng hồng tâm cách $25\\text{ m}$ và giải thích bằng đỉnh Parabol nhé!"
+  },
+  {
+    "id": "T09",
+    "category": "manipulatives",
+    "categoryLabel": "Học cụ ảo & Phòng thí nghiệm trực quan",
+    "emoji": "🧱",
+    "name": "MathsBot — Kho Học Cụ & Máy Sinh Bài Tập Tự Động (Jonathan Hall)",
+    "creator": "Jonathan Hall (Giáo viên Toán Vương quốc Anh)",
+    "licenseBadge": "Miễn phí 100% • Không cần đăng nhập",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://mathsbot.com",
+    "githubUrl": "",
+    "knttMapping": "Toán 10 (Tam thức bậc hai, Biểu đồ Ven, Hệ phương trình), Toán 11 (Cấp số cộng - Cấp số nhân, Phương trình mũ & lôgarit), Toán 12 (Luyện phản xạ Đạo hàm, Nguyên hàm cơ bản, Xác suất cổ điển)",
+    "summary": "Kho báu thực chiến do một giáo viên Toán THPT tại Anh trực tiếp lập trình phục vụ việc đứng lớp hàng ngày: từ Bảng câu hỏi khởi động phân hóa 5 mức độ (Differentiated Question Generator), Thẻ ghép Domino đại số (Tarsia/Dominoes), đến Đĩa phân số, Khối lập phương đơn vị Isometric và Máy tạo đề luyện tính nhẩm tức thì.",
+    "classroomSteps": [
+      "Bước 1: Đầu giờ học, truy cập MathsBot -> mục Starter Drills -> chọn 'Differentiated Questions', chọn chủ đề (ví dụ: Đạo hàm hàm đa thức, Giải phương trình bậc hai, Lôgarit).",
+      "Bước 2: Chọn độ khó từ mức 1 sao đến 5 sao hiển thị thành 5 cột trên màn chiếu; học sinh tự chọn cột phù hợp năng lực để giải trong 4 phút.",
+      "Bước 3: Bấm nút 'Show Answers' từng ô một để cả lớp tự chấm chéo bằng bút đỏ; nếu cần làm thêm vòng nữa, chỉ bấm 'New Questions' là có bộ số liệu mới hoàn toàn."
+    ],
+    "proTip": "Sử dụng công cụ 'Topic Ladder' hoặc 'Recall Roulette' trên MathsBot trong các tiết Ôn tập cuối chương (Toán 10, 11, 12) để quay ngẫu nhiên câu hỏi xen kẽ kiến thức cũ và mới, chống quên kiến thức cực kỳ hiệu quả.",
+    "sharePrompt": "🧱 Luyện phản xạ tính nhanh Đạo hàm & Đại số mỗi ngày 5 phút tại https://mathsbot.com! Các em vào mục Starter -> Differentiated Questions, thử sức chinh phục cột 5 sao và bấm Show Answers tự kiểm tra nhé!"
+  },
+  {
+    "id": "T10",
+    "category": "manipulatives",
+    "categoryLabel": "Học cụ ảo & Phòng thí nghiệm trực quan",
+    "emoji": "🧱",
+    "name": "Learn-Math Interactive 2D Diagrams (Ron Reiter)",
+    "creator": "Ron Reiter & Cộng đồng Mã nguồn mở",
+    "licenseBadge": "Mã nguồn mở MIT • Sơ đồ Tương tác Tối giản",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://ronreiter.github.io/learn-math/",
+    "githubUrl": "https://github.com/ronreiter/learn-math",
+    "knttMapping": "Toán 10 (Hệ thức lượng trong tam giác, Vectơ và tích vô hướng $\\vec{a}\\cdot\\vec{b}$), Toán 11 (Công thức lượng giác, Giới hạn và Đạo hàm $f'(x) = \\lim_{\\Delta x \\to 0} \\frac{\\Delta y}{\\Delta x}$), Toán 12 (Tích phân xác định)",
+    "summary": "Bộ sưu tập các trang giải thích toán học trực quan bằng biểu đồ tương tác 2D siêu sạch trên GitHub Pages. Mỗi định lý cốt lõi (Định lý Pythagore, Công thức cộng lượng giác, Ý nghĩa hình học của tích vô hướng, Cát tuyến tiến tới tiếp tuyến trong đạo hàm) đều đi kèm thanh trượt và hình vẽ đổi màu đồng bộ với từng hạng tử trong công thức.",
+    "classroomSteps": [
+      "Bước 1: Mở trang `learn-math`, chọn chuyên đề Trigonometry hoặc Derivatives khi giảng bản chất hình học của công thức cộng $\\sin(\\alpha + \\beta) = \\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta$ hoặc ý nghĩa đạo hàm.",
+      "Bước 2: Kéo trực tiếp điểm động trên hình vẽ ngay bên cạnh dòng chứng minh để học sinh thấy độ dài các đoạn thẳng màu đỏ, xanh thay đổi khớp tuyệt đối với từng số hạng đại số.",
+      "Bước 3: Cho học sinh đọc mã nguồn mở nếu tham gia CLB Tin - Toán STEM để học cách dựng bài giảng Web tương tác."
+    ],
+    "proTip": "Khi học sinh lớp 11 hay nhầm dấu công thức $\\cos(\\alpha + \\beta) = \\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta$, hãy chiếu hình chữ nhật ngoại tiếp tam giác vuông trên Learn-Math để các em nhìn tận mắt phần diện tích/độ dài bị trừ đi.",
+    "sharePrompt": "🧱 Học công thức Lượng giác & Đạo hàm không cần học thuộc lòng nhờ hình vẽ tương tác trực quan tại https://ronreiter.github.io/learn-math/ — các em thử kéo góc $\\alpha, \\beta$ xem các đoạn màu biến đổi thế nào nhé!"
+  },
+  {
+    "id": "T11",
+    "category": "manipulatives",
+    "categoryLabel": "Học cụ ảo & Phòng thí nghiệm trực quan",
+    "emoji": "🧱",
+    "name": "VisNos & Unit Circle Trig Explorer (Đường Tròn Lượng Giác Động)",
+    "creator": "Rod Pierce (MathsIsFun) & Michaelani (VisNos)",
+    "licenseBadge": "Miễn phí Giáo dục • Chuẩn HTML5",
+    "grades": [
+      "10",
+      "11"
+    ],
+    "webUrl": "https://www.mathsisfun.com/algebra/trig-interactive-unit-circle.html",
+    "githubUrl": "",
+    "knttMapping": "Toán 10 (Chương III: Giá trị lượng giác của một góc từ $0^\\circ$ đến $180^\\circ$), Toán 11 (Chương I: Góc lượng giác, Đường tròn đơn vị, Đồ thị hàm số $y = \\sin x$, $y = \\cos x$, $y = \\tan x$ và Phương trình lượng giác cơ bản)",
+    "summary": "Mô hình Đường tròn lượng giác đơn vị tương tác kinh điển giúp học sinh nối liền chuyển động tròn của điểm ngọn cung $M(\\cos\\alpha; \\sin\\alpha)$ với làn sóng hình sin chạy dọc trục hoành. Hiển thị chính xác giá trị phân số căn thức đặc biệt như $\\frac{\\sqrt{3}}{2}$, $-\\frac{\\sqrt{2}}{2}$ ở cả chế độ Độ ($^\\circ$) và Radian ($\\text{rad}$).",
+    "classroomSteps": [
+      "Bước 1: Mở Interactive Unit Circle, bật tùy chọn 'Radians' và 'Special Angles' khi dạy Bài 1 & Bài 3 Chương I Toán 11 Kết nối tri thức.",
+      "Bước 2: Kéo điểm $M$ quay một vòng từ $0$ đến $2\\pi$, yêu cầu học sinh quan sát dấu của tung độ $\\sin\\alpha$ (màu xanh lá) và hoành độ $\\cos\\alpha$ (màu xanh dương) qua 4 góc phần tư.",
+      "Bước 3: Đối chiếu sang đồ thị sóng ở khung bên phải để học sinh tự rút ra chu kỳ tuần hoàn $T = 2\\pi$, tập giá trị $[-1; 1]$ và các khoảng đồng biến, nghịch biến."
+    ],
+    "proTip": "Che phần bảng số bên góc màn hình, quay điểm $M$ dừng tại góc $\\frac{5\\pi}{6}$ hoặc $-\\frac{\\pi}{3}$ rồi đố nhanh cả lớp đọc 'cos đối - sin bù - phụ chéo - khác $\\pi$ tang cotang' chỉ trong 3 giây!",
+    "sharePrompt": "🧱 Bí kíp làm chủ Đường tròn lượng giác lớp 11: Các em mở https://www.mathsisfun.com/algebra/trig-interactive-unit-circle.html, chuyển sang chế độ Radians và xoay điểm $M$ tìm tất cả các vị trí có $\\cos x = -\\frac{1}{2}$ trên vòng tròn $[0; 2\\pi]$ nhé!"
+  },
+  {
+    "id": "T12",
+    "category": "manipulatives",
+    "categoryLabel": "Học cụ ảo & Phòng thí nghiệm trực quan",
+    "emoji": "🧱",
+    "name": "3Blue1Brown Interactive Lessons & Grant Sanderson Visuals",
+    "creator": "Grant Sanderson (Stanford / 3Blue1Brown)",
+    "licenseBadge": "Miễn phí • Mã nguồn mở Python/Web GitHub",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://www.3blue1brown.com",
+    "githubUrl": "https://github.com/3b1b/videos",
+    "knttMapping": "Toán 10 (Bản chất hình học của Vectơ & Hệ phương trình tuyến tính), Toán 11 (Giới hạn, Đạo hàm — Essence of Calculus, Cấp số nhân vô hạn), Toán 12 (Định lý cơ bản của Giải tích $\\int_a^b f'(x)\\,dx = f(b) - f(a)$, Công thức Bayes & Định lý giới hạn trung tâm)",
+    "summary": "Hệ thống bài đọc tương tác trên web kết hợp chuỗi tuyệt phẩm trực quan hóa Toán học nổi tiếng nhất hành tinh của Grant Sanderson. Thay vì trình bày định lý khô khan, trang web cho phép người học tự kéo thanh trượt khám phá 'Essence of Calculus' (Bản chất Giải tích) và trực giác hình học đằng sau Công thức Bayes $P(A|B) = \\frac{P(A)P(B|A)}{P(B)}$.",
+    "classroomSteps": [
+      "Bước 1: Truy cập mục Lessons -> Calculus hoặc Probability trên `3blue1brown.com` (chế độ bài viết tương tác văn bản + khung kéo thả trực tiếp không cần xem hết video dài).",
+      "Bước 2: Khi dạy Bài Nguyên hàm - Tích phân lớp 12 KNTT, chiếu mô hình 'Diện tích các vòng tròn đồng tâm trải thẳng thành tam giác đáy $2\\pi r$, chiều cao $r$' để dẫn dắt diện tích hình tròn $S = \\pi r^2$ và đạo hàm $(r^2)' = 2r$.",
+      "Bước 3: Khi dạy Công thức Bayes lớp 12, chiếu ô vuông diện tích tỷ lệ xác suất để học sinh thấy xác suất hậu nghiệm chính là tỷ số diện tích hình chữ nhật con trên tổng vùng mẫu."
+    ],
+    "proTip": "Sử dụng phiên bản bài đọc tương tác (Written Interactive Lessons) trên web khi đứng lớp vì giáo viên làm chủ hoàn toàn tốc độ chuyển cảnh theo nhịp ghi bài của học sinh, không cần tua dừng video YouTube.",
+    "sharePrompt": "🧱 Muốn hiểu thật sâu 'Vì sao đạo hàm và tích phân lại là hai phép toán ngược nhau?' hoặc bản chất hình học của Công thức Bayes Toán 12, các em hãy đọc và kéo thử các khung tương tác tuyệt đẹp tại https://www.3blue1brown.com nhé!"
+  },
+  {
+    "id": "T13",
+    "category": "probstats",
+    "categoryLabel": "Xác suất, Thống kê & Mô phỏng dữ liệu",
+    "emoji": "🎲",
+    "name": "Seeing Theory — Trực Quan Hóa Xác Suất & Thống Kê (ĐH Brown)",
+    "creator": "Daniel Kunin & Đại học Brown (Hoa Kỳ)",
+    "licenseBadge": "Mã nguồn mở MIT • Giải thưởng Thiết kế Quốc tế",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://seeing-theory.brown.edu",
+    "githubUrl": "https://github.com/seeingtheory/Seeing-Theory",
+    "knttMapping": "Toán 10 (Chương IX: Tính xác suất theo định nghĩa cổ điển; Các số đặc trưng đo xu thế trung tâm & mức độ phân tán), Toán 11 (Chương VIII: Biến cố hợp, Biến cố giao, Biến cố độc lập), Toán 12 (Chương III: Phương sai, Độ lệch chuẩn; Chương VI: Xác suất có điều kiện & Công thức Bayes; Chuyên đề Biến ngẫu nhiên rời rạc/Nhị thức)",
+    "summary": "Tuyệt tác đồ họa tương tác D3.js từ Đại học Brown từng đoạt nhiều giải thưởng thiết kế dữ liệu quốc tế (có hỗ trợ đa ngôn ngữ). Biến các khái niệm trừu tượng nhất của chương trình GDPT 2018 như Xác suất thực nghiệm hội tụ về xác suất lý thuyết, Kỳ vọng $E(X)$, Phương sai $V(X)$ và Định lý Bayes thành các hạt màu rơi động đầy cuốn hút.",
+    "classroomSteps": [
+      "Bước 1: Mở chương 1 (Basic Probability) và chương 2 (Compound Probability) trên Seeing Theory khi dạy Toán 10, 11, 12.",
+      "Bước 2: Trong phần Conditional Probability (Toán 12 Chương VI KNTT), kéo ba hình tròn biến cố $A, B$ trên không gian mẫu $\\Omega$, sau đó bấm thu hẹp không gian mẫu về riêng miền $B$ để học sinh thấy tận mắt ý nghĩa công thức $P(A|B) = \\frac{P(AB)}{P(B)}$.",
+      "Bước 3: Trong phần Variance (Phương sai), cho học sinh kéo dãn hoặc gom cụm các điểm dữ liệu quanh số trung bình $\\bar{x}$ để quan sát diện tích các hình vuông sai lệch $(x_i - \\bar{x})^2$ thay đổi tức thì."
+    ],
+    "proTip": "Khi dạy chuyên đề Phân phối nhị thức $B(n; p)$ lớp 12, hãy kéo thanh trượt $n$ tăng từ $5$ lên $30$ và đổi $p = 0{,}5$ sang $p = 0{,}2$: học sinh sẽ nhận xét ngay được tính đối xứng hay lệch của biểu đồ cột xác suất!",
+    "sharePrompt": "🎲 Xác suất có điều kiện và Phương sai không còn khô khan với tuyệt phẩm từ Đại học Brown: https://seeing-theory.brown.edu — các em vào mục Compound Probability kéo thử hai biến cố $A, B$ xem khi nào $P(A|B) = P(A)$ (hai biến cố độc lập) nhé!"
+  },
+  {
+    "id": "T14",
+    "category": "probstats",
+    "categoryLabel": "Xác suất, Thống kê & Mô phỏng dữ liệu",
+    "emoji": "🎲",
+    "name": "Stapplet — Bộ Công Cụ Thống Kê Ghép Nhóm & Biểu Đồ THPT",
+    "creator": "Josh Tabor & Nhóm Tác giả AP Statistics Hoa Kỳ",
+    "licenseBadge": "Miễn phí 100% • Tối ưu Thống kê THPT",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://stapplet.com",
+    "githubUrl": "",
+    "knttMapping": "Toán 10 (Chương V: Số trung bình, Trung vị, Tứ phân vị $Q_1, Q_2, Q_3$, Khoảng tứ phân vị $\\Delta_Q$ và Giá trị ngoại lệ), Toán 11 (Chương III: Mẫu số liệu ghép nhóm), Toán 12 (Chương III: Khoảng biến thiên, Khoảng tứ phân vị, Phương sai $s^2$ và Độ lệch chuẩn $s$ của mẫu ghép nhóm)",
+    "summary": "Bộ applet thống kê sinh ra dành riêng cho học sinh trung học phổ thông, cực kỳ gọn nhẹ, không quảng cáo và thao tác chỉ trong 10 giây. Cho phép nhập mẫu số liệu thô hoặc bảng tần số để xuất ngay lập tức Biểu đồ hộp (Boxplot), Biểu đồ tần số ghép nhóm (Histogram), Biểu đồ chấm (Dotplot) cùng đầy đủ tứ phân vị $Q_1, Q_2, Q_3$, $\\Delta_Q = Q_3 - Q_1$ và độ lệch chuẩn.",
+    "classroomSteps": [
+      "Bước 1: Truy cập Stapplet.com -> chọn '1 Quantitative Variable (Single or Multiple Groups)' để so sánh hai mẫu số liệu thực tế (ví dụ: Nhiệt độ trung bình tháng tại Hà Nội và TP. Hồ Chí Minh trong SGK Toán 12 KNTT).",
+      "Bước 2: Dán hai dãy số liệu của hai nhóm vào ô nhập, chọn kiểu biểu đồ 'Histogram' (chỉnh độ rộng nhóm `Interval width` khớp với bảng ghép nhóm $[a_i; a_{i+1})$) hoặc 'Boxplot'.",
+      "Bước 3: Chiếu song song hai biểu đồ trên cùng một trục đo để học sinh so sánh độ phân tán qua khoảng tứ phân vị $\\Delta_Q$ và độ lệch chuẩn $s$, đồng thời nhận diện ngay giá trị bất thường (outlier)."
+    ],
+    "proTip": "Khảo sát trực tiếp chiều cao hoặc thời gian tự học trong ngày của 40 học sinh ngay tại lớp qua Google Form, copy cột số liệu dán vào Stapplet: cả lớp sẽ hào hứng gấp bội khi phân tích chính dữ liệu của tập thể mình!",
+    "sharePrompt": "🎲 Kiểm tra nhanh bài tập Tứ phân vị, Khoảng tứ phân vị $\\Delta_Q$ và Phương sai tại https://stapplet.com! Các em nhập số liệu chiều cao của các thành viên trong tổ vào mục '1 Quantitative Variable' rồi vẽ biểu đồ Histogram & Boxplot so sánh nhé!"
+  },
+  {
+    "id": "T15",
+    "category": "probstats",
+    "categoryLabel": "Xác suất, Thống kê & Mô phỏng dữ liệu",
+    "emoji": "🎲",
+    "name": "Rossman/Chance Applet Collection — Mô Phỏng Luật Số Lớn & Kiểm Định",
+    "creator": "GS. Allan Rossman (Cal Poly) & GS. Beth Chance",
+    "licenseBadge": "Miễn phí Học thuật • Chuẩn Giáo dục Thống kê Quốc tế",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://www.rossmanchance.com/applets/",
+    "githubUrl": "",
+    "knttMapping": "Toán 10 (Xác suất thực nghiệm và định nghĩa cổ điển), Toán 11 (Phép thử lặp độc lập), Toán 12 (Chương VI: Sơ đồ hình cây, Công thức xác suất toàn phần, Bài toán Monty Hall & Kiểm tra y tế dương tính giả)",
+    "summary": "Bộ sưu tập mô phỏng xác suất kinh điển của hai giáo sư thống kê hàng đầu Hoa Kỳ, nổi tiếng với khả năng giả lập từ 1 lần thử (có hiệu ứng hoạt họa chậm) đến 10.000 lần thử chỉ trong một cú nhấp chuột. Giải quyết triệt để những ngộ nhận trực giác phổ biến của học sinh trong bài toán xác suất y khoa Bayes và bài toán chọn cửa Monty Hall.",
+    "classroomSteps": [
+      "Bước 1: Mở applet 'Simulating Monty Hall' hoặc 'One Proportion Inference / Probability' khi dẫn dắt bài Công thức xác suất toàn phần và Công thức Bayes (Toán 12 Chương VI KNTT).",
+      "Bước 2: Gọi 3 học sinh lên bảng chơi thử 10 lượt chọn giữ nguyên cửa hay đổi cửa để ghi nhận cảm tính ban đầu của cả lớp.",
+      "Bước 3: Chỉnh số lần lặp lên $N = 1000$ và bấm Simulate: tần suất thắng khi đổi cửa hội tụ ngay về $\\frac{2}{3} \\approx 0{,}667$, tạo bàn đạp hoàn hảo để giáo viên vẽ sơ đồ hình cây chứng minh chặt chẽ."
+    ],
+    "proTip": "Luôn đi theo quy trình 3 bước vàng của Rossman/Chance: (1) Cho học sinh đoán bằng trực giác -> (2) Chạy chậm 5 phép thử -> (3) Tăng tốc chạy $1000$ phép thử để thấy quy luật ổn định của tần suất tương đối $f_n(A) \\to P(A)$.",
+    "sharePrompt": "🎲 Đổi cửa hay giữ nguyên cửa để nhân đôi cơ hội chiến thắng? Các em vào https://www.rossmanchance.com/applets/ mở mô phỏng Monty Hall, chạy thử $1000$ lần rồi dùng sơ đồ hình cây Toán 12 giải thích kết quả $\\frac{2}{3}$ nhé!"
+  },
+  {
+    "id": "T16",
+    "category": "probstats",
+    "categoryLabel": "Xác suất, Thống kê & Mô phỏng dữ liệu",
+    "emoji": "🎲",
+    "name": "CODAP (Common Online Data Analysis Platform — Concord Consortium)",
+    "creator": "The Concord Consortium (Quỹ Khoa học Quốc gia Mỹ NSF tài trợ)",
+    "licenseBadge": "Mã nguồn mở MIT • Khoa học Dữ liệu Học đường",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://codap.concord.org",
+    "githubUrl": "https://github.com/concord-consortium/codap",
+    "knttMapping": "Toán 10 (Hoạt động thực hành trải nghiệm: Thu thập và phân tích dữ liệu thống kê), Toán 11 (Hoạt động trải nghiệm: Thống kê ghép nhóm tài chính/môi trường), Toán 12 (Phân tích mức độ phân tán dữ liệu lớn thực tế)",
+    "summary": "Nền tảng khoa học dữ liệu kéo-thả trực quan trên trình duyệt được thiết kế chuyên biệt cho các tiết Hoạt động thực hành và trải nghiệm trong chương trình GDPT 2018. Học sinh chỉ cần kéo tiêu đề cột từ bảng dữ liệu thả vào trục ngang hoặc trục dọc của biểu đồ là dữ liệu tự động bay vào vị trí, phân nhóm theo màu sắc và hiển thị đường trung bình, trung vị, tứ phân vị.",
+    "classroomSteps": [
+      "Bước 1: Mở CODAP -> bấm 'Try CODAP', nhập một file `.csv` dữ liệu thực tế (ví dụ: điểm thi thử THPT, chỉ số bụi mịn PM2.5 hoặc dữ liệu chiều cao - cân nặng của khối 12).",
+      "Bước 2: Nhấn nút 'Graph', kéo biến định lượng (ví dụ: Điểm Toán) thả vào trục hoành, sau đó bấm biểu tượng thước đo (Ruler) tích chọn `Mean`, `Median`, `Standard Deviation` và `Box Plot`.",
+      "Bước 3: Kéo thêm biến phân loại (ví dụ: Khối tự nhiên / Khối xã hội) thả vào trục tung để tách ngay thành hai biểu đồ ghép nhóm song song phục vụ viết báo cáo dự án thống kê."
+    ],
+    "proTip": "Trong tiết Thực hành trải nghiệm cuối kỳ Toán 10, 11, 12 KNTT, giao mỗi tổ 1 bộ dữ liệu mở (thời tiết Việt Nam, dân số các tỉnh) phân tích trên CODAP rồi bấm Share -> Get Link nộp sản phẩm thay cho bài kiểm tra giấy truyền thống.",
+    "sharePrompt": "🎲 Trở thành nhà Khoa học dữ liệu tuổi teen với nền tảng mã nguồn mở CODAP tại https://codap.concord.org! Các em mở bộ dữ liệu mẫu Mammals, kéo thử cân nặng và tuổi thọ các loài thú vào Graph để tìm quy luật thống kê thú vị nhé!"
+  },
+  {
+    "id": "T17",
+    "category": "probstats",
+    "categoryLabel": "Xác suất, Thống kê & Mô phỏng dữ liệu",
+    "emoji": "🎲",
+    "name": "Galton Board & Monte Carlo Probability Sandbox (Polypad Probability)",
+    "creator": "Mathigon Open Source (`fermat.js`) & Amplify",
+    "licenseBadge": "Miễn phí Giáo dục • Thư viện Toán Mở `fermat.js`",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://polypad.amplify.com/p#probability",
+    "githubUrl": "https://github.com/mathigon/fermat.js",
+    "knttMapping": "Toán 10 (Chương VIII: Nhị thức Newton & Tam giác Pascal; Chương IX: Xác suất), Toán 11 (Quy tắc nhân xác suất các biến cố độc lập), Toán 12 (Sơ đồ hình cây liên tiếp & Chuyên đề Phân phối nhị thức)",
+    "summary": "Phòng thí nghiệm mô phỏng Bảng Galton (Quincunx), đồng xu, xúc xắc đa diện, vòng quay may mắn và túi rút bóng không hoàn lại có thể nối trực tiếp với Bảng thống kê tần số và Biểu đồ cột tự động cập nhật. Giúp học sinh nhìn thấu mối liên hệ kỳ diệu giữa Tam giác Pascal $C_n^k$, Sơ đồ hình cây rẽ nhánh trái-phải và Phân phối nhị thức.",
+    "classroomSteps": [
+      "Bước 1: Truy cập `polypad.amplify.com/p#probability`, kéo công cụ 'Quincunx (Galton Board)' ra giữa bảng và chỉnh số hàng đinh $n = 6$ hoặc $n = 8$.",
+      "Bước 2: Bật hiển thị hệ số tổ hợp $C_n^k$ trên từng chốt đinh để học sinh Toán 10 nhận ra số đường đi rơi vào ngăn thứ $k$ chính là số hạng trong khai triển $(a+b)^n = \\sum_{k=0}^n C_n^k a^{n-k}b^k$.",
+      "Bước 3: Đối với lớp 12 khi dạy rút bóng không hoàn lại (Công thức xác suất toàn phần), dùng công cụ 'Bag / Urn' bỏ 5 bóng đỏ, 3 bóng xanh vào túi ảo để rút liên tiếp 2 lần không trả lại và đối chiếu với sơ đồ cây."
+    ],
+    "proTip": "Nối dây liên kết (connector dot màu xanh) từ xúc xắc hoặc vòng quay sang công cụ 'Table' và 'Bar Chart' ngay trên màn hình, sau đó bấm nút Tabulate 100 lần: biểu đồ tần suất tự mọc cao dần ngay trước mắt học sinh!",
+    "sharePrompt": "🎲 Tại sao các viên bi rơi qua hàng đinh Galton lại xếp thành hình quả chuông gắn liền với Tam giác Pascal $C_n^k$? Các em tự tay thả 500 viên bi tại https://polypad.amplify.com/p#probability để khám phá bí mật nhé!"
+  },
+  {
+    "id": "T18",
+    "category": "cas_solver",
+    "categoryLabel": "Đại số máy tính CAS, Giải tích & LaTeX",
+    "emoji": "🧮",
+    "name": "SymPy & SymPy Gamma — Hệ Đại Số Máy Tính Python Mã Nguồn Mở",
+    "creator": "Ondřej Čertík & Cộng đồng SymPy Toàn cầu",
+    "licenseBadge": "Mã nguồn mở BSD • Lõi CAS Python Chuẩn Quốc tế",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://www.sympygamma.com",
+    "githubUrl": "https://github.com/sympy/sympy",
+    "knttMapping": "Toán 10 (Rút gọn biểu thức đại số, Giải hệ phương trình tuyến tính 3 ẩn), Toán 11 (Giới hạn dãy số & hàm số, Đạo hàm cấp cao), Toán 12 (Nguyên hàm từng phần, Tích phân hữu tỉ, Phép toán Ma trận/Hệ phương trình Chuyên đề học tập)",
+    "summary": "Hệ đại số máy tính (CAS) mã nguồn mở viết hoàn toàn bằng Python mạnh nhất thế giới, đi kèm giao diện web SymPy Gamma hiển thị từng bước biến đổi giải tích miễn phí không giới hạn (khác với các công cụ thương mại khóa lời giải chi tiết). Giáo viên còn dùng SymPy để tự động sinh hàng trăm đề trắc nghiệm chuẩn xác với nghiệm nguyên đẹp.",
+    "classroomSteps": [
+      "Bước 1: Truy cập SymPy Gamma (`https://www.sympygamma.com`), nhập cú pháp tự nhiên như `integrate(x * exp(x), x)` hoặc `diff((x^2 + 2*x + 2)/(x + 1), x)`.",
+      "Bước 2: Mở thẻ 'Steps' để xem máy phân tích quy tắc tính nguyên hàm hoặc đạo hàm thương $\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$ từng dòng rõ ràng kèm đồ thị hàm số.",
+      "Bước 3: Trong hoạt động tích hợp Toán - Tin THPT (Python được học chính thức ở môn Tin học GDPT 2018), hướng dẫn học sinh chạy 3 dòng lệnh `from sympy import *` trên Google Colab để kiểm chứng bài tập giới hạn $\\lim_{x \\to 0} \\frac{\\sqrt{1+2x}-1}{x}$."
+    ],
+    "proTip": "Khi ra đề khảo sát hàm phân thức bậc hai trên bậc nhất $y = \\frac{ax^2+bx+c}{mx+n}$ sao cho hai điểm cực trị có tọa độ nguyên đẹp, thầy cô chỉ cần viết 6 dòng vòng lặp Python với SymPy là lọc được hàng chục bộ hệ số mới tinh trong 1 giây!",
+    "sharePrompt": "🧮 Các em đã học Python trong môn Tin học THPT, hãy thử sức mạnh Đại số máy tính mã nguồn mở SymPy ngay trên web tại https://www.sympygamma.com — thử gõ `limit((sin(x)-x)/x^3, x, 0)` hoặc `factor(x^4 + 4)` xem máy biến đổi kỳ diệu thế nào nhé!"
+  },
+  {
+    "id": "T19",
+    "category": "cas_solver",
+    "categoryLabel": "Đại số máy tính CAS, Giải tích & LaTeX",
+    "emoji": "🧮",
+    "name": "WolframAlpha — Siêu Máy Tính Tri Thức Giải Tích & Tổ Hợp",
+    "creator": "Stephen Wolfram & Wolfram Research",
+    "licenseBadge": "Miễn phí Tra cứu Cơ bản • Siêu Động cơ Tri thức",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://www.wolframalpha.com",
+    "githubUrl": "",
+    "knttMapping": "Toán 10 (Mệnh đề & Bảng chân trị logic, Tổ hợp & Nhị thức Newton), Toán 11 (Tổng cấp số, Phương trình lượng giác - mũ - lôgarit), Toán 12 (Cực trị toàn cục, Tích phân xác định, Hình học không gian $Oxyz$, Thống kê thực tế)",
+    "summary": "Bộ máy tính toán tri thức lừng danh thế giới có khả năng hiểu ngôn ngữ tự nhiên lẫn ký hiệu toán học phức tạp để trả về đa góc nhìn: dạng rút gọn, đồ thị 2D/3D, khai triển chuỗi, nghiệm chính xác dưới dạng căn thức và cả dữ liệu thực tế (dân số, lãi suất, quãng đường thiên văn) phục vụ biên soạn bài toán thực tiễn chuẩn đề thi tốt nghiệp THPT mới.",
+    "classroomSteps": [
+      "Bước 1: Mở WolframAlpha khi kiểm chứng các bài toán tối ưu hóa thực tế lớp 12 (ví dụ gõ `maximize x*(12-2x)^2 on [0, 6]` cho bài toán cắt góc tấm bìa gấp hộp không nắp thể tích lớn nhất).",
+      "Bước 2: Quan sát đồng thời giá trị lớn nhất $\\max V = 128$ tại $x = 2$, đồ thị hàm bậc ba trên đoạn $[0; 6]$ và bảng đạo hàm để đối chiếu với quy trình lập bảng biến thiên trên bảng phấn.",
+      "Bước 3: Với Toán 10 bài Mệnh đề, gõ `(P implies Q) and (not Q)` để máy xuất ngay Bảng chân trị (Truth Table) và biểu đồ Ven tương ứng."
+    ],
+    "proTip": "Thầy cô dùng WolframAlpha như một 'Trợ lý thẩm định đề thi' trước khi in sao: dán phương trình hoặc mô hình thực tế vào để kiểm tra xem có nghiệm ngoại lai hoặc trường hợp suy biến nào bị sót trong đáp án Đúng/Sai và Trả lời ngắn hay không.",
+    "sharePrompt": "🧮 Kiểm tra nhanh bài toán Tối ưu hóa thực tế Toán 12 với siêu máy tính WolframAlpha tại https://www.wolframalpha.com — các em hãy giải tay bài toán tìm hình trụ nội tiếp mặt cầu bán kính $R$ có thể tích lớn nhất rồi gõ lệnh `maximize` đối chiếu đáp số nhé!"
+  },
+  {
+    "id": "T20",
+    "category": "cas_solver",
+    "categoryLabel": "Đại số máy tính CAS, Giải tích & LaTeX",
+    "emoji": "🧮",
+    "name": "CortexJS MathLive & Compute Engine — Bàn Phím Toán Web Mở",
+    "creator": "Arno Gourdol & Dự án Mã nguồn mở CortexJS",
+    "licenseBadge": "Mã nguồn mở MIT • Chuẩn Web Component `<math-field>`",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://cortexjs.io/mathlive/",
+    "githubUrl": "https://github.com/arnog/mathlive",
+    "knttMapping": "Toán 10, 11, 12 (Toàn bộ hệ thống ký hiệu Đại số, Giải tích $\\int_a^b$, $\\sum_{k=1}^n$, $\\lim_{x \\to x_0}$, Vectơ $\\vec{u}$, Căn thức $\\sqrt[n]{x}$, Lôgarit $\\log_a b$ khi làm phiếu bài tập trực tuyến định dạng Trả lời ngắn)",
+    "summary": "Thư viện Web Component mã nguồn mở cung cấp ô nhập công thức toán trực quan giống hệt màn hình Natural Display của máy tính cầm tay Casio/Vinacal kèm bàn phím ảo cảm ứng cho điện thoại và iPad. Kết hợp với CortexJS Compute Engine giúp kiểm tra hai biểu thức học sinh nhập vào (như $\\frac{1}{\\sqrt{2}}$ và $\\frac{\\sqrt{2}}{2}$) có tương đương toán học hay không.",
+    "classroomSteps": [
+      "Bước 1: Mở trang trải nghiệm trực tiếp tại `cortexjs.io/mathlive/` để học sinh thực hành gõ công thức toán tốc độ cao (gõ `/` tự tạo phân số, `sqrt` tự tạo dấu căn $\\sqrt{\\phantom{x}}$, `int` tạo dấu tích phân $\\int$).",
+      "Bước 2: Copy trực tiếp chuỗi mã LaTeX chuẩn xuất ra từ ô `<math-field>` để dán vào phần thảo luận nhóm Zalo, Padlet, Quizizz hoặc trình soạn thảo đề thi.",
+      "Bước 3: Giáo viên thiết kế học liệu HTML tương tác chỉ cần nhúng 1 thẻ `<math-field></math-field>` là có ngay ô điền đáp án tự luận/trả lời ngắn chuyên nghiệp."
+    ],
+    "proTip": "Trong các CLB Toán học hoặc khi hướng dẫn học sinh nộp lời giải trực tuyến, chỉ mất 2 phút giới thiệu MathLive là các em không còn phải chụp ảnh giấy nháp mờ nhòe hay viết kiểu `x^2/(x+1)` dễ sai thứ tự phép tính nữa.",
+    "sharePrompt": "🧮 Gõ công thức Toán đẹp như sách in ngay trên điện thoại và máy tính tại https://cortexjs.io/mathlive/ — các em thử gõ nguyên hàm $\\int \\frac{2x+1}{x^2+x+1}\\,dx = \\ln(x^2+x+1) + C$ rồi bấm copy mã LaTeX gửi thầy/cô xem ai nhanh nhất nhé!"
+  },
+  {
+    "id": "T21",
+    "category": "cas_solver",
+    "categoryLabel": "Đại số máy tính CAS, Giải tích & LaTeX",
+    "emoji": "🧮",
+    "name": "Detexify — Vẽ Tay Tìm Lệnh Ký Hiệu LaTeX Tức Thì",
+    "creator": "Daniel Kirsch (Kirelabs)",
+    "licenseBadge": "Mã nguồn mở MIT • Nhận dạng AI Nét vẽ",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://detexify.kirelabs.org/classify.html",
+    "githubUrl": "https://github.com/kirel/detexify",
+    "knttMapping": "Toán 10 (Ký hiệu Mệnh đề & Tập hợp: $\\forall, \\exists, \\Rightarrow, \\Leftrightarrow, \\subset, \\cup, \\cap, \\varnothing$), Toán 11 (Quan hệ vuông góc, song song: $\\perp, \\parallel, \\equiv, \\alpha, \\beta, \\varphi$), Toán 12 (Tích phân, Tương đương tiệm cận, Xác suất $\\Omega$)",
+    "summary": "Công cụ nhỏ gọn nhưng 'cứu cánh' hàng ngày cho mọi giáo viên Toán soạn giáo án, chuyên đề và đề thi LaTeX/Word Equation. Thay vì phải lật bảng tra cứu hàng trăm trang tài liệu khi quên tên lệnh của một ký hiệu toán học hiếm gặp, bạn chỉ cần dùng chuột hoặc ngón tay vẽ ký hiệu đó lên ô vuông trắng để AI trả về ngay lệnh LaTeX chính xác kèm gói lệnh (`package`) tương ứng.",
+    "classroomSteps": [
+      "Bước 1: Mở trang `detexify.kirelabs.org/classify.html` và lưu vào thanh dấu trang (Bookmark Bar) của trình duyệt máy tính soạn giảng.",
+      "Bước 2: Dùng chuột vẽ nhanh ký hiệu đang cần tìm (ví dụ: tập rỗng $\\varnothing$, dấu tương đương $\\Leftrightarrow$, góc lượng giác hay dấu xấp xỉ $\\approx$).",
+      "Bước 3: Nhìn sang cột kết quả bên phải, nhấp chọn lệnh có độ tương đồng cao nhất (như `\\varnothing` trong gói `amssymb` đẹp tròn trịa hơn `\\emptyset` mặc định) để sao chép vào tài liệu."
+    ],
+    "proTip": "Rất hữu ích khi phân biệt các ký hiệu gần giống nhau dễ gây tranh cãi thẩm mỹ trong đề thi chuẩn SGK Kết nối tri thức như $\\leqslant$ (`\\leqslant`) so với $\\le$ (`\\le`), hay $\\subset$ (`\\subset`) và $\\varnothing$ (`\\varnothing`).",
+    "sharePrompt": "🧮 Mẹo nhỏ cho các bạn yêu thích gõ văn bản Toán học & LaTeX: Quên tên ký hiệu nào (như $\\forall, \\exists, \\varnothing, \\Omega$) chỉ cần vẽ tay trực tiếp lên https://detexify.kirelabs.org/classify.html là ra ngay mã lệnh trong 1 giây!"
+  },
+  {
+    "id": "T22",
+    "category": "cas_solver",
+    "categoryLabel": "Đại số máy tính CAS, Giải tích & LaTeX",
+    "emoji": "🧮",
+    "name": "Mathcha & TikZ/LaTeX Visual Editor — Soạn Hình Học & Bảng Biến Thiên",
+    "creator": "Chánh Nguyễn (Kỹ sư Phần mềm gốc Việt)",
+    "licenseBadge": "Miễn phí Trực tuyến • Xuất chuẩn TikZ/SVG/PDF",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://www.mathcha.io",
+    "githubUrl": "",
+    "knttMapping": "Toán 10 (Bảng xét dấu tam thức bậc hai $ax^2+bx+c$, Hình học phẳng), Toán 11 (Hình chóp nét đứt - nét liền chuẩn quy tắc biểu diễn không gian), Toán 12 (Bảng biến thiên hàm số chứa tiệm cận đứng gạch sọc kép, Sơ đồ hình cây xác suất)",
+    "summary": "Trình soạn thảo toán học trực quan WYSIWYG niềm tự hào của trí tuệ Việt vươn tầm quốc tế, kết hợp soạn công thức siêu tốc với khung vẽ đồ họa vector chuyên sâu (Drawing Area). Cho phép giáo viên kéo thả dựng hình chóp không gian có nét khuất tự động, vẽ đồ thị hàm số, lập bảng biến thiên, sơ đồ cây xác suất rồi xuất thẳng ra mã `TikZ` sạch đẹp cho LaTeX hoặc ảnh `SVG/PNG` sắc nét cho Word/PowerPoint.",
+    "classroomSteps": [
+      "Bước 1: Mở Mathcha.io -> bấm 'Open Editor' (không bắt buộc đăng nhập), gõ `\\diagram` để mở khung vẽ hình học và bảng biến thiên trực quan.",
+      "Bước 2: Dùng công cụ đa giác, đường cong Bézier hoặc trục tọa độ dựng hình chóp $S.ABC$ với cạnh đáy $AC$ nét đứt (Dashed line), gắn nhãn đỉnh toán học `$S$`, `$A$`, góc vuông `$90^\\circ$`.",
+      "Bước 3: Nhấn nút 'Export to TikZ' ở góc khung vẽ để chèn trực tiếp vào mã nguồn đề thi LaTeX, hoặc copy dạng hình ảnh độ phân giải cao dán thẳng vào slide bài giảng."
+    ],
+    "proTip": "Trong tiết chữa đề trực tiếp trên máy chiếu, mở sẵn một trang Mathcha trắng thay cho phấn bảng: thầy cô gõ biến đổi tích phân hay vẽ phác bảng biến thiên bằng phím tắt nhanh gấp 3 lần gõ Mathtype truyền thống!",
+    "sharePrompt": "🧮 Giới thiệu với các em trình soạn thảo Toán & Vẽ hình trực tuyến cực mạnh tại https://www.mathcha.io — gõ công thức, vẽ hình không gian nét đứt và lập sơ đồ cây xác suất đẹp chuẩn sách giáo khoa ngay trên trình duyệt!"
+  },
+  {
+    "id": "T23",
+    "category": "puzzles_comp",
+    "categoryLabel": "Tư duy Mở, Đố Toán & Thi đấu Quốc tế",
+    "emoji": "🧩",
+    "name": "Open Middle — Ngân Hàng Bài Toán \"Đầu Đóng Giữa Mở\"",
+    "creator": "Robert Kaplinsky, Nanette Johnson & Cộng đồng Giáo viên Toán Quốc tế",
+    "licenseBadge": "Miễn phí Creative Commons • Tư duy Bậc cao DOK 3",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://www.openmiddle.com",
+    "githubUrl": "",
+    "knttMapping": "Toán 10 (Phương trình bậc hai, Phương trình đường thẳng & đường tròn), Toán 11 (Hàm số lượng giác, Lôgarit, Cấp số), Toán 12 (Đạo hàm, Cực trị hàm bậc ba, Tích phân xác định $\\int_a^b$, Tọa độ vectơ $Oxyz$)",
+    "summary": "Triết lý bài toán 'Open Middle' nổi tiếng toàn cầu: mọi học sinh có cùng điểm xuất phát (đề bài chỉ yêu cầu điền các chữ số từ $1$ đến $9$ không lặp lại vào các ô trống $\\square$), có một mục tiêu tối ưu rõ ràng, nhưng quá trình tư duy ở giữa hoàn toàn rộng mở và chống hoàn toàn việc bấm máy tính dò đáp án trắc nghiệm máy móc.",
+    "classroomSteps": [
+      "Bước 1: Truy cập OpenMiddle.com -> chọn mục High School (Algebra, Geometry, Functions, Calculus, Statistics).",
+      "Bước 2: Chiếu một bài toán mẫu lên bảng (ví dụ Toán 12: 'Điền các chữ số từ $1$ đến $9$ tối đa 1 lần vào $\\int_{\\square}^{\\square} \\square x^{\\square}\\,dx$ để tích phân nhận giá trị dương nhỏ nhất hoặc gần $10$ nhất').",
+      "Bước 3: Chia lớp thành các nhóm 4 học sinh, mỗi lần một nhóm tìm được kết quả tốt hơn kỷ lục hiện tại trên bảng thì cử đại diện lên ghi phương án và giải thích chiến lược chọn bậc số mũ, cận tích phân."
+    ],
+    "proTip": "Chỉ với 1 câu hỏi Open Middle duy nhất chiếu trong 10 phút cuối tiết luyện tập, học sinh trung bình vẫn dễ dàng tìm được 1 đáp án hợp lệ để tự tin, trong khi học sinh giỏi phải vận dụng tối đa tính đơn điệu và ước lượng mới tìm được cấu hình tối ưu tuyệt đối!",
+    "sharePrompt": "🧩 Thử thách tư duy 'Đầu đóng - Giữa mở' chuẩn quốc tế từ https://www.openmiddle.com: Dùng các chữ số từ $1$ đến $9$ (mỗi số tối đa 1 lần) điền vào $y = \\square x^2 - \\square x + \\square$ sao cho đỉnh Parabol nằm gần gốc tọa độ $O(0;0)$ nhất! Ai phá kỷ lục của lớp mình?"
+  },
+  {
+    "id": "T24",
+    "category": "puzzles_comp",
+    "categoryLabel": "Tư duy Mở, Đố Toán & Thi đấu Quốc tế",
+    "emoji": "🧩",
+    "name": "NRICH Mathematics (Đại học Cambridge, Anh Quốc)",
+    "creator": "Khoa Toán học & Giáo dục, Đại học Cambridge",
+    "licenseBadge": "Miễn phí Học thuật • Kho Bài toán Khám phá Sâu",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://nrich.maths.org/secondary",
+    "githubUrl": "",
+    "knttMapping": "Toán 10 (Tư duy suy luận logic, Bất đẳng thức & Hình học tọa độ), Toán 11 (Quy nạp toán học, Dãy số, Tổ hợp - Xác suất), Toán 12 (Khảo sát đường cong, Ứng dụng giải tích & Bài toán thực tế liên môn STEM)",
+    "summary": "Dự án làm giàu tri thức Toán học danh giá của Đại học Cambridge với triết lý 'Low Threshold, High Ceiling' (Ngưỡng vào thấp - Trần tư duy cao). Mỗi nhiệm vụ học tập đều đi kèm Hướng dẫn sư phạm cho giáo viên (Teachers' Resources), Câu hỏi gợi mở từng nấc và Lời giải thật của học sinh khắp thế giới gửi về để phân tích nhiều cách tiếp cận khác nhau.",
+    "classroomSteps": [
+      "Bước 1: Truy cập `nrich.maths.org/secondary` (chọn độ tuổi 14-16 hoặc Post-16 cho cấp THPT), lọc theo chủ đề Calculus, Coordinate Geometry hoặc Probability.",
+      "Bước 2: Chọn một bài toán giàu tính tương tác (như 'Curve Match' ghép đồ thị hàm số $f(x)$, $f'(x)$, $f''(x)$ khi không cho vạch chia số trên trục tọa độ).",
+      "Bước 3: Mở mục 'Teachers' Notes' để lấy bộ câu hỏi gợi mở ('Điều gì xảy ra với độ dốc tiếp tuyến khi hàm đạt cực đại?') dẫn dắt học sinh tranh luận thay vì giảng áp đặt."
+    ],
+    "proTip": "Các bài toán ghép thẻ (Card Sort) không có số liệu cụ thể của NRICH Cambridge là 'vũ khí' luyện câu hỏi Đúng/Sai đọc đồ thị đạo hàm $y = f'(x)$ trong đề thi tốt nghiệp THPT mới cực kỳ sắc bén!",
+    "sharePrompt": "🧩 Rèn tư duy Toán học chuẩn Đại học Cambridge tại https://nrich.maths.org/secondary — các em hãy thử sức với các bài toán nhận diện đồ thị $f(x)$ và đạo hàm $f'(x)$ khi trục tọa độ bị xóa hết con số nhé!"
+  },
+  {
+    "id": "T25",
+    "category": "puzzles_comp",
+    "categoryLabel": "Tư duy Mở, Đố Toán & Thi đấu Quốc tế",
+    "emoji": "🧩",
+    "name": "Euclidea — Game Dựng Hình Thước Kẻ & Compa Đẳng Cấp",
+    "creator": "Horis International Limited",
+    "licenseBadge": "Miễn phí Chơi trên Web • Kinh điển Hình học Euclid",
+    "grades": [
+      "10",
+      "11"
+    ],
+    "webUrl": "https://www.euclidea.xyz",
+    "githubUrl": "",
+    "knttMapping": "Toán 10 (Chương III & VII: Đường trung trực, phân giác, tiếp tuyến đường tròn, tâm đường tròn nội tiếp $I$ và ngoại tiếp $O$), Toán 11 (Chuyên đề Phép đối xứng trục, đối xứng tâm, phép quay và phép vị tự)",
+    "summary": "Trò chơi giải đố dựng hình Euclid bằng thước thẳng không chia vạch và compa hấp dẫn nhất thế giới với 12 cấp độ từ Alpha đến Omicron (hơn 120 thử thách). Hệ thống tự động chấm điểm dựa trên hai chỉ số tối ưu toán học: số bước công cụ vĩ mô ($L$-moves) và số nét dựng sơ cấp bằng thước thẳng - compa ($E$-moves), rèn luyện tư duy suy luận ngược và biến hình sắc sảo.",
+    "classroomSteps": [
+      "Bước 1: Mở `euclidea.xyz` ngay trên trình duyệt máy chiếu hoặc máy tính phòng Tin, bắt đầu từ gói Alpha/Beta (dựng góc $60^\\circ$, trung trực, tâm đường tròn ngoại tiếp, tiếp tuyến từ điểm ngoài đường tròn).",
+      "Bước 2: Thử thách học sinh không chỉ dựng đúng hình (đạt sao đầu tiên) mà còn tối ưu hóa để đạt đủ 3 sao ($L$-star và $E$-star) với ít đường tròn và đường thẳng nhất.",
+      "Bước 3: Yêu cầu nhóm đạt 3 sao lên bảng dùng định lý hình học phẳng hoặc phép đối xứng để chứng minh chặt chẽ vì sao cách dựng tối giản đó chính xác tuyệt đối."
+    ],
+    "proTip": "Tổ chức giải đấu mini 'Kỷ lục gia Euclid' vào tiết sinh hoạt CLB Toán hoặc tuần ôn thi cuối kỳ: bài toán dựng đường tròn tiếp xúc hay dựng hình vuông nội tiếp khiến cả lớp say mê tranh luận hơn bất kỳ tờ bài tập photo nào!",
+    "sharePrompt": "🧩 Thử thách trí tuệ Hình học cổ điển tại https://www.euclidea.xyz! Chỉ dùng thước thẳng không vạch chia và compa, đố các em dựng được tiếp tuyến của đường tròn $(O)$ đi qua điểm $M$ nằm ngoài đường tròn với số nét vẽ $E$ ít nhất để giành trọn 3 sao!"
+  },
+  {
+    "id": "T26",
+    "category": "puzzles_comp",
+    "categoryLabel": "Tư duy Mở, Đố Toán & Thi đấu Quốc tế",
+    "emoji": "🧩",
+    "name": "Project Euler — Thử Thách Toán Tin & Dãy Số Cho HS Khá Giỏi",
+    "creator": "Colin Hughes & Cộng đồng Toán - Tin Quốc tế",
+    "licenseBadge": "Miễn phí 100% • Giao thoa Toán Rời rạc & Lập trình",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://projecteuler.net",
+    "githubUrl": "",
+    "knttMapping": "Toán 10 (Chương VIII: Đại số tổ hợp, Số học & Chia hết), Toán 11 (Chương II: Dãy số quy nạp, Dãy Fibonacci, Cấp số cộng & Cấp số nhân), Toán 12 (Tổ hợp xác suất nâng cao & Bồi dưỡng Học sinh giỏi Toán - Tin)",
+    "summary": "Đấu trường huyền thoại kết hợp Toán học sâu sắc với tư duy thuật lập trình (hơn 900 bài toán kinh điển). Điểm đặc sắc theo quy tắc 'Một phút' của Project Euler là nếu chỉ chạy vét cạn ngây thơ bằng máy tính thì mất hàng giờ, nhưng khi học sinh vận dụng công thức Toán THPT (tổng cấp số cộng, bao hàm - loại trừ, tính chất dãy Fibonacci) thì giải ra đáp số trong chưa đầy 1 giây!",
+    "classroomSteps": [
+      "Bước 1: Chọn các bài nhập môn kinh điển gắn trực tiếp với Toán 11 KNTT như Problem 1 (Tổng các bội của $3$ hoặc $5$ nhỏ hơn $1000$) hoặc Problem 2 (Tổng các số hạng chẵn trong dãy Fibonacci $u_{n+2} = u_{n+1} + u_n$ không vượt quá $4\\cdot 10^6$).",
+      "Bước 2: Yêu cầu học sinh giải Problem 1 hoàn toàn bằng công thức tổng cấp số cộng và quy tắc cộng mở rộng $S = S_3 + S_5 - S_{15}$ trước khi kiểm chứng bằng đoạn code Python ngắn.",
+      "Bước 3: Sau khi nhập đáp số nguyên chính xác lên hệ thống, mở diễn đàn lời giải (Thread) để học sinh chiêm ngưỡng các cách biến đổi đại số tinh tế của học sinh toàn cầu."
+    ],
+    "proTip": "Đây là cầu nối liên môn Toán - Tin tuyệt vời nhất cho học sinh lớp chuyên/chọn hoặc CLB STEM THPT: giúp các em thấm thía câu nói 'Thuật toán mạnh nhất luôn bắt đầu từ một định lý Toán học đẹp'.",
+    "sharePrompt": "🧩 Chinh phục đấu trường Toán - Tin nổi tiếng thế giới tại https://projecteuler.net! Mở đầu với Problem 1: Không viết vòng lặp dò từng số, hãy dùng công thức Cấp số cộng Toán 11 tính tổng mọi số tự nhiên nhỏ hơn $1000$ chia hết cho $3$ hoặc $5$ nhé!"
+  },
+  {
+    "id": "T27",
+    "category": "puzzles_comp",
+    "categoryLabel": "Tư duy Mở, Đố Toán & Thi đấu Quốc tế",
+    "emoji": "🧩",
+    "name": "Visual Patterns & Which One Doesn't Belong (Fawn Nguyen & Mary Bourassa)",
+    "creator": "Fawn Nguyen (Nhà giáo Toán học gốc Việt tại Mỹ) & Cộng đồng MTBoS",
+    "licenseBadge": "Miễn phí Creative Commons • Hơn 400 Quy luật Hình ảnh",
+    "grades": [
+      "10",
+      "11"
+    ],
+    "webUrl": "https://www.visualpatterns.org",
+    "githubUrl": "",
+    "knttMapping": "Toán 10 (Chương VI: Xây dựng mô hình hàm số bậc nhất $y = ax+b$ và hàm số bậc hai $y = ax^2+bx+c$ từ quy luật thực tế), Toán 11 (Chương II: Dãy số, Số hạng tổng quát $u_n$, Cấp số cộng và Cấp số nhân)",
+    "summary": "Kho tàng hơn 400 quy luật hình học trực quan do cô giáo gốc Việt nổi tiếng Fawn Nguyen sáng lập: mỗi bài chỉ cho hình ảnh của Bước $1$, Bước $2$, Bước $3$ (các khối vuông, chú cún, bông tuyết xếp theo quy luật) và hỏi 'Ở bước thứ $43$ có bao nhiêu phần tử? Công thức tổng quát $u_n$ là gì?'. Giúp học sinh tự kiến tạo khái niệm số hạng tổng quát dãy số từ hình ảnh sống động.",
+    "classroomSteps": [
+      "Bước 1: Mở `visualpatterns.org` đầu tiết Bài 5: Dãy số (Toán 11 KNTT) hoặc Bài Hàm số bậc hai (Toán 10 KNTT), chiếu một mẫu hình bất kỳ (ví dụ Pattern #12 hoặc Pattern #135).",
+      "Bước 2: Cho học sinh 3 phút vẽ phác Bước $4$, đếm số ô vuông của $u_1, u_2, u_3, u_4$ và dự đoán $u_{43}$ mà không được đếm thủ công từng bước.",
+      "Bước 3: Mời 3 học sinh có cách chia khối hình khác nhau lên bảng viết biểu thức đại số của mình (ví dụ: $(n+1)^2 - 1$, $n^2 + 2n$ và $n(n+2)$) để cả lớp thấy sự tương đương đại số tuyệt đẹp!"
+    ],
+    "proTip": "Đừng vội hỏi công thức $u_n$ ngay từ đầu! Hãy hỏi 'Em nhìn thấy hình thứ $4$ mọc thêm ở những vị trí nào so với hình thứ $3$?' — cách nhìn hình học sẽ dẫn thẳng tới sai phân $\\Delta u_n$ của cấp số cộng hoặc dãy bậc hai.",
+    "sharePrompt": "🧩 Thử tài tìm quy luật Dãy số $u_n$ qua hình ảnh của cô Fawn Nguyen tại https://www.visualpatterns.org! Các em chọn 1 hình bất kỳ mình thích, tìm số ô vuông ở bước thứ $43$ và viết công thức tổng quát $u_n$ kèm cách tách hình sáng tạo nhất nhé!"
+  },
+  {
+    "id": "T28",
+    "category": "puzzles_comp",
+    "categoryLabel": "Tư duy Mở, Đố Toán & Thi đấu Quốc tế",
+    "emoji": "🧩",
+    "name": "Nerdle & Estimathon — Đố Đẳng Thức Hàng Ngày & Ước Lượng Jane Street",
+    "creator": "Richard Mann (Nerdle) & Andy Niederhauser (Jane Street Estimathon)",
+    "licenseBadge": "Miễn phí Chơi Hàng ngày • Rèn Phản xạ Ước lượng Số",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://nerdlegame.com",
+    "githubUrl": "",
+    "knttMapping": "Toán 10 (Chương I: Số gần đúng và sai số; Tư duy loại trừ mệnh đề logic), Toán 11 (Ước lượng bậc độ lớn mũ & lôgarit $10^x$), Toán 12 (Phản xạ kiểm tra tính hợp lý của đáp số câu hỏi Trả lời ngắn thực tế)",
+    "summary": "Sự kết hợp hoàn hảo giữa trò chơi giải mã đẳng thức toán học 8 ô mỗi ngày Nerdle (phiên bản Toán học của Wordle) và tinh thần cuộc thi ước lượng khoảng tin cậy Estimathon lừng danh thế giới của Jane Street. Rèn luyện cho học sinh THPT tư duy loại trừ logic chặt chẽ, thứ tự thực hiện phép tính và cảm nhận độ lớn con số (Number Sense).",
+    "classroomSteps": [
+      "Bước 1: Chiếu bảng 6 lượt đoán của `nerdlegame.com` (chế độ Classic 8 ô hoặc Maxi 10 ô có lũy thừa, ngoặc đơn) làm hoạt động khởi động não bộ 4 phút đầu giờ.",
+      "Bước 2: Sau lượt đoán đầu tiên (ví dụ `12+35=47`), phân tích các ô màu xanh lá (đúng số đúng vị trí), màu tím (có xuất hiện nhưng sai vị trí) và màu đen (loại bỏ khỏi tập hợp chữ số khả dĩ).",
+      "Bước 3: Kết hợp trò chơi nhỏ kiểu Estimathon trong bài Số gần đúng (Toán 10): yêu cầu các đội đưa ra một khoảng $[a; b]$ chứa giá trị đúng (như số chữ số của $2^{100}$ dựa vào $\\log_{10} 2 \\approx 0{,}301$) sao cho tỷ số $\\frac{b}{a}$ nhỏ nhất!"
+    ],
+    "proTip": "Rèn kỹ năng ước lượng khoảng $[a; b]$ giúp học sinh lớp 12 tránh những lỗi sai ngớ ngẩn khi tô phiếu Trả lời ngắn (ví dụ tính vận tốc ô tô ra $4500\\text{ km/h}$ hay xác suất lớn hơn $1$ mà không nhận ra).",
+    "sharePrompt": "🧩 Khởi động trí não 3 phút mỗi sáng với thử thách giải mã đẳng thức Toán học toàn cầu tại https://nerdlegame.com! Hôm nay các em giải ra đẳng thức bí mật chỉ sau mấy lượt đoán? Chụp bảng màu xanh khoe vào nhóm lớp nhé!"
+  },
+  {
+    "id": "T29",
+    "category": "gamified",
+    "categoryLabel": "Nền tảng Đấu trường & Trò chơi Lớp học",
+    "emoji": "🏆",
+    "name": "Desmos Classroom (Amplify) — Marbleslides, Polygraph & Điều Phối Lớp",
+    "creator": "Desmos Classroom & Amplify Education",
+    "licenseBadge": "Miễn phí Giáo viên • Điều phối Trực tiếp Cả lớp",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://teacher.desmos.com",
+    "githubUrl": "",
+    "knttMapping": "Toán 10 (Hàm số bậc nhất, Hàm số bậc hai, Đường tròn & Conic), Toán 11 (Hàm số lượng giác $y=a\\sin(bx+c)$, Hàm số mũ $y=a^x$ & lôgarit $y=\\log_a x$), Toán 12 (Khảo sát hàm đa thức, Hàm phân thức & Tiệm cận)",
+    "summary": "Đỉnh cao thế giới về trò chơi hóa tiết học Đồ thị hàm số với hai định dạng huyền thoại: **Marbleslides** (học sinh phải viết/sửa phương trình hàm số và giới hạn tập xác định $\\{a < x < b\\}$ làm đường trượt hứng các viên bi tím ăn hết sao vàng) và **Polygraph** (trò chơi hỏi đáp Đúng/Sai giữa 2 học sinh bằng ngôn ngữ toán học về tính đơn điệu, cực trị, tiệm cận để đoán đồ thị bí mật).",
+    "classroomSteps": [
+      "Bước 1: Đăng nhập `teacher.desmos.com`, gõ tìm bộ hoạt động có sẵn như 'Marbleslides: Parabolas' (Toán 10), 'Marbleslides: Periodics' (Lượng giác 11) hoặc 'Marbleslides: Rationals' (Hàm phân thức 12), bấm 'Assign -> Single Session Code'.",
+      "Bước 2: Học sinh vào `student.desmos.com` nhập mã 6 ký tự, lập tức thử biến đổi hệ số $a, b, c$ để điều hướng dòng bi lăn qua mọi ngôi sao.",
+      "Bước 3: Trên bảng điều khiển giáo viên (Teacher Dashboard), bật chế độ **Anonymize** (ẩn danh tên thành tên các nhà toán học nổi tiếng), bấm **Pause** tạm dừng cả lớp và chiếu chồng (Overlay) tất cả đường cong của 40 học sinh lên 1 hệ trục để phân tích!"
+    ],
+    "proTip": "Nút **Pause** và **Pacing** (khóa phạm vi slide từ câu 1 đến câu 4) trên Teacher Dashboard quyền năng vô cùng: chỉ bấm 1 nút là tất cả màn hình điện thoại của học sinh dừng lại ngay lập tức để ngước lên nghe giáo viên chốt kiến thức!",
+    "sharePrompt": "🏆 Chơi game hứng sao bằng phương trình Parabol & Hàm phân thức cực cuốn trên Desmos Classroom! Các em truy cập https://teacher.desmos.com (hoặc nhập mã phòng thầy/cô gửi tại `student.desmos.com`) để xem ai ăn trọn 4 sao ở màn Challenge nhé!"
+  },
+  {
+    "id": "T30",
+    "category": "gamified",
+    "categoryLabel": "Nền tảng Đấu trường & Trò chơi Lớp học",
+    "emoji": "🏆",
+    "name": "Plickers — Quét Thẻ Giấy Trắc Nghiệm Cả Lớp Chỉ Với 1 Điện Thoại GV",
+    "creator": "Nolan Amy & Đội ngũ Plickers Inc. (San Francisco)",
+    "licenseBadge": "Miễn phí Cơ bản • Học sinh KHÔNG cần Điện thoại",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://get.plickers.com",
+    "githubUrl": "",
+    "knttMapping": "Toán 10, 11, 12 (Kiểm tra nhanh 5 phút đầu giờ, Khảo sát mức độ hiểu bài tức thì ở cả định dạng Trắc nghiệm 4 lựa chọn A/B/C/D và Đúng/Sai trong lớp học cấm hoặc thiếu thiết bị cá nhân)",
+    "summary": "Giải pháp công nghệ thực tế tăng cường (AR) thiết thực bậc nhất cho điều kiện trường THPT Việt Nam khi học sinh không mang điện thoại thông minh vào lớp. Mỗi học sinh chỉ cầm 1 tấm thẻ giấy in mã hình học riêng biệt có 4 cạnh A, B, C, D; khi giơ thẻ trả lời, giáo viên đứng trên bục giảng mở camera điện thoại quét ngang lớp trong 4 giây là chấm xong toàn bộ 45 học sinh!",
+    "classroomSteps": [
+      "Bước 1: Tạo tài khoản tại `get.plickers.com`, tải file PDF bộ 40 - 63 thẻ Plickers miễn phí về in ra giấy bìa cứng (tuyệt đối không ép plastic bóng loáng để tránh lóa đèn neon) và phát cố định theo số thứ tự sổ điểm.",
+      "Bước 2: Soạn bộ 5 câu hỏi trắc nghiệm Toán (hỗ trợ chèn công thức và ảnh đồ thị/bảng biến thiên) trên máy tính rồi mở trình chiếu lên tivi lớp học.",
+      "Bước 3: Học sinh xoay cạnh chữ cái đáp án mình chọn (A, B, C hoặc D) hướng lên đỉnh trên cùng; giáo viên mở app Plickers trên điện thoại quét 1 vòng để bảng thống kê tỷ lệ đúng/sai hiện ngay trên màn hình."
+    ],
+    "proTip": "In số thứ tự học sinh kèm chữ A, B, C, D thật nhỏ ở mặt sau thẻ để chỉ người cầm đọc được, còn các bạn xung quanh nhìn sang không thể biết bạn mình đang giơ đáp án nào — đánh giá năng lực thật 100% không nhìn bài nhau!",
+    "sharePrompt": "🏆 Ngày mai lớp mình sẽ thi đấu phản xạ nhanh công thức Toán bằng thẻ ma thuật AR Plickers (https://get.plickers.com) — các em ôn kỹ các công thức trọng tâm của chương và nhớ giữ phẳng tấm thẻ số thứ tự của mình nhé!"
+  },
+  {
+    "id": "T31",
+    "category": "gamified",
+    "categoryLabel": "Nền tảng Đấu trường & Trò chơi Lớp học",
+    "emoji": "🏆",
+    "name": "Flippity & JeopardyLabs — Biến Google Sheets Thành 25 Game Lớp Học",
+    "creator": "Steve Fortna (Flippity) & Matt Johnson (JeopardyLabs)",
+    "licenseBadge": "Miễn phí 100% • Có Mã Nguồn Mở GitHub Tương đương",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://www.flippity.net",
+    "githubUrl": "https://github.com/attogram/jeopardy",
+    "knttMapping": "Toán 10, 11, 12 (Tiết Ôn tập cuối chương, Ôn tập học kỳ I & II: Đấu trường Rung chuông vàng theo chủ đề Đại số - Hình học - Thống kê - Thực tế, Vòng quay gọi tên ngẫu nhiên, Phòng thoát hiểm Escape Room Toán học)",
+    "summary": "Bộ đôi công cụ biến bảng tính Google Sheets quen thuộc của giáo viên thành hơn 25 trò chơi tương tác trên lớp mà không cần tạo tài khoản học sinh: từ Bảng điểm truyền hình **Quiz Show (Jeopardy)** 5 cột chuyên đề $\\times$ 5 mức điểm ($100$ đến $500$ điểm), Vòng quay gọi tên ngẫu nhiên, Bốc thăm chia nhóm, đến trò Mở ổ khóa kỹ thuật số (Breakout/Scavenger Hunt).",
+    "classroomSteps": [
+      "Bước 1: Truy cập `flippity.net`, chọn mẫu 'Flippity Quiz Show' hoặc 'Flippity Scavenger Hunt' (Mở khóa mật mã Toán học), tạo bản sao Google Sheets về Google Drive cá nhân.",
+      "Bước 2: Nhập tên 5 chương/chủ đề (ví dụ Toán 12: Khảo sát hàm số, Nguyên hàm - Tích phân, Không gian $Oxyz$, Thống kê ghép nhóm, Xác suất Bayes) cùng câu hỏi từ dễ ($100$ điểm) đến vận dụng cao ($500$ điểm).",
+      "Bước 3: Xuất bản trang tính ra link Flippity, chia lớp thành 4 tổ luân phiên chọn ô chủ đề và mức điểm chiến thuật ngay trên tivi cảm ứng của lớp."
+    ],
+    "proTip": "Dùng mẫu 'Flippity Scavenger Hunt' thiết kế trò chơi Giải cứu phòng thí nghiệm: đáp số của 6 câu Trả lời ngắn Toán 12 (ví dụ $12$, $-4$, $0{,}75$...) chính là mật mã mở 6 chiếc ổ khóa ảo trên màn hình!",
+    "sharePrompt": "🏆 Ôn tập tổng hợp cuối chương bằng trò Mở Khóa Mật Mã & Đấu Trường Điểm Số cực vui trên https://www.flippity.net — các tổ chuẩn bị sẵn máy tính cầm tay và giấy nháp để chọn gói câu hỏi $500$ điểm lật ngược thế cờ nhé!"
+  },
+  {
+    "id": "T32",
+    "category": "gamified",
+    "categoryLabel": "Nền tảng Đấu trường & Trò chơi Lớp học",
+    "emoji": "🏆",
+    "name": "Wayground (Quizizz) / Blooket / Gimkit — Đấu Trường Trắc Nghiệm Hỗ Trợ LaTeX",
+    "creator": "Ankit Gupta & Deepak Joy Cheenath (Quizizz / Wayground)",
+    "licenseBadge": "Freemium Giáo dục • Hỗ trợ Đủ 3 Dạng Thức Đề Thi 2025+",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://quizizz.com",
+    "githubUrl": "",
+    "knttMapping": "Toán 10, 11, 12 (Luyện tập và kiểm tra đánh giá bám sát cấu trúc đề thi tốt nghiệp THPT mới từ 2025: Phần I Trắc nghiệm 4 lựa chọn, Phần II Đúng/Sai nhiều ý và Phần III Điền đáp án Trả lời ngắn chuẩn công thức LaTeX)",
+    "summary": "Nền tảng đánh giá trò chơi hóa phổ biến nhất tại các trường THPT nhờ trình soạn thảo phương trình Toán học chuyên sâu ($f(x)$, tích phân, ma trận, vectơ, đồ thị tương tác) vượt trội hơn hẳn Kahoot cơ bản. Cho phép tổ chức thi đấu trực tiếp tại phòng máy/điện thoại, giao bài tập về nhà tự động chấm điểm và có cả chế độ Thẻ giấy (Paper Mode) giống Plickers.",
+    "classroomSteps": [
+      "Bước 1: Đăng nhập `quizizz.com`, tạo đề mới (Assessment/Quiz) và sử dụng nút $f(x)$ Math Editor để nhập công thức chuẩn đẹp hoặc nhập nhanh từ file đề `.docx`/PDF sẵn có.",
+      "Bước 2: Kết hợp đa dạng loại câu hỏi: Multiple Choice (Phần I), Categorize/True-False theo mệnh đề a, b, c, d (Phần II) và Fill-in-the-Blank / Math Response (Phần III Trả lời ngắn làm tròn đến hàng phần trăm).",
+      "Bước 3: Sau phiên thi đấu (Classic hoặc Team Mastery Peak), mở thẻ 'Questions' lọc ngay các câu có tỷ lệ đúng dưới $40\\%$ để chữa trọng tâm trên bảng trong 10 phút cuối giờ."
+    ],
+    "proTip": "Bật chế độ **Mastery Peak** hoặc **Redemption Question** (Cơ hội sửa sai): học sinh làm sai câu công thức đạo hàm/nguyên hàm nào sẽ được hệ thống cho làm lại câu đó ở cuối trận để củng cố trí nhớ tức thì!",
+    "sharePrompt": "🏆 Đấu trường Toán THPT tối nay mở cửa tại https://quizizz.com! Các em vào link bài tập thầy/cô gửi, lưu ý các câu Trả lời ngắn điền số thập phân làm tròn đúng yêu cầu đề bài để giành vị trí Top 1 bảng xếp hạng nhé!"
+  },
+  {
+    "id": "T33",
+    "category": "video_code",
+    "categoryLabel": "Mã nguồn mở Dựng Video Toán, WebGL & Bảng Trắng",
+    "emoji": "🎬",
+    "name": "Manim Community — Dựng Phim Hoạt Hình Toán Học Bằng Python",
+    "creator": "Grant Sanderson khởi xướng & Cộng đồng Manim Community",
+    "licenseBadge": "Mã nguồn mở MIT • Chuẩn Vàng Video Toán Học Thế Giới",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://www.manim.community",
+    "githubUrl": "https://github.com/ManimCommunity/manim",
+    "knttMapping": "Toán 10, 11, 12 (Thiết kế học liệu số dự thi Giáo viên dạy giỏi, Thiết bị dạy học số Bộ GD&ĐT: Hoạt họa biến đổi công thức LaTeX mượt mà, Tiếp tuyến trượt dọc đồ thị, Khối đa diện & Mặt tròn xoay 3D)",
+    "summary": "Thư viện Python mã nguồn mở đứng sau những thước phim toán học triệu lượt xem của kênh 3Blue1Brown, nay được cộng đồng quốc tế phát triển cực kỳ ổn định và dễ cài đặt (chạy được ngay trên Google Colab không cần máy khỏe). Cho phép biến từng dòng công thức LaTeX tự động bay lượn biến đổi sang dòng tương đương (`TransformMatchingTex`), vẽ hệ trục 2D/3D và xuất video Full HD 60fps đẳng cấp quốc tế.",
+    "classroomSteps": [
+      "Bước 1: Mở trang `manim.community` -> nhấn 'Try Manim in your browser' (JupyterLite / Google Colab) để chạy thử ngay mà không cần cài môi trường phức tạp trên máy tính cá nhân.",
+      "Bước 2: Sử dụng lớp `Axes`, `MathTex` và `ValueTracker` để dựng cảnh tiếp tuyến trượt dọc đồ thị $y = x^3 - 3x$ kèm hệ số góc $f'(x_0) = 3x_0^2 - 3$ nhảy số tự động theo thời gian thực.",
+      "Bước 3: Xuất ra file `.mp4` hoặc ảnh động `.gif` nền tối sang trọng chèn thẳng vào PowerPoint/Canva phục vụ tiết thao giảng cấp cụm, cấp tỉnh hoặc cuộc thi Thiết kế bài giảng điện tử."
+    ],
+    "proTip": "Kết hợp AI tạo đoạn kịch bản Python Manim ngắn (khoảng 30 dòng code cho 1 cảnh 15 giây) rồi chạy trên Google Colab miễn phí: chỉ trong 5 phút thầy cô đã sở hữu đoạn hoạt hình biến đổi công thức đẹp ngang phim tài liệu quốc tế!",
+    "sharePrompt": "🎬 Dành cho các bạn đam mê Lập trình Python & Sáng tạo nội dung Toán học: Khám phá công cụ dựng phim hoạt hình Toán mã nguồn mở đỉnh cao thế giới Manim tại https://www.manim.community (GitHub: https://github.com/ManimCommunity/manim) nhé!"
+  },
+  {
+    "id": "T34",
+    "category": "video_code",
+    "categoryLabel": "Mã nguồn mở Dựng Video Toán, WebGL & Bảng Trắng",
+    "emoji": "🎬",
+    "name": "Excalidraw — Bảng Trắng Vẽ Tay Giảng Bài Trực Quan Mã Nguồn Mở",
+    "creator": "Christopher Chedeau (Vjeux) & Cộng đồng Mã nguồn mở Excalidraw",
+    "licenseBadge": "Mã nguồn mở MIT • Lưu Offline, Cộng tác Thời gian thực",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://excalidraw.com",
+    "githubUrl": "https://github.com/excalidraw/excalidraw",
+    "knttMapping": "Toán 10, 11, 12 (Bảng viết bút cảm ứng giảng bài trên lớp/trực tuyến, Sơ đồ tư duy hệ thống hóa kiến thức cuối chương, Vẽ sơ đồ hình cây xác suất, Phác thảo trục xét dấu $f'(x)$ và ghép nối cực trị)",
+    "summary": "Bảng trắng vô tận mã nguồn mở mang phong cách nét vẽ tay thân thiện, tự nhiên như viết phấn bảng nhưng thông minh vượt trội: tự nắn thẳng đoạn thẳng, mũi tên bám dính khi di chuyển ô sơ đồ, hỗ trợ bút cảm ứng Wacom/iPad cực nhạy và cho phép mở phòng cộng tác trực tiếp (`Live Collaboration`) mã hóa đầu cuối hoàn toàn miễn phí.",
+    "classroomSteps": [
+      "Bước 1: Mở `excalidraw.com` trên máy tính nối bảng tương tác hoặc máy tính bảng nối máy chiếu, dán ảnh chụp đề bài Toán vào giữa không gian vô tận.",
+      "Bước 2: Dùng bút màu phân tích giả thiết - kết luận, vẽ sơ đồ tư duy tổng kết Chương Nguyên hàm - Tích phân hoặc vẽ nhanh trục xét dấu đạo hàm $f'(x)$ (bấm phím `L` vẽ trục mũi tên thẳng tắp trong 1 giây).",
+      "Bước 3: Cuối tiết học, xuất toàn bộ tấm bảng bài giảng ra ảnh `PNG/SVG` sắc nét hoặc file `.excalidraw` gửi ngay vào nhóm lớp để học sinh xem lại trọn vẹn mạch tư duy trên lớp."
+    ],
+    "proTip": "Vào nút 'Library' góc phải trên Excalidraw để nạp miễn phí các bộ thư viện biểu tượng Toán học, Hệ trục tọa độ, Khối hình 3D dựng sẵn: chỉ cần kéo ra bảng là có ngay trục $Oxyz$ hay hình hộp chữ nhật đều đặn trong tích tắc!",
+    "sharePrompt": "🎬 Hôm nay chúng mình cùng lập Sơ đồ tư duy tổng kết toàn bộ kiến thức Chương trên bảng trắng mã nguồn mở https://excalidraw.com — các nhóm vào link cộng tác thầy/cô gửi để cùng thiết kế nhánh kiến thức của tổ mình nhé!"
+  },
+  {
+    "id": "T35",
+    "category": "video_code",
+    "categoryLabel": "Mã nguồn mở Dựng Video Toán, WebGL & Bảng Trắng",
+    "emoji": "🎬",
+    "name": "Mafs & MathBox — Thư Viện React/WebGL Minh Họa Giải Tích 2D/3D",
+    "creator": "Steven Petryk (Mafs) & Steven Wittens (MathBox)",
+    "licenseBadge": "Mã nguồn mở MIT • Chuẩn Học liệu Web Hiện đại",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://mafs.dev",
+    "githubUrl": "https://github.com/stevenpetryk/mafs",
+    "knttMapping": "Toán 10 (Trường vectơ, Phép biến đổi tuyến tính, Conic), Toán 11 (Hàm số tuần hoàn, Giới hạn & Đạo hàm tiếp tuyến), Toán 12 (Khảo sát đường cong tham số, Diện tích hình phẳng giới hạn bởi hai đồ thị $\\int_a^b |f(x)-g(x)|\\,dx$)",
+    "summary": "Thế hệ thư viện mã nguồn mở hiện đại nhất chuyên xây dựng các trang học liệu Toán học tương tác tinh tế, thẩm mỹ cao trên nền Web. Điểm ăn tiền tuyệt đối của Mafs là các điểm điều khiển phát sáng (`MovablePoint`) mời gọi người học chạm vào kéo thử ngay lập tức trên cả màn hình cảm ứng lẫn chuột máy tính, với ràng buộc điểm trượt mượt mà dọc theo đường cong $y = f(x)$.",
+    "classroomSteps": [
+      "Bước 1: Truy cập trang tài liệu tương tác `mafs.dev` -> mục Guides (Points, Lines, Plots, Riemann Sums, Vector Fields) để trải nghiệm trực tiếp các mô hình mẫu cực đẹp.",
+      "Bước 2: Tương tác với mô hình điểm $M(x_0; f(x_0))$ bị khóa chuyển động chỉ trượt dọc trên đường parabol hoặc đường hình sin để minh họa khái niệm quỹ tích và tiếp tuyến động.",
+      "Bước 3: Khi giáo viên dùng AI hoặc xây dựng website học tập Toán cá nhân (React/Next.js/Vite), sử dụng các component `<Mafs>`, `<Coordinates.Cartesian />`, `<Plot.OfX />` để xuất bản trang bài giảng tương tác mang dấu ấn riêng."
+    ],
+    "proTip": "Nếu thầy cô đang xây dựng Sổ tay điện tử hoặc trang Web tự học Toán THPT bằng các trợ lý lập trình hiện nay, chỉ cần yêu cầu dùng thư viện `mafs` là giao diện đồ thị ra đời đẹp hiện đại chuẩn sách giáo khoa quốc tế!",
+    "sharePrompt": "🎬 Trải nghiệm giao diện đồ thị Toán học tương tác thế hệ mới siêu mượt tại https://mafs.dev — các em thử dùng tay kéo các điểm phát sáng màu hồng trên đường cong và trường vectơ xem chuyển động toán học mượt đến mức nào nhé!"
+  },
+  {
+    "id": "T36",
+    "category": "video_code",
+    "categoryLabel": "Mã nguồn mở Dựng Video Toán, WebGL & Bảng Trắng",
+    "emoji": "🎬",
+    "name": "Awesome Interactive Math — Siêu Danh Mục Tổng Hợp Toán Tương Tác GitHub",
+    "creator": "Nikola Ubavić & Cộng đồng Mã nguồn mở Toán học Thế giới",
+    "licenseBadge": "Mã nguồn mở CC0 • Kho Lưu Trữ Hàng Trăm Dự Án Mở",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "webUrl": "https://github.com/ubavic/awesome-interactive-math",
+    "githubUrl": "https://github.com/ubavic/awesome-interactive-math",
+    "knttMapping": "Toán 10, 11, 12 (Kho tài nguyên mở rộng vô tận cho toàn bộ mạch Đại số, Giải tích, Hình học, Thống kê - Xác suất, Lý thuyết đồ thị Chuyên đề Toán 11 và Bồi dưỡng học sinh giỏi, Nghiên cứu khoa học KHKT)",
+    "summary": "Bản đồ kho báu tuyển chọn khắt khe nhất trên GitHub quy tụ hàng trăm website trực quan hóa toán học miễn phí, sách giáo khoa tương tác mở (Immersive Linear Algebra, Interactive Trigonometry), mô phỏng Lý thuyết đồ thị (dùng cho Chuyên đề Toán 11 KNTT: Đường đi Euler, Đường đi Hamilton, Bài toán tìm đường đi ngắn nhất) và các thư viện mã nguồn mở toán học khắp thế giới.",
+    "classroomSteps": [
+      "Bước 1: Truy cập kho lưu trữ `github.com/ubavic/awesome-interactive-math`, duyệt theo mục lục phân loại rõ ràng: Geometry, Trigonometry, Calculus, Probability & Statistics, Graph Theory.",
+      "Bước 2: Khi dạy Chuyên đề học tập Toán 11 KNTT 'Một số yếu tố của Lý thuyết đồ thị', mở nhánh Graph Theory để lấy ngay công cụ vẽ đồ thị có trọng số và chạy từng bước thuật toán tìm đường đi ngắn nhất (bài toán người đưa thư, bảy cây cầu Königsberg).",
+      "Bước 3: Đánh dấu sao (Star) kho lưu trữ trên GitHub để cập nhật liên tục các dự án EdTech Toán học mới nhất của các trường đại học hàng đầu thế giới mỗi học kỳ."
+    ],
+    "proTip": "Đây là 'Cánh cổng trung tâm' dành cho Tổ chuyên môn Toán THPT khi tìm ý tưởng làm chuyên đề sinh hoạt chuyên môn theo nghiên cứu bài học hoặc hướng dẫn học sinh thi Khoa học kỹ thuật (VISEF) lĩnh vực Toán - Phần mềm hệ thống.",
+    "sharePrompt": "🎬 Mở cánh cửa bước ra thế giới Toán học tương tác toàn cầu tại kho báu mã nguồn mở GitHub: https://github.com/ubavic/awesome-interactive-math — đặc biệt có các mô phỏng Lý thuyết đồ thị và Giải tích cực chất cho các bạn yêu Toán khám phá!"
+  }
+]

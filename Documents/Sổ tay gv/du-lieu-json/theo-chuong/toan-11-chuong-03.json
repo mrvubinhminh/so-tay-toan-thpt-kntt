@@ -1,0 +1,82 @@
+[
+  {
+    "lessonId": "11-08",
+    "grade": "Toán 11",
+    "chapter": "Chương III. Các số đặc trưng đo xu thế trung tâm của mẫu số liệu ghép nhóm",
+    "lessonTitle": "Bài 8: Mẫu số liệu ghép nhóm",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Khi bảng tần số lớp $10$ \"vỡ trận\": Làm sao may đồng phục cho $1.500$ học sinh toàn trường?",
+        "duration": "4 phút",
+        "props": "Mời $8$ học sinh đọc nhanh chiều cao lẻ đến milimét hoặc cân nặng lẻ phẩy của mình, ghi dãy số chi chít lên bảng.",
+        "script": "Thầy khảo sát thật ngay tại lớp nhé: $8$ bạn bàn đầu đọc nhanh chiều cao đo chính xác đến milimét đợt khám sức khỏe vừa rồi để thầy ghi lên bảng! $162,4\\text{ cm}; 168,1\\text{ cm}; 157,8\\text{ cm}; 162,9\\text{ cm}; 171,2\\text{ cm}; 165,0\\text{ cm}; 159,3\\text{ cm}; 168,6\\text{ cm}$... Nếu áp dụng cách lập **bảng tần số** học ở lớp $10$, chuyện hài hước gì xảy ra? Mỗi con số lẻ chỉ xuất hiện đúng $1$ lần ($n_i = 1$ hết trơn)! Giờ hãy tưởng tượng Đoàn trường đo chiều cao của $1.500$ học sinh để đặt may đồng phục, lập ra cái bảng dài... $900$ cột mà cột nào tần số cũng lèo tèo $1$ với $2$! Xưởng may nhìn bảng đó chắc khóc thét! Thay vì thế, họ phải gom số liệu vào từng khoảng cỡ áo như $[155; 160), [160; 165), [165; 170)$ — đó chính là **Mẫu số liệu ghép nhóm**!",
+        "tip": "Cho học sinh tự bật cười trước sự bất lực của bảng tần số rời rạc khi gặp số liệu đo đạc thực liên tục, rồi dẫn thẳng vào Mục 1 SGK: *\"Cách gom hàng nghìn con số lẻ tẻ vào từng khoảng hợp lý để làm lộ diện quy luật ẩn giấu được thực hiện như thế nào? Thầy trò ta mở Bài 8: Mẫu số liệu ghép nhóm!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Karl Pearson năm $1895$ và phát minh giải cứu khoa học khỏi \"rừng con số\" hỗn độn!",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ nhanh một dãy chấm dữ liệu rời rạc hỗn loạn ở bên trái và biểu đồ cột ghép nhóm hình chuông (Histogram) ở bên phải.",
+        "script": "Cuối thế kỷ $19$ tại Luân Đôn, cha đẻ ngành Thống kê hiện đại Karl Pearson đứng trước hàng vạn số đo thực nghiệm về kích thước vỏ cua biển, sải cánh chim và chiều cao con người để kiểm chứng thuyết tiến hóa Darwin. Ông vấp phải một nghịch lý: với các đại lượng liên tục như chiều dài hay thời gian, nếu đo đủ chính xác thì gần như **không có hai cá thể nào bằng nhau tuyệt đối**! Càng thu thập dữ liệu, nhà khoa học càng chìm nghỉm trong biển số lẻ hỗn độn. Năm $1895$, Pearson tạo ra bước ngoặt lịch sử: chia trục đo thành các khoảng liền kề bằng nhau và đếm tần số rơi vào từng khoảng để dựng biểu đồ *Histogram*! Lập tức từ đống số rối bời, đường cong hình chuông tuyệt đẹp của tự nhiên hiện hình rõ nét — đặt nền móng cho **Mẫu số liệu ghép nhóm**!",
+        "tip": "Chỉ tay từ đống chấm lộn xộn sang các cột ghép nhóm có trật tự để học sinh hiểu ý nghĩa triết học của việc \"chấp nhận nén bớt chi tiết vụn vặt để nhìn thấy bức tranh toàn cục\", rồi chốt: *\"Cấu trúc chuẩn mực của một bảng tần số ghép nhóm ngày nay ra sao, ta vào Mục 1: Giới thiệu về mẫu số liệu ghép nhóm!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Tranh cãi nảy lửa ở vạch $165,0\\text{ cm}$: Xếp vào nhóm nào để sĩ số lớp không bị... \"ma làm\"?",
+        "duration": "3 - 4 phút",
+        "props": "Kẻ lên bảng một bảng chia nhóm lỗi gồm Nhóm 1: \"$160 - 165\\text{ cm}$\" và Nhóm 2: \"$165 - 170\\text{ cm}$\".",
+        "script": "Một bạn lớp phó lập bảng thống kê chiều cao $40$ học sinh theo các nhóm trên bảng: Nhóm $1$ từ $160$ đến $165\\text{ cm}$; Nhóm $2$ từ $165$ đến $170\\text{ cm}$. Trông rất gọn đúng không? Thế nhưng khi bạn Nam cao đúng **$165,0\\text{ cm}$** bước lên, tổ thống kê cãi nhau nảy lửa! Tổ trưởng bảo $165$ nằm ở đầu phải Nhóm $1$ nên tính vào Nhóm $1$; tổ phó bảo $165$ nằm ở đầu trái Nhóm $2$ nên tính vào Nhóm $2$! Nếu tích cả hai nơi thì lớp có $40$ bạn bỗng vọt tổng tần số lên **$41$ người**! Còn nếu đổi sang khoảng mở $(160; 165)$ và $(165; 170)$ bỏ cả hai đầu mút thì bạn Nam... bốc hơi khỏi danh sách, sĩ số tụt còn $39$! Đố cả lớp dùng ký hiệu tập hợp nào học ở lớp $10$ để giải cứu ranh giới này hoàn hảo?",
+        "tip": "Để học sinh tự phát hiện giải pháp dùng nửa khoảng $[160; 165)$ và $[165; 170)$ (móc vuông bên trái nhận, móc tròn bên phải nhường cho nhóm sau), từ đó chuyển tiếp cực kỳ thuyết phục: *\"Đó chính là lý do mọi nhóm trong SGK đều viết dưới dạng nửa khoảng $[a; b)$ — ta cùng vào phần 1 của Bài 8!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Big Data Giao thông thông minh & Cách Bộ GD&ĐT xử lý phổ điểm của $1$ triệu thí sinh!",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh biểu đồ các khoảng thời gian chờ xe buýt $[0; 5), [5; 10), [10; 15)$ phút từ dữ liệu thẻ từ/GPS.",
+        "script": "Mỗi ngày hệ thống xe buýt thông minh và ứng dụng đặt xe công nghệ tại các đô thị lớn ghi nhận tự động thời gian chờ xe của hơn $500.000$ hành khách chính xác tới từng phần trăm giây: $2,14$ phút; $7,83$ phút; $4,91$ phút... Hoặc mỗi kỳ thi Tốt nghiệp THPT, máy chủ Bộ GD&ĐT nhận về hơn **$1$ triệu bài thi** với đủ mức điểm lẻ! Trong Khoa học Dữ liệu và Trí tuệ nhân tạo, bước tiền xử lý đầu tiên các kỹ sư luôn chạy gọi là **Data Binning** — tức gom dữ liệu thô vào các \"thùng khoảng\" như $[0; 5), [5; 10), [10; 15)$ phút! Nhờ ghép nhóm, trung tâm điều độ phát hiện tức khắc tuyến xe nào có cụm khách chờ trên $15$ phút tăng đột biến để điều thêm xe, đồng thời giúp các trường đại học nhìn thấu phổ điểm toàn quốc!",
+        "tip": "Kết nối thuật ngữ hiện đại \"Data Binning\" trong Khoa học dữ liệu với khái niệm SGK để tạo cảm hứng thời đại số, rồi dẫn vào đầu bài: *\"Quy trình chuyển đổi từ dữ liệu thô sang một mẫu số liệu ghép nhóm chuẩn xác gồm những bước nào? Thầy trò mình khám phá ngay Bài 8: Mẫu số liệu ghép nhóm!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-09",
+    "grade": "Toán 11",
+    "chapter": "Chương III. Các số đặc trưng đo xu thế trung tâm của mẫu số liệu ghép nhóm",
+    "lessonTitle": "Bài 9: Các số đặc trưng đo xu thế trung tâm",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Chiếc phong bì khóa kín danh sách điểm gốc: Làm sao tính điểm trung bình khi mất dữ liệu lẻ?",
+        "duration": "4 phút",
+        "props": "Một chiếc phong bì dán kín cầm trên tay và bảng tần số ghép nhóm điểm kiểm tra $40$ học sinh vẽ sẵn trên bảng.",
+        "script": "Thầy có một tình huống thực tế gay cấn cho cả lớp! Tờ danh sách ghi điểm kiểm tra chi tiết từng bạn của $40$ học sinh lớp bên cạnh đã bị niêm phong kín trong chiếc phong bì này. Trên bảng chỉ còn lại bảng ghép nhóm: nhóm $[4; 6)$ có $8$ bạn, nhóm $[6; 8)$ có $22$ bạn, và nhóm $[8; 10)$ có $10$ bạn. Đúng lúc này thầy Hiệu trưởng hỏi gấp: *\"Điểm trung bình của lớp đó khoảng bao nhiêu?\"*. Ở lớp $10$, ta lấy $40$ điểm lẻ cộng lại chia $40$, nhưng giờ không ai biết $8$ bạn nhóm $[4; 6)$ được $4,2$ hay $5,8$ điểm! Cả lớp hiến kế nhanh cho thầy nào: khi các điểm nằm trong khoảng từ $4$ đến $6$, con số nào đứng ở vị trí cân bằng, công tâm nhất xứng đáng làm **\"người đại diện\"** cho cả nhóm ấy? Chính xác — trung điểm $5$!",
+        "tip": "Ghi thêm hàng \"Giá trị đại diện $c_i$\" ($5; 7; 9$) ngay dưới các khoảng điểm trên bảng theo đúng đề xuất của học sinh, rồi chốt mượt vào Mục 1 SGK: *\"Ý tưởng cử trung điểm mỗi khoảng làm giá trị đại diện vừa rồi chính là chìa khóa mở đầu Bài 9 — ta vào phần 1: Số trung bình của mẫu số liệu ghép nhóm!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Nghệ thuật \"Thám tử thống kê\": Đo lường mức sống quốc gia mà không xâm phạm bí mật cá nhân!",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh phiếu khảo sát thu nhập gồm các ô tích chọn khoảng $[5; 10), [10; 15), [15; 20)$ triệu đồng trên bảng.",
+        "script": "Trong các cuộc Tổng điều tra dân số và mức sống hộ gia đình từ thế kỷ $20$ đến nay, các nhà thống kê từng vấp phải rào cản tâm lý rất lớn: nếu hỏi thẳng *\"Tháng qua thu nhập chính xác của gia đình bạn là bao nhiêu nghìn đồng?\"*, đa số người dân sẽ ngại ngùng từ chối vì đó là bí mật riêng tư! Nhưng khi đổi phiếu khảo sát sang chỉ tích chọn **khoảng thu nhập** — ví dụ từ $10$ đến dưới $15$ triệu đồng — tỷ lệ phản hồi trung thực tăng vọt! Từ đây nảy sinh bài toán toán học sắc sảo: Khi cơ quan thống kê chỉ nắm số hộ gia đình ở từng khoảng mà không biết con số lẻ của ai, làm sao vẫn ước lượng chuẩn xác thu nhập trung bình $\\bar{x}$, vạch chia đôi đám đông (Trung vị $M_e$) và mức phổ biến nhất (Mốt $M_o$)?",
+        "tip": "Câu chuyện thực tế về bảo mật dữ liệu khảo sát giúp học sinh hiểu vì sao ngoài đời người ta thường chỉ có sẵn mẫu ghép nhóm chứ không có mẫu gốc, từ đó dẫn vào bài: *\"Bộ công cụ giải mã các con số đặc trưng từ dữ liệu khoảng ấy nằm trọn trong Bài 9: Các số đặc trưng đo xu thế trung tâm!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Hai cái bẫy chết người khi đọc bảng lương công ty: Quên nhân tần số & Bị \"lương sếp\" đánh lừa!",
+        "duration": "4 - 5 phút",
+        "props": "Viết bảng lương $100$ người của một công ty lên bảng: $[8; 12)$ triệu: $80$ người; $[12; 16)$ triệu: $18$ người; $[44; 56)$ triệu: $2$ giám đốc.",
+        "script": "Nhìn bảng lương ghép nhóm của $100$ nhân sự tại một công ty trên bảng nhé: Nhóm $[8; 12)$ triệu có $80$ nhân viên; nhóm $[12; 16)$ triệu có $18$ trưởng nhóm; và nhóm $[44; 56)$ triệu có $2$ giám đốc! Thầy đặt hai câu hỏi bẫy: Một là có bạn tính nhanh lương trung bình công ty bằng trung bình cộng $3$ trung điểm $\\frac{10 + 14 + 50}{3} \\approx 24,7$ triệu đồng — sai nghiêm trọng ở đâu? Đúng rồi, nhóm $80$ người phải nặng gấp $40$ lần nhóm $2$ người chứ sao chia đều cho $3$ được! Hai là ngay cả khi nhân đúng tần số ra $\\bar{x} = \\frac{80 \\cdot 10 + 18 \\cdot 14 + 2 \\cdot 50}{100} = 11,52$ triệu, con số này vẫn bị $2$ vị sếp kéo vọt lên cao hơn $80\\%$ nhân viên! Muốn biết mức lương \"chính giữa đám đông\" và mức \"đông người nhận nhất\", ta cần thêm đặc trưng nào?",
+        "tip": "Một ví dụ duy nhất vừa dập tắt lỗi quên nhân tần số $m_i$ khi tính $\\bar{x}$, vừa tạo động lực học tiếp Trung vị $M_e$, Tứ phân vị $Q_1, Q_2, Q_3$ và Mốt $M_o$; chốt ngay: *\"Chúng ta sẽ lần lượt làm chủ cả $4$ thước đo sắc bén ấy trên mẫu ghép nhóm — bắt đầu từ Mục 1: Số trung bình!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Đêm công bố phổ điểm thi Đại học: Chuyên gia dự báo điểm chuẩn bằng Tứ phân vị $Q_3$ và Mốt $M_o$!",
+        "duration": "3 - 4 phút",
+        "props": "Phác nhanh biểu đồ phổ điểm môn Toán có đỉnh cao nhất tại khoảng $[7,0; 8,0)$ và vạch cắt tốp $25\\%$ thí sinh dẫn đầu ($Q_3$).",
+        "script": "Hàng năm cứ đúng $0$ giờ đêm Bộ GD&ĐT công bố điểm thi Tốt nghiệp THPT của hơn $1$ triệu thí sinh, Bộ chỉ đăng biểu đồ phổ điểm ghép nhóm theo khoảng chứ không bao giờ tung bảng danh sách $1$ triệu điểm lẻ cá nhân. Thế nhưng chỉ $15$ phút sau, các chuyên gia tuyển sinh đã phân tích vanh vách trên truyền hình: điểm trung bình môn Toán $\\bar{x}$ biến động ra sao, đỉnh tập trung đông thí sinh nhất (Mốt $M_o$) dịch chuyển về đâu, và đặc biệt ngưỡng điểm bước chân vào **tốp $25\\%$ thí sinh dẫn đầu** (tức Tứ phân vị thứ ba $Q_3$) nằm ở mốc nào để dự báo chuẩn xác điểm chuẩn đại học tốp trên! Các tập đoàn viễn thông và ngân hàng số cũng dùng đúng bộ công thức ước lượng ấy mỗi ngày để phân khúc khách hàng!",
+        "tip": "Gắn trực tiếp với kỳ thi Tốt nghiệp THPT mà mọi học sinh lớp 11 đều rất quan tâm giúp cả lớp tập trung cao độ, rồi chuyển mượt vào đầu bài: *\"Ngay hôm nay chính các em sẽ nắm trọn bí quyết tính $\\bar{x}, M_e, Q_1, Q_2, Q_3$ và $M_o$ của các chuyên gia dữ liệu — ta mở Bài 9, Mục 1: Số trung bình của mẫu số liệu ghép nhóm!\"*"
+      }
+    ]
+  }
+]

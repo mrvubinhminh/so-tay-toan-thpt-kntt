@@ -1,0 +1,122 @@
+[
+  {
+    "lessonId": "10-23",
+    "grade": "Toán 10",
+    "chapter": "Chương VIII. Đại số tổ hợp",
+    "lessonTitle": "Bài 23: Quy tắc đếm",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thực đơn căng-tin buổi sáng: Khi nào dùng phép cộng, lúc nào dùng phép nhân?",
+        "duration": "3 - 4 phút",
+        "props": "Phấn màu viết nhanh thực đơn trên bảng: 3 món nước (Phở, Bún, Miến), 2 món khô (Bánh mì, Xôi) và 3 loại đồ uống",
+        "script": "Sáng nay bước vào căng-tin trường, trước mắt các em là thực đơn gồm $3$ món nước (Phở, Bún, Miến), $2$ món khô (Bánh mì, Xôi) và quầy bên cạnh có $3$ loại đồ uống (Sữa đậu, Nước cam, Trà đào). Thầy đặt ra hai tình huống quen thuộc nhé! Tình huống 1: Em chỉ gọi đúng $1$ món ăn sáng duy nhất, hoặc món nước hoặc món khô — em có bao nhiêu lựa chọn? Rất nhanh, $3 + 2 = 5$ cách! Sang Tình huống 2: Em gọi một suất 'combo' hoàn chỉnh gồm $1$ món ăn đi kèm $1$ ly đồ uống. Lúc này tổng số combo khác nhau là $5 + 3 = 8$ hay $5 \\times 3 = 15$? Hãy nối thử các nhánh từ mỗi món ăn sang từng loại đồ uống trên bảng, các em sẽ thấy sơ đồ hình cây xòe ra đúng $15$ nhánh!",
+        "tip": "Vẽ nhanh 2 nhánh mẫu của sơ đồ hình cây trên bảng để học sinh thấy trực quan vì sao mỗi lựa chọn ở bước 1 lại kéo theo trọn bộ lựa chọn ở bước 2. Chốt chuyển tiếp: \"Hai tình huống đời thường vừa rồi chính là hình ảnh cô đọng nhất của Quy tắc cộng và Quy tắc nhân — cánh cửa mở đầu Chương VIII: Đại số tổ hợp!\""
+      },
+      {
+        "type": "story",
+        "title": "Từ bài toán 7 ngôi nhà của Ai Cập cổ đại đến cỗ máy giải mã Enigma",
+        "duration": "4 phút",
+        "props": "Viết dãy lũy thừa $7^1, 7^2, 7^3, 7^4$ lên góc bảng",
+        "script": "Hơn $3600$ năm trước, trong cuộn giấy cói Rhind của người Ai Cập cổ đại đã xuất hiện bài toán nổi tiếng: Có $7$ ngôi nhà, mỗi nhà nuôi $7$ con mèo, mỗi con mèo bắt $7$ con chuột, mỗi con chuột ăn $7$ bông lúa mạch... Người xưa đã sớm nhận ra sức mạnh bùng nổ của phép nhân liên tiếp khi đếm theo từng tầng nhánh! Tua nhanh tới Thế chiến thứ II, quân đội Đức dùng cỗ máy mật mã Enigma gồm các bánh răng chữ cái nối tiếp nhau: chỉ vài bánh răng xoay kết hợp bảng cắm dây theo quy tắc nhân đã tạo ra hơn $150$ triệu tỉ cấu hình khóa mã mỗi ngày! Đếm thủ công là bất khả thi, và nhà toán học Alan Turing đã vận dụng tư duy tổ hợp cùng máy tính sơ khai để bẻ gãy mật mã, góp phần kết thúc sớm cuộc chiến!",
+        "tip": "Nhấn mạnh sự đối lập giữa cách đếm liệt kê thủ công bất lực trước con số khổng lồ và sức mạnh tổng quát của quy tắc đếm. Chốt chuyển tiếp: \"Vậy làm thế nào để đếm chính xác hàng triệu khả năng mà không bỏ sót hay trùng lặp bất kỳ trường hợp nào? Thầy trò mình cùng nắm chắc hai công cụ gốc rễ trong Bài 23: Quy tắc đếm!\""
+      },
+      {
+        "type": "trap",
+        "title": "Bẫy phối đồ ra phố: Cộng hết cũng sai mà nhân hết cũng trật!",
+        "duration": "4 phút",
+        "props": "Tóm tắt bài toán tủ đồ của bạn Nam trên bảng với 3 phương án trắc nghiệm: $9$, $24$, $14$",
+        "script": "Nhiều học sinh hay hỏi thầy: 'Đọc đề toán đếm làm sao phân biệt dứt điểm lúc nào cộng, lúc nào nhân?'. Cả lớp thử sức ngay với cái bẫy này nhé: Tủ đồ của Nam có $4$ áo sơ mi, $3$ quần âu, và thêm $2$ bộ đồ thể thao liền nguyên cây (mặc bộ thể thao thì không phối chung với sơ mi hay quần âu). Hỏi Nam có bao nhiêu cách chọn trang phục chỉnh tề ra khỏi nhà? Thầy đưa $3$ đáp án: $9$, $24$ hay $14$? Bạn nào lấy $4 + 3 + 2 = 9$ là quên mất mới mặc áo sơ mi mà chưa mặc quần thì... không ra phố được! Còn bạn nào lấy $4 \\times 3 \\times 2 = 24$ lại bắt Nam mặc quần âu áo sơ mi xong tròng thêm bộ thể thao bên ngoài! Đáp án chuẩn phải phối hợp cả hai quy tắc: $4 \\times 3 + 2 = 14$ cách!",
+        "tip": "Chi tiết hài hước 'mặc áo quên mặc quần' khiến cả lớp cười vang nhưng nhớ cực sâu tiêu chí vàng: 'Hành động đó đã hoàn thành xong công việc chưa?'. Chốt chuyển tiếp: \"Chìa khóa phân biệt phương án độc lập với công đoạn nối tiếp được phát biểu chuẩn xác ra sao? Chúng ta cùng đi vào Mục 1: Quy tắc cộng và sơ đồ hình cây!\""
+      },
+      {
+        "type": "tech",
+        "title": "Mã OTP ngân hàng 6 chữ số và bài toán quy hoạch kho biển số xe",
+        "duration": "4 phút",
+        "props": "Viết mẫu ô nhập mã OTP `[_][_][_][_][_][_]` và mẫu biển số xe `29A - XXX.XX` lên bảng",
+        "script": "Mỗi lần chuyển khoản trên ứng dụng ngân hàng số, điện thoại nhận được một mã xác thực OTP gồm $6$ chữ số có hiệu lực trong $60$ giây, chẳng hạn $048291$. Các em có thắc mắc vì sao chữ số đầu tiên của mã OTP được phép bằng $0$, và liệu kẻ gian nhập mò ngẫu nhiên có kịp trúng mã trước khi hết giờ không? Tính nhanh cùng thầy nhé: mỗi ô trong $6$ vị trí đều có $10$ lựa chọn từ $0$ đến $9$, vậy tổng số mã OTP sinh ra là $10 \\times 10 \\times 10 \\times 10 \\times 10 \\times 10 = 10^6$, tức đúng một triệu mã khác nhau — cơ hội đoán mò một lần trúng chỉ là một phần triệu! Tương tự, ngành giao thông cũng dùng đúng phép tính này để quy hoạch một đầu biển số $5$ chữ số cấp đủ cho bao nhiêu phương tiện đăng ký mới!",
+        "tip": "Đặt thêm câu hỏi mở rộng nhanh: Nếu mật khẩu Wi-Fi gồm $8$ ký tự lấy từ chữ hoa, chữ thường và chữ số ($62$ ký tự) thì số mật khẩu lên tới $62^8$ lớn cỡ nào. Chốt chuyển tiếp: \"Tất cả những bài toán bảo mật ngân hàng và quản lý dữ liệu số ấy đều đứng trên nền tảng Bài 23: Quy tắc đếm — chúng ta bắt đầu ngay nhé!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-24",
+    "grade": "Toán 10",
+    "chapter": "Chương VIII. Đại số tổ hợp",
+    "lessonTitle": "Bài 24: Hoán vị, chỉnh hợp và tổ hợp",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Bốn học sinh trên bục giảng: Bầu ban cán sự khác gì cử người đi khiêng sách?",
+        "duration": "4 - 5 phút",
+        "props": "Mời 4 học sinh đứng trước bảng; chuẩn bị 2 tấm thẻ ghi 'Lớp trưởng' và 'Lớp phó'",
+        "script": "Thầy mời $4$ bạn bước lên bục giảng làm mẫu trực quan nhé! Hoạt động 1: Xếp cả $4$ bạn đứng thành hàng ngang chụp ảnh lưu niệm, cứ hai bạn đổi chỗ là ra bức ảnh mới — theo quy tắc nhân có $4 \\times 3 \\times 2 \\times 1 = 24$ cách xếp! Giờ sang hoạt động gay cấn hơn, chỉ chọn $2$ bạn từ $4$ bạn này: Lần đầu, thầy trao thẻ 'Lớp trưởng' cho bạn A và 'Lớp phó' cho bạn B; nếu tráo ngược hai thẻ cho nhau thì ban cán sự có thay đổi không? Khác hoàn toàn! Nhưng lần sau, thầy chỉ gọi 'Hai em A và B ra thư viện khiêng giúp chồng sách nhé!' — đọc tên A trước B sau hay B trước A sau thì nhóm khiêng sách vẫn chỉ là một! Cùng chọn $2$ từ $4$, vì sao số cách lại chênh nhau gấp đôi?",
+        "tip": "Cho hai học sinh tráo đổi thẻ chức danh trực tiếp trên tay để cả lớp thấy tận mắt vai trò quyết định của 'thứ tự'. Chốt chuyển tiếp: \"Ba tình huống vừa diễn ra trên bục giảng — sắp xếp tất cả $n$ phần tử, chọn $k$ phần tử có phân biệt thứ tự, và chọn $k$ phần tử không phân biệt thứ tự — chính là ba khái niệm trụ cột của Bài 24: Hoán vị, chỉnh hợp và tổ hợp!\""
+      },
+      {
+        "type": "story",
+        "title": "Bí ẩn dấu chấm than $n!$ và bộ bài Tây 52 lá chưa từng lặp lại trong lịch sử",
+        "duration": "4 phút",
+        "props": "Một bộ bài 52 lá minh họa và con số $52! \\approx 8{,}06 \\times 10^{67}$ viết nổi bật trên bảng",
+        "script": "Các em có biết vì sao năm $1808$, nhà toán học Pháp Christian Kramp lại chọn dấu chấm than cảm thán để ký hiệu cho giai thừa $n! = 1 \\times 2 \\times \\dots \\times n$ không? Bởi tốc độ tăng vọt của nó gây sửng sốt vượt xa trí tưởng tượng! Hãy nhìn một bộ bài $52$ lá quen thuộc: khi xào kỹ $52$ lá bài thành một thứ tự ngẫu nhiên, tổng số thứ tự có thể xuất hiện là $52! \\approx 8{,}06 \\times 10^{67}$ — con số dài $68$ chữ số, lớn hơn cả tổng số nguyên tử cấu tạo nên Trái Đất! Điều đó dẫn tới sự thật gây choáng váng: mỗi khi em xào kỹ một bộ bài trên tay, gần như chắc chắn tuyệt đối thứ tự $52$ lá vừa tạo ra chưa từng xuất hiện lần nào trong lịch sử loài người! Sức mạnh của hoán vị đáng nể chưa nào?",
+        "tip": "Viết nhanh $3! = 6$, $5! = 120$, $10! = 3\\,628\\,800$ lên bảng để học sinh cảm nhận tốc độ tăng theo cấp số nhân dồn dập của giai thừa. Chốt chuyển tiếp: \"Con số giai thừa $n!$ đầy quyền năng ấy ra đời trực tiếp từ bài toán đổi chỗ $n$ phần tử khác nhau. Thầy trò mình cùng mở đầu Bài 24 với Mục 1: Hoán vị!\""
+      },
+      {
+        "type": "trap",
+        "title": "Mười điểm trên đường tròn: Nối đoạn thẳng và vẽ vectơ — Coi chừng nhầm $A_n^k$ với $C_n^k$!",
+        "duration": "4 phút",
+        "props": "Vẽ một đường tròn chấm 10 điểm phân biệt trên bảng, minh họa đoạn thẳng $AB$ và vectơ $\\overrightarrow{AB}$",
+        "script": "Trong các kỳ thi, điều khiến học sinh dễ mất điểm nhất không phải quên công thức, mà là phân vân 'Bài này dùng chỉnh hợp $A_n^k$ hay tổ hợp $C_n^k$?'. Cả lớp nhìn đường tròn có $10$ điểm phân biệt $A, B, C, \\dots$ trên bảng và phân xử cặp bài toán song sinh này nhé! Câu 1: Cứ nối $2$ điểm được một đoạn thẳng, hỏi có bao nhiêu đoạn thẳng? Câu 2: Cứ lấy $2$ điểm làm điểm đầu và điểm cuối tạo thành một vectơ khác $\\overrightarrow{0}$, hỏi có bao nhiêu vectơ? Bạn nào cho hai câu chung một đáp số là sập bẫy ngay! Nhìn hai điểm $A$ và $B$: đoạn thẳng $AB$ và $BA$ trùng khít làm một, nhưng vectơ $\\overrightarrow{AB}$ và $\\overrightarrow{BA}$ lại ngược hướng nhau! Một bên không tính thứ tự ($C_{10}^2 = 45$), một bên ẩn giấu thứ tự đầu - cuối ($A_{10}^2 = 90$)!",
+        "tip": "Dạy ngay phép thử 'Đổi chỗ 2 phần tử vừa chọn: nếu sinh ra đối tượng mới thì dùng Chỉnh hợp $A_n^k$, nếu vẫn là đối tượng cũ thì dùng Tổ hợp $C_n^k$'. Chốt chuyển tiếp: \"Để nắm trọn bí kíp bách phát bách trúng ấy cùng hệ thống công thức chuẩn xác, chúng ta lần lượt khám phá Hoán vị, Chỉnh hợp và Tổ hợp trong Bài 24!\""
+      },
+      {
+        "type": "tech",
+        "title": "Từ thuật toán tối ưu lộ trình Shipper giao hàng đến xác suất trúng độc đắc Vietlott",
+        "duration": "4 phút",
+        "props": "Sơ đồ mạng lưới 12 điểm giao hàng trên bản đồ số và vé mẫu chọn 6 số từ 01 đến 45",
+        "script": "Hai bài toán thực tế nổi tiếng bậc nhất thời đại số đều gắn chặt với bài học hôm nay! Thứ nhất là tối ưu Logistics của các hãng giao nhận như Shopee Express hay Grab: Một shipper nhận $12$ đơn hàng cần giao qua $12$ địa chỉ khác nhau, việc đi điểm nào trước điểm nào sau quyết định quãng đường ngắn nhất — máy chủ AI phải sàng lọc tối ưu giữa $12! = 479\\,001\\,600$ lộ trình hoán vị chỉ trong tích tắc! Thứ hai là xổ số tự chọn Mega $6/45$: người mua chọn một tập gồm $6$ số khác nhau từ $01$ đến $45$ mà không cần quan tâm lồng cầu quay ra số nào trước. Tổng số bộ vé khác nhau chính là tổ hợp $C_{45}^6 = 8\\,145\\,060$ — giải thích vì sao giải thưởng cộng dồn hàng trăm tỉ đồng mà xác suất trúng một vé lại hiếm đến thế!",
+        "tip": "Giới thiệu trước rằng cuối bài các em sẽ biết dùng phím `!`, `nPr`, `nCr` trên máy tính cầm tay để tính những con số hàng triệu này chỉ trong 1 giây. Chốt chuyển tiếp: \"Muốn hiểu cơ chế đằng sau các thuật toán tối ưu lộ trình và dữ liệu tổ hợp đó, ta cùng bước vào khái niệm đầu tiên của Bài 24: Hoán vị!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-25",
+    "grade": "Toán 10",
+    "chapter": "Chương VIII. Đại số tổ hợp",
+    "lessonTitle": "Bài 25: Nhị thức Newton",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách tốc độ 20 giây: Đua khai triển $(a + b)^5$ với thầy giáo!",
+        "duration": "4 phút",
+        "props": "Đồng hồ đếm ngược 20 giây và góc bảng trống để vẽ nhanh 6 dòng đầu Tam giác Pascal",
+        "script": "Hồi cấp hai các em đã thuộc làu $(a + b)^2 = a^2 + 2ab + b^2$ và $(a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$. Hôm nay thầy mở cuộc đua $20$ giây: Đố cả lớp khai triển thu gọn $(a + b)^5$! Nếu nhân đa thức thủ công từng ngoặc trên giấy nháp, hết $20$ giây chắc mới nhân xong mũ $4$ mà rất dễ cộng nhầm hệ số. Trong khi đó, nhìn thầy viết nhanh tháp số ở góc bảng: dòng $1 - 4 - 6 - 4 - 1$, rồi dòng $1 - 5 - 10 - 10 - 5 - 1$! Chưa đầy $10$ giây, thầy ghi một mạch: $(a + b)^5 = a^5 + 5a^4b + 10a^3b^2 + 10a^2b^3 + 5ab^4 + b^5$! Các em có nhận ra quy luật tăng giảm số mũ của $a, b$ và bí mật đằng sau dãy hệ số đối xứng $1, 5, 10, 10, 5, 1$ kia không?",
+        "tip": "Viết dãy hệ số bằng phấn màu vàng và số mũ bằng phấn trắng để học sinh tự nhận ra số mũ của $a$ giảm dần từ $5$ về $0$, số mũ của $b$ tăng dần từ $0$ lên $5$. Chốt chuyển tiếp: \"Bí kíp giúp thầy khai triển thần tốc mà không cần nhân phá ngoặc chính là sự kết hợp tuyệt đẹp giữa Tổ hợp $C_n^k$ và công thức Nhị thức Newton!\""
+      },
+      {
+        "type": "story",
+        "title": "Tháp số xuyên lục địa từ phương Đông cổ đại đến Blaise Pascal và Isaac Newton",
+        "duration": "4 phút",
+        "props": "Hình vẽ Tam giác Pascal (Tam giác Dương Huy) từ hàng $n = 0$ đến $n = 5$ trên bảng",
+        "script": "Hiếm có cấu trúc toán học nào được nhiều nền văn minh độc lập tìm ra như tháp số hình tam giác trên bảng! Từ thế kỷ X, nhà toán học Ba Tư Al-Karaji đã lập bảng hệ số nhị thức; đến năm $1261$ ở phương Đông, Dương Huy công bố trọn vẹn tam giác hệ số tới bậc $6$ để giải phương trình bậc cao. Năm $1654$ tại Pháp, thiên tài Blaise Pascal viết chuyên luận khám phá kho tàng tính chất đối xứng và xác suất ẩn giấu trong tam giác này, khiến hậu thế lấy tên ông đặt cho nó. Và mảnh ghép trọn vẹn thuộc về Isaac Newton khi kết nối trực tiếp từng con số trong tam giác với số tổ hợp $C_n^k$, đúc kết thành công thức Nhị thức Newton giúp tính ngay bất kỳ số hạng nào mà chẳng cần vẽ hết các dòng phía trên!",
+        "tip": "Mời học sinh bấm nhanh $C_4^0, C_4^1, C_4^2, C_4^3, C_4^4$ trên máy tính cầm tay để kiểm chứng chúng chính là dòng $1 - 4 - 6 - 4 - 1$ của Tam giác Pascal. Chốt chuyển tiếp: \"Vì sao phép đếm tổ hợp $C_n^k$ lại xuất hiện đúng làm hệ số của $a^{n-k}b^k$ trong phép nhân đại số? Chúng ta cùng giải mã ngay trong Bài 25: Nhị thức Newton!\""
+      },
+      {
+        "type": "trap",
+        "title": "'Hằng đẳng thức tự chế' $(a + b)^4 = a^4 + b^4$ và cú lừa đếm số hạng!",
+        "duration": "3 - 4 phút",
+        "props": "Viết lên bảng đẳng thức sai $(x + 1)^4 = x^4 + 1$ đóng khung kèm dấu chấm hỏi màu đỏ",
+        "script": "Mỗi mùa chấm thi Toán THPT, có một 'sáng tạo ngẫu hứng' khiến thầy cô vừa bật cười vừa tiếc điểm cho học trò, đó là hồn nhiên viết $(a + b)^4 = a^4 + b^4$, hay $(x + 1)^4 = x^4 + 1$! Kiểm chứng độ tai hại chỉ trong $3$ giây nhé: Thay $x = 1$ vào vế trái được $(1 + 1)^4 = 16$, còn vế phải $1^4 + 1 = 2$ — tới $14$ đơn vị ở giữa đã 'bốc hơi' đi đâu mất rồi các em? Chưa hết, thầy hỏi tiếp hai câu cực dễ sập bẫy: Khai triển thu gọn của $(2x - 1)^4$ có $4$ hay $5$ số hạng, và mọi hạng tử có mang dấu trừ hết không? Nhiều bạn thấy mũ $4$ liền đoán $4$ số hạng mà quên số mũ chạy từ $0$ đến $4$ nên phải có $5$ số hạng, kèm dấu cộng - trừ đan xen!",
+        "tip": "Dùng phấn đỏ gạch chéo dứt khoát lên đẳng thức sai $(a + b)^4 = a^4 + b^4$ ngay sau phép thử $x = 1$ để khắc ghi vĩnh viễn vào trí nhớ học sinh. Chốt chuyển tiếp: \"Để tìm lại đầy đủ những hạng tử bị bỏ sót và làm chủ dấu, hệ số chính xác tuyệt đối cho $(a + b)^4$ và $(a + b)^5$, thầy trò mình cùng vào nội dung Bài 25: Nhị thức Newton!\""
+      },
+      {
+        "type": "tech",
+        "title": "Nhẩm siêu tốc lãi suất kép ngân hàng sau 5 năm và phân bố di truyền học",
+        "duration": "4 phút",
+        "props": "Viết biểu thức lãi kép $100 \\times (1 + 0{,}06)^5$ (triệu đồng) và biểu thức $(\\frac{1}{2} + \\frac{1}{2})^4$ trên bảng",
+        "script": "Trong tài chính ngân hàng, giả sử gia đình gửi tiết kiệm $100$ triệu đồng với lãi suất kép $6\\%$ mỗi năm, sau $5$ năm tổng số tiền là $100 \\times (1 + 0{,}06)^5$ triệu đồng. Nếu đang đàm phán không cầm máy tính, làm sao chuyên gia tài chính nhẩm ra kết quả sát tới hàng trăm nghìn đồng chỉ trong $5$ giây? Họ bung $(1 + 0{,}06)^5$ bằng Nhị thức Newton: $1^5 + 5 \\times 0{,}06 + 10 \\times 0{,}06^2 + \\dots \\approx 1 + 0{,}30 + 0{,}036 = 1{,}336$, nhân với $100$ triệu ra ngay hơn $133{,}6$ triệu đồng — vượt hẳn mức $130$ triệu của lãi đơn! Không chỉ kinh tế đâu nhé, trong Di truyền học, khi tính xác suất gia đình sinh $4$ con có mấy trai mấy gái, các nhà sinh học cũng đọc trực tiếp từng hạng tử của khai triển $(\\frac{1}{2} + \\frac{1}{2})^4$!",
+        "tip": "Cho một học sinh bấm máy kiểm tra $100 \\times 1{,}06^5 \\approx 133{,}82$ triệu đồng để cả lớp trầm trồ trước sức mạnh xấp xỉ của 3 số hạng đầu tiên. Chốt chuyển tiếp: \"Công thức gọn nhẹ giúp kết nối Đại số, Tài chính và Sinh học ấy được xây dựng cụ thể ra sao? Chúng ta bắt đầu ngay Bài 25: Nhị thức Newton!\""
+      }
+    ]
+  }
+]

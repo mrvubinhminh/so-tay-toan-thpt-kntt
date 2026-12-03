@@ -1,0 +1,122 @@
+[
+  {
+    "lessonId": "11-28",
+    "grade": "Toán 11",
+    "chapter": "Chương VIII. Các quy tắc tính xác suất",
+    "lessonTitle": "Bài 28: Biến cố hợp, biến cố giao, biến cố độc lập",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Hai sơ đồ mạch điện trên bảng: Khi nào bóng đèn sáng?",
+        "duration": "4 phút",
+        "props": "Phấn màu vẽ nhanh $2$ mạch điện: Mạch 1 có $2$ công tắc $K_1, K_2$ mắc song song; Mạch 2 mắc nối tiếp nối với bóng đèn.",
+        "script": "Chào mừng các kỹ sư điện tử tương lai của lớp 11! Trên bảng thầy có hai mạch điện nối nguồn pin với bóng đèn, nhưng các công tắc $K_1$ và $K_2$ được đóng ngắt ngẫu nhiên. Gọi $A$ là biến cố *\"Công tắc $K_1$ đóng\"* và $B$ là biến cố *\"Công tắc $K_2$ đóng\"*. Các em nhìn **Mạch 1 mắc song song**: dòng điện có hai ngả đi, vậy khi nào đèn sáng? Đúng rồi, chỉ cần $K_1$ đóng, **hoặc** $K_2$ đóng, hoặc cả hai cùng đóng — nghĩa là **ít nhất một** công tắc đóng thì đèn rực sáng! Thế còn **Mạch 2 mắc nối tiếp** thì khắc nghiệt hơn nhiều: chỉ cần một anh hở là đứt mạch, bắt buộc **cả $K_1$ và $K_2$ đồng thời đóng** đèn mới sáng! Ngoài ra, việc thầy bật công tắc $K_1$ ở phòng này có làm kẹt lẫy công tắc $K_2$ ở phòng bên cạnh không? Ba tình huống vật lý vừa rồi chính là ba khái niệm trụ cột của Xác suất lớp 11!",
+        "tip": "Chỉ phấn vào mạch song song ghi ký hiệu $A \\cup B$, chỉ vào mạch nối tiếp ghi $AB$ để học sinh nhớ bản chất \"ít nhất một\" và \"cả hai\" suốt cả chương, rồi dẫn vào Mục 1 SGK: *\"Biến cố đèn sáng ở mạch song song được Toán học gọi tên chính thức là gì? Ta vào ngay phần 1: Biến cố hợp!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Canh bạc mùa hè năm 1654 của Hiệp sĩ De Méré và sự khai sinh Lý thuyết Xác suất",
+        "duration": "4 phút",
+        "props": "Một viên xúc xắc (hoặc vẽ nhanh viên xúc xắc $6$ mặt và con số $1654$ lên bảng).",
+        "script": "Mùa hè năm $1654$ tại Paris, nhà quý tộc hào hoa Chevalier de Méré đặt cược gia sản vào trò gieo xúc xắc: gieo $4$ lần liên tiếp, chỉ cần xuất hiện **ít nhất một lần** mặt $6$ chấm là ông thắng tiền! Ông thắng lớn suốt nhiều tháng liền, nhưng khi cao hứng đổi sang trò gieo cặp hai viên xúc xắc $24$ lần săn cặp đôi $6$ chấm thì ông lại thua cháy túi! Bối rối tột độ, De Méré gửi thư cầu cứu thiên tài Blaise Pascal, và Pascal lập tức viết thư trao đổi với Pierre de Fermat. Trong những bức thư lịch sử khai sinh ra ngành Lý thuyết Xác suất hiện đại ấy, hai nhà toán học đã vạch rõ một nguyên lý nền tảng: viên xúc xắc hoàn toàn **không có trí nhớ**! Lần gieo trước ra mặt $6$ hay mặt $1$ tuyệt nhiên không làm thay đổi cơ hội của lần gieo sau — khái niệm **Biến cố độc lập** và phép ghép hợp, giao các biến cố chính thức bước ra ánh sáng!",
+        "tip": "Câu chuyện \"viên xúc xắc không có trí nhớ\" giúp học sinh hiểu ngay trực giác sâu sắc của tính độc lập trước khi gặp định nghĩa trừu tượng, sau đó chuyển mượt: *\"Để giải mã trọn vẹn bài toán của Pascal và Fermat, trước hết ta học cách kết hợp các biến cố qua Bài 28: Biến cố hợp, biến cố giao, biến cố độc lập!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Ngộ nhận số 1 THPT: \"Hai biến cố Xung khắc nghĩa là chúng Độc lập với nhau!\"",
+        "duration": "4 - 5 phút",
+        "props": "Một viên xúc xắc cầm trên tay, ghi lên bảng câu hỏi: \"Xung khắc ($A \\cap B = \\varnothing$) có phải là Độc lập không?\".",
+        "script": "Thầy đố cả lớp một câu mà cứ $10$ học sinh lớp 11 thì tới $9$ bạn trả lời nhầm ngay lần đầu tiên! Thầy gieo một con xúc xắc cân đối đúng $1$ lần. Xét biến cố $A$: *\"Ra mặt chẵn $\\{2; 4; 6\\}$\"* và biến cố $B$: *\"Ra mặt lẻ $\\{1; 3; 5\\}$\"*. Rõ ràng $A$ và $B$ không có chung bất kỳ kết quả nào, tức $A \\cap B = \\varnothing$ — lớp 10 ta gọi là hai biến cố **xung khắc**. Giờ thầy hỏi: $A$ và $B$ có **độc lập** với nhau không? Nhiều bạn gật đầu ngay vì nghe chữ *\"không chung đụng gì nhau\"* giống hệt độc lập! Cẩn thận sập bẫy chữ nghĩa! Giả sử thầy gieo xong, lấy tay che lại và bật mí: *\"Biến cố $A$ (mặt chẵn) đã xảy ra rồi!\"*. Lúc này xác suất của $B$ (mặt lẻ) từ $50\\%$ lập tức rơi thẳng đứng về con số $0\\%$! Anh này xảy ra thì bóp nghẹt hoàn toàn cơ hội của anh kia — chúng phụ thuộc nhau cực mạnh chứ đâu hề độc lập!",
+        "tip": "Cho học sinh 15 giây \"ồ\" lên nhận ra nghịch lý ngôn ngữ đời thường vs ngôn ngữ Toán học: xung khắc là \"một mất một còn\", còn độc lập là \"nước sông không phạm nước giếng\", rồi chốt: *\"Để phân định rạch ròi từng mối quan hệ giữa hai biến cố $A$ và $B$, thầy trò mình đi từ viên gạch đầu tiên của Bài 28: Biến cố hợp!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Bảo mật ngân hàng hai lớp 2FA và Hệ thống báo cháy tòa nhà thông minh",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ nhanh biểu tượng ổ khóa 2FA (Mật khẩu + OTP) và đầu báo cháy trần nhà (Khói / Nhiệt).",
+        "script": "Các em để ý xem trong công nghệ hiện đại, kỹ sư phần mềm dùng phép toán biến cố để bảo vệ tính mạng và tiền bạc của chúng ta tinh vi nhường nào! Khi kẻ gian muốn rút tiền từ tài khoản ngân hàng số của các em qua lớp bảo mật **2FA**, hắn phải đồng thời vượt qua biến cố $A$: *\"Đoán trúng mật khẩu\"* **VÀ** biến cố $B$: *\"Chiếm được mã OTP trên điện thoại\"* — cửa ải chỉ mở khi **biến cố giao** $AB$ của hai kênh bảo mật **độc lập** cùng xảy ra! Ngược lại, trên trần trung tâm thương mại, hệ thống cứu hỏa lắp cả cảm biến khói ($A$) lẫn cảm biến nhiệt độ cao ($B$). Lần này kỹ sư không dám chờ cả hai cùng kêu mới phun nước, mà cài đặt kích hoạt còi báo động ngay khi **biến cố hợp** $A \\cup B$ xảy ra — tức chỉ cần phát hiện khói **HOẶC** nhiệt tăng vọt!",
+        "tip": "Đối lập cực nét giữa \"An ninh mạng cần Giao ($AB$)\" và \"Cứu hộ an toàn cần Hợp ($A \\cup B$)\" giúp học sinh nắm bắt ứng dụng thực chiến tức thì, rồi chuyển mượt: *\"Vậy trong Toán học, biến cố hợp $A \\cup B$ được định nghĩa chặt chẽ như thế nào? Chúng ta mở Mục 1 Bài 28!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-29",
+    "grade": "Toán 11",
+    "chapter": "Chương VIII. Các quy tắc tính xác suất",
+    "lessonTitle": "Bài 29: Công thức cộng xác suất",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Khảo sát $30$ giây tại lớp: Nghịch lý xác suất vượt ngưỡng $110\\%$!",
+        "duration": "4 phút",
+        "props": "Mời $10$ học sinh dãy bàn đầu tham gia giơ tay khảo sát nhanh và ghi con số lên bảng.",
+        "script": "Thầy làm một cuộc khảo sát chớp nhoáng ngay với $10$ bạn ngồi dãy bàn đầu nhé! Ai trong điện thoại đang cài ứng dụng Facebook thì giơ tay — thầy đếm được $7$ bạn, vậy chọn ngẫu nhiên $1$ bạn trong nhóm này, xác suất dùng Facebook là $P(A) = \\frac{7}{10} = 0,7$. Hạ tay xuống nào! Ai đang cài ứng dụng TikTok giơ tay — có $6$ bạn, vậy xác suất dùng TikTok là $P(B) = \\frac{6}{10} = 0,6$. Bây giờ thầy chọn ngẫu nhiên $1$ bạn trong $10$ bạn này, hỏi xác suất bạn đó dùng **ít nhất một** trong hai ứng dụng ($A \\cup B$) là bao nhiêu? Nếu ta hồn nhiên lấy $0,7 + 0,6 = 1,3$, chẳng lẽ xác suất bằng $130\\%$ vượt cả mức chắc chắn $100\\%$ ư?! Sai ở đâu hả cả lớp? À, những bạn cài **cả hai ứng dụng** vừa giơ tay đủ $2$ lần nên đã bị thầy cộng trùng! Muốn ra con số chuẩn xác, ta phải gọt bỏ phần dôi ra nào?",
+        "tip": "Hỏi tiếp có mấy bạn giơ tay cả hai lần (ví dụ $4$ bạn $\\Rightarrow 0,7 + 0,6 - 0,4 = 0,9$) để học sinh tự tay khám phá công thức trước khi mở sách, rồi dẫn vào Mục 1 SGK: *\"Khi nào ta được phép cộng thẳng $P(A) + P(B)$, và khi nào bắt buộc phải trừ phần giao trùng lặp? Ta vào ngay Bài 29: Công thức cộng xác suất!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Hai tấm bìa chồng lấn của Kolmogorov: Khi Xác suất hóa thành Diện tích!",
+        "duration": "4 phút",
+        "props": "Hai tờ giấy note màu vàng và màu xanh dán tách rời rồi dán chồng một góc lên bảng đen.",
+        "script": "Suốt gần ba thế kỷ từ thời Pascal, xác suất chỉ quanh quẩn với những đồng xu và lá bài rời rạc. Mãi đến năm $1933$, đại danh sư người Nga Andrey Kolmogorov mới làm một cuộc cách mạng vĩ đại: ông tiên đề hóa Xác suất giống hệt như **đo diện tích** bên trong một mặt bàn có tổng diện tích bằng $1$! Các em nhìn hai tờ giấy màu thầy dán trên bảng nhé: tờ màu vàng là biến cố $A$ có diện tích $P(A)$, tờ màu xanh là biến cố $B$ có diện tích $P(B)$. Khi hai tờ giấy nằm tách rời hoàn toàn không chạm mép nhau — tức hai biến cố **xung khắc** — tổng diện tích phần giấy che phủ mặt bảng đơn giản là $P(A) + P(B)$. Nhưng ngay khi thầy trượt tờ xanh đè chồng một góc lên tờ vàng, tổng diện tích che phủ mặt bảng bị co hẹp lại đúng bằng diện tích vùng chồng hai lớp $AB$!",
+        "tip": "Thao tác trượt hai tờ giấy note từ \"tách rời\" sang \"đè chồng\" giúp học sinh khắc ghi bằng thị giác cả hai công thức của bài chỉ trong 10 giây, rồi chốt: *\"Trực giác diện tích tuyệt đẹp của Kolmogorov dẫn thẳng thầy trò mình vào Mục 1: Công thức cộng xác suất cho hai biến cố xung khắc!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Bẫy rút bài Tây kinh điển: Quân Át Cơ bị đếm hai lần và Viên thuốc $120\\%$!",
+        "duration": "3 - 4 phút",
+        "props": "Vẽ nhanh hình lá bài Át Cơ ($A\\heartsuit$) lên góc bảng.",
+        "script": "Thầy có hai tình huống bẫy tư duy cực vui để thử tài cả lớp! Tình huống một: Bác sĩ đưa cho bệnh nhân loại thảo dược mà uống $1$ gói có xác suất cắt cơn ho là $60\\%$; bệnh nhân nghĩ bụng *\"Thế mình pha luôn $2$ gói uống cùng lúc cho xác suất khỏi bệnh lên $60\\% + 60\\% = 120\\%$!\"* — nghe đã thấy phi lý rồi đúng không? Tình huống hai tinh vi hơn nhiều và xuất hiện liên tục trong đề thi: Từ bộ bài $52$ lá, rút ngẫu nhiên $1$ lá bài. Tính xác suất rút được **lá Át hoặc lá chất Cơ**. Một bạn giải nhanh như chớp: *\"Bộ bài có $4$ lá Át nên $P(A) = \\frac{4}{52}$, có $13$ lá Cơ nên $P(B) = \\frac{13}{52}$, cộng lại đáp số $\\frac{17}{52}$!\"*. Ai phát hiện ra \"kẻ hai mang\" vừa ẩn nấp trong phép cộng của bạn? Chính xác — quân **Át Cơ** vừa nằm trong hội $4$ lá Át, vừa nằm trong hội $13$ lá Cơ!",
+        "tip": "Khoanh tròn lá bài $A\\heartsuit$ bằng phấn đỏ trên bảng để nhấn mạnh điều kiện tiên quyết \"xung khắc hay không xung khắc\" trước khi dùng phép cộng, rồi chuyển mượt: *\"Để không bao giờ mắc bẫy đếm trùng phần tử 'hai mang' ấy nữa, chúng ta cùng xây dựng hệ thống Công thức cộng xác suất của Bài 29!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Định phí Bảo hiểm nhân thọ & Quản trị rủi ro tỷ đồng trong Tài chính",
+        "duration": "4 phút",
+        "props": "Viết nhanh bảng số liệu giả lập rủi ro bảo hiểm: Bệnh tim mạch $8\\%$, Tiểu đường $10\\%$, Đồng mắc $5\\%$.",
+        "script": "Các em có biết một trong những nghề có mức lương cao bậc nhất ngành Toán ứng dụng hiện nay là nghề gì không? Đó là **Chuyên gia định phí bảo hiểm (Actuary)**! Giả sử một công ty bảo hiểm y tế thiết kế gói chi trả viện phí cho khách hàng trung niên nếu trong năm họ mắc bệnh tim mạch ($A$, xác suất $8\\%$) **hoặc** bệnh tiểu đường ($B$, xác suất $10\\%$). Trong y khoa, hai căn bệnh này rất hay đi kèm nhau với tỷ lệ mắc đồng thời cả hai là $5\\%$. Nếu nhân viên phân tích dữ liệu cẩu thả cộng thẳng $8\\% + 10\\% = 18\\%$ để thu phí bảo hiểm cao vọt, khách hàng sẽ bỏ sang công ty đối thủ hết! Ngược lại, nhờ trừ đi đúng phần giao $P(AB) = 5\\%$, chuyên gia tính chuẩn xác tỷ lệ hồ sơ phải bồi thường là $13\\%$ — chênh lệch $5\\%$ ấy trên $1$ triệu khách hàng tương đương hàng trăm tỷ đồng!",
+        "tip": "Liên hệ trực tiếp với nghề Actuary danh giá giúp học sinh đam mê Toán nhìn thấy tương lai nghề nghiệp rõ ràng từ kiến thức lớp 11, rồi dẫn thẳng vào bài: *\"Công cụ đầu tiên trong chiếc cặp của mọi chuyên gia định phí chính là Bài 29: Công thức cộng xác suất — ta bắt đầu từ trường hợp hai biến cố xung khắc!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "11-30",
+    "grade": "Toán 11",
+    "chapter": "Chương VIII. Các quy tắc tính xác suất",
+    "lessonTitle": "Bài 30: Công thức nhân xác suất cho hai biến cố độc lập",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Vượt ải kép trên bục giảng: Tung đồng xu VÀ Bốc thăm trúng thưởng!",
+        "duration": "4 phút",
+        "props": "Một đồng xu và $3$ lá thăm gấp kín (trong đó chỉ có $1$ lá ghi \"Quà đặc biệt\").",
+        "script": "Thầy có một phần quà đặc biệt trên bàn, nhưng để rinh được quà, người chơi phải vượt qua đồng thời hai thử thách hoàn toàn độc lập: Tay trái tung đồng xu ra mặt **Ngửa** ($A$, xác suất $\\frac{1}{2}$), đồng thời tay phải rút trúng lá thăm có chữ **Quà** trong $3$ lá thăm trên tay thầy ($B$, xác suất $\\frac{1}{3}$)! Mời lớp trưởng lên thử vận may trước, còn cả lớp tính nhanh giúp thầy cơ hội chiến thắng của bạn là bao nhiêu nhé! Hãy nhìn thầy vẽ sơ đồ hình cây lên bảng: đồng xu mở ra $2$ nhánh (Ngửa, Sấp); ứng với mỗi nhánh đó, việc rút $3$ lá thăm lại tỏa ra tiếp $3$ nhánh con — tổng cộng không gian mẫu có $2 \\times 3 = 6$ kịch bản đồng khả năng, nhưng chỉ duy nhất **một nhánh** *(Ngửa – Trúng quà)* mang về phần thưởng! Xác suất $\\frac{1}{6}$ liên hệ thế nào với $\\frac{1}{2}$ và $\\frac{1}{3}$ nhỉ?",
+        "tip": "Chỉ vào phép nhân $\\frac{1}{6} = \\frac{1}{2} \\cdot \\frac{1}{3}$ ngay trên sơ đồ hình cây để học sinh thấy tận mắt bản chất \"nhân số nhánh\" của hai phép thử độc lập, rồi chốt vào đầu bài: *\"Quy luật kết hợp xác suất tuyệt đẹp ấy chính là nội dung trọng tâm của Bài 30: Công thức nhân xác suất cho hai biến cố độc lập!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Bài học chấn động NASA từ tàu con thoi Challenger: Khi $99\\%$ nhân nhau $100$ lần!",
+        "duration": "4 phút",
+        "props": "Ghi lên bảng phép toán gây sốc: $0,99^{100} \\approx ?$ để học sinh bấm máy tính cầm tay.",
+        "script": "Năm $1986$, sau thảm họa nổ tàu con thoi Challenger làm chấn động thế giới, nhà vật lý đoạt giải Nobel Richard Feynman được mời vào Ủy ban điều tra độc lập. Ông phát hiện nhiều nhà quản lý lúc bấy giờ mang một ảo tưởng cực kỳ nguy hiểm về xác suất! Hãy tưởng tượng một cỗ tên lửa vũ trụ có $100$ bộ phận quan trọng hoạt động độc lập, và kỹ sư trưởng tự hào báo cáo: *\"Mỗi bộ phận của chúng tôi đều đạt độ tin cậy xuất sắc $99\\%$!\"*. Nghe $99\\%$ ai cũng yên tâm tuyệt đối đúng không? Cả lớp rút máy tính Casio bấm ngay cho thầy $0,99^{100}$ xem xác suất để **cả $100$ bộ phận cùng hoạt động tốt** là bao nhiêu! Cái gì cơ — chỉ còn $0,366$, tức **chưa nổi $37\\%$** cơ hội bay an toàn, hơn $63\\%$ là gặp sự cố! Một phép nhân xác suất nhỏ bé nhưng quyết định sinh mệnh của cả ngành du hành vũ trụ!",
+        "tip": "Khoảnh khắc học sinh tự bấm Casio thấy $0,99^{100} \\approx 0,366$ tạo cú sốc nhận thức cực mạnh về chuỗi biến cố giao độc lập, từ đó dẫn mượt vào bài: *\"Tại sao xác suất đồng thời an toàn lại được tính bằng phép nhân như vậy, và kỹ sư khắc phục nó bằng cách nào? Ta vào ngay Bài 30!\"*"
+      },
+      {
+        "type": "trap",
+        "title": "Nghịch lý hai xạ thủ bắn bia: Sao hai người hợp sức lại kém hơn một người?!",
+        "duration": "4 - 5 phút",
+        "props": "Vẽ nhanh tấm bia bắn súng và hai mũi tên: Xạ thủ 1 ($80\\%$), Xạ thủ 2 ($70\\%$).",
+        "script": "Thầy đố cả lớp bài toán từng làm khối anh chị lớp 11 vò đầu bứt tai trong phòng thi! Hai xạ thủ độc lập cùng ngắm bắn mỗi người $1$ viên đạn vào tấm bia: xạ thủ thứ nhất bắn trúng với xác suất $0,8$; xạ thủ thứ hai bắn trúng với xác suất $0,7$. Hỏi xác suất để tấm bia **trúng đạn** (tức ít nhất $1$ viên trúng) là bao nhiêu? Hôm qua bài trước vừa học phép cộng, nếu lấy $0,8 + 0,7 = 1,5$ thì vượt quá $1$ — loại ngay! Hôm nay học bài phép nhân, nhiều bạn lanh chanh lấy luôn $0,8 \\times 0,7 = 0,56$! Khoan đã, dừng lại suy ngẫm $5$ giây xem vô lý cỡ nào: một mình anh thứ nhất bắn đã chắc thắng $80\\%$ rồi, giờ thêm anh thứ hai bắn phụ trợ mà cơ hội trúng bia lại tụt xuống còn $56\\%$ ư?! Thế thì đuổi anh thứ hai về cho khỏe! Đố các em $0,56$ thực chất là xác suất của cái gì, và làm sao tìm ra con số $94\\%$ thật sự?",
+        "tip": "Để học sinh bật cười nhận ra $0,8 \\times 0,7 = 0,56$ là xác suất \"trúng CẢ 2 viên\", đồng thời hé mở tuyệt chiêu biến cố đối \"cả hai cùng trượt\" $1 - 0,2 \\times 0,3 = 0,94$, rồi chốt: *\"Muốn làm chủ cả công thức nhân lẫn tuyệt chiêu biến cố đối lợi hại này, thầy trò mình mở ngay Mục 1 Bài 30!\"*"
+      },
+      {
+        "type": "tech",
+        "title": "Bí mật bầu trời: Tại sao máy bay vượt đại dương an toàn tới $99,999999\\%$?",
+        "duration": "4 phút",
+        "props": "Phác nhanh sải cánh máy bay thương mại gắn $2$ động cơ phản lực độc lập hai bên cánh.",
+        "script": "Nhiều người lần đầu đi máy bay xuyên lục địa thường hồi hộp nhìn ra cửa sổ thấy động cơ phản lực gầm rú giữa biển mây và lo lắng: *\"Nhỡ động cơ hỏng giữa đại dương thì sao?\"*. Hãy để Toán học lớp 11 trấn an các em bằng những con số kỳ diệu của ngành hàng không! Mỗi chiếc Boeing 787 hay Airbus A350 đều được thiết kế để bay và hạ cánh an toàn chỉ với **duy nhất $1$ động cơ** còn hoạt động, và $2$ động cơ hai bên cánh vận hành trên hai hệ thống nhiên liệu, điện tử **hoàn toàn độc lập**. Giả sử xác suất $1$ động cơ gặp trục trặc trong suốt chuyến bay là $10^{-4}$ (một phần vạn). Tai nạn mất lực đẩy chỉ xảy ra khi **cả hai động cơ hỏng đồng thời**! Nhờ công thức nhân xác suất, rủi ro tụt thẳng từ $10^{-4}$ xuống $10^{-4} \\times 10^{-4} = 10^{-8}$ — tức $100$ triệu chuyến bay mới có $1$ lần, an toàn gấp hàng nghìn lần đi xe máy!",
+        "tip": "Câu chuyện dự phòng kép (Redundancy) trong hàng không đối lập hoàn hảo với câu chuyện tên lửa nối tiếp ở trên, giúp học sinh thấu hiểu sức mạnh kỹ thuật của công thức nhân, rồi dẫn vào bài: *\"Cơ sở toán học đứng sau độ an toàn $99,999999\\%$ ấy chính là Công thức nhân xác suất cho hai biến cố độc lập — ta vào ngay nội dung Bài 30!\"*"
+      }
+    ]
+  }
+]

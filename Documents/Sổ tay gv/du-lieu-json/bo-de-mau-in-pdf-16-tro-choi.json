@@ -1,0 +1,1144 @@
+{
+  "G01": {
+    "topic": "Toán 12 - Nguyên hàm & Đạo hàm cơ bản",
+    "pairs": [
+      {
+        "q": "$(\\sin x)'$",
+        "a": "$\\cos x$"
+      },
+      {
+        "q": "$(\\cos x)'$",
+        "a": "$-\\sin x$"
+      },
+      {
+        "q": "$(\\ln x)'$",
+        "a": "$\\frac{1}{x}$"
+      },
+      {
+        "q": "$(e^{2x})'$",
+        "a": "$2e^{2x}$"
+      },
+      {
+        "q": "$\\int 2x\\,\\mathrm{d}x$",
+        "a": "$x^2 + C$"
+      },
+      {
+        "q": "$\\int e^x\\,\\mathrm{d}x$",
+        "a": "$e^x + C$"
+      },
+      {
+        "q": "$\\int \\cos x\\,\\mathrm{d}x$",
+        "a": "$\\sin x + C$"
+      },
+      {
+        "q": "$\\int \\frac{1}{x^2}\\,\\mathrm{d}x$",
+        "a": "$-\\frac{1}{x} + C$"
+      },
+      {
+        "q": "$\\int 3x^2\\,\\mathrm{d}x$",
+        "a": "$x^3 + C$"
+      }
+    ],
+    "distractors": [
+      "$\\sin x$",
+      "$-\\cos x + C$",
+      "$\\frac{1}{x^2}$",
+      "$e^{2x}$",
+      "$2x + C$",
+      "$\\ln|x|$",
+      "$\\frac{1}{x} + C$",
+      "$3x^3 + C$",
+      "$-e^x + C$"
+    ]
+  },
+  "G02": {
+    "topic": "Toán 12 - Khảo sát hàm số & Đường tiệm cận",
+    "startingBudget": 1000,
+    "items": [
+      {
+        "statement": "Hàm số $y = x^3 - 3x^2 + 3x - 1$ đồng biến trên toàn bộ tập số thực $\\mathbb{R}$.",
+        "isTrue": true,
+        "suggestedBid": 150,
+        "explanation": "Đúng! Ta có $y' = 3(x - 1)^2 \\ge 0, \\forall x \\in \\mathbb{R}$ và $y' = 0$ chỉ tại hữu hạn điểm $x = 1$."
+      },
+      {
+        "statement": "Nếu hàm số $y = f(x)$ có đạo hàm $f'(x_0) = 0$ thì $x_0$ chắc chắn là điểm cực trị của hàm số đó.",
+        "isTrue": false,
+        "suggestedBid": 200,
+        "explanation": "Bẫy kinh điển! Đạo hàm $f'(x)$ phải đổi dấu khi qua $x_0$; ví dụ $f(x) = x^3$ có $f'(0) = 0$ nhưng không đạt cực trị tại $x = 0$."
+      },
+      {
+        "statement": "Đồ thị hàm số $y = \\frac{x - 1}{x^2 - 1}$ có đúng $2$ đường tiệm cận đứng là $x = 1$ và $x = -1$.",
+        "isTrue": false,
+        "suggestedBid": 250,
+        "explanation": "Sai! Khi $x \\neq 1$, $\\frac{x - 1}{x^2 - 1} = \\frac{1}{x + 1}$ nên $\\lim_{x \\to 1} y = \\frac{1}{2}$ hữu hạn; đồ thị chỉ có $1$ tiệm cận đứng là $x = -1$."
+      },
+      {
+        "statement": "Đồ thị hàm số $y = \\frac{\\sqrt{x^2 + 1}}{x}$ có đúng $2$ đường tiệm cận ngang là $y = 1$ và $y = -1$.",
+        "isTrue": true,
+        "suggestedBid": 250,
+        "explanation": "Đúng! Vì $\\lim_{x \\to +\\infty} \\frac{\\sqrt{x^2 + 1}}{x} = 1$ và $\\lim_{x \\to -\\infty} \\frac{\\sqrt{x^2 + 1}}{x} = -1$ (do $\\sqrt{x^2} = |x| = -x$ khi $x < 0$)."
+      },
+      {
+        "statement": "Hàm số phân thức $y = \\frac{2x + 1}{x - 1}$ nghịch biến trên tập xác định $\\mathbb{R} \\setminus \\{1\\}$.",
+        "isTrue": false,
+        "suggestedBid": 300,
+        "explanation": "Bẫy thuật ngữ SGK! Hàm số nghịch biến trên từng khoảng $(-\\infty; 1)$ và $(1; +\\infty)$, không kết luận trên hợp hai khoảng rời nhau."
+      },
+      {
+        "statement": "Đồ thị hàm số $y = \\frac{x^2 - 3x + 4}{x - 1}$ có đường tiệm cận xiên là $y = x - 2$.",
+        "isTrue": true,
+        "suggestedBid": 200,
+        "explanation": "Đúng! Chia đa thức ta được $y = x - 2 + \\frac{2}{x - 1}$, suy ra $\\lim_{x \\to \\pm\\infty} [y - (x - 2)] = 0$."
+      },
+      {
+        "statement": "Mọi hàm số bậc ba $y = ax^3 + bx^2 + cx + d$ ($a \\neq 0$) luôn có $2$ điểm cực trị hoặc không có điểm cực trị nào.",
+        "isTrue": true,
+        "suggestedBid": 150,
+        "explanation": "Đúng! Đạo hàm $y' = 3ax^2 + 2bx + c$ là tam thức bậc hai: khi $\\Delta' > 0$ có $2$ cực trị, khi $\\Delta' \\le 0$ không đổi dấu nên không có cực trị."
+      },
+      {
+        "statement": "Giá trị lớn nhất của hàm số $y = x + \\frac{4}{x}$ trên khoảng $(0; +\\infty)$ bằng $4$.",
+        "isTrue": false,
+        "suggestedBid": 300,
+        "explanation": "Sai! Với $x > 0$, $x + \\frac{4}{x} \\ge 4$ nên $4$ là giá trị nhỏ nhất; khi $x \\to +\\infty$ thì $y \\to +\\infty$ nên hàm số không có GTLN trên $(0; +\\infty)$."
+      }
+    ]
+  },
+  "G03": {
+    "topic": "Toán 12 - Tọa độ không gian Oxyz",
+    "stations": [
+      {
+        "step": 1,
+        "role": "Mắt xích 1",
+        "inputHint": "Đề độc lập khởi đầu",
+        "problem": "Trong không gian $Oxyz$, cho hai điểm $A(1; -2; 3)$ và $B(3; 2; -1)$. Gọi $I(a; b; c)$ là trung điểm của đoạn thẳng $AB$. Tính $k_1 = a + b + c$.",
+        "outputVar": "k_1",
+        "answer": "3",
+        "solution": "Trung điểm $I(2; 0; 1) \\Rightarrow k_1 = 2 + 0 + 1 = 3$."
+      },
+      {
+        "step": 2,
+        "role": "Mắt xích 2",
+        "inputHint": "Nhận $k_1$ từ Mắt xích 1",
+        "problem": "Nhận giá trị $k_1$ từ Mắt xích 1. Xét mặt cầu $(S): (x - 1)^2 + (y + 2)^2 + (z - k_1)^2 = 25$ và mặt phẳng $(P): 2x - 2y + z = 0$. Tính bán kính $k_2$ của đường tròn giao tuyến giữa $(S)$ và $(P)$.",
+        "outputVar": "k_2",
+        "answer": "4",
+        "solution": "Với $k_1 = 3$, tâm $J(1; -2; 3)$, $R = 5$, khoảng cách $d(J,(P)) = \\frac{|2 + 4 + 3|}{3} = 3 \\Rightarrow k_2 = \\sqrt{5^2 - 3^2} = 4$."
+      },
+      {
+        "step": 3,
+        "role": "Mắt xích 3",
+        "inputHint": "Nhận $k_2$ từ Mắt xích 2",
+        "problem": "Nhận giá trị $k_2$ từ Mắt xích 2. Cho đường thẳng $d: \\frac{x - 1}{2} = \\frac{y + 1}{-1} = \\frac{z}{2}$ và mặt phẳng $(Q): x + 2y + 2z - k_2 - 7 = 0$. Gọi $M(x_0; y_0; z_0)$ là giao điểm của $d$ và $(Q)$. Tính $k_3 = x_0 + y_0 + z_0$.",
+        "outputVar": "k_3",
+        "answer": "9",
+        "solution": "Với $k_2 = 4$, tham số hóa $M(1 + 2t; -1 - t; 2t) \\in (Q) \\Rightarrow 4t - 12 = 0 \\Leftrightarrow t = 3 \\Rightarrow M(7; -4; 6) \\Rightarrow k_3 = 9$."
+      },
+      {
+        "step": 4,
+        "role": "Mắt xích 4 (Chốt đích)",
+        "inputHint": "Nhận $k_3$ từ Mắt xích 3",
+        "problem": "Nhận giá trị $k_3$ từ Mắt xích 3. Cho hai vectơ $\\vec{u} = (2; -1; 2)$ và $\\vec{v} = (1; 2; -2)$. Tính giá trị biểu thức chốt đích $K = k_3 + \\vec{u} \\cdot \\vec{v} + |\\vec{u}| \\cdot |\\vec{v}|$.",
+        "outputVar": "K",
+        "answer": "14",
+        "solution": "Ta có $\\vec{u} \\cdot \\vec{v} = -4$, $|\\vec{u}| = 3$, $|\\vec{v}| = 3$. Với $k_3 = 9 \\Rightarrow K = 9 + (-4) + 3 \\cdot 3 = 14$."
+      }
+    ]
+  },
+  "G04": {
+    "topic": "Toán 10 - Đại số tổ hợp & Xác suất cổ điển",
+    "columns": [
+      {
+        "categoryName": "Quy tắc đếm",
+        "questions": [
+          {
+            "points": 100,
+            "luckyStar": false,
+            "q": "Một quán ăn phục vụ $4$ món bún và $3$ món phở. Một khách hàng chọn đúng $1$ tô ăn sáng thì có bao nhiêu cách chọn?",
+            "a": "$4 + 3 = 7$ cách (Quy tắc cộng)."
+          },
+          {
+            "points": 200,
+            "luckyStar": false,
+            "q": "Có bao nhiêu số tự nhiên có $3$ chữ số đôi một khác nhau được lập từ tập hợp $\\{1; 2; 3; 4; 5\\}$?",
+            "a": "$5 \\times 4 \\times 3 = 60$ số."
+          },
+          {
+            "points": 300,
+            "luckyStar": true,
+            "q": "Từ các chữ số $\\{0; 1; 2; 3; 4; 5\\}$, lập được bao nhiêu số tự nhiên lẻ có $3$ chữ số đôi một khác nhau?",
+            "a": "Hàng đơn vị có $3$ cách, hàng trăm $4$ cách, hàng chục $4$ cách $\\Rightarrow 3 \\times 4 \\times 4 = 48$ số."
+          },
+          {
+            "points": 400,
+            "luckyStar": false,
+            "q": "Có bao nhiêu số tự nhiên chẵn có $3$ chữ số đôi một khác nhau được lập từ các chữ số $\\{0; 1; 2; 3; 4\\}$?",
+            "a": "Tận cùng $0$ có $4 \\times 3 = 12$ số; tận cùng $2$ hoặc $4$ có $2 \\times 3 \\times 3 = 18$ số. Tổng $30$ số."
+          }
+        ]
+      },
+      {
+        "categoryName": "Hoán vị - Tổ hợp",
+        "questions": [
+          {
+            "points": 100,
+            "luckyStar": false,
+            "q": "Có bao nhiêu cách xếp $5$ học sinh thành một hàng dọc?",
+            "a": "$5! = 120$ cách."
+          },
+          {
+            "points": 200,
+            "luckyStar": false,
+            "q": "Một tổ có $10$ học sinh. Có bao nhiêu cách chọn $3$ bạn đi trực nhật lớp (không phân công vai trò)?",
+            "a": "$C_{10}^3 = 120$ cách."
+          },
+          {
+            "points": 300,
+            "luckyStar": false,
+            "q": "Tìm số nguyên dương $n$ thỏa mãn phương trình $A_n^2 - C_n^2 = 10$.",
+            "a": "Điều kiện $n \\ge 2$. Ta có $n(n - 1) - \\frac{n(n - 1)}{2} = 10 \\Leftrightarrow n(n - 1) = 20 \\Rightarrow n = 5$."
+          },
+          {
+            "points": 400,
+            "luckyStar": false,
+            "q": "Xếp $4$ bạn nam và $2$ bạn nữ thành một hàng ngang sao cho $2$ bạn nữ luôn đứng cạnh nhau. Có bao nhiêu cách xếp?",
+            "a": "Buộc $2$ nữ thành $1$ nhóm ($2!$ cách), xếp cùng $4$ nam ($5!$ cách) $\\Rightarrow 2! \\times 5! = 240$ cách."
+          }
+        ]
+      },
+      {
+        "categoryName": "Nhị thức Newton",
+        "questions": [
+          {
+            "points": 100,
+            "luckyStar": false,
+            "q": "Khai triển nhị thức $(x + 1)^4$ có tất cả bao nhiêu số hạng?",
+            "a": "$4 + 1 = 5$ số hạng."
+          },
+          {
+            "points": 200,
+            "luckyStar": false,
+            "q": "Tìm hệ số của $x^3$ trong khai triển đa thức $(x + 2)^4$.",
+            "a": "Số hạng chứa $x^3$ là $C_4^1 x^3 \\cdot 2^1 = 8x^3$, vậy hệ số bằng $8$."
+          },
+          {
+            "points": 300,
+            "luckyStar": false,
+            "q": "Tính tổng tất cả các hệ số của đa thức nhận được khi khai triển $(2x - 1)^5$.",
+            "a": "Thay $x = 1$ vào biểu thức ta được $(2 \\cdot 1 - 1)^5 = 1$."
+          },
+          {
+            "points": 400,
+            "luckyStar": true,
+            "q": "Tìm số hạng không chứa $x$ trong khai triển $\\left(x + \\frac{2}{x}\\right)^4$ với $x \\neq 0$.",
+            "a": "Số hạng tổng quát $C_4^k 2^k x^{4 - 2k}$. Cho $4 - 2k = 0 \\Rightarrow k = 2 \\Rightarrow C_4^2 \\cdot 2^2 = 24$."
+          }
+        ]
+      },
+      {
+        "categoryName": "Xác suất cổ điển",
+        "questions": [
+          {
+            "points": 100,
+            "luckyStar": false,
+            "q": "Gieo một con xúc xắc cân đối và đồng chất $1$ lần. Tính xác suất để xuất hiện mặt có số chấm là số nguyên tố.",
+            "a": "Các mặt nguyên tố là $\\{2; 3; 5\\}$ nên $P = \\frac{3}{6} = \\frac{1}{2}$."
+          },
+          {
+            "points": 200,
+            "luckyStar": false,
+            "q": "Gieo một đồng xu cân đối liên tiếp $3$ lần. Tính xác suất để cả $3$ lần xuất hiện mặt sấp.",
+            "a": "$n(\\Omega) = 2^3 = 8$, biến cố có $1$ kết quả $(S, S, S) \\Rightarrow P = \\frac{1}{8}$."
+          },
+          {
+            "points": 300,
+            "luckyStar": false,
+            "q": "Hộp có $4$ bi đỏ và $3$ bi xanh. Lấy ngẫu nhiên đồng thời $2$ bi. Tính xác suất để lấy được $2$ bi cùng màu.",
+            "a": "$P = \\frac{C_4^2 + C_3^2}{C_7^2} = \\frac{6 + 3}{21} = \\frac{3}{7}$."
+          },
+          {
+            "points": 400,
+            "luckyStar": false,
+            "q": "Chọn ngẫu nhiên $3$ đỉnh từ một lục giác đều. Tính xác suất để $3$ đỉnh đó tạo thành một tam giác đều.",
+            "a": "Số tam giác là $C_6^3 = 20$, trong đó có đúng $2$ tam giác đều $\\Rightarrow P = \\frac{2}{20} = \\frac{1}{10}$."
+          }
+        ]
+      }
+    ]
+  },
+  "G05": {
+    "topic": "Toán 11 - Lũy thừa, Mũ và Lôgarit",
+    "pairs": [
+      {
+        "clue": "Giá trị của $\\log_{2025} 1$ bằng...",
+        "answer": "$0$"
+      },
+      {
+        "clue": "Giá trị của $\\ln e$ bằng...",
+        "answer": "$1$"
+      },
+      {
+        "clue": "Giá trị của $\\log_3 9$ bằng...",
+        "answer": "$2$"
+      },
+      {
+        "clue": "Giá trị của $\\log_2 8$ bằng...",
+        "answer": "$3$"
+      },
+      {
+        "clue": "Giá trị của $8^{\\frac{2}{3}}$ bằng...",
+        "answer": "$4$"
+      },
+      {
+        "clue": "Nghiệm của phương trình $2^{x - 1} = 16$ là $x = \\dots$",
+        "answer": "$5$"
+      },
+      {
+        "clue": "Giá trị của $\\log_2 4 + \\log_3 81$ bằng...",
+        "answer": "$6$"
+      },
+      {
+        "clue": "Nghiệm của phương trình $\\log_3 (x + 2) = 2$ là $x = \\dots$",
+        "answer": "$7$"
+      },
+      {
+        "clue": "Tập xác định của $y = \\ln(8 - x)$ là $(-\\infty; a)$ với $a = \\dots$",
+        "answer": "$8$"
+      },
+      {
+        "clue": "Giá trị của biểu thức $4^{\\log_2 3}$ bằng...",
+        "answer": "$9$"
+      },
+      {
+        "clue": "Nghiệm của phương trình $\\log x = 1$ là $x = \\dots$",
+        "answer": "$10$"
+      },
+      {
+        "clue": "Cho $\\log_a b = 3$ ($a > 0, a \\neq 1, b > 0$). Giá trị của $\\log_a b^4$ bằng...",
+        "answer": "$12$"
+      },
+      {
+        "clue": "Giá trị của $8^{\\frac{4}{3}}$ bằng...",
+        "answer": "$16$"
+      },
+      {
+        "clue": "Nghiệm của phương trình $\\log_5 x = 2$ là $x = \\dots$",
+        "answer": "$25$"
+      },
+      {
+        "clue": "Giá trị của $\\log 0,1$ bằng...",
+        "answer": "$-1$"
+      },
+      {
+        "clue": "Giá trị của $\\log_3 \\frac{1}{9}$ bằng...",
+        "answer": "$-2$"
+      },
+      {
+        "clue": "Nghiệm của phương trình $3^x = \\frac{1}{27}$ là $x = \\dots$",
+        "answer": "$-3$"
+      },
+      {
+        "clue": "Giá trị của $16^{-0,25}$ bằng...",
+        "answer": "$\\frac{1}{2}$"
+      },
+      {
+        "clue": "Giá trị của $\\log_8 2$ bằng...",
+        "answer": "$\\frac{1}{3}$"
+      },
+      {
+        "clue": "Giá trị của $\\log_4 8$ bằng...",
+        "answer": "$\\frac{3}{2}$"
+      }
+    ]
+  },
+  "G06": {
+    "topic": "Toán 12 - Nhận diện tính chất 12 Hàm số",
+    "suspects": [
+      {
+        "code": "A1",
+        "expr": "$y = x^3 - 3x$",
+        "traits": "TXĐ $\\mathbb{R}$, hàm lẻ, có $2$ cực trị"
+      },
+      {
+        "code": "A2",
+        "expr": "$y = -x^3 - 3x + 2$",
+        "traits": "TXĐ $\\mathbb{R}$, nghịch biến trên $\\mathbb{R}$, qua $(0; 2)$"
+      },
+      {
+        "code": "A3",
+        "expr": "$y = x^4 - 2x^2 - 3$",
+        "traits": "TXĐ $\\mathbb{R}$, hàm chẵn, có $3$ cực trị"
+      },
+      {
+        "code": "A4",
+        "expr": "$y = -x^2 + 4x - 3$",
+        "traits": "Parabol bề lõm quay xuống, đỉnh $I(2; 1)$"
+      },
+      {
+        "code": "B1",
+        "expr": "$y = \\frac{2x - 1}{x + 1}$",
+        "traits": "TCĐ $x = -1$, TCN $y = 2$, đồng biến từng khoảng"
+      },
+      {
+        "code": "B2",
+        "expr": "$y = \\frac{x + 2}{x - 1}$",
+        "traits": "TCĐ $x = 1$, TCN $y = 1$, nghịch biến từng khoảng"
+      },
+      {
+        "code": "B3",
+        "expr": "$y = x + \\frac{1}{x}$",
+        "traits": "Hàm lẻ, TCĐ $x = 0$, TCX $y = x$, có $2$ cực trị"
+      },
+      {
+        "code": "B4",
+        "expr": "$y = \\frac{x^2 - 2x + 2}{x - 1}$",
+        "traits": "TCĐ $x = 1$, TCX $y = x - 1$, có $2$ cực trị"
+      },
+      {
+        "code": "C1",
+        "expr": "$y = 2^x$",
+        "traits": "TXĐ $\\mathbb{R}$, luôn dương, đồng biến, TCN $y = 0$"
+      },
+      {
+        "code": "C2",
+        "expr": "$y = \\left(\\frac{1}{2}\\right)^x$",
+        "traits": "TXĐ $\\mathbb{R}$, luôn dương, nghịch biến, TCN $y = 0$"
+      },
+      {
+        "code": "C3",
+        "expr": "$y = \\ln x$",
+        "traits": "TXĐ $(0; +\\infty)$, đồng biến, TCĐ $x = 0$, qua $(1; 0)$"
+      },
+      {
+        "code": "C4",
+        "expr": "$y = \\sin x$",
+        "traits": "TXĐ $\\mathbb{R}$, hàm lẻ tuần hoàn $2\\pi$, giá trị $[-1; 1]$"
+      }
+    ],
+    "sampleQuestions": [
+      "Tập xác định của hàm số bí mật có phải là toàn bộ $\\mathbb{R}$ không?",
+      "Đồ thị hàm số có đường tiệm cận đứng nào không?",
+      "Hàm số có điểm cực trị nào trên tập xác định không?",
+      "Hàm số có đồng biến trên từng khoảng xác định của nó không?",
+      "Đồ thị hàm số có nhận gốc tọa độ $O$ làm tâm đối xứng (hàm lẻ) không?",
+      "Đồ thị hàm số có cắt trục tung $Oy$ tại điểm có tung độ dương không?"
+    ],
+    "teacherGuide": "Chia lớp thành các cặp bàn hoặc 2 đội đối kháng. Mỗi đội bí mật chọn 1 mã hàm số từ A1 đến C4 làm 'Gián điệp'. Hai bên luân phiên đặt câu hỏi Có/Không chuẩn thuật ngữ Toán học (tập xác định, cực trị, tiệm cận, đơn điệu, chẵn lẻ) để gạch bớt nghi phạm trên phiếu in và tìm ra mã của đối phương trước."
+  },
+  "G07": {
+    "topic": "Toán 11 - Cấp số cộng & Cấp số nhân",
+    "storyline": "Hệ thống làm mát trung tâm máy chủ AI của trường vừa bị khóa khẩn cấp bởi két an ninh 4 chữ số! Trong vòng 10 phút, biệt đội Toán học phải giải mã chính xác 4 phong bì dãy số để mở khóa két trước khi phòng thí nghiệm quá nhiệt.",
+    "finalCode": "4968",
+    "locks": [
+      {
+        "envelope": "Phong bì #1 (Chữ số hàng nghìn)",
+        "puzzle": "Cho cấp số cộng $(u_n)$ biết $u_1 = -5$ và $u_6 = 15$. Hãy tìm công sai $d$ của cấp số cộng này.",
+        "digit": "4",
+        "solution": "Ta có $u_6 = u_1 + 5d \\Rightarrow 15 = -5 + 5d \\Rightarrow d = 4$."
+      },
+      {
+        "envelope": "Phong bì #2 (Chữ số hàng trăm)",
+        "puzzle": "Cho cấp số cộng $(u_n)$ có $u_1 = 2$ và công sai $d = 3$. Hỏi tổng $S_n = 126$ là tổng của bao nhiêu số hạng đầu tiên ($n$ bằng bao nhiêu)?",
+        "digit": "9",
+        "solution": "Từ $S_n = \\frac{n[2u_1 + (n - 1)d]}{2} = 126 \\Leftrightarrow 3n^2 + n - 252 = 0 \\Rightarrow n = 9$ (do $n \\in \\mathbb{N}^*$)."
+      },
+      {
+        "envelope": "Phong bì #3 (Chữ số hàng chục)",
+        "puzzle": "Ba số dương $2; x; 18$ theo thứ tự đó lập thành một cấp số nhân. Tìm giá trị của $x$.",
+        "digit": "6",
+        "solution": "Do $2; x; 18$ lập thành cấp số nhân và $x > 0$ nên $x = \\sqrt{2 \\cdot 18} = 6$."
+      },
+      {
+        "envelope": "Phong bì #4 (Chữ số hàng đơn vị)",
+        "puzzle": "Cho cấp số nhân $(v_n)$ có số hạng đầu $v_1 = \\frac{1}{4}$ và công bội $q = 2$. Tính giá trị của số hạng thứ sáu $v_6$.",
+        "digit": "8",
+        "solution": "Ta có $v_6 = v_1 \\cdot q^5 = \\frac{1}{4} \\cdot 2^5 = \\frac{32}{4} = 8$."
+      }
+    ]
+  },
+  "G08": {
+    "topic": "Toán 11 - Quan hệ vuông góc trong không gian",
+    "questions": [
+      {
+        "q": "Đường thẳng $d$ được gọi là vuông góc với mặt phẳng $(P)$ nếu $d$ vuông góc với:",
+        "options": [
+          "A. Một đường thẳng nằm trong $(P)$",
+          "B. Hai đường thẳng song song nằm trong $(P)$",
+          "C. Hai đường thẳng cắt nhau nằm trong $(P)$",
+          "D. Vô số đường thẳng song song nằm trong $(P)$"
+        ],
+        "correct": "C",
+        "explain": "Theo định lý điều kiện đường thẳng vuông góc mặt phẳng, $d$ cần vuông góc với hai đường thẳng cắt nhau thuộc $(P)$."
+      },
+      {
+        "q": "Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$ và tam giác $ABC$ vuông tại $B$. Khẳng định nào sau đây ĐÚNG?",
+        "options": [
+          "A. $BC \\perp (SAB)$",
+          "B. $BC \\perp (SAC)$",
+          "C. $AC \\perp (SAB)$",
+          "D. $AB \\perp (SBC)$"
+        ],
+        "correct": "A",
+        "explain": "Vì $BC \\perp AB$ và $BC \\perp SA$ (do $SA \\perp (ABC)$) nên $BC \\perp (SAB)$."
+      },
+      {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Góc giữa hai đường thẳng $AB'$ và $BC'$ bằng:",
+        "options": [
+          "A. $30^\\circ$",
+          "B. $45^\\circ$",
+          "C. $60^\\circ$",
+          "D. $90^\\circ$"
+        ],
+        "correct": "C",
+        "explain": "Do $BC' \\parallel AD'$ và tam giác $AB'D'$ đều (ba cạnh là đường chéo các mặt hình vuông) nên góc bằng $60^\\circ$."
+      },
+      {
+        "q": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $a$, $SA \\perp (ABCD)$ và $SA = a\\sqrt{2}$. Góc giữa đường thẳng $SC$ và mặt phẳng $(ABCD)$ bằng:",
+        "options": [
+          "A. $30^\\circ$",
+          "B. $45^\\circ$",
+          "C. $60^\\circ$",
+          "D. $90^\\circ$"
+        ],
+        "correct": "B",
+        "explain": "Hình chiếu của $SC$ lên $(ABCD)$ là $AC = a\\sqrt{2}$, suy ra $\\tan \\widehat{SCA} = \\frac{SA}{AC} = 1 \\Rightarrow \\widehat{SCA} = 45^\\circ$."
+      },
+      {
+        "q": "Trong không gian, số đo của một góc nhị diện nhận giá trị trong đoạn nào sau đây?",
+        "options": [
+          "A. $[0^\\circ; 90^\\circ]$",
+          "B. $(0^\\circ; 90^\\circ)$",
+          "C. $[0^\\circ; 180^\\circ]$",
+          "D. $[0^\\circ; 360^\\circ]$"
+        ],
+        "correct": "C",
+        "explain": "Theo SGK Toán 11 Kết nối tri thức, số đo góc nhị diện nhận giá trị từ $0^\\circ$ đến $180^\\circ$."
+      },
+      {
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $a$. Khoảng cách giữa hai đường thẳng chéo nhau $AA'$ và $BD$ bằng:",
+        "options": [
+          "A. $a$",
+          "B. $\\frac{a\\sqrt{2}}{2}$",
+          "C. $a\\sqrt{2}$",
+          "D. $\\frac{a\\sqrt{3}}{2}$"
+        ],
+        "correct": "B",
+        "explain": "Gọi $O$ là tâm hình vuông $ABCD$, ta có $AO \\perp AA'$ và $AO \\perp BD$ nên $d(AA', BD) = AO = \\frac{a\\sqrt{2}}{2}$."
+      },
+      {
+        "q": "Cho hình chóp $S.ABC$ có diện tích đáy bằng $6$ và chiều cao $SH = 5$. Thể tích khối chóp $S.ABC$ bằng:",
+        "options": [
+          "A. $30$",
+          "B. $15$",
+          "C. $10$",
+          "D. $20$"
+        ],
+        "correct": "C",
+        "explain": "Áp dụng công thức thể tích khối chóp $V = \\frac{1}{3} S_{\\text{đáy}} \\cdot h = \\frac{1}{3} \\cdot 6 \\cdot 5 = 10$."
+      },
+      {
+        "q": "Mệnh đề nào sau đây SAI về quan hệ vuông góc trong không gian?",
+        "options": [
+          "A. Có duy nhất một mặt phẳng đi qua một điểm và vuông góc với một đường thẳng cho trước",
+          "B. Hai đường thẳng phân biệt cùng vuông góc với một mặt phẳng thì song song với nhau",
+          "C. Hai mặt phẳng phân biệt cùng vuông góc với một mặt phẳng thứ ba thì song song với nhau",
+          "D. Có duy nhất một đường thẳng đi qua một điểm và vuông góc với một mặt phẳng cho trước"
+        ],
+        "correct": "C",
+        "explain": "Hai mặt phẳng phân biệt cùng vuông góc với mặt phẳng thứ ba vẫn có thể cắt nhau (như hai bức tường kề nhau vuông góc sàn nhà)."
+      }
+    ]
+  },
+  "G09": {
+    "topic": "Toán THPT - Giải mã Thuật ngữ Cốt lõi",
+    "cards": [
+      {
+        "term": "TIỆM CẬN ĐỨNG",
+        "forbidden": [
+          "Mẫu số",
+          "Không xác định",
+          "Thẳng đứng",
+          "Vô cực"
+        ],
+        "coachHint": "Gợi ý bằng đường thẳng song song trục tung $Oy$ mà nhánh đồ thị tiến sát mãi nhưng không chạm tới khi $x \\to x_0$."
+      },
+      {
+        "term": "ĐIỂM CỰC ĐẠI",
+        "forbidden": [
+          "Lớn nhất",
+          "Đổi dấu",
+          "Đỉnh núi",
+          "Đạo hàm"
+        ],
+        "coachHint": "Mô tả hoành độ nơi hàm số chuyển từ trạng thái đi lên sang trạng thái đi xuống trên bảng biến thiên."
+      },
+      {
+        "term": "NGUYÊN HÀM",
+        "forbidden": [
+          "Đạo hàm",
+          "Tích phân",
+          "Hằng số C",
+          "Ngược lại"
+        ],
+        "coachHint": "Gợi ý thông qua ký hiệu chữ $S$ kéo dài nhưng không ghi cận trên và cận dưới."
+      },
+      {
+        "term": "CẤP SỐ NHÂN",
+        "forbidden": [
+          "Công bội",
+          "Nhân thêm",
+          "Dãy số",
+          "Không đổi"
+        ],
+        "coachHint": "Đọc dãy số cụ thể như $2, 6, 18, 54, \\dots$ để đồng đội tự nhận ra quy luật thương số bằng nhau."
+      },
+      {
+        "term": "VECTƠ PHÁP TUYẾN",
+        "forbidden": [
+          "Vuông góc",
+          "Mặt phẳng",
+          "Chín mươi độ",
+          "Hệ số"
+        ],
+        "coachHint": "Dùng hình ảnh cây cột cờ dựng thẳng trên sân trường để gợi hướng của đối tượng có mũi tên này."
+      },
+      {
+        "term": "BIẾN CỐ ĐỘC LẬP",
+        "forbidden": [
+          "Xác suất",
+          "Ảnh hưởng",
+          "Quy tắc nhân",
+          "Liên quan"
+        ],
+        "coachHint": "Nêu ví dụ bạn An tung đồng xu ở Hà Nội còn bạn Bình gieo xúc xắc ở Cần Thơ."
+      },
+      {
+        "term": "HÀM SỐ CHẴN",
+        "forbidden": [
+          "Đối xứng",
+          "Trục tung",
+          "Bậc bốn",
+          "Cosin"
+        ],
+        "coachHint": "Mô tả tính chất giá trị đầu ra của hàm giữ nguyên không đổi khi thay $x$ bằng số đối $-x$."
+      },
+      {
+        "term": "TÍCH VÔ HƯỚNG",
+        "forbidden": [
+          "Vectơ",
+          "Cosin",
+          "Nhân chấm",
+          "Góc"
+        ],
+        "coachHint": "Nhấn mạnh phép toán tác động lên hai đại lượng có hướng nhưng kết quả thu được lại là một con số thực."
+      },
+      {
+        "term": "TRUNG VỊ",
+        "forbidden": [
+          "Chính giữa",
+          "Sắp xếp",
+          "Thống kê",
+          "Trung bình"
+        ],
+        "coachHint": "Mô tả giá trị chia mẫu số liệu thành hai nửa có số lượng phần tử bằng nhau (trùng với tứ phân vị $Q_2$)."
+      },
+      {
+        "term": "GIAI THỪA",
+        "forbidden": [
+          "Chấm than",
+          "Hoán vị",
+          "Nhân lùi",
+          "Tích"
+        ],
+        "coachHint": "Đọc các giá trị đầu tiên: ứng với $3$ là $6$, ứng với $4$ là $24$, ứng với $5$ là $120$."
+      },
+      {
+        "term": "PARABOL",
+        "forbidden": [
+          "Bậc hai",
+          "Đỉnh",
+          "Bề lõm",
+          "Đối xứng"
+        ],
+        "coachHint": "Liên hệ quỹ đạo bay vọt lên rồi rơi xuống của quả bóng rổ hoặc tia nước ở đài phun nước."
+      },
+      {
+        "term": "LÔGARIT TỰ NHIÊN",
+        "forbidden": [
+          "Cơ số e",
+          "Số Euler",
+          "Hàm mũ",
+          "Chữ ln"
+        ],
+        "coachHint": "Gợi ý đây là hàm ngược của $e^x$ và có kết quả lấy vi phân chia cho $\\mathrm{d}x$ bằng $\\frac{1}{x}$."
+      }
+    ]
+  },
+  "G10": {
+    "topic": "Toán 12 - Xác suất có điều kiện & Công thức Bayes",
+    "rounds": [
+      {
+        "round": 1,
+        "tier": "Khởi động",
+        "claim": "Cho hai biến cố $A$ và $B$ với $P(B) > 0$. Công thức tính xác suất có điều kiện là $P(A \\mid B) = \\frac{P(AB)}{P(B)}$.",
+        "answer": "ĐÚNG",
+        "explain": "Đúng theo định nghĩa xác suất của biến cố $A$ với điều kiện biến cố $B$ đã xảy ra."
+      },
+      {
+        "round": 2,
+        "tier": "Khởi động",
+        "claim": "Với mọi cặp biến cố $A, B$ có $P(A) > 0$ và $P(B) > 0$, ta luôn có $P(A \\mid B) = P(B \\mid A)$.",
+        "answer": "SAI",
+        "explain": "Sai! $P(A \\mid B)$ nhìn chung khác $P(B \\mid A)$ (ví dụ xác suất trời có mây khi đang mưa khác hẳn xác suất trời mưa khi có mây)."
+      },
+      {
+        "round": 3,
+        "tier": "Khởi động",
+        "claim": "Với mọi biến cố $A$ và $B$ mà $P(B) > 0$, ta luôn có $P(A \\mid B) + P(\\overline{A} \\mid B) = 1$.",
+        "answer": "ĐÚNG",
+        "explain": "Đúng! Vì $P(A \\mid B) + P(\\overline{A} \\mid B) = \\frac{P(AB) + P(\\overline{A}B)}{P(B)} = \\frac{P(B)}{P(B)} = 1$."
+      },
+      {
+        "round": 4,
+        "tier": "Khởi động",
+        "claim": "Nếu hai biến cố $A$ và $B$ độc lập với nhau và $P(B) > 0$ thì $P(A \\mid B) = P(A)$.",
+        "answer": "ĐÚNG",
+        "explain": "Đúng! Khi $A, B$ độc lập thì $P(AB) = P(A)P(B) \\Rightarrow P(A \\mid B) = P(A)$."
+      },
+      {
+        "round": 5,
+        "tier": "Tăng tốc",
+        "claim": "Nếu hai biến cố $A$ và $B$ xung khắc với $P(A) > 0, P(B) > 0$ thì $A$ và $B$ độc lập với nhau.",
+        "answer": "SAI",
+        "explain": "Bẫy kinh điển! Xung khắc nghĩa là $AB = \\varnothing \\Rightarrow P(A \\mid B) = 0 \\neq P(A)$, hai biến cố phụ thuộc rất chặt vào nhau."
+      },
+      {
+        "round": 6,
+        "tier": "Tăng tốc",
+        "claim": "Cho $P(A) = 0,4$; $P(B) = 0,5$ và $P(A \\mid B) = 0,6$. Khi đó xác suất $P(AB) = 0,3$.",
+        "answer": "ĐÚNG",
+        "explain": "Đúng! Theo quy tắc nhân xác suất: $P(AB) = P(B) \\cdot P(A \\mid B) = 0,5 \\cdot 0,6 = 0,3$."
+      },
+      {
+        "round": 7,
+        "tier": "Tăng tốc",
+        "claim": "Cũng với $P(A) = 0,4$; $P(B) = 0,5$ và $P(AB) = 0,3$, xác suất có điều kiện $P(B \\mid A)$ bằng $0,6$.",
+        "answer": "SAI",
+        "explain": "Sai! Ta có $P(B \\mid A) = \\frac{P(AB)}{P(A)} = \\frac{0,3}{0,4} = 0,75 \\neq 0,6$."
+      },
+      {
+        "round": 8,
+        "tier": "Tăng tốc",
+        "claim": "Gieo hai con xúc xắc cân đối. Biết tổng số chấm bằng $6$, xác suất có ít nhất một con xúc xắc xuất hiện mặt $2$ chấm là $\\frac{2}{5}$.",
+        "answer": "ĐÚNG",
+        "explain": "Đúng! Có $5$ cặp có tổng bằng $6$ là $(1;5), (2;4), (3;3), (4;2), (5;1)$, trong đó có $2$ cặp chứa mặt $2$ chấm."
+      },
+      {
+        "round": 9,
+        "tier": "Về đích",
+        "claim": "Hộp có $3$ bi đỏ và $2$ bi xanh. Lấy lần lượt $2$ bi không hoàn lại. Xác suất để lần thứ hai lấy được bi đỏ bằng $\\frac{3}{5}$.",
+        "answer": "ĐÚNG",
+        "explain": "Đúng! Theo công thức xác suất toàn phần: $P = \\frac{3}{5} \\cdot \\frac{2}{4} + \\frac{2}{5} \\cdot \\frac{3}{4} = \\frac{12}{20} = \\frac{3}{5}$."
+      },
+      {
+        "round": 10,
+        "tier": "Về đích",
+        "claim": "Một gia đình có $2$ con (xác suất sinh trai và gái đều bằng $0,5$ và độc lập). Biết gia đình có ít nhất $1$ con gái, xác suất cả $2$ con đều là gái bằng $\\frac{1}{2}$.",
+        "answer": "SAI",
+        "explain": "Nghịch lý hai đứa trẻ! Không gian mẫu thu gọn gồm $3$ kết quả đồng khả năng $\\{(G,G), (G,T), (T,G)\\}$, nên xác suất bằng $\\frac{1}{3}$."
+      },
+      {
+        "round": 11,
+        "tier": "Về đích",
+        "claim": "Hai dây chuyền $I$ và $II$ sản xuất lần lượt $0,6$ và $0,4$ tổng sản lượng với tỷ lệ phế phẩm tương ứng là $0,02$ và $0,03$. Xác suất chọn ngẫu nhiên $1$ sản phẩm gặp phế phẩm là $0,024$.",
+        "answer": "ĐÚNG",
+        "explain": "Đúng! Theo công thức xác suất toàn phần: $P = 0,6 \\cdot 0,02 + 0,4 \\cdot 0,03 = 0,012 + 0,012 = 0,024$."
+      },
+      {
+        "round": 12,
+        "tier": "Về đích",
+        "claim": "Trong bài toán ở Vòng 11, nếu sản phẩm lấy ra là phế phẩm thì xác suất phế phẩm đó thuộc dây chuyền $I$ lớn hơn dây chuyền $II$.",
+        "answer": "SAI",
+        "explain": "Cú lừa phút chót! Theo công thức Bayes: $P(I \\mid \\text{Phế}) = \\frac{0,012}{0,024} = 0,5$ và $P(II \\mid \\text{Phế}) = \\frac{0,012}{0,024} = 0,5$ (bằng nhau!)."
+      }
+    ]
+  },
+  "G11": {
+    "topic": "Toán 10 - Tổ hợp, Giai thừa & Biểu thức số",
+    "puzzles": [
+      {
+        "title": "Thử thách #1",
+        "numbers": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "target": 26,
+        "allowed": "+, -, ×, ÷, luỹ thừa, n!, C_n^k",
+        "sampleSolution": "$5^2 + 4 - 3 = 26$"
+      },
+      {
+        "title": "Thử thách #2",
+        "numbers": [
+          2,
+          3,
+          5,
+          6
+        ],
+        "target": 45,
+        "allowed": "+, -, ×, ÷, luỹ thừa, n!, C_n^k",
+        "sampleSolution": "$C_6^3 + 5^2 = 20 + 25 = 45$"
+      },
+      {
+        "title": "Thử thách #3",
+        "numbers": [
+          2,
+          3,
+          4,
+          7
+        ],
+        "target": 59,
+        "allowed": "+, -, ×, ÷, luỹ thừa, n!, C_n^k",
+        "sampleSolution": "$C_7^2 \\times 3 - 4 = 21 \\times 3 - 4 = 59$"
+      },
+      {
+        "title": "Thử thách #4",
+        "numbers": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "target": 101,
+        "allowed": "+, -, ×, ÷, luỹ thừa, n!, C_n^k",
+        "sampleSolution": "$4! \\times (6 - 2) + 5 = 96 + 5 = 101$"
+      },
+      {
+        "title": "Thử thách #5",
+        "numbers": [
+          1,
+          3,
+          5,
+          8
+        ],
+        "target": 65,
+        "allowed": "+, -, ×, ÷, luỹ thừa, n!, C_n^k",
+        "sampleSolution": "$5! - C_8^3 + 1 = 120 - 56 + 1 = 65$"
+      },
+      {
+        "title": "Thử thách #6",
+        "numbers": [
+          2,
+          3,
+          4,
+          9
+        ],
+        "target": 78,
+        "allowed": "+, -, ×, ÷, luỹ thừa, n!, C_n^k",
+        "sampleSolution": "$C_9^3 - (4 + 2) = 84 - 6 = 78$"
+      },
+      {
+        "title": "Thử thách #7",
+        "numbers": [
+          2,
+          3,
+          5,
+          7
+        ],
+        "target": 138,
+        "allowed": "+, -, ×, ÷, luỹ thừa, n!, C_n^k",
+        "sampleSolution": "$5! + C_7^2 - 3 = 120 + 21 - 3 = 138$"
+      },
+      {
+        "title": "Thử thách #8",
+        "numbers": [
+          2,
+          3,
+          6,
+          10
+        ],
+        "target": 156,
+        "allowed": "+, -, ×, ÷, luỹ thừa, n!, C_n^k",
+        "sampleSolution": "$C_{10}^3 + 6^2 = 120 + 36 = 156$"
+      }
+    ]
+  },
+  "G12": {
+    "topic": "Toán 11 - Lượng giác & Đạo hàm cơ bản",
+    "cards": [
+      {
+        "iHave": "$0$",
+        "whoHas": "Ai có giá trị của $\\sin \\frac{\\pi}{6}$?"
+      },
+      {
+        "iHave": "$\\frac{1}{2}$",
+        "whoHas": "Ai có giá trị của $\\cos 0$?"
+      },
+      {
+        "iHave": "$1$",
+        "whoHas": "Ai có giá trị của $\\tan \\frac{\\pi}{3}$?"
+      },
+      {
+        "iHave": "$\\sqrt{3}$",
+        "whoHas": "Ai có giá trị của $\\cos \\pi$?"
+      },
+      {
+        "iHave": "$-1$",
+        "whoHas": "Ai có giá trị của $\\sin \\frac{\\pi}{4}$?"
+      },
+      {
+        "iHave": "$\\frac{\\sqrt{2}}{2}$",
+        "whoHas": "Ai có đạo hàm của hàm số $y = x^3$?"
+      },
+      {
+        "iHave": "$3x^2$",
+        "whoHas": "Ai có đạo hàm của hàm số $y = \\sin x$?"
+      },
+      {
+        "iHave": "$\\cos x$",
+        "whoHas": "Ai có đạo hàm của hàm số $y = \\cos x$?"
+      },
+      {
+        "iHave": "$-\\sin x$",
+        "whoHas": "Ai có đạo hàm của hàm số $y = \\sqrt{x}$ ($x > 0$)?"
+      },
+      {
+        "iHave": "$\\frac{1}{2\\sqrt{x}}$",
+        "whoHas": "Ai có đạo hàm của hàm số $y = \\ln x$ ($x > 0$)?"
+      },
+      {
+        "iHave": "$\\frac{1}{x}$",
+        "whoHas": "Ai có đạo hàm của hàm số $y = \\frac{1}{x}$ ($x \\neq 0$)?"
+      },
+      {
+        "iHave": "$-\\frac{1}{x^2}$",
+        "whoHas": "Ai có đạo hàm của hàm số $y = e^{2x}$?"
+      },
+      {
+        "iHave": "$2e^{2x}$",
+        "whoHas": "Ai có biểu thức rút gọn của $2\\sin x \\cos x$?"
+      },
+      {
+        "iHave": "$\\sin 2x$",
+        "whoHas": "Ai có đạo hàm của hàm số $y = \\tan x$?"
+      },
+      {
+        "iHave": "$\\frac{1}{\\cos^2 x}$",
+        "whoHas": "Ai có hệ số góc tiếp tuyến của $y = x^2$ tại $x_0 = 2$?"
+      },
+      {
+        "iHave": "$4$",
+        "whoHas": "Ai có giá trị của $\\cos \\frac{\\pi}{2}$?"
+      }
+    ]
+  },
+  "G13": {
+    "topic": "Toán 10 - Vectơ và Tích vô hướng",
+    "questions": [
+      {
+        "q": "Cho ba điểm $A, B, C$ bất kỳ. Rút gọn tổng $\\overrightarrow{AB} + \\overrightarrow{BC}$.",
+        "a": "$\\overrightarrow{AC}$",
+        "stepMove": 1
+      },
+      {
+        "q": "Trong mặt phẳng $Oxy$, cho $\\vec{a} = (3; -4)$. Tính độ dài $|\\vec{a}|$.",
+        "a": "$5$",
+        "stepMove": 1
+      },
+      {
+        "q": "Cho hai điểm $A(1; 2)$ và $B(5; -2)$. Tìm tọa độ vectơ $\\overrightarrow{AB}$.",
+        "a": "$(4; -4)$",
+        "stepMove": 1
+      },
+      {
+        "q": "Cho $\\vec{u} = (2; -1)$ và $\\vec{v} = (3; 4)$. Tính tích vô hướng $\\vec{u} \\cdot \\vec{v}$.",
+        "a": "$2$",
+        "stepMove": 1
+      },
+      {
+        "q": "Tìm giá trị của $m$ để hai vectơ $\\vec{a} = (2; m)$ và $\\vec{b} = (-6; 3)$ vuông góc với nhau.",
+        "a": "$m = 4$",
+        "stepMove": 1
+      },
+      {
+        "q": "Cho tam giác $ABC$ có $A(1; 3), B(2; 4), C(3; -1)$. Tìm tọa độ trọng tâm $G$ của tam giác $ABC$.",
+        "a": "$G(2; 2)$",
+        "stepMove": 1
+      },
+      {
+        "q": "Cho $|\\vec{a}| = 4, |\\vec{b}| = 3$ và góc $(\\vec{a}, \\vec{b}) = 60^\\circ$. Tính $\\vec{a} \\cdot \\vec{b}$.",
+        "a": "$6$",
+        "stepMove": 1
+      },
+      {
+        "q": "Cho hình vuông $ABCD$ cạnh $a$. Tính độ dài của vectơ tổng $|\\overrightarrow{AB} + \\overrightarrow{AD}|$.",
+        "a": "$a\\sqrt{2}$",
+        "stepMove": 1
+      },
+      {
+        "q": "Cho đoạn thẳng $AB$ có trung điểm $I$. Với điểm $M$ bất kỳ, biểu diễn $\\overrightarrow{MA} + \\overrightarrow{MB}$ theo $\\overrightarrow{MI}$.",
+        "a": "$2\\overrightarrow{MI}$",
+        "stepMove": 1
+      },
+      {
+        "q": "Cho tam giác đều $ABC$ cạnh $2$. Tính tích vô hướng $\\overrightarrow{AB} \\cdot \\overrightarrow{BC}$.",
+        "a": "$-2$",
+        "stepMove": 2
+      },
+      {
+        "q": "Trong mặt phẳng $Oxy$, tính góc giữa hai vectơ $\\vec{u} = (1; 2)$ và $\\vec{v} = (1; -3)$.",
+        "a": "$135^\\circ$",
+        "stepMove": 2
+      },
+      {
+        "q": "Cho ba điểm $A(1; 1), B(3; 2), C(m; 4)$. Tìm $m$ để $A, B, C$ thẳng hàng.",
+        "a": "$m = 7$",
+        "stepMove": 2
+      }
+    ]
+  },
+  "G14": {
+    "topic": "Toán 11 - Phương trình & Bất phương trình Mũ - Lôgarit",
+    "cases": [
+      {
+        "caseTitle": "Ca bệnh #01: Sốc phản vệ Cơ số Nhỏ hơn 1",
+        "problem": "Giải bất phương trình $\\log_{\\frac{1}{2}}(x - 1) > -2$.",
+        "steps": [
+          "Bước 1: Điều kiện xác định: $x - 1 > 0 \\Leftrightarrow x > 1$.",
+          "Bước 2: Biến đổi tương đương: $\\log_{\\frac{1}{2}}(x - 1) > -2 \\Leftrightarrow x - 1 > \\left(\\frac{1}{2}\\right)^{-2} = 4$.",
+          "Bước 3: Kết hợp điều kiện, tập nghiệm của bất phương trình là $S = (5; +\\infty)$."
+        ],
+        "errorStep": 2,
+        "diagnosis": "Quên đảo chiều bất phương trình khi mũ hóa với cơ số $a = \\frac{1}{2} \\in (0; 1)$ (hàm lôgarit nghịch biến).",
+        "treatment": "Giữ ĐKXĐ $x > 1$. Do cơ số $\\frac{1}{2} \\in (0; 1)$ nên $\\log_{\\frac{1}{2}}(x - 1) > -2 \\Leftrightarrow x - 1 < \\left(\\frac{1}{2}\\right)^{-2} = 4 \\Leftrightarrow x < 5$. Kết hợp $x > 1$, tập nghiệm đúng là $S = (1; 5)$."
+      },
+      {
+        "caseTitle": "Ca bệnh #02: Thu hẹp Tập xác định khi Hạ mũ chẵn",
+        "problem": "Giải phương trình $\\log_2 x^2 = 4$.",
+        "steps": [
+          "Bước 1: Hạ số mũ theo công thức lôgarit: $\\log_2 x^2 = 4 \\Leftrightarrow 2\\log_2 x = 4$.",
+          "Bước 2: Thu gọn được $\\log_2 x = 2 \\Leftrightarrow x = 2^2 = 4$.",
+          "Bước 3: Vậy phương trình có nghiệm duy nhất $x = 4$."
+        ],
+        "errorStep": 1,
+        "diagnosis": "Áp dụng sai $\\log_2 x^2 = 2\\log_2 x$ khi chưa biết dấu của $x$, vô tình thu hẹp ĐKXĐ từ $x \\neq 0$ thành $x > 0$ và đánh rơi nghiệm âm.",
+        "treatment": "ĐKXĐ: $x^2 > 0 \\Leftrightarrow x \\neq 0$. Ta có $\\log_2 x^2 = 4 \\Leftrightarrow 2\\log_2 |x| = 4 \\Leftrightarrow |x| = 4 \\Leftrightarrow x = 4$ hoặc $x = -4$ (đều thỏa mãn $x \\neq 0$). Tập nghiệm đúng là $S = \\{-4; 4\\}$."
+      },
+      {
+        "caseTitle": "Ca bệnh #03: Nhiễm nghiệm ngoại lai khi Gộp tích Lôgarit",
+        "problem": "Giải phương trình $\\log_3(x - 2) + \\log_3(x - 4) = 1$.",
+        "steps": [
+          "Bước 1: Áp dụng quy tắc lôgarit của một tích: $\\log_3[(x - 2)(x - 4)] = 1$.",
+          "Bước 2: Mũ hóa cơ số $3$: $(x - 2)(x - 4) = 3 \\Leftrightarrow x^2 - 6x + 5 = 0$.",
+          "Bước 3: Giải phương trình bậc hai được hai nghiệm $x = 1$ và $x = 5$, kết luận $S = \\{1; 5\\}$."
+        ],
+        "errorStep": 1,
+        "diagnosis": "Không đặt điều kiện xác định ban đầu ($x > 4$) trước khi gộp hai lôgarit thành tích, dẫn đến nhận nhầm nghiệm ngoại lai $x = 1$.",
+        "treatment": "Đặt ĐKXĐ trước tiên: $x - 2 > 0$ và $x - 4 > 0 \\Leftrightarrow x > 4$. Giải $x^2 - 6x + 5 = 0$ được $x = 1$ (loại vì $1 \\le 4$) và $x = 5$ (thỏa mãn). Tập nghiệm đúng là $S = \\{5\\}$."
+      },
+      {
+        "caseTitle": "Ca bệnh #04: Quên Điều kiện Dương của Ẩn phụ Hàm mũ",
+        "problem": "Tìm điều kiện của tham số $m$ để phương trình $4^x + 2^{x + 1} + m = 0$ có nghiệm thực.",
+        "steps": [
+          "Bước 1: Đặt ẩn phụ $t = 2^x$, phương trình trở thành $t^2 + 2t + m = 0$.",
+          "Bước 2: Để phương trình đã cho có nghiệm thực thì phương trình bậc hai theo $t$ có $\\Delta' = 1 - m \\ge 0$.",
+          "Bước 3: Kết luận giá trị tham số cần tìm là $m \\le 1$."
+        ],
+        "errorStep": 2,
+        "diagnosis": "Bỏ quên điều kiện $t = 2^x > 0$: với $m \\in [0; 1]$, phương trình $t^2 + 2t + m = 0$ chỉ có nghiệm $t \\le 0$ nên không tồn tại nghiệm thực $x$.",
+        "treatment": "Đặt $t = 2^x > 0$, cô lập tham số $-m = t^2 + 2t$. Trên khoảng $(0; +\\infty)$, hàm $f(t) = t^2 + 2t$ đồng biến và nhận mọi giá trị thuộc $(0; +\\infty)$, nên phương trình có nghiệm $t > 0 \\Leftrightarrow -m > 0 \\Leftrightarrow m < 0$."
+      }
+    ]
+  },
+  "G15": {
+    "topic": "Toán 10 - Thiết kế đường trượt Parabol qua các ngôi sao",
+    "missions": [
+      {
+        "name": "Cổng Sao #1",
+        "stars": "$(0; 4), (2; 0), (-2; 0)$",
+        "constraint": "Hàm số bậc hai dạng $y = ax^2 + c$",
+        "targetFunc": "$y = -x^2 + 4$",
+        "explain": "Đồ thị đi qua $(0; 4) \\Rightarrow c = 4$; thay $(2; 0)$ vào được $4a + 4 = 0 \\Rightarrow a = -1$."
+      },
+      {
+        "name": "Cổng Sao #2",
+        "stars": "$(1; -1), (0; 0), (3; 3)$",
+        "constraint": "Parabol có đỉnh tại ngôi sao $I(1; -1)$",
+        "targetFunc": "$y = (x - 1)^2 - 1$",
+        "explain": "Viết dạng đỉnh $y = a(x - 1)^2 - 1$; thay $(0; 0)$ được $a - 1 = 0 \\Rightarrow a = 1$, kiểm tra $(3; 3)$ thỏa mãn."
+      },
+      {
+        "name": "Cổng Sao #3",
+        "stars": "$(1; 0), (5; 0), (3; 8)$",
+        "constraint": "Hàm số bậc hai dạng tích $y = a(x - x_1)(x - x_2)$",
+        "targetFunc": "$y = -2(x - 1)(x - 5)$",
+        "explain": "Do cắt trục hoành tại $x = 1$ và $x = 5$ nên $y = a(x - 1)(x - 5)$; thay $(3; 8)$ được $-4a = 8 \\Rightarrow a = -2$."
+      },
+      {
+        "name": "Cổng Sao #4",
+        "stars": "$(0; 3), (1; 6), (2; 5)$",
+        "constraint": "Hàm số bậc hai tổng quát $y = ax^2 + bx + c$",
+        "targetFunc": "$y = -2x^2 + 5x + 3$",
+        "explain": "Từ $(0; 3) \\Rightarrow c = 3$. Giải hệ $a + b = 3$ và $4a + 2b = 2$ tìm được $a = -2, b = 5$."
+      },
+      {
+        "name": "Cổng Sao #5",
+        "stars": "$(-2; 1), (0; 3), (2; 9)$",
+        "constraint": "Parabol có bề lõm hướng lên ($a > 0$)",
+        "targetFunc": "$y = \\frac{1}{2}x^2 + 2x + 3$",
+        "explain": "Từ $(0; 3) \\Rightarrow c = 3$. Giải hệ $4a - 2b = -2$ và $4a + 2b = 6$ thu được $a = \\frac{1}{2}, b = 2$."
+      },
+      {
+        "name": "Cổng Sao #6",
+        "stars": "$(-1; 0), (1; 4), (3; 0)$",
+        "constraint": "Parabol đạt giá trị lớn nhất bằng $4$ trên $[-1; 3]$",
+        "targetFunc": "$y = -x^2 + 2x + 3$",
+        "explain": "Hai điểm $(-1; 0)$ và $(3; 0)$ đối xứng qua $x = 1$ nên đỉnh là $I(1; 4) \\Rightarrow y = -(x - 1)^2 + 4 = -x^2 + 2x + 3$."
+      }
+    ]
+  },
+  "G16": {
+    "topic": "Toán 12 - Danh nhân & Thuật ngữ Giải tích",
+    "verticalKeyword": "LEIBNIZ",
+    "keywordMeaning": "Nhà toán học vĩ đại người Đức đồng sáng lập Giải tích và sáng tạo ký hiệu tích phân $\\int f(x)\\,\\mathrm{d}x$.",
+    "rows": [
+      {
+        "answer": "EULER",
+        "keyIndex": 2,
+        "clue": "Nhà toán học Thụy Sĩ thiên tài gắn liền với cơ số lôgarit tự nhiên $e \\approx 2,71828$ và ký hiệu hàm số $f(x)$."
+      },
+      {
+        "answer": "TIEMCAN",
+        "keyIndex": 2,
+        "clue": "Đường thẳng mà đồ thị hàm số tiến sát vô hạn khi biến số tiến ra vô cực hoặc tiến tới điểm gián đoạn."
+      },
+      {
+        "answer": "TICHPHAN",
+        "keyIndex": 1,
+        "clue": "Đại lượng ký hiệu $\\int_a^b f(x)\\,\\mathrm{d}x$ ứng dụng tính diện tích hình phẳng và thể tích vật thể tròn xoay."
+      },
+      {
+        "answer": "PARABOL",
+        "keyIndex": 4,
+        "clue": "Đường cong biểu diễn đồ thị của đạo hàm $y' = 3ax^2 + 2bx + c$ khi khảo sát hàm số bậc ba ($a \\neq 0$)."
+      },
+      {
+        "answer": "NGUYENHAM",
+        "keyIndex": 5,
+        "clue": "Hàm số $F(x)$ thỏa mãn $F'(x) = f(x)$ trên khoảng $K$ được gọi là một ... của hàm số $f(x)$."
+      },
+      {
+        "answer": "GIOIHAN",
+        "keyIndex": 3,
+        "clue": "Khái niệm nền tảng ký hiệu $\\lim$ đặt nền móng cho tính liên tục, đạo hàm và tiệm cận của hàm số."
+      },
+      {
+        "answer": "ZENO",
+        "keyIndex": 0,
+        "clue": "Triết gia Hy Lạp cổ đại nổi tiếng với nghịch lý 'Achilles và con rùa', gợi mở bài toán tổng cấp số nhân lùi vô hạn."
+      }
+    ]
+  }
+}

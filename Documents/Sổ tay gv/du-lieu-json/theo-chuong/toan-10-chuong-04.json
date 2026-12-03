@@ -1,0 +1,202 @@
+[
+  {
+    "lessonId": "10-07",
+    "grade": "Toán 10",
+    "chapter": "Chương IV. Vectơ",
+    "lessonTitle": "Bài 7: Các khái niệm mở đầu",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Trò chơi \"Giải cứu kho báu $3$ bước chân\": Thiếu hướng đi là đâm sầm vào tường!",
+        "duration": "3 - 4 phút",
+        "props": "Đặt một hộp bút làm \"kho báu\" trên bàn đầu, mời 1 học sinh lên đứng giữa bục giảng nhận lệnh.",
+        "script": "Thầy mời một bạn dũng cảm bước lên giữa bục giảng làm \"nhà thám hiểm\" nhé! Trên bàn đầu kia là kho báu, nhưng thầy chỉ ra đúng một mật lệnh duy nhất: *\"Em hãy đi đúng $3$ bước chân!\"*. Nào, bước đi em! Ơ kìa, sao bạn ấy đứng khựng lại nhìn thầy ngơ ngác thế? À, bạn hỏi: *\"Thưa thầy, bước về phía cửa ra vào, bước xuống cuối lớp hay bước thẳng vào... bảng đen ạ?\"*. Cả lớp thấy chưa: nếu đi sai hướng, đủ $3$ bước chân là bạn ấy đâm sầm trán vào tường ngay! Trong cuộc sống, khi nói cân nặng $52\\text{ kg}$ hay nhiệt độ $36,5^\\circ\\text{C}$, một con số là quá đủ; nhưng khi nói về độ dịch chuyển, vận tốc hay lực kéo, nếu chỉ có **độ lớn** mà thiếu **hướng** thì thông tin hoàn toàn vô nghĩa! Toán học gọi đại lượng mang cả hai yếu tố ấy là gì?",
+        "tip": "Màn tương tác vui nhộn phân biệt cực kỳ sắc nét \"đại lượng vô hướng\" (khối lượng, nhiệt độ) và \"đại lượng có hướng\" (vận tốc, lực, độ dịch chuyển), dẫn thẳng vào dòng đầu tiên của Chương IV – Bài 7: *\"Đó chính là Vectơ — khái niệm mở màn cho cả một chương Hình học hoàn toàn mới!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Những cánh buồm vượt đại dương và Khai sinh ký hiệu mũi tên của Hamilton",
+        "duration": "4 phút",
+        "props": "Vẽ nhanh chiếc thuyền buồm cùng mũi tên gió thổi xuôi và mũi tên dòng hải lưu ngược trên bảng.",
+        "script": "Suốt hàng nghìn năm từ thời Euclid, Hình học cổ điển chỉ quen vẽ những đoạn thẳng \"tĩnh lặng\" không phân biệt đầu đuôi, còn Đại số chỉ cộng trừ những con số trần trụi. Thế nhưng vào kỷ nguyên hàng hải vượt Đại Tây Dương và cách mạng cơ học thế kỷ 19, các nhà bác học đối mặt với một thực tế hóc búa: cùng một cơn gió tốc độ $45\\text{ km/h}$, nếu thổi từ đuôi tàu tới sẽ đẩy con tàu lướt băng băng, nhưng nếu thổi tạt ngang hay ngược mũi lại đánh chìm cả đoàn thuyền! Để mô tả thế giới chuyển động sống động ấy, nhà toán học Ireland **William Rowan Hamilton** đã đưa vào Toán học thuật ngữ *Vector* — bắt nguồn từ tiếng Latinh *vehere* nghĩa là *\"mang đi, dịch chuyển\"* — biến đoạn thẳng tĩnh thành một mũi tên mang linh hồn của hướng chuyển động!",
+        "tip": "Giải nghĩa gốc từ *Vector* (\"dịch chuyển từ $A$ đến $B$\") giúp học sinh tự nhiên khắc sâu vai trò của điểm đầu $A$ và điểm cuối $B$ trong ký hiệu $\\overrightarrow{AB}$ khi bước vào Định nghĩa đầu tiên của SGK."
+      },
+      {
+        "type": "trap",
+        "title": "Cái bẫy $9$ năm phổ thông: Đoạn thẳng $AB$ trùng $BA$, sao $\\overrightarrow{AB}$ lại khác hẳn $\\overrightarrow{BA}$?",
+        "duration": "4 phút",
+        "props": "Vẽ hai chấm tròn Hà Nội ($A$) và Đà Nẵng ($B$) trên bảng kèm hai mũi tên ngược chiều nhau.",
+        "script": "Thầy kiểm tra kiến thức nền $9$ năm cấp 1, cấp 2 của cả lớp nhé: Trên bảng có hai điểm $A$ và $B$, thầy viết *\"đoạn thẳng $AB$\"* và *\"đoạn thẳng $BA$\"* — hai cách viết này chỉ cùng một hình hay hai hình khác nhau? Chắc chắn là một hình duy nhất! Nhưng bây giờ gắn $A$ là sân bay Nội Bài, $B$ là sân bay Đà Nẵng: tấm vé máy bay in hành trình $A \\to B$ và tấm vé in hành trình $B \\to A$ có giống nhau không? Cầm nhầm vé là bay ngược hàng trăm kilômét ngay! Chưa hết đâu: thầy vẽ một mũi tên dài $20\\text{ cm}$ ở góc trái bảng và một mũi tên song song cùng chiều dài $20\\text{ cm}$ ở tận góc phải bảng — đứng rời nhau cả mét mà Toán học lại tuyên bố hai vectơ ấy **bằng nhau**! Tại sao lại kỳ lạ thế?",
+        "tip": "Hai nghịch lý liên tiếp ($\\overrightarrow{AB} \\ne \\overrightarrow{BA}$ dù chung đoạn thẳng, và hai vectơ rời nhau vẫn bằng nhau $\\vec{a} = \\vec{b}$) sẽ cuốn hút học sinh tập trung tuyệt đối vào toàn bộ các khái niệm mở đầu của Bài 7!"
+      },
+      {
+        "type": "tech",
+        "title": "Bản đồ siêu bão Windy.com & Hàng triệu mũi tên trong Đồ họa Game 3D",
+        "duration": "3 - 4 phút",
+        "props": "Mở nhanh giao diện bản đồ gió Windy trên điện thoại (hoặc vẽ trường mũi tên xoáy tâm bão lên bảng).",
+        "script": "Mỗi mùa mưa bão trên Biển Đông, nếu các em mở ứng dụng dự báo thời tiết nổi tiếng **Windy.com**, toàn bộ màn hình điện thoại bừng lên hàng vạn vệt mũi tên chuyển động cuồn cuộn quanh mắt bão: nơi mũi tên dài rực đỏ báo hiệu gió giật cấp $14$, nơi mũi tên ngắn xanh dịu là vùng lặng gió, còn đầu mũi tên chỉ chính xác hướng bão đổ bộ vào đất liền. Không chỉ khí tượng học, trong mọi tựa game 3D các em yêu thích hay kỹ xảo điện ảnh Hollywood, để tính xem tia sáng phản chiếu lên mặt nước góc nào, viên đạn bay lệch gió ra sao, chiếc card đồ họa (GPU) trong máy tính phải xử lý hàng tỷ **Vectơ** trong mỗi giây! Hôm nay, thầy trò mình chính thức chạm tay vào ngôn ngữ quyền năng bậc nhất của Vật lý và Công nghệ hiện đại!",
+        "tip": "Rất hiệu quả để kết nối liên môn Toán – Vật lý 10 (chương Động học cũng đang học độ dịch chuyển và vận tốc ngay đầu năm lớp 10!), sau đó chốt: *\"Vậy một vectơ được định nghĩa, ký hiệu và so sánh phương hướng như thế nào? Chúng ta vào Mục 1 Bài 7!\"*"
+      }
+    ]
+  },
+  {
+    "lessonId": "10-08",
+    "grade": "Toán 10",
+    "chapter": "Chương IV. Vectơ",
+    "lessonTitle": "Bài 8: Tổng và hiệu của hai vectơ",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thí nghiệm xách balo hai dây trên bục giảng: Sao càng đứng dạng xa tay càng mỏi nhừ?",
+        "duration": "4 phút",
+        "props": "Một chiếc balo học sinh nặng vừa phải (có sách bên trong), mời 2 học sinh cầm mỗi người một quai xách.",
+        "script": "Thầy cần $2$ bạn khỏe tay lên bục giảng làm thí nghiệm Vật lý – Toán học cực vui với chiếc balo đầy sách này! Hiệp $1$: Hai bạn đứng sát cạnh nhau, mỗi người cầm một quai nhấc thẳng đứng chiếc balo lên cao ngang ngực — nhẹ như lông hồng đúng không? Hiệp $2$: Hai bạn lùi xa nhau ra hai đầu bục giảng, kéo căng hai quai balo dang rộng tạo góc tù gần $150^\\circ$ mà vẫn phải giữ chiếc balo ở đúng độ cao cũ! Cả lớp nhìn mặt hai bạn kìa — tay run lên, gồng mỏi nhừ dù chiếc balo chẳng hề nặng thêm một lạng sách nào! Tại sao khi hai lực kéo lệch hướng nhau, phần lớn sức lực lại bị \"triệt tiêu\" sang hai bên, và tại sao chiếc balo luôn cân bằng theo đường chéo ở giữa? Phép cộng kỳ diệu của những mũi tên sẽ giải đáp ngay bây giờ!",
+        "tip": "Trải nghiệm cơ bắp thực tế khiến cả lớp bật cười và cảm nhận sâu sắc Quy tắc hình bình hành trước cả khi vẽ hình; từ đó chuyển sang trường hợp nối tiếp đơn giản nhất ở đầu SGK: *\"Để tìm hợp lực hay tổng độ dịch chuyển ấy, trước tiên ta khám phá Quy tắc ba điểm trong Mục 1: Tổng của hai vectơ!\"*"
+      },
+      {
+        "type": "story",
+        "title": "Con đò vượt sông mùa nước lũ và Quy tắc Hình bình hành của Simon Stevin",
+        "duration": "4 phút",
+        "props": "Vẽ hai bờ sông song song, mũi tên thuyền chèo $\\overrightarrow{AB}$ vuông góc bờ và mũi tên dòng nước $\\overrightarrow{BC}$ xuôi dòng.",
+        "script": "Từ thời cổ đại, những người lái đò qua sông lớn mùa nước lũ đã nhận ra một quy luật bất di bất dịch: nếu bác lái đò giữ mũi thuyền chèo vuông góc từ bến $A$ hướng thẳng sang bến $B$ đối diện với vận tốc $4\\text{ km/h}$, trong khi dòng nước lũ chảy ngang từ $B$ xuôi xuống $C$ với vận tốc $3\\text{ km/h}$, thì con đò không bao giờ cập được bến $B$! Thay vào đó, nó trôi chéo một mạch từ $A$ thẳng tới bến $C$ phía hạ lưu với vận tốc thực tế đúng bằng $5\\text{ km/h}$! Thế kỷ 16–17, nhà bác học Simon Stevin và Isaac Newton đã nâng hiện tượng đời thường ấy thành nguyên lý tổng hợp chuyển động bất hủ: đi từ $A$ sang $B$ rồi dịch chuyển tiếp từ $B$ tới $C$ cho kết quả cuối cùng hệt như nối thẳng từ điểm đầu $A$ đến điểm cuối $C$!",
+        "tip": "Vẽ nối điểm $A \\to B \\to C$ ngay trên sơ đồ dòng sông để hiện hình công thức nối đuôi $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$ cực kỳ tự nhiên, rồi dẫn thẳng vào định nghĩa Tổng của hai vectơ trong SGK."
+      },
+      {
+        "type": "trap",
+        "title": "Cú sốc phá vỡ Số học tiểu học: Khi $3$ \"cộng\" $4$ không bằng $7$, mà bằng $5$ hoặc bằng $1$!",
+        "duration": "3 - 4 phút",
+        "props": "Viết thật lớn lên bảng: $|\\vec{a}| = 3,\\ |\\vec{b}| = 4 \\Rightarrow |\\vec{a} + \\vec{b}| = 7$ (Đúng hay Sai?).",
+        "script": "Từ năm lớp 1 tiểu học, ai cũng thuộc lòng $3 + 4 = 7$. Thế nhưng hôm nay bước chân vào thế giới Vectơ lớp 10, thầy viết lên bảng: Cho vectơ $\\vec{a}$ có độ dài bằng $3$ và vectơ $\\vec{b}$ có độ dài bằng $4$, suy ra vectơ tổng $\\vec{a} + \\vec{b}$ có độ dài bằng $7$ — Đúng hay Sai? Bạn nào gật đầu \"Đúng\" là mất điểm ngay trong $1$ nốt nhạc! Hãy tưởng tượng bạn Minh đi bộ $3\\text{ m}$ về hướng Đông ($\\overrightarrow{AB}$), rồi rẽ vuông góc đi tiếp $4\\text{ m}$ về hướng Bắc ($\\overrightarrow{BC}$): khoảng cách chim bay từ vạch xuất phát $A$ đến đích $C$ chỉ dài đúng $5\\text{ m}$! Thậm chí nếu Minh đi $3\\text{ m}$ hướng Đông rồi quay đầu đi ngược $4\\text{ m}$ hướng Tây, bạn ấy chỉ cách vạch xuất phát đúng $1\\text{ m}$! Tại sao trong phép cộng vectơ, $|\\vec{a} + \\vec{b}|$ lại biến thiên kỳ ảo từ $1$ đến $7$?",
+        "tip": "Khắc sâu sự khác biệt bản chất giữa \"quãng đường vô hướng\" ($3 + 4 = 7$) và \"độ dịch chuyển có hướng\" ($\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$), tạo đà hoàn hảo bước vào Quy tắc ba điểm đầu bài!"
+      },
+      {
+        "type": "tech",
+        "title": "Kỹ thuật \"Drift trên không\" khi máy bay Boeing hạ cánh ngang gió bão (Crosswind)",
+        "duration": "3 - 4 phút",
+        "props": "Dùng chiếc bút bi làm thân máy bay nghiêng mũi chếch gió nhưng di chuyển thẳng dọc mép bàn (đường băng).",
+        "script": "Các em đã bao giờ xem những đoạn clip triệu lượt xem quay cảnh siêu máy bay Boeing 787 hạ cánh giữa cơn giông gió tạt ngang (*Crosswind Landing*) chưa? Nhìn từ đầu đường băng cực kỳ thót tim: thân máy bay không hề hướng thẳng theo vạch sơn trắng mà **xoay chéo nghiêng hẳn một góc $15^\\circ - 20^\\circ$ về phía gió thổi**, trông chẳng khác nào xe đua đang \"drift\" ngang giữa bầu trời, thế mà bánh xe vẫn trượt thẳng tắp dọc tim đường băng! Tại sao cơ trưởng buộc phải bẻ mũi máy bay lệch đi như vậy? Bởi nếu hướng thẳng mũi dọc đường băng, vectơ vận tốc máy bay cộng với vectơ gió ngang sẽ hất văng tàu bay ra bãi cỏ! Máy tính buồng lái phải giải tức thời bài toán **hiệu và tổng hai vectơ** để triệt tiêu độ trôi ngang trước khi chạm đất!",
+        "tip": "Màn minh họa bằng cây bút trượt dọc mép bàn cực kỳ sinh động và hiện đại, giúp học sinh thấy ứng dụng sống còn của cả phép cộng lẫn phép trừ vectơ trong Bài 8!"
+      }
+    ]
+  },
+  {
+    "lessonId": "10-09",
+    "grade": "Toán 10",
+    "chapter": "Chương IV. Vectơ",
+    "lessonTitle": "Bài 9: Tích của một vectơ với một số",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Sợi dây chun biến hình: Núm vặn Tăng tốc – Giảm tốc – Cài số lùi của Vectơ!",
+        "duration": "3 - 4 phút",
+        "props": "Một sợi dây chun lớn gắn đầu mũi tên giấy màu đỏ, giữ điểm đầu trên bảng và kéo giãn hai phía.",
+        "script": "Ở bài trước, khi lấy $\\vec{a} + \\vec{a}$, cả lớp dễ dàng đoán ra ta thu được một vectơ cùng hướng với $\\vec{a}$ nhưng dài gấp đôi. Bây giờ các em nhìn sợi dây chun gắn mũi tên biểu diễn vectơ $\\vec{a}$ trên tay thầy nhé! Thầy giữ nguyên phương nằm ngang, kéo căng sợi chun dài gấp $2,5$ lần về cùng phía bên phải; sau đó thả chùng lại chỉ còn $\\frac{1}{2}$ độ dài ban đầu; rồi bất ngờ thầy lật ngoắt đầu mũi tên sang phía bên trái và kéo căng gấp $3$ lần! Các em thấy đấy: chỉ cần nhân vectơ $\\vec{a}$ với một con số thực $k$ bất kỳ như $2,5$, $0,5$ hay số âm $-3$, con số $k$ lập tức biến thành \"hộp số điều khiển\" vừa phóng đại, thu nhỏ độ dài, vừa cài số lùi đảo ngược chiều mũi tên! Quy tắc chính xác của phép nhân ấy là gì?",
+        "tip": "Cho học sinh dự đoán ngay hai trường hợp $k > 0$ (cùng hướng) và $k < 0$ (ngược hướng) cùng độ dài $|k|\\cdot|\\vec{a}|$ ngay từ sợi dây chun co giãn, dẫn thẳng vào Định nghĩa Mục 1 của SGK cực mượt!"
+      },
+      {
+        "type": "story",
+        "title": "Chiếc đòn bẩy của Archimedes và Dòng phương trình gói trọn Trọng tâm tam giác",
+        "duration": "4 phút",
+        "props": "Một miếng bìa cứng cắt hình tam giác bất kỳ đặt thăng bằng hoàn hảo trên đầu ngón trỏ hoặc đầu bút.",
+        "script": "Các em nhìn kỹ nhé: trên tay thầy là một miếng bìa hình tam giác lệch bất kỳ, không cân cũng chẳng đều, thế nhưng thầy đặt nó nằm thăng bằng phăng phắc chỉ trên đúng **một đầu bút nhỏ xíu** mà không hề rơi! Hơn $2.200$ năm trước, nhà bác học vĩ đại **Archimedes** tại thành Syracuse đã dùng nguyên lý đòn bẩy để chứng minh điểm thăng bằng kỳ diệu đó chính là giao điểm ba đường trung tuyến — Trọng tâm $G$ chia trung tuyến theo tỉ số $\\frac{2}{3}$. Ở lớp 7, để chứng minh các tính chất quanh trọng tâm hay ba điểm thẳng hàng, các em phải kẻ thêm hình phụ kín cả trang vở. Nhưng hôm nay, nhờ phép **nhân một vectơ với một số**, toàn bộ bí mật cân bằng của Archimedes sẽ được gói gọn trong một đẳng thức đẹp như thơ: $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$!",
+        "tip": "Màn giữ thăng bằng miếng bìa tam giác trên đầu bút luôn khiến cả lớp ồ lên thích thú; dùng đó làm đòn bẩy giới thiệu sức mạnh đại số hóa hình học của Bài 9!"
+      },
+      {
+        "type": "trap",
+        "title": "Bẫy mất điểm $1$ giây: $0 \\cdot \\vec{a}$ bằng số $0$ hay $\\vec{0}$? Và phép thuật chứng minh thẳng hàng không cần thước!",
+        "duration": "4 phút",
+        "props": "Viết câu hỏi trắc nghiệm bẫy lên bảng: \"$0 \\cdot \\vec{a} = 0$ hay $0 \\cdot \\vec{a} = \\vec{0}$?\" và chấm 3 điểm $A, B, C$ xa nhau.",
+        "script": "Thầy có một câu trắc nghiệm tưởng dễ như ăn kẹo nhưng năm nào kiểm tra giữa kỳ cũng đánh gục một nửa lớp 10: Kết quả của phép nhân số $0$ với vectơ $\\vec{a}$ viết là $0 \\cdot \\vec{a} = 0$ hay $0 \\cdot \\vec{a} = \\vec{0}$? Nhiều bạn quen tay từ cấp 2 *\"số nào nhân với $0$ chẳng bằng số $0$\"* nên khoanh ngay đáp án đầu tiên — và mất điểm tức tưởi! Hãy nhớ kỹ: một con số nhân với một vectơ **không bao giờ biến chất thành con số**, nó bắt buộc phải sinh ra một vectơ! Hấp dẫn hơn nữa: giả sử có ba cột mốc $A, B, C$ cách nhau hàng chục kilômét xuyên qua núi rừng không thể căng dây ngắm thẳng, chỉ cần biến đổi ra $\\overrightarrow{AB} = k\\overrightarrow{AC}$ là ta kết luận đanh thép $A, B, C$ thẳng hàng! Vì sao một con số $k$ lại thay thế được cả cây thước thẳng?",
+        "tip": "Cảnh báo sớm lỗi ký hiệu kinh điển $0 \\cdot \\vec{a} = \\vec{0}$ (thiếu dấu mũi tên trên số $0$) giúp học sinh tránh mất điểm oan, đồng thời gieo câu hỏi lớn dẫn vào Định nghĩa tích của vectơ với một số và điều kiện cùng phương!"
+      },
+      {
+        "type": "tech",
+        "title": "Cử chỉ Pinch-to-Zoom trên màn hình cảm ứng & Đồ họa Vector không bao giờ vỡ nét",
+        "duration": "3 - 4 phút",
+        "props": "Điện thoại thông minh dùng hai ngón tay phóng to / thu nhỏ một logo hoặc bản đồ Google Maps.",
+        "script": "Mỗi ngày các em dùng hai ngón tay chạm và vuốt mở rộng trên màn hình iPhone hay iPad để phóng to (*Pinch-to-Zoom*) bản đồ Google Maps lên gấp $3$ lần, gấp $10$ lần mà con đường và dòng chữ vẫn sắc nét từng chi tiết, không hề bị nhòe vỡ ô vuông! Các kỹ sư phần mềm đã lập trình phép biến hình ấy như thế nào? Khi hai ngón tay các em đặt tâm chạm tại điểm $O$ và kéo giãn hệ số $k = 3$, vi xử lý đồ họa lập tức quét mọi điểm đỉnh $M$ của hình vẽ và biến vectơ $\\overrightarrow{OM}$ thành vectơ mới $\\overrightarrow{OM'} = 3\\overrightarrow{OM}$! Ngay cả trong công nghệ vũ trụ khi tên lửa Falcon 9 của SpaceX phụt lửa hạ cánh ngược, định luật $\\vec{F} = m\\vec{a}$ cũng chính là phép nhân số dương khối lượng $m$ với vectơ gia tốc $\\vec{a}$! Chúng ta cùng khám phá phép toán nền tảng ấy trong Bài 9!",
+        "tip": "Hình ảnh phóng to/thu nhỏ từ tâm $O$ theo tỉ số $\\overrightarrow{OM'} = k\\overrightarrow{OM}$ vừa hiện đại, vừa chuẩn bị trực giác tuyệt vời cho phép vị tự sau này và định nghĩa $k\\vec{a}$ ngay đầu bài học!"
+      }
+    ]
+  },
+  {
+    "lessonId": "10-10",
+    "grade": "Toán 10",
+    "chapter": "Chương IV. Vectơ",
+    "lessonTitle": "Bài 10: Vectơ trong mặt phẳng tọa độ",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Mật mã kho báu trên nền gạch lát sàn lớp học",
+        "duration": "4 phút",
+        "props": "Các viên gạch vuông lát nền lớp học và một hộp phấn màu đặt làm kho báu trên bàn học sinh.",
+        "script": "Các em hãy nhìn xuống những viên gạch vuông lát dưới sàn lớp học của chúng ta nhé! Bây giờ thầy chọn góc chân bàn giáo viên làm điểm xuất phát $O$, quy ước mỗi bước trượt ngang sang phải đúng $1$ viên gạch là vectơ đơn vị $\\vec{i}$, và mỗi bước tiến thẳng xuống cuối lớp đúng $1$ viên gạch là vectơ đơn vị $\\vec{j}$. Thầy vừa đặt hộp phấn màu tại bàn của bạn Minh. Nếu không được chỉ tay mà chỉ được nhắn một mật mã gồm đúng **hai con số** để hướng dẫn một bạn đi từ $O$ tới đúng chỗ hộp phấn, các em sẽ nhắn cặp số nào? À, sang phải $3$ gạch rồi tiến lên $5$ gạch! Vậy mọi mũi tên dịch chuyển bất kỳ trong mặt phẳng liệu có phân tích duy nhất được theo $\\vec{i}$ và $\\vec{j}$ để biến thành một cặp số gọn gàng không?",
+        "tip": "Cho học sinh đếm trực tiếp ô gạch dưới chân để cảm nhận trực quan sự phân tích $\\vec{u} = x\\vec{i} + y\\vec{j}$. Chốt chuyển tiếp: \"Để mã hóa mọi vectơ phẳng thành cặp số đại số chính xác như mật mã vừa rồi, chúng ta cùng khám phá khái niệm đầu tiên: Hệ trục tọa độ $Oxy$ và tọa độ của vectơ!\""
+      },
+      {
+        "type": "story",
+        "title": "Chú ruồi trên trần nhà và giấc mơ hợp nhất Hình – Số của Descartes",
+        "duration": "4 phút",
+        "props": "Phác nhanh khung lưới ô vuông trần nhà và một chấm nhỏ biểu diễn chú ruồi trên bảng.",
+        "script": "Các em có biết ai đã giải cứu nhân loại khỏi cảnh giải Hình học chỉ bằng thước kẻ và compa suốt gần hai thiên niên kỷ không? Năm $1637$, nhà toán học và triết gia Pháp René Descartes nằm dưỡng bệnh trên giường, tình cờ ngước nhìn một chú ruồi đang bò rồi bay đậu từ chỗ này sang chỗ khác trên trần nhà ghép bởi các tấm gỗ vuông. Ông chợt tự hỏi: làm sao mô tả chính xác vị trí và cả hướng bay của chú ruồi cho người khác biết mà không cần vẽ lại trần nhà? Ý tưởng lấy hai mép tường vuông góc làm chuẩn đo khoảng cách đã khai sinh ra **hệ tọa độ Descartes**. Từ khoảnh khắc lịch sử ấy, những mũi tên hình học trừu tượng bỗng biến thành các con số cộng trừ được! Hôm nay, thầy trò mình sẽ tái hiện đúng phát minh vĩ đại đó cho vectơ.",
+        "tip": "Kể chậm rãi đoạn Descartes nhìn trần nhà để học sinh thấy toán học nảy sinh từ sự quan sát tinh tế. Chốt chuyển tiếp: \"Vậy chiếc cầu nối biến một mũi tên hình học thành cặp số của Descartes được định nghĩa chuẩn xác thế nào? Ta vào ngay mục 1: Tọa độ của vectơ đối với hệ trục tọa độ!\""
+      },
+      {
+        "type": "trap",
+        "title": "Cặp số $(3; 4)$ là một điểm đứng yên hay một mũi tên biết đi?",
+        "duration": "4 - 5 phút",
+        "props": "Vẽ hệ trục $Oxy$, điểm $M(3; 4)$ và hai vectơ bằng nhau ở hai góc bảng khác nhau.",
+        "script": "Từ năm lớp $7$, hễ thấy cặp số $(3; 4)$ trên mặt phẳng $Oxy$ là các em chấm ngay một điểm $M$ cố định. Hôm nay thầy vẽ một mũi tên $\\vec{u}$ nằm tuốt ở góc trên bên phải bảng, không hề chạm vào gốc $O$, có độ dời sang phải $3$ đơn vị và đi lên $4$ đơn vị, rồi thầy cũng viết $\\vec{u} = (3; 4)$! Bây giờ thầy bê nguyên mũi tên $\\vec{u}$ đó trượt sang góc trái bảng mà giữ nguyên hướng và độ dài, thầy đố cả lớp: tọa độ của vectơ $\\vec{u}$ lúc này có bị đổi sang cặp số khác không? Rất nhiều anh chị khóa trước đã sập bẫy khi khẳng định \"dời chỗ thì tọa độ phải đổi chứ thầy\"! Theo các em, tọa độ của vectơ đo **vị trí đứng** hay đo **độ dời**, và khi nào tọa độ vectơ trùng khít với tọa độ điểm ngọn?",
+        "tip": "Cho lớp tranh luận nhanh 30 giây giữa hai phe \"đổi\" và \"không đổi\" trước khi giải mã bản chất vectơ tự do. Chốt chuyển tiếp: \"Muốn biết vì sao dời chỗ mà tọa độ vectơ vẫn bất biến, ta hãy đóng đinh định nghĩa tọa độ của một vectơ $\\vec{u} = (x; y) \\Leftrightarrow \\vec{u} = x\\vec{i} + y\\vec{j}$ ngay sau đây!\""
+      },
+      {
+        "type": "tech",
+        "title": "Bên trong cần gạt Joystick điều khiển Drone và nhân vật Game 2D",
+        "duration": "3 - 4 phút",
+        "props": "Hình vẽ minh họa cần gạt điều khiển (joystick) trên tay cầm chơi game hoặc điều khiển flycam.",
+        "script": "Bạn nào từng cầm tay điều khiển bay flycam hoặc chơi game trên điện thoại chắc đều quen với nút gạt tròn **Joystick** ở góc màn hình. Khi ngón cái của em đẩy chéo nút gạt một góc bất kỳ để nhân vật lao chéo lên phía trước, bộ vi xử lý bên trong điện thoại thực chất không hề hiểu khái niệm \"chạy chéo\" theo kiểu con người đâu! Dưới lớp kính cảm ứng là hai cảm biến đo độ lệch vuông góc: một kênh đo mức đẩy ngang theo trục $Ox$ và một kênh đo mức đẩy dọc theo trục $Oy$. Vi xử lý lập tức đọc hai tín hiệu điện đó thành cặp số $(v_x; v_y)$ để tổng hợp vectơ vận tốc $\\vec{v} = v_x\\vec{i} + v_y\\vec{j}$ tới từng khung hình mỗi giây! Vậy làm thế nào toán học chuẩn hóa quy tắc tách và ghép vectơ thần tốc như chip máy tính?",
+        "tip": "Liên hệ trải nghiệm vuốt nút di chuyển trong game mobile giúp học sinh nam lẫn nữ lập tức hào hứng. Chốt chuyển tiếp: \"Nguyên lý điều khiển flycam và đồ họa game đều bắt đầu từ hai vectơ đơn vị vuông góc $\\vec{i}, \\vec{j}$ trong định nghĩa mở đầu Bài 10 hôm nay!\""
+      }
+    ]
+  },
+  {
+    "lessonId": "10-11",
+    "grade": "Toán 10",
+    "chapter": "Chương IV. Vectơ",
+    "lessonTitle": "Bài 11: Tích vô hướng của hai vectơ",
+    "hooks": [
+      {
+        "type": "practice",
+        "title": "Thử thách kéo cặp sách trên bàn: Tốn sức cực nhiều sao công bằng không?",
+        "duration": "4 phút",
+        "props": "Một chiếc cặp sách khá nặng đặt trên bàn giáo viên và một sợi dây đeo cặp.",
+        "script": "Thầy mời một bạn khỏe nhất lớp lên thử thách cùng chiếc cặp sách này nhé! Lần thứ nhất, em cầm quai kéo xiên một góc $\\alpha$ làm chiếc cặp trượt ngang từ đầu bàn bên này sang đầu bàn bên kia một đoạn $\\vec{d}$. Lần thứ hai, em nhấc căng tay hướng thẳng đứng lên trần nhà tạo góc $90^\\circ$ trong khi thầy đẩy nhẹ cho cặp trượt ngang trên bàn. Cả lớp quan sát kỹ này: ở lần thứ hai, tay bạn ấy mỏi nhừ vì lực kéo $\\vec{F}$ rất lớn và cặp vẫn dời đi đoạn $\\vec{d}$, nhưng lực hướng thẳng lên trời đó đóng góp được bao nhiêu phần trăm vào việc làm cặp tiến về phía trước? Bằng không! Vậy đại lượng toán học nào vừa kết hợp độ lớn $|\\vec{F}|$, độ lớn $|\\vec{d}|$, lại vừa biết \"triệt tiêu\" khi góc $\\alpha = 90^\\circ$?",
+        "tip": "Biểu diễn trực tiếp góc kéo $0^\\circ$, góc nhọn $\\alpha$ và góc $90^\\circ$ để học sinh thấy vai trò quyết định của $\\cos\\alpha$. Chốt chuyển tiếp: \"Để đo chính xác sự tác động hiệu quả giữa hai đại lượng có hướng như lực và độ dời, Toán học định nghĩa góc giữa hai vectơ và tích vô hướng!\""
+      },
+      {
+        "type": "story",
+        "title": "Phép nhân 'lạ đời' của Gibbs: Nhân hai mũi tên lại biến mất sạch phương hướng!",
+        "duration": "4 phút",
+        "props": "Viết đối chiếu phép cộng $\\vec{a} + \\vec{b} = \\vec{c}$ và phép nhân $\\vec{a} \\cdot \\vec{b} = k$ trên bảng.",
+        "script": "Ở những bài trước, khi các em lấy vectơ cộng vectơ thì ra một vectơ; lấy một số nhân với vectơ cũng vẫn ra một vectơ. Thế nhưng vào thập niên $1880$, khi nhà vật lý – toán học người Mỹ Josiah Willard Gibbs xây dựng giải tích vectơ hiện đại tại Đại học Yale để mô tả cơ học và điện từ trường, ông đã đứng trước một nghịch lý thú vị. Trong tự nhiên, lực $\\vec{F}$ có hướng, độ dời $\\vec{d}$ cũng có hướng, nhưng năng lượng hay **công cơ học** $A$ sinh ra khi kéo vật lại chỉ là một con số đo bằng Jun, hoàn toàn không có mũi tên chỉ hướng nào cả! Vì thế, Gibbs đã định nghĩa phép nhân đặc biệt ký hiệu bằng dấu chấm, biến hai vectơ thành một con số thuần túy gọi là **vô hướng**. Phép nhân kỳ lạ ấy vận hành theo quy luật nào?",
+        "tip": "Giải thích rõ chữ \"vô hướng\" nghĩa là \"không còn hướng, chỉ còn con số thực\" giúp học sinh không bao giờ viết nhầm dấu vectơ trên kết quả. Chốt chuyển tiếp: \"Trước khi viết công thức phép nhân lịch sử của Gibbs, ta cần thống nhất cách xác định góc giữa hai vectơ bất kỳ!\""
+      },
+      {
+        "type": "trap",
+        "title": "Tích bằng $0$ nhưng chẳng thừa số nào bằng $0$ — Cú sốc chia tay quán tính cấp hai!",
+        "duration": "4 - 5 phút",
+        "props": "Ghi to hai dòng: $a \\cdot b = 0$ (số thực) và $\\vec{a} \\cdot \\vec{b} = 0$ (vectơ) kèm dấu chấm hỏi lớn.",
+        "script": "Suốt chín năm học phổ thông, các em đã thuộc nằm lòng quy tắc vàng để giải phương trình tích: nếu hai số thực nhân nhau bằng không, tức $a \\cdot b = 0$, thì bắt buộc $a = 0$ hoặc $b = 0$. Hôm nay lên lớp $10$, thầy viết lên bảng đẳng thức tích vô hướng của hai vectơ: $\\vec{a} \\cdot \\vec{b} = 0$. Thầy đố cả lớp, có được phép suy ra ngay $\\vec{a} = \\vec{0}$ hoặc $\\vec{b} = \\vec{0}$ không? Bạn nào gật đầu là vừa bước chân vào cái bẫy lớn nhất chương Vectơ rồi đấy! Trên mặt bảng này có hai mũi tên dài cả mét, rõ ràng khác vectơ-không, nhưng nhân vô hướng với nhau lại ra đúng con số $0$ tròn trĩnh! Chuyện gì đã xảy ra giữa hai mũi tên ấy, và còn một cái bẫy nữa khi nhìn góc giữa hai vectơ nối đuôi nhau là gì?",
+        "tip": "Gài thêm chi tiết hai vectơ nối đuôi trong tam giác đều dễ bị đọc nhầm góc $60^\\circ$ thay vì $120^\\circ$ để tạo ấn tượng cực mạnh. Chốt chuyển tiếp: \"Muốn phá giải trọn vẹn hai cái bẫy nhận thức này, thầy trò mình vào ngay mục 1: Góc giữa hai vectơ và định nghĩa tích vô hướng!\""
+      },
+      {
+        "type": "tech",
+        "title": "Bí mật đổ bóng khuôn mặt 3D trong phim hoạt hình Pixar và thuật toán AI",
+        "duration": "4 phút",
+        "props": "Chiếu đèn flash điện thoại xiên góc vào một quả bóng tròn hoặc nắm tay trên bục giảng.",
+        "script": "Các em nhìn nắm tay thầy dưới ánh đèn flash điện thoại nhé: mặt hướng thẳng về phía đèn thì sáng rực, mặt nghiêng thì sáng mờ, còn phần rìa vuông góc với tia sáng thì tối sẫm lại. Nhưng trong thế giới ảo của phim hoạt hình Pixar hay các tựa game 3D, làm gì có bóng đèn thật nào mà máy tính vẫn tô sáng tối mượt mà cho hàng triệu đa giác mỗi giây? Bí quyết nằm trọn trong **tích vô hướng**! Card đồ họa gắn cho mỗi mảnh bề mặt một vectơ pháp tuyến $\\vec{N}$ và tia sáng một vectơ $\\vec{L}$, rồi tính liên tục tích $\\vec{N} \\cdot \\vec{L}$. Khi hai vectơ cùng hướng, tích đạt cực đại nên điểm ảnh sáng rực; khi vuông góc $90^\\circ$, tích bằng $0$ tạo ngay đường ranh giới bóng tối! Vậy công thức toán học đứng sau kỹ xảo triệu đô này viết cụ thể ra sao?",
+        "tip": "Dùng đèn điện thoại chiếu thật vào quả bóng hoặc hộp phấn chỉ mất 15 giây nhưng hiệu ứng thị giác cực kỳ thuyết phục. Chốt chuyển tiếp: \"Chính công thức tính độ sáng của card đồ họa cũng là định nghĩa mở đầu bài học hôm nay: Tích vô hướng của hai vectơ!\""
+      }
+    ]
+  }
+]
