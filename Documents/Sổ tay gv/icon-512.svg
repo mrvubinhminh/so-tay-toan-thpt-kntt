@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg512" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="52%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg512)"/>
+  <circle cx="408" cy="104" r="140" fill="#ffffff" fill-opacity="0.08"/>
+  <rect x="64" y="68" width="384" height="376" rx="56" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.28" stroke-width="5"/>
+  <text x="256" y="254" text-anchor="middle" font-family="Georgia, serif" font-size="164" font-weight="bold" font-style="italic" fill="#fde047">∫π</text>
+  <text x="256" y="358" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="900" fill="#ffffff" letter-spacing="2">TOÁN THPT</text>
+  <text x="256" y="406" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="700" fill="#e0e7ff" letter-spacing="3">KẾT NỐI TRI THỨC</text>
+</svg>

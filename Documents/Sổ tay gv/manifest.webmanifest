@@ -1,0 +1,26 @@
+{
+  "name": "Sổ Tay Sư Phạm Toán THPT — Kết Nối Tri Thức",
+  "short_name": "Sổ Tay Toán THPT",
+  "description": "Sổ tay mở đầu bài giảng, thẻ ảnh kiến thức & mẹo nhớ, giáo án 5512, mô phỏng 2D/3D, vé ra cửa 3 phút và 28 trò chơi in PDF A4 cho Toán 10, 11, 12 KNTT.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#4338ca",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

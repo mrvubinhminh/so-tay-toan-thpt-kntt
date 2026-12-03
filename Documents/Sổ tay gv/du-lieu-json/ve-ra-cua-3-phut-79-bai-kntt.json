@@ -1,0 +1,2056 @@
+{
+  "10-01": {
+    "mcq": {
+      "q": "Câu nào sau đây là một mệnh đề toán học?",
+      "options": [
+        "A. $x + 2 = 5$",
+        "B. Số $15$ chia hết cho $3$.",
+        "C. Hôm nay trời đẹp quá!",
+        "D. Bạn đã làm bài tập chưa?"
+      ],
+      "ans": "B",
+      "explain": "A là mệnh đề chứa biến, C và D là câu cảm thán và câu hỏi; chỉ có B là khẳng định có tính đúng sai rõ ràng."
+    },
+    "tf": {
+      "stem": "Cho mệnh đề $P$: \"Với mọi $x \\in \\mathbb{R}$, $x^2 \\ge 0$\".",
+      "aText": "Mệnh đề $P$ là một mệnh đề đúng.",
+      "aAns": true,
+      "bText": "Mệnh đề phủ định của $P$ là $\\overline{P}$: \"Với mọi $x \\in \\mathbb{R}$, $x^2 < 0$\".",
+      "bAns": false,
+      "explain": "a) Đúng vì bình phương mọi số thực luôn không âm. b) Sai vì phủ định của lượng từ \"với mọi\" ($\\forall$) phải đổi thành \"tồn tại\" ($\\exists$)."
+    },
+    "sa": {
+      "q": "Có bao nhiêu giá trị nguyên của $x \\in [-2; 3]$ để mệnh đề chứa biến $P(x)$: \"$x^2 - 4 = 0$\" trở thành mệnh đề đúng?",
+      "ans": "2",
+      "explain": "Giải $x^2 - 4 = 0$ được $x = -2$ và $x = 2$ (đều nguyên và thuộc $[-2; 3]$), nên có $2$ giá trị."
+    }
+  },
+  "10-02": {
+    "mcq": {
+      "q": "Cho hai tập hợp $A = \\{1; 2; 3; 5\\}$ và $B = \\{2; 4; 5; 6\\}$. Tập hợp $A \\cap B$ là:",
+      "options": [
+        "A. $\\{2; 5\\}$",
+        "B. $\\{1; 3\\}$",
+        "C. $\\{1; 2; 3; 4; 5; 6\\}$",
+        "D. $\\{4; 6\\}$"
+      ],
+      "ans": "A",
+      "explain": "Giao của hai tập hợp gồm các phần tử chung thuộc cả $A$ và $B$, tức là $\\{2; 5\\}$."
+    },
+    "tf": {
+      "stem": "Cho hai tập hợp $A = [-1; 4)$ và $B = (2; 6]$.",
+      "aText": "Hiệu của hai tập hợp là $A \\setminus B = [-1; 2)$.",
+      "aAns": false,
+      "bText": "Hợp của hai tập hợp là $A \\cup B = [-1; 6]$.",
+      "bAns": true,
+      "explain": "a) Sai ở đầu mút $2$: vì $2 \\in A$ nhưng $2 \\notin B$ nên $2 \\in A \\setminus B$, kết quả đúng là $[-1; 2]$. b) Đúng khi gộp toàn bộ hai tập trên trục số."
+    },
+    "sa": {
+      "q": "Lớp 10A có $25$ học sinh giỏi Toán, $20$ học sinh giỏi Văn, trong đó có $10$ học sinh giỏi cả hai môn. Hỏi lớp có bao nhiêu học sinh giỏi ít nhất một trong hai môn đó?",
+      "ans": "35",
+      "explain": "Áp dụng công thức hợp hai tập hợp: $n(T \\cup V) = 25 + 20 - 10 = 35$ học sinh."
+    }
+  },
+  "10-03": {
+    "mcq": {
+      "q": "Cặp số $(x; y)$ nào sau đây là một nghiệm của bất phương trình $2x - y + 1 > 0$?",
+      "options": [
+        "A. $(0; 2)$",
+        "B. $(1; 4)$",
+        "C. $(2; 1)$",
+        "D. $(-1; 0)$"
+      ],
+      "ans": "C",
+      "explain": "Thay $(2; 1)$ vào vế trái được $2 \\cdot 2 - 1 + 1 = 4 > 0$ (luôn đúng)."
+    },
+    "tf": {
+      "stem": "Xét bất phương trình bậc nhất hai ẩn $x + 2y < 4$.",
+      "aText": "Miền nghiệm của bất phương trình chứa gốc tọa độ $O(0; 0)$.",
+      "aAns": true,
+      "bText": "Mọi điểm nằm trên đường thẳng bờ $d: x + 2y = 4$ đều thuộc miền nghiệm của bất phương trình.",
+      "bAns": false,
+      "explain": "a) Đúng vì thay $O(0; 0)$ được $0 < 4$. b) Sai vì bất phương trình có dấu ngặt $<$ nên miền nghiệm không bao gồm bờ $d$."
+    },
+    "sa": {
+      "q": "Bạn An mua $x$ quyển vở giá $10$ nghìn đồng/quyển và $y$ cây bút giá $5$ nghìn đồng/cây với tổng số tiền không quá $50$ nghìn đồng. Nếu An đã mua $3$ quyển vở thì mua được tối đa bao nhiêu cây bút?",
+      "ans": "4",
+      "explain": "Từ $10 \\cdot 3 + 5y \\le 50 \\Leftrightarrow 5y \\le 20 \\Leftrightarrow y \\le 4$, vậy mua được tối đa $4$ cây bút."
+    }
+  },
+  "10-04": {
+    "mcq": {
+      "q": "Điểm nào sau đây thuộc miền nghiệm của hệ bất phương trình gồm $x \\ge 0$, $y \\ge 0$ và $x + y \\le 3$?",
+      "options": [
+        "A. $(-1; 2)$",
+        "B. $(2; 2)$",
+        "C. $(1; -1)$",
+        "D. $(1; 1)$"
+      ],
+      "ans": "D",
+      "explain": "Tọa độ $(1; 1)$ thỏa mãn đồng thời cả ba bất phương trình: $1 \\ge 0$, $1 \\ge 0$ và $1 + 1 = 2 \\le 3$."
+    },
+    "tf": {
+      "stem": "Miền nghiệm của hệ bất phương trình $x \\ge 0$, $y \\ge 0$, $x + y \\le 4$ là miền tam giác $OAB$ với $O(0; 0)$, $A(4; 0)$, $B(0; 4)$. Xét biểu thức $F(x; y) = 3x + 2y$.",
+      "aText": "Biểu thức $F(x; y)$ đạt giá trị lớn nhất tại một trong ba đỉnh $O, A, B$.",
+      "aAns": true,
+      "bText": "Giá trị lớn nhất của $F(x; y)$ trên miền tam giác $OAB$ bằng $8$.",
+      "bAns": false,
+      "explain": "a) Đúng theo định lý cực trị trên miền đa giác. b) Sai vì $F(0; 0) = 0$, $F(0; 4) = 8$, $F(4; 0) = 12$ nên giá trị lớn nhất bằng $12$."
+    },
+    "sa": {
+      "q": "Tìm giá trị lớn nhất của biểu thức $F(x; y) = 2x + 5y$ trên miền tam giác có ba đỉnh $O(0; 0)$, $A(3; 0)$ và $B(0; 2)$.",
+      "ans": "10",
+      "explain": "Tính tại các đỉnh: $F(0; 0) = 0$, $F(3; 0) = 6$, $F(0; 2) = 10$. Giá trị lớn nhất bằng $10$."
+    }
+  },
+  "10-05": {
+    "mcq": {
+      "q": "Giá trị của $\\cos 120^\\circ$ bằng:",
+      "options": [
+        "A. $-\\dfrac{1}{2}$",
+        "B. $\\dfrac{1}{2}$",
+        "C. $\\dfrac{\\sqrt{3}}{2}$",
+        "D. $-\\dfrac{\\sqrt{3}}{2}$"
+      ],
+      "ans": "A",
+      "explain": "Hai góc $120^\\circ$ và $60^\\circ$ bù nhau nên $\\cos 120^\\circ = -\\cos 60^\\circ = -\\dfrac{1}{2}$."
+    },
+    "tf": {
+      "stem": "Cho góc tù $\\alpha$ ($90^\\circ < \\alpha < 180^\\circ$) thỏa mãn $\\sin \\alpha = \\dfrac{3}{5}$.",
+      "aText": "Giá trị của $\\cos \\alpha$ bằng $\\dfrac{4}{5}$.",
+      "aAns": false,
+      "bText": "Giá trị của $\\tan \\alpha$ bằng $-\\dfrac{3}{4}$.",
+      "bAns": true,
+      "explain": "a) Sai vì $\\alpha$ là góc tù nên $\\cos \\alpha < 0$, suy ra $\\cos \\alpha = -\\sqrt{1 - \\sin^2 \\alpha} = -\\dfrac{4}{5}$. b) Đúng vì $\\tan \\alpha = \\dfrac{\\sin \\alpha}{\\cos \\alpha} = -\\dfrac{3}{4}$."
+    },
+    "sa": {
+      "q": "Tính giá trị của biểu thức $P = \\cos 40^\\circ + \\cos 140^\\circ + 2\\sin 90^\\circ$.",
+      "ans": "2",
+      "explain": "Vì $40^\\circ$ và $140^\\circ$ bù nhau nên $\\cos 140^\\circ = -\\cos 40^\\circ$, suy ra $P = 0 + 2 \\cdot 1 = 2$."
+    }
+  },
+  "10-06": {
+    "mcq": {
+      "q": "Trong tam giác $ABC$ có $BC = a$, $AC = b$, $AB = c$ và bán kính đường tròn ngoại tiếp $R$. Hệ thức nào sau đây đúng?",
+      "options": [
+        "A. $\\dfrac{a}{\\sin A} = R$",
+        "B. $\\dfrac{a}{\\sin A} = 2R$",
+        "C. $a = 2R\\cos A$",
+        "D. $\\dfrac{a}{\\cos A} = 2R$"
+      ],
+      "ans": "B",
+      "explain": "Theo định lý sin trong tam giác: $\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B} = \\dfrac{c}{\\sin C} = 2R$."
+    },
+    "tf": {
+      "stem": "Cho tam giác $ABC$ có $b = 5$, $c = 8$ và $\\widehat{A} = 60^\\circ$.",
+      "aText": "Diện tích tam giác $ABC$ bằng $10\\sqrt{3}$.",
+      "aAns": true,
+      "bText": "Theo định lý côsin, bình phương cạnh $a$ là $a^2 = 5^2 + 8^2 + 2 \\cdot 5 \\cdot 8 \\cdot \\cos 60^\\circ = 129$.",
+      "bAns": false,
+      "explain": "a) Đúng vì $S = \\dfrac{1}{2}bc\\sin A = \\dfrac{1}{2} \\cdot 5 \\cdot 8 \\cdot \\dfrac{\\sqrt{3}}{2} = 10\\sqrt{3}$. b) Sai dấu trong định lý côsin: $a^2 = b^2 + c^2 - 2bc\\cos A = 49$."
+    },
+    "sa": {
+      "q": "Cho tam giác $ABC$ có $AB = 3$, $AC = 5$ và $\\widehat{A} = 120^\\circ$. Tính độ dài cạnh $BC$.",
+      "ans": "7",
+      "explain": "Áp dụng định lý côsin: $BC^2 = 3^2 + 5^2 - 2 \\cdot 3 \\cdot 5 \\cdot \\cos 120^\\circ = 34 + 15 = 49 \\Rightarrow BC = 7$."
+    }
+  },
+  "10-07": {
+    "mcq": {
+      "q": "Hai vectơ được gọi là bằng nhau khi và chỉ khi chúng:",
+      "options": [
+        "A. Cùng phương và cùng độ dài.",
+        "B. Có giá song song và cùng độ dài.",
+        "C. Chung điểm gốc và cùng độ dài.",
+        "D. Cùng hướng và cùng độ dài."
+      ],
+      "ans": "D",
+      "explain": "Hai vectơ bằng nhau nếu chúng vừa cùng hướng vừa có độ dài bằng nhau."
+    },
+    "tf": {
+      "stem": "Cho hình bình hành $ABCD$ tâm $O$.",
+      "aText": "Hai vectơ $\\overrightarrow{AB}$ và $\\overrightarrow{DC}$ bằng nhau.",
+      "aAns": true,
+      "bText": "Hai vectơ $\\overrightarrow{AB}$ và $\\overrightarrow{CD}$ bằng nhau.",
+      "bAns": false,
+      "explain": "a) Đúng vì $\\overrightarrow{AB}$ và $\\overrightarrow{DC}$ cùng hướng và cùng độ dài. b) Sai vì $\\overrightarrow{AB}$ và $\\overrightarrow{CD}$ ngược hướng nhau (là hai vectơ đối nhau)."
+    },
+    "sa": {
+      "q": "Từ ba điểm phân biệt $A, B, C$ có thể lập được tất cả bao nhiêu vectơ khác $\\overrightarrow{0}$ có điểm đầu và điểm cuối là các điểm đã cho?",
+      "ans": "6",
+      "explain": "Có $6$ vectơ khác $\\overrightarrow{0}$ là $\\overrightarrow{AB}, \\overrightarrow{BA}, \\overrightarrow{BC}, \\overrightarrow{CB}, \\overrightarrow{AC}, \\overrightarrow{CA}$."
+    }
+  },
+  "10-08": {
+    "mcq": {
+      "q": "Với ba điểm bất kỳ $A, B, C$, đẳng thức nào sau đây đúng?",
+      "options": [
+        "A. $\\overrightarrow{AB} + \\overrightarrow{AC} = \\overrightarrow{BC}$",
+        "B. $\\overrightarrow{AB} - \\overrightarrow{BC} = \\overrightarrow{AC}$",
+        "C. $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$",
+        "D. $\\overrightarrow{AB} + \\overrightarrow{CB} = \\overrightarrow{AC}$"
+      ],
+      "ans": "C",
+      "explain": "Theo quy tắc ba điểm (cộng nối đuôi): $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$."
+    },
+    "tf": {
+      "stem": "Cho hình vuông $ABCD$ tâm $O$.",
+      "aText": "Hiệu hai vectơ chung gốc thỏa mãn $\\overrightarrow{AB} - \\overrightarrow{AD} = \\overrightarrow{BD}$.",
+      "aAns": false,
+      "bText": "Theo quy tắc hình bình hành, $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$.",
+      "bAns": true,
+      "explain": "a) Sai thứ tự điểm: quy tắc hiệu chung gốc phải đảo chiều thành $\\overrightarrow{AB} - \\overrightarrow{AD} = \\overrightarrow{DB}$. b) Đúng theo quy tắc hình bình hành."
+    },
+    "sa": {
+      "q": "Cho hình chữ nhật $ABCD$ có $AB = 3$ và $AD = 4$. Tính độ dài của vectơ $\\overrightarrow{AB} + \\overrightarrow{AD}$.",
+      "ans": "5",
+      "explain": "Ta có $|\\overrightarrow{AB} + \\overrightarrow{AD}| = |\\overrightarrow{AC}| = AC = \\sqrt{3^2 + 4^2} = 5$."
+    }
+  },
+  "10-09": {
+    "mcq": {
+      "q": "Cho điểm $I$ là trung điểm của đoạn thẳng $AB$ và điểm $M$ bất kỳ. Đẳng thức nào sau đây đúng?",
+      "options": [
+        "A. $\\overrightarrow{MA} + \\overrightarrow{MB} = 2\\overrightarrow{MI}$",
+        "B. $\\overrightarrow{MA} + \\overrightarrow{MB} = \\overrightarrow{MI}$",
+        "C. $\\overrightarrow{IA} + \\overrightarrow{IB} = 2\\overrightarrow{AB}$",
+        "D. $\\overrightarrow{MA} - \\overrightarrow{MB} = 2\\overrightarrow{MI}$"
+      ],
+      "ans": "A",
+      "explain": "Hệ thức trung điểm với điểm $M$ bất kỳ là $\\overrightarrow{MA} + \\overrightarrow{MB} = 2\\overrightarrow{MI}$."
+    },
+    "tf": {
+      "stem": "Cho tam giác $ABC$ có trọng tâm $G$ và $M$ là trung điểm của cạnh $BC$.",
+      "aText": "Ta luôn có $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\overrightarrow{0}$.",
+      "aAns": true,
+      "bText": "Đẳng thức liên hệ giữa $\\overrightarrow{AG}$ và $\\overrightarrow{MA}$ là $\\overrightarrow{AG} = \\dfrac{2}{3}\\overrightarrow{MA}$.",
+      "bAns": false,
+      "explain": "a) Đúng theo tính chất trọng tâm. b) Sai hướng vectơ vì $\\overrightarrow{AG}$ ngược hướng $\\overrightarrow{MA}$, đúng phải là $\\overrightarrow{AG} = \\dfrac{2}{3}\\overrightarrow{AM} = -\\dfrac{2}{3}\\overrightarrow{MA}$."
+    },
+    "sa": {
+      "q": "Cho vectơ $\\overrightarrow{a}$ có độ dài $|\\overrightarrow{a}| = 4$. Tính độ dài của vectơ $\\overrightarrow{b} = -3\\overrightarrow{a}$.",
+      "ans": "12",
+      "explain": "Ta có $|\\overrightarrow{b}| = |-3\\overrightarrow{a}| = |-3| \\cdot |\\overrightarrow{a}| = 3 \\cdot 4 = 12$."
+    }
+  },
+  "10-10": {
+    "mcq": {
+      "q": "Trong mặt phẳng $Oxy$, cho $\\overrightarrow{u} = 3\\overrightarrow{i} - 2\\overrightarrow{j}$. Tọa độ của vectơ $\\overrightarrow{u}$ là:",
+      "options": [
+        "A. $(3; 2)$",
+        "B. $(-2; 3)$",
+        "C. $(-3; 2)$",
+        "D. $(3; -2)$"
+      ],
+      "ans": "D",
+      "explain": "Từ $\\overrightarrow{u} = x\\overrightarrow{i} + y\\overrightarrow{j} = 3\\overrightarrow{i} - 2\\overrightarrow{j}$ suy ra $\\overrightarrow{u} = (3; -2)$."
+    },
+    "tf": {
+      "stem": "Trong mặt phẳng $Oxy$, cho hai điểm $A(1; 3)$ và $B(5; -1)$.",
+      "aText": "Vectơ $\\overrightarrow{AB}$ có tọa độ là $(-4; 4)$.",
+      "aAns": false,
+      "bText": "Trung điểm $I$ của đoạn thẳng $AB$ có tọa độ là $I(3; 1)$.",
+      "bAns": true,
+      "explain": "a) Sai vì phải lấy tọa độ điểm cuối trừ điểm đầu: $\\overrightarrow{AB} = (5 - 1; -1 - 3) = (4; -4)$. b) Đúng vì $I\\left(\\dfrac{1+5}{2}; \\dfrac{3-1}{2}\\right) = (3; 1)$."
+    },
+    "sa": {
+      "q": "Trong mặt phẳng $Oxy$, cho tam giác $ABC$ có $A(1; 2)$, $B(4; 5)$ và $C(7; -1)$. Tính tổng hoành độ và tung độ của trọng tâm $G$ của tam giác $ABC$.",
+      "ans": "6",
+      "explain": "Trọng tâm $G\\left(\\dfrac{1+4+7}{3}; \\dfrac{2+5-1}{3}\\right) = (4; 2)$, suy ra $x_G + y_G = 4 + 2 = 6$."
+    }
+  },
+  "10-11": {
+    "mcq": {
+      "q": "Trong mặt phẳng $Oxy$, cho $\\overrightarrow{a} = (2; -3)$ và $\\overrightarrow{b} = (4; 1)$. Tích vô hướng $\\overrightarrow{a} \\cdot \\overrightarrow{b}$ bằng:",
+      "options": [
+        "A. $5$",
+        "B. $11$",
+        "C. $(8; -3)$",
+        "D. $-1$"
+      ],
+      "ans": "A",
+      "explain": "Tích vô hướng của hai vectơ là một số thực: $\\overrightarrow{a} \\cdot \\overrightarrow{b} = 2 \\cdot 4 + (-3) \\cdot 1 = 5$."
+    },
+    "tf": {
+      "stem": "Cho tam giác đều $ABC$ có cạnh bằng $2$.",
+      "aText": "Tích vô hướng $\\overrightarrow{AB} \\cdot \\overrightarrow{AC}$ bằng $2$.",
+      "aAns": true,
+      "bText": "Tích vô hướng $\\overrightarrow{AB} \\cdot \\overrightarrow{BC}$ cũng bằng $2$.",
+      "bAns": false,
+      "explain": "a) Đúng vì $\\overrightarrow{AB}, \\overrightarrow{AC}$ chung gốc $A$ tạo góc $60^\\circ$, tích bằng $2 \\cdot 2 \\cdot \\cos 60^\\circ = 2$. b) Sai vì góc giữa $\\overrightarrow{AB}$ và $\\overrightarrow{BC}$ là góc bù $120^\\circ$, nên tích bằng $-2$."
+    },
+    "sa": {
+      "q": "Trong mặt phẳng $Oxy$, tìm giá trị của $m$ để hai vectơ $\\overrightarrow{u} = (3; -2)$ và $\\overrightarrow{v} = (4; m)$ vuông góc với nhau.",
+      "ans": "6",
+      "explain": "Hai vectơ vuông góc khi $\\overrightarrow{u} \\cdot \\overrightarrow{v} = 0 \\Leftrightarrow 3 \\cdot 4 - 2m = 0 \\Leftrightarrow m = 6$."
+    }
+  },
+  "10-12": {
+    "mcq": {
+      "q": "Biết $\\sqrt{2} \\approx 1{,}4142135...$ Giá trị gần đúng của $\\sqrt{2}$ khi làm tròn đến hàng phần trăm là:",
+      "options": [
+        "A. $1{,}4$",
+        "B. $1{,}41$",
+        "C. $1{,}42$",
+        "D. $1{,}414$"
+      ],
+      "ans": "B",
+      "explain": "Chữ số hàng phần trăm là $1$, chữ số ngay sau nó là $4 < 5$ nên làm tròn thành $1{,}41$."
+    },
+    "tf": {
+      "stem": "Cho số đúng $\\overline{a}$ được viết dưới dạng $\\overline{a} = 345{,}67 \\pm 0{,}2$.",
+      "aText": "Độ chính xác của số gần đúng $a = 345{,}67$ là $d = 0{,}2$.",
+      "aAns": true,
+      "bText": "Số quy tròn của $a = 345{,}67$ với độ chính xác $d = 0{,}2$ là $345{,}7$.",
+      "bAns": false,
+      "explain": "a) Đúng theo ký hiệu $\\overline{a} = a \\pm d$. b) Sai vì $d = 0{,}2$ có chữ số khác $0$ đầu tiên ở hàng phần mười nên phải quy tròn $a$ đến hàng đơn vị, được $346$."
+    },
+    "sa": {
+      "q": "Quy tròn số gần đúng $a = 2864$ với độ chính xác $d = 30$ ta được số nào?",
+      "ans": "2900",
+      "explain": "Vì $d = 30$ ở hàng chục nên ta quy tròn $a = 2864$ đến hàng trăm, được $2900$."
+    }
+  },
+  "10-13": {
+    "mcq": {
+      "q": "Cho mẫu số liệu điểm kiểm tra: $6;\\ 7;\\ 8;\\ 8;\\ 9;\\ 8;\\ 10$. Mốt ($M_o$) của mẫu số liệu này là:",
+      "options": [
+        "A. $7$",
+        "B. $9$",
+        "C. $8$",
+        "D. $10$"
+      ],
+      "ans": "C",
+      "explain": "Giá trị $8$ có tần số lớn nhất ($3$ lần) nên mốt là $M_o = 8$."
+    },
+    "tf": {
+      "stem": "Cho mẫu số liệu gồm $5$ giá trị: $2;\\ 10;\\ 4;\\ 8;\\ 6$.",
+      "aText": "Trung vị của mẫu số liệu trên là $M_e = 4$.",
+      "aAns": false,
+      "bText": "Số trung bình cộng của mẫu số liệu là $\\overline{x} = 6$.",
+      "bAns": true,
+      "explain": "a) Sai vì phải sắp xếp mẫu theo thứ tự không giảm ($2;\\ 4;\\ 6;\\ 8;\\ 10$) trước, trung vị đúng là $M_e = 6$. b) Đúng vì $\\overline{x} = \\dfrac{2 + 10 + 4 + 8 + 6}{5} = 6$."
+    },
+    "sa": {
+      "q": "Tìm trung vị $M_e$ của mẫu số liệu gồm $4$ giá trị đã sắp xếp: $1;\\ 2;\\ 3;\\ 8$ (viết kết quả dưới dạng số thập phân).",
+      "ans": "2,5",
+      "explain": "Mẫu có $4$ số liệu đã sắp xếp nên trung vị là trung bình cộng hai số chính giữa: $M_e = \\dfrac{2 + 3}{2} = 2{,}5$."
+    }
+  },
+  "10-14": {
+    "mcq": {
+      "q": "Khoảng biến thiên $R$ của mẫu số liệu $4;\\ 12;\\ 7;\\ 19;\\ 5$ bằng:",
+      "options": [
+        "A. $12$",
+        "B. $19$",
+        "C. $8$",
+        "D. $15$"
+      ],
+      "ans": "D",
+      "explain": "Khoảng biến thiên $R = x_{\\max} - x_{\\min} = 19 - 4 = 15$."
+    },
+    "tf": {
+      "stem": "Hai xạ thủ A và B có điểm bắn trung bình bằng nhau. Phương sai điểm bắn của A là $s_A^2 = 4$, của B là $s_B^2 = 9$.",
+      "aText": "Độ lệch chuẩn điểm bắn của xạ thủ A là $s_A = 2$.",
+      "aAns": true,
+      "bText": "Xạ thủ B có phong độ bắn ổn định hơn xạ thủ A vì $s_B^2 > s_A^2$.",
+      "bAns": false,
+      "explain": "a) Đúng vì $s_A = \\sqrt{4} = 2$. b) Sai vì phương sai và độ lệch chuẩn càng nhỏ thì số liệu càng ít phân tán, nên A bắn ổn định hơn B."
+    },
+    "sa": {
+      "q": "Tính phương sai $s^2$ của mẫu số liệu gồm $4$ số: $2;\\ 4;\\ 6;\\ 8$.",
+      "ans": "5",
+      "explain": "Số trung bình $\\overline{x} = 5$, suy ra $s^2 = \\dfrac{(2-5)^2 + (4-5)^2 + (6-5)^2 + (8-5)^2}{4} = \\dfrac{20}{4} = 5$."
+    }
+  },
+  "10-15": {
+    "mcq": {
+      "q": "Tập xác định của hàm số $y = \\dfrac{1}{x - 3}$ là:",
+      "options": [
+        "A. $\\mathbb{R} \\setminus \\{3\\}$",
+        "B. $\\mathbb{R}$",
+        "C. $(3; +\\infty)$",
+        "D. $[3; +\\infty)$"
+      ],
+      "ans": "A",
+      "explain": "Hàm số xác định khi mẫu số $x - 3 \\neq 0 \\Leftrightarrow x \\neq 3$, vậy $D = \\mathbb{R} \\setminus \\{3\\}$."
+    },
+    "tf": {
+      "stem": "Cho hàm số $y = f(x) = \\sqrt{x - 2}$.",
+      "aText": "Tập xác định của hàm số là khoảng $(2; +\\infty)$.",
+      "aAns": false,
+      "bText": "Giá trị của hàm số tại $x = 6$ là $f(6) = 2$.",
+      "bAns": true,
+      "explain": "a) Sai vì căn bậc hai trên tử xác định khi $x - 2 \\ge 0 \\Leftrightarrow x \\ge 2$, tập xác định đúng là nửa khoảng $[2; +\\infty)$. b) Đúng vì $f(6) = \\sqrt{6 - 2} = 2$."
+    },
+    "sa": {
+      "q": "Cho hàm số $f(x) = 2x^2 - 3x + 1$. Tính giá trị $f(-2)$.",
+      "ans": "15",
+      "explain": "Thay $x = -2$ vào hàm số: $f(-2) = 2 \\cdot (-2)^2 - 3 \\cdot (-2) + 1 = 8 + 6 + 1 = 15$."
+    }
+  },
+  "10-16": {
+    "mcq": {
+      "q": "Trục đối xứng của đồ thị hàm số bậc hai $y = x^2 - 4x + 3$ là đường thẳng:",
+      "options": [
+        "A. $x = -2$",
+        "B. $x = 2$",
+        "C. $x = 4$",
+        "D. $y = 2$"
+      ],
+      "ans": "B",
+      "explain": "Trục đối xứng của parabol có phương trình $x = -\\dfrac{b}{2a} = -\\dfrac{-4}{2 \\cdot 1} = 2$."
+    },
+    "tf": {
+      "stem": "Cho hàm số bậc hai $y = -x^2 + 4x - 1$ có đồ thị là parabol $(P)$.",
+      "aText": "Đỉnh của parabol $(P)$ có tọa độ là $I(2; 3)$.",
+      "aAns": true,
+      "bText": "Hàm số đồng biến trên khoảng $(2; +\\infty)$.",
+      "bAns": false,
+      "explain": "a) Đúng vì $x_I = -\\dfrac{4}{2(-1)} = 2$ và $y_I = -2^2 + 4 \\cdot 2 - 1 = 3$. b) Sai vì hệ số $a = -1 < 0$ (bề lõm quay xuống) nên hàm số nghịch biến trên $(2; +\\infty)$."
+    },
+    "sa": {
+      "q": "Tìm tung độ đỉnh của parabol $(P): y = x^2 - 4x + 1$.",
+      "ans": "-3",
+      "explain": "Hoành độ đỉnh $x_I = -\\dfrac{-4}{2 \\cdot 1} = 2$, suy ra tung độ đỉnh $y_I = 2^2 - 4 \\cdot 2 + 1 = -3$."
+    }
+  },
+  "10-17": {
+    "mcq": {
+      "q": "Tập nghiệm của bất phương trình $x^2 - 5x + 6 < 0$ là:",
+      "options": [
+        "A. $[2; 3]$",
+        "B. $(-\\infty; 2) \\cup (3; +\\infty)$",
+        "C. $(2; 3)$",
+        "D. $(-3; -2)$"
+      ],
+      "ans": "C",
+      "explain": "Tam thức có hai nghiệm $2;\\ 3$ và $a = 1 > 0$, áp dụng quy tắc \"trong trái ngoài cùng\" được $x \\in (2; 3)$."
+    },
+    "tf": {
+      "stem": "Cho tam thức bậc hai $f(x) = -x^2 + 4x - 4$.",
+      "aText": "Tam thức $f(x)$ có $\\Delta = 0$ và $a = -1 < 0$ nên $f(x) \\le 0$ với mọi $x \\in \\mathbb{R}$.",
+      "aAns": true,
+      "bText": "Bất phương trình $f(x) \\ge 0$ vô nghiệm.",
+      "bAns": false,
+      "explain": "a) Đúng vì $f(x) = -(x - 2)^2 \\le 0$ với mọi $x \\in \\mathbb{R}$. b) Sai vì tại $x = 2$ ta có $f(2) = 0$ vẫn thỏa mãn $f(x) \\ge 0$, nên bất phương trình có nghiệm duy nhất $x = 2$."
+    },
+    "sa": {
+      "q": "Có bao nhiêu giá trị nguyên của $x$ nghiệm đúng bất phương trình $x^2 - 4x - 5 \\le 0$?",
+      "ans": "7",
+      "explain": "Giải $x^2 - 4x - 5 \\le 0 \\Leftrightarrow -1 \\le x \\le 5$, có $7$ giá trị nguyên là $\\{-1; 0; 1; 2; 3; 4; 5\\}$."
+    }
+  },
+  "10-18": {
+    "mcq": {
+      "q": "Nghiệm của phương trình $\\sqrt{x + 3} = 2$ là:",
+      "options": [
+        "A. $x = -1$",
+        "B. $x = 7$",
+        "C. $x = 4$",
+        "D. $x = 1$"
+      ],
+      "ans": "D",
+      "explain": "Bình phương hai vế được $x + 3 = 4 \\Leftrightarrow x = 1$; thử lại $\\sqrt{1 + 3} = 2$ (thỏa mãn)."
+    },
+    "tf": {
+      "stem": "Cho phương trình chứa căn $\\sqrt{2x^2 - 3x + 1} = x - 1$.",
+      "aText": "Bình phương hai vế của phương trình ta được phương trình hệ quả $x^2 - x = 0$.",
+      "aAns": true,
+      "bText": "Phương trình đã cho có hai nghiệm phân biệt là $x = 0$ và $x = 1$.",
+      "bAns": false,
+      "explain": "a) Đúng vì $2x^2 - 3x + 1 = (x - 1)^2 \\Leftrightarrow x^2 - x = 0$. b) Sai vì thử lại $x = 0$ làm vế phải bằng $-1 < 0$ (loại), phương trình chỉ có nghiệm duy nhất $x = 1$."
+    },
+    "sa": {
+      "q": "Tính tổng các nghiệm của phương trình $\\sqrt{2x^2 - 5x + 6} = x$.",
+      "ans": "5",
+      "explain": "Với $x \\ge 0$, bình phương hai vế được $x^2 - 5x + 6 = 0 \\Leftrightarrow x = 2$ hoặc $x = 3$ (đều thỏa mãn). Tổng các nghiệm bằng $2 + 3 = 5$."
+    }
+  },
+  "10-19": {
+    "mcq": {
+      "q": "Trong mặt phẳng $Oxy$, một vectơ pháp tuyến của đường thẳng $\\Delta: 2x - 3y + 5 = 0$ là:",
+      "options": [
+        "A. $\\overrightarrow{n} = (2; -3)$",
+        "B. $\\overrightarrow{n} = (2; 3)$",
+        "C. $\\overrightarrow{n} = (3; 2)$",
+        "D. $\\overrightarrow{n} = (-3; 2)$"
+      ],
+      "ans": "A",
+      "explain": "Đường thẳng $ax + by + c = 0$ nhận $\\overrightarrow{n} = (a; b) = (2; -3)$ làm một vectơ pháp tuyến."
+    },
+    "tf": {
+      "stem": "Trong mặt phẳng $Oxy$, cho đường thẳng $d$ có phương trình tham số $x = 1 + 2t$ và $y = -3 + t$ ($t \\in \\mathbb{R}$).",
+      "aText": "Phương trình tổng quát của đường thẳng $d$ là $2x + y + 1 = 0$.",
+      "aAns": false,
+      "bText": "Điểm $M(1; -3)$ thuộc đường thẳng $d$ và $\\overrightarrow{u} = (2; 1)$ là một vectơ chỉ phương của $d$.",
+      "bAns": true,
+      "explain": "a) Sai vì từ $\\overrightarrow{u} = (2; 1)$ phải đổi sang vectơ pháp tuyến $\\overrightarrow{n} = (1; -2)$, phương trình tổng quát đúng là $x - 2y - 7 = 0$. b) Đúng khi cho $t = 0$ và đọc hệ số của $t$."
+    },
+    "sa": {
+      "q": "Đường thẳng $d$ đi qua hai điểm $A(2; 0)$ và $B(0; 4)$ có phương trình đoạn chắn dạng $\\dfrac{x}{a} + \\dfrac{y}{b} = 1$. Tính giá trị $a + b$.",
+      "ans": "6",
+      "explain": "Phương trình đoạn chắn qua $A(2; 0)$ và $B(0; 4)$ là $\\dfrac{x}{2} + \\dfrac{y}{4} = 1$, suy ra $a = 2, b = 4$ nên $a + b = 6$."
+    }
+  },
+  "10-20": {
+    "mcq": {
+      "q": "Trong mặt phẳng $Oxy$, hai đường thẳng $d_1: 2x - y + 1 = 0$ và $d_2: 4x - 2y + 2 = 0$ có vị trí tương đối là:",
+      "options": [
+        "A. Cắt nhau.",
+        "B. Song song.",
+        "C. Trùng nhau.",
+        "D. Vuông góc."
+      ],
+      "ans": "C",
+      "explain": "Vì $\\dfrac{2}{4} = \\dfrac{-1}{-2} = \\dfrac{1}{2}$ nên hai phương trình tương đương, suy ra $d_1$ và $d_2$ trùng nhau."
+    },
+    "tf": {
+      "stem": "Trong mặt phẳng $Oxy$, cho hai đường thẳng $\\Delta_1: x - y + 2 = 0$ và $\\Delta_2: y - 3 = 0$.",
+      "aText": "Giao điểm của $\\Delta_1$ và $\\Delta_2$ là điểm $M(1; 3)$.",
+      "aAns": true,
+      "bText": "Góc giữa hai đường thẳng $\\Delta_1$ và $\\Delta_2$ bằng $135^\\circ$.",
+      "bAns": false,
+      "explain": "a) Đúng vì thay $y = 3$ vào $\\Delta_1$ được $x = 1$. b) Sai vì góc giữa hai đường thẳng luôn không vượt quá $90^\\circ$, tính theo công thức côsin có trị tuyệt đối được góc bằng $45^\\circ$."
+    },
+    "sa": {
+      "q": "Trong mặt phẳng $Oxy$, tính khoảng cách từ điểm $M(2; -1)$ đến đường thẳng $\\Delta: 3x + 4y + 8 = 0$.",
+      "ans": "2",
+      "explain": "Ta có $d(M, \\Delta) = \\dfrac{|3 \\cdot 2 + 4 \\cdot (-1) + 8|}{\\sqrt{3^2 + 4^2}} = \\dfrac{10}{5} = 2$."
+    }
+  },
+  "10-21": {
+    "mcq": {
+      "q": "Trong mặt phẳng $Oxy$, đường tròn $(C): (x - 2)^2 + (y + 3)^2 = 16$ có tâm $I$ và bán kính $R$ là:",
+      "options": [
+        "A. $I(-2; 3),\\ R = 4$",
+        "B. $I(2; -3),\\ R = 4$",
+        "C. $I(2; -3),\\ R = 16$",
+        "D. $I(-2; 3),\\ R = 16$"
+      ],
+      "ans": "B",
+      "explain": "Đối chiếu dạng $(x - a)^2 + (y - b)^2 = R^2$ ta được tâm $I(2; -3)$ và bán kính $R = \\sqrt{16} = 4$."
+    },
+    "tf": {
+      "stem": "Trong mặt phẳng $Oxy$, xét hai phương trình $(C_1): x^2 + y^2 - 4x + 2y - 4 = 0$ và $(C_2): x^2 + y^2 - 2x + 2y + 5 = 0$.",
+      "aText": "Phương trình $(C_1)$ là phương trình đường tròn tâm $I(2; -1)$, bán kính $R = 3$.",
+      "aAns": true,
+      "bText": "Phương trình $(C_2)$ cũng là phương trình của một đường tròn.",
+      "bAns": false,
+      "explain": "a) Đúng vì $(C_1)$ có $a = 2, b = -1, c = -4$ nên $R = \\sqrt{2^2 + (-1)^2 - (-4)} = 3$. b) Sai vì ở $(C_2)$ có $a^2 + b^2 - c = 1 + 1 - 5 = -3 < 0$."
+    },
+    "sa": {
+      "q": "Trong mặt phẳng $Oxy$, tiếp tuyến của đường tròn $(C): (x - 1)^2 + (y - 2)^2 = 10$ tại điểm $M(4; 3)$ có phương trình dạng $3x + by - 15 = 0$. Tìm $b$.",
+      "ans": "1",
+      "explain": "Tâm $I(1; 2) \\Rightarrow \\overrightarrow{IM} = (3; 1)$ là vectơ pháp tuyến của tiếp tuyến: $3(x - 4) + 1(y - 3) = 0 \\Leftrightarrow 3x + y - 15 = 0$, suy ra $b = 1$."
+    }
+  },
+  "10-22": {
+    "mcq": {
+      "q": "Trong mặt phẳng $Oxy$, độ dài trục lớn của elip $(E): \\dfrac{x^2}{25} + \\dfrac{y^2}{9} = 1$ bằng:",
+      "options": [
+        "A. $5$",
+        "B. $25$",
+        "C. $6$",
+        "D. $10$"
+      ],
+      "ans": "D",
+      "explain": "Từ $a^2 = 25 \\Rightarrow a = 5$, độ dài trục lớn của elip là $2a = 10$."
+    },
+    "tf": {
+      "stem": "Trong mặt phẳng $Oxy$, cho hypebol $(H): \\dfrac{x^2}{16} - \\dfrac{y^2}{9} = 1$ và parabol $(P): y^2 = 8x$.",
+      "aText": "Parabol $(P): y^2 = 8x$ có tiêu điểm là $F(4; 0)$.",
+      "aAns": false,
+      "bText": "Hypebol $(H)$ có tiêu cự bằng $10$.",
+      "bAns": true,
+      "explain": "a) Sai vì từ $2p = 8 \\Rightarrow p = 4$, tiêu điểm của parabol là $F\\left(\\dfrac{p}{2}; 0\\right) = F(2; 0)$. b) Đúng vì ở hypebol $c^2 = a^2 + b^2 = 16 + 9 = 25 \\Rightarrow c = 5$, tiêu cự $2c = 10$."
+    },
+    "sa": {
+      "q": "Tính tiêu cự của elip $(E): \\dfrac{x^2}{13} + \\dfrac{y^2}{4} = 1$.",
+      "ans": "6",
+      "explain": "Ở elip ta có $c^2 = a^2 - b^2 = 13 - 4 = 9 \\Rightarrow c = 3$, suy ra tiêu cự là $2c = 6$."
+    }
+  },
+  "10-23": {
+    "mcq": {
+      "q": "Trên bàn có $5$ cây bút xanh khác nhau và $4$ cây bút đen khác nhau. Số cách chọn ra $1$ cây bút bất kỳ là:",
+      "options": [
+        "A. $9$",
+        "B. $20$",
+        "C. $5$",
+        "D. $4$"
+      ],
+      "ans": "A",
+      "explain": "Chọn $1$ cây bút theo hai phương án độc lập nên áp dụng quy tắc cộng: $5 + 4 = 9$ cách."
+    },
+    "tf": {
+      "stem": "Cho tập hợp các chữ số $A = \\{0; 1; 2; 3; 4\\}$.",
+      "aText": "Từ tập $A$ lập được $20$ số tự nhiên có $2$ chữ số (không nhất thiết khác nhau).",
+      "aAns": true,
+      "bText": "Từ tập $A$ lập được $20$ số tự nhiên có $2$ chữ số đôi một khác nhau.",
+      "bAns": false,
+      "explain": "a) Đúng vì hàng chục ($a \\neq 0$) có $4$ cách, hàng đơn vị có $5$ cách nên có $4 \\cdot 5 = 20$ số. b) Sai vì hàng chục có $4$ cách ($a \\neq 0$), hàng đơn vị còn $4$ cách ($b \\neq a$), chỉ có $4 \\cdot 4 = 16$ số."
+    },
+    "sa": {
+      "q": "Bạn Nam có $3$ chiếc áo sơ mi khác nhau và $4$ chiếc quần âu khác nhau. Hỏi Nam có bao nhiêu cách chọn một bộ trang phục gồm $1$ áo sơ mi và $1$ quần âu?",
+      "ans": "12",
+      "explain": "Áp dụng quy tắc nhân cho hai công đoạn liên tiếp: $3 \\cdot 4 = 12$ cách."
+    }
+  },
+  "10-24": {
+    "mcq": {
+      "q": "Số cách xếp $4$ học sinh thành một hàng dọc là:",
+      "options": [
+        "A. $4$",
+        "B. $16$",
+        "C. $24$",
+        "D. $12$"
+      ],
+      "ans": "C",
+      "explain": "Mỗi cách xếp $4$ học sinh vào $4$ vị trí là một hoán vị: $P_4 = 4! = 24$ cách."
+    },
+    "tf": {
+      "stem": "Một tổ học tập gồm $10$ học sinh.",
+      "aText": "Số cách chọn ra $2$ học sinh bất kỳ từ tổ đi trực nhật là $C_{10}^2 = 45$ cách.",
+      "aAns": true,
+      "bText": "Số cách chọn ra $2$ học sinh từ tổ để một bạn làm Tổ trưởng và một bạn làm Tổ phó cũng là $45$ cách.",
+      "bAns": false,
+      "explain": "a) Đúng vì hai bạn trực nhật không phân biệt vai trò nên dùng tổ hợp $C_{10}^2 = 45$. b) Sai vì Tổ trưởng và Tổ phó khác vai trò (có thứ tự), phải dùng chỉnh hợp $A_{10}^2 = 90$ cách."
+    },
+    "sa": {
+      "q": "Một giải bóng đá có $6$ đội tham gia thi đấu vòng tròn một lượt (hai đội bất kỳ gặp nhau đúng $1$ trận). Hỏi giải đấu có tất cả bao nhiêu trận?",
+      "ans": "15",
+      "explain": "Cứ $2$ đội tạo thành $1$ trận đấu nên tổng số trận là $C_6^2 = \\dfrac{6 \\cdot 5}{2} = 15$ trận."
+    }
+  },
+  "10-25": {
+    "mcq": {
+      "q": "Khai triển nhị thức Newton $(x + 1)^4$ có tất cả bao nhiêu số hạng?",
+      "options": [
+        "A. $4$",
+        "B. $5$",
+        "C. $6$",
+        "D. $16$"
+      ],
+      "ans": "B",
+      "explain": "Khai triển $(a + b)^n$ có $n + 1$ số hạng, với $n = 4$ thì có $4 + 1 = 5$ số hạng."
+    },
+    "tf": {
+      "stem": "Xét khai triển nhị thức Newton của $(x - 2)^4$.",
+      "aText": "Hệ số của $x^3$ trong khai triển là $8$.",
+      "aAns": false,
+      "bText": "Số hạng không chứa $x$ trong khai triển là $16$.",
+      "bAns": true,
+      "explain": "a) Sai vì quên dấu âm: số hạng chứa $x^3$ là $C_4^1 x^3 (-2)^1 = -8x^3$, nên hệ số là $-8$. b) Đúng vì số hạng tự do là $C_4^4 (-2)^4 = 16$."
+    },
+    "sa": {
+      "q": "Tìm hệ số của $x^3$ trong khai triển nhị thức Newton $(x + 2)^5$.",
+      "ans": "40",
+      "explain": "Số hạng chứa $x^3$ là $C_5^2 x^3 \\cdot 2^2 = 10 \\cdot 4 x^3 = 40x^3$, vậy hệ số của $x^3$ bằng $40$."
+    }
+  },
+  "10-26": {
+    "mcq": {
+      "q": "Gieo ngẫu nhiên một con xúc xắc cân đối và đồng chất một lần. Số phần tử của không gian mẫu $n(\\Omega)$ là:",
+      "options": [
+        "A. $1$",
+        "B. $2$",
+        "C. $12$",
+        "D. $6$"
+      ],
+      "ans": "D",
+      "explain": "Không gian mẫu $\\Omega = \\{1; 2; 3; 4; 5; 6\\}$ gồm $6$ kết quả đồng khả năng."
+    },
+    "tf": {
+      "stem": "Một hộp có $3$ quả cầu đỏ và $2$ quả cầu xanh cùng kích thước, khối lượng. Lấy ngẫu nhiên đồng thời $2$ quả cầu từ hộp. Xét biến cố $A$: \"Hai quả cầu lấy ra cùng màu đỏ\".",
+      "aText": "Xác suất của biến cố $A$ là $P(A) = \\dfrac{3}{10}$.",
+      "aAns": true,
+      "bText": "Biến cố đối $\\overline{A}$ là biến cố \"Hai quả cầu lấy ra cùng màu xanh\".",
+      "bAns": false,
+      "explain": "a) Đúng vì $n(\\Omega) = C_5^2 = 10$ và $n(A) = C_3^2 = 3$. b) Sai vì phủ định của \"cả $2$ quả đều đỏ\" là \"có ít nhất $1$ quả màu xanh\" (gồm $2$ xanh hoặc $1$ đỏ $1$ xanh)."
+    },
+    "sa": {
+      "q": "Chọn ngẫu nhiên $1$ số từ tập hợp các số tự nhiên từ $1$ đến $20$. Tính xác suất chọn được số chia hết cho $5$ (viết kết quả dưới dạng số thập phân).",
+      "ans": "0,2",
+      "explain": "Có $4$ số chia hết cho $5$ là $\\{5; 10; 15; 20\\}$ trong $20$ số, nên xác suất là $\\dfrac{4}{20} = 0{,}2$."
+    }
+  },
+  "10-27": {
+    "mcq": {
+      "q": "Gieo đồng thời hai con xúc xắc cân đối và đồng chất. Số phần tử của không gian mẫu $n(\\Omega)$ là:",
+      "options": [
+        "A. $12$",
+        "B. $21$",
+        "C. $36$",
+        "D. $6$"
+      ],
+      "ans": "C",
+      "explain": "Mỗi con xúc xắc có $6$ khả năng độc lập nên $n(\\Omega) = 6 \\cdot 6 = 36$."
+    },
+    "tf": {
+      "stem": "Gieo đồng thời hai con xúc xắc cân đối và đồng chất.",
+      "aText": "Xác suất để cả hai con xúc xắc xuất hiện cùng số chấm là $\\dfrac{1}{6}$.",
+      "aAns": true,
+      "bText": "Xác suất để tổng số chấm trên hai con xúc xắc bằng $3$ là $\\dfrac{1}{36}$.",
+      "bAns": false,
+      "explain": "a) Đúng vì có $6$ kết quả $(1; 1),\\dots, (6; 6)$ trên $36$ kết quả. b) Sai vì phải phân biệt $(1; 2)$ và $(2; 1)$ là $2$ kết quả đồng khả năng, nên xác suất đúng là $\\dfrac{2}{36} = \\dfrac{1}{18}$."
+    },
+    "sa": {
+      "q": "Tung một đồng xu cân đối và đồng chất $2$ lần liên tiếp. Tính xác suất để xuất hiện ít nhất một mặt sấp (viết kết quả dưới dạng số thập phân).",
+      "ans": "0,75",
+      "explain": "Biến cố đối \"cả $2$ lần đều ngửa\" chỉ có $1$ kết quả $(N; N)$ trên $4$ kết quả, nên $P = 1 - \\dfrac{1}{4} = 0{,}75$."
+    }
+  },
+  "11-01": {
+    "mcq": {
+      "q": "Góc lượng giác có số đo $\\frac{\\pi}{3}\\text{ rad}$ đổi sang đơn vị độ bằng:",
+      "options": [
+        "A. $30^\\circ$",
+        "B. $45^\\circ$",
+        "C. $60^\\circ$",
+        "D. $120^\\circ$"
+      ],
+      "ans": "C",
+      "explain": "Ta có $\\frac{\\pi}{3}\\text{ rad} = \\left(\\frac{180}{\\pi} \\cdot \\frac{\\pi}{3}\\right)^\\circ = 60^\\circ$."
+    },
+    "tf": {
+      "stem": "Cho góc lượng giác $\\alpha$ thỏa mãn $\\sin\\alpha = \\frac{3}{5}$ và $\\frac{\\pi}{2} < \\alpha < \\pi$.",
+      "aText": "Điểm biểu diễn của góc $\\alpha$ trên đường tròn lượng giác thuộc góc phần tư thứ II.",
+      "aAns": true,
+      "bText": "Giá trị của $\\cos\\alpha$ bằng $\\frac{4}{5}$.",
+      "bAns": false,
+      "explain": "a) Đúng vì $\\frac{\\pi}{2} < \\alpha < \\pi$ thuộc góc phần tư thứ II. b) Sai vì ở góc phần tư thứ II có $\\cos\\alpha < 0$, nên $\\cos\\alpha = -\\sqrt{1 - \\sin^2\\alpha} = -\\frac{4}{5}$."
+    },
+    "sa": {
+      "q": "Trên đường tròn bán kính $R = 6\\text{ cm}$, cung tròn có số đo $0{,}5\\text{ rad}$ có độ dài bằng bao nhiêu centimét?",
+      "ans": "3",
+      "explain": "Áp dụng công thức độ dài cung tròn: $l = R\\alpha = 6 \\cdot 0{,}5 = 3\\text{ (cm)}$."
+    }
+  },
+  "11-02": {
+    "mcq": {
+      "q": "Với mọi góc lượng giác $a$, công thức nhân đôi nào sau đây đúng?",
+      "options": [
+        "A. $\\sin 2a = 2\\sin a \\cos a$",
+        "B. $\\sin 2a = \\sin a \\cos a$",
+        "C. $\\cos 2a = 2\\sin^2 a - 1$",
+        "D. $\\cos 2a = \\cos^2 a + \\sin^2 a$"
+      ],
+      "ans": "A",
+      "explain": "Theo công thức nhân đôi lượng giác, ta luôn có $\\sin 2a = 2\\sin a \\cos a$."
+    },
+    "tf": {
+      "stem": "Xét các đẳng thức biến đổi lượng giác với hai góc lượng giác $a, b$ bất kì:",
+      "aText": "$\\cos(a + b) = \\cos a \\cos b - \\sin a \\sin b$.",
+      "aAns": true,
+      "bText": "$\\cos a - \\cos b = 2\\sin\\frac{a+b}{2}\\sin\\frac{a-b}{2}$.",
+      "bAns": false,
+      "explain": "a) Đúng theo công thức cộng của côsin. b) Sai vì thiếu dấu trừ phía trước: $\\cos a - \\cos b = -2\\sin\\frac{a+b}{2}\\sin\\frac{a-b}{2}$."
+    },
+    "sa": {
+      "q": "Cho góc lượng giác $a$ thỏa mãn $\\sin a = \\frac{1}{2}$. Tính giá trị của $\\cos 2a$ (viết kết quả dưới dạng số thập phân).",
+      "ans": "0,5",
+      "explain": "Ta có $\\cos 2a = 1 - 2\\sin^2 a = 1 - 2 \\cdot \\left(\\frac{1}{2}\\right)^2 = 1 - 0{,}5 = 0{,}5$."
+    }
+  },
+  "11-03": {
+    "mcq": {
+      "q": "Trong bốn hàm số lượng giác cơ bản dưới đây, hàm số nào là hàm số chẵn?",
+      "options": [
+        "A. $y = \\sin x$",
+        "B. $y = \\cos x$",
+        "C. $y = \\tan x$",
+        "D. $y = \\cot x$"
+      ],
+      "ans": "B",
+      "explain": "Hàm số $y = \\cos x$ có tập xác định $\\mathbb{R}$ đối xứng và $\\cos(-x) = \\cos x$ với mọi $x \\in \\mathbb{R}$ nên là hàm số chẵn."
+    },
+    "tf": {
+      "stem": "Cho hàm số $y = \\tan x$ có tập xác định $D = \\mathbb{R}\\setminus\\left\\{\\frac{\\pi}{2} + k\\pi \\mid k \\in \\mathbb{Z}\\right\\}$.",
+      "aText": "Hàm số $y = \\tan x$ là hàm số tuần hoàn với chu kì $T = \\pi$.",
+      "aAns": true,
+      "bText": "Hàm số $y = \\tan x$ đồng biến trên toàn bộ tập xác định $D$.",
+      "bAns": false,
+      "explain": "a) Đúng vì $\\tan(x + \\pi) = \\tan x$ ($\\forall x \\in D$) với chu kì nhỏ nhất $T = \\pi$. b) Sai vì hàm số chỉ đồng biến trên từng khoảng $\\left(-\\frac{\\pi}{2} + k\\pi; \\frac{\\pi}{2} + k\\pi\\right)$, không đồng biến trên toàn tập $D$."
+    },
+    "sa": {
+      "q": "Tìm giá trị lớn nhất của hàm số $y = 3 - 2\\sin x$ trên $\\mathbb{R}$.",
+      "ans": "5",
+      "explain": "Vì $-1 \\le \\sin x \\le 1$ nên $1 \\le 3 - 2\\sin x \\le 5$; giá trị lớn nhất bằng $5$ đạt được khi $\\sin x = -1$."
+    }
+  },
+  "11-04": {
+    "mcq": {
+      "q": "Tập nghiệm của phương trình $\\cos x = \\frac{1}{2}$ là:",
+      "options": [
+        "A. $S = \\left\\{\\frac{\\pi}{3} + k\\pi \\mid k \\in \\mathbb{Z}\\right\\}$",
+        "B. $S = \\left\\{\\pm\\frac{\\pi}{6} + k2\\pi \\mid k \\in \\mathbb{Z}\\right\\}$",
+        "C. $S = \\left\\{\\frac{\\pi}{3} + k2\\pi; \\frac{2\\pi}{3} + k2\\pi \\mid k \\in \\mathbb{Z}\\right\\}$",
+        "D. $S = \\left\\{\\pm\\frac{\\pi}{3} + k2\\pi \\mid k \\in \\mathbb{Z}\\right\\}$"
+      ],
+      "ans": "D",
+      "explain": "Vì $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$ nên $\\cos x = \\cos\\frac{\\pi}{3} \\Leftrightarrow x = \\pm\\frac{\\pi}{3} + k2\\pi$ ($k \\in \\mathbb{Z}$)."
+    },
+    "tf": {
+      "stem": "Xét tập nghiệm của các phương trình lượng giác cơ bản:",
+      "aText": "Phương trình $\\sin x = 1$ có nghiệm là $x = \\frac{\\pi}{2} + k\\pi$ ($k \\in \\mathbb{Z}$).",
+      "aAns": false,
+      "bText": "Phương trình $\\tan x = 2025$ có vô số nghiệm thực.",
+      "bAns": true,
+      "explain": "a) Sai vì trường hợp đặc biệt $\\sin x = 1 \\Leftrightarrow x = \\frac{\\pi}{2} + k2\\pi$ ($k \\in \\mathbb{Z}$), không phải đuôi $+k\\pi$. b) Đúng vì tập giá trị của $\\tan x$ là $\\mathbb{R}$ nên phương trình $\\tan x = m$ luôn có vô số nghiệm với mọi $m \\in \\mathbb{R}$."
+    },
+    "sa": {
+      "q": "Phương trình $\\sin x = 0$ có bao nhiêu nghiệm thuộc đoạn $[0; 2\\pi]$?",
+      "ans": "3",
+      "explain": "Ta có $\\sin x = 0 \\Leftrightarrow x = k\\pi$ ($k \\in \\mathbb{Z}$); trên đoạn $[0; 2\\pi]$ có $3$ nghiệm là $0; \\pi; 2\\pi$."
+    }
+  },
+  "11-05": {
+    "mcq": {
+      "q": "Cho dãy số $(u_n)$ với công thức số hạng tổng quát $u_n = 2n - 1$ ($n \\in \\mathbb{N}^*$). Số hạng $u_4$ bằng:",
+      "options": [
+        "A. $5$",
+        "B. $7$",
+        "C. $8$",
+        "D. $9$"
+      ],
+      "ans": "B",
+      "explain": "Thay $n = 4$ vào $u_n = 2n - 1$, ta được $u_4 = 2 \\cdot 4 - 1 = 7$."
+    },
+    "tf": {
+      "stem": "Cho dãy số $(u_n)$ xác định bởi $u_n = n^2 + 1$ với mọi $n \\in \\mathbb{N}^*$.",
+      "aText": "Dãy số $(u_n)$ là dãy số tăng và bị chặn dưới bởi $2$.",
+      "aAns": true,
+      "bText": "Dãy số $(u_n)$ là một dãy số bị chặn.",
+      "bAns": false,
+      "explain": "a) Đúng vì $u_{n+1} - u_n = 2n + 1 > 0$ và $u_n \\ge 1^2 + 1 = 2$ ($\\forall n \\in \\mathbb{N}^*$). b) Sai vì dãy số bị chặn phải vừa bị chặn trên vừa bị chặn dưới, còn $u_n = n^2 + 1$ không bị chặn trên."
+    },
+    "sa": {
+      "q": "Cho dãy số $(u_n)$ xác định bởi $u_1 = 2$ và $u_{n+1} = 3u_n - 1$ với mọi $n \\ge 1$. Giá trị của $u_3$ bằng bao nhiêu?",
+      "ans": "14",
+      "explain": "Tính lần lượt: $u_2 = 3u_1 - 1 = 3 \\cdot 2 - 1 = 5$, suy ra $u_3 = 3u_2 - 1 = 3 \\cdot 5 - 1 = 14$."
+    }
+  },
+  "11-06": {
+    "mcq": {
+      "q": "Cho cấp số cộng $(u_n)$ có số hạng đầu $u_1 = 3$ và công sai $d = 4$. Số hạng tổng quát $u_n$ ($n \\ge 2$) là:",
+      "options": [
+        "A. $u_n = 4n - 1$",
+        "B. $u_n = 3 + 4n$",
+        "C. $u_n = 3 \\cdot 4^{n-1}$",
+        "D. $u_n = 4n + 3$"
+      ],
+      "ans": "A",
+      "explain": "Áp dụng công thức $u_n = u_1 + (n - 1)d = 3 + (n - 1) \\cdot 4 = 4n - 1$."
+    },
+    "tf": {
+      "stem": "Cho cấp số cộng $(u_n)$ có số hạng đầu $u_1 = -2$ và công sai $d = 3$.",
+      "aText": "Ba số hạng đầu tiên của cấp số cộng lần lượt là $-2; 1; 4$.",
+      "aAns": true,
+      "bText": "Số hạng thứ $10$ của cấp số cộng là $u_{10} = -2 + 10 \\cdot 3 = 28$.",
+      "bAns": false,
+      "explain": "a) Đúng vì $u_1 = -2, u_2 = 1, u_3 = 4$. b) Sai vì công thức đúng là $u_{10} = u_1 + 9d = -2 + 9 \\cdot 3 = 25$ (nhân $9d$ chứ không nhân $10d$)."
+    },
+    "sa": {
+      "q": "Tính tổng $10$ số hạng đầu tiên của cấp số cộng $(u_n)$ biết $u_1 = 2$ và $u_{10} = 20$.",
+      "ans": "110",
+      "explain": "Ta có $S_{10} = \\frac{10(u_1 + u_{10})}{2} = \\frac{10 \\cdot (2 + 20)}{2} = 110$."
+    }
+  },
+  "11-07": {
+    "mcq": {
+      "q": "Trong các dãy số gồm bốn số hạng sau, dãy số nào là một cấp số nhân?",
+      "options": [
+        "A. $2; 4; 6; 8$",
+        "B. $1; 2; 4; 6$",
+        "C. $1; -2; 4; -8$",
+        "D. $0; 2; 4; 8$"
+      ],
+      "ans": "C",
+      "explain": "Dãy $1; -2; 4; -8$ có tỉ số hai số hạng liên tiếp không đổi bằng $q = -2$ nên là cấp số nhân."
+    },
+    "tf": {
+      "stem": "Cho ba số thực $x, y, z$ theo thứ tự lập thành một cấp số nhân có công bội $q \\neq 0$.",
+      "aText": "Bình phương số hạng ở giữa luôn bằng tích hai số hạng kề nó: $y^2 = xz$.",
+      "aAns": true,
+      "bText": "Nếu $x = 2$ và $z = 8$ thì chắc chắn $y = 4$.",
+      "bAns": false,
+      "explain": "a) Đúng theo tính chất trung bình nhân của cấp số nhân. b) Sai vì $y^2 = 2 \\cdot 8 = 16 \\Leftrightarrow y = 4$ hoặc $y = -4$ (ứng với công bội $q = -2$)."
+    },
+    "sa": {
+      "q": "Cho cấp số nhân $(u_n)$ có $u_1 = 3$ và công bội $q = 2$. Tính tổng $4$ số hạng đầu tiên $S_4$ của cấp số nhân.",
+      "ans": "45",
+      "explain": "Áp dụng công thức $S_4 = \\frac{u_1(1 - q^4)}{1 - q} = \\frac{3(1 - 2^4)}{1 - 2} = 45$."
+    }
+  },
+  "11-08": {
+    "mcq": {
+      "q": "Trong bảng tần số ghép nhóm, giá trị đại diện của nhóm $[10; 20)$ bằng:",
+      "options": [
+        "A. $5$",
+        "B. $10$",
+        "C. $15$",
+        "D. $20$"
+      ],
+      "ans": "C",
+      "explain": "Giá trị đại diện là trung điểm hai đầu mút của nhóm: $\\frac{10 + 20}{2} = 15$."
+    },
+    "tf": {
+      "stem": "Khảo sát thời gian tự học (phút) của một nhóm học sinh được chia thành các nhóm $[30; 45)$, $[45; 60)$, $[60; 75)$.",
+      "aText": "Một học sinh có thời gian tự học đúng $45$ phút được xếp vào nhóm $[30; 45)$.",
+      "aAns": false,
+      "bText": "Độ dài của mỗi nhóm trong bảng ghép nhóm trên đều bằng $15$.",
+      "bAns": true,
+      "explain": "a) Sai vì nửa khoảng $[30; 45)$ chỉ gồm các giá trị $30 \\le x < 45$; giá trị $45$ thuộc nhóm $[45; 60)$. b) Đúng vì $45 - 30 = 60 - 45 = 75 - 60 = 15$."
+    },
+    "sa": {
+      "q": "Khảo sát số sách đọc trong năm (số nguyên rời rạc) có các nhóm $1 - 4$, $5 - 8$, $9 - 12$. Khi hiệu chỉnh sang nửa khoảng liên tục, đầu mút trái của nhóm thứ hai bằng bao nhiêu?",
+      "ans": "4,5",
+      "explain": "Nhóm rời rạc $5 - 8$ được hiệu chỉnh thành nửa khoảng $[4{,}5; 8{,}5)$, nên đầu mút trái bằng $4{,}5$."
+    }
+  },
+  "11-09": {
+    "mcq": {
+      "q": "Mẫu số liệu ghép nhóm có hai nhóm $[0; 10)$ với tần số $4$ và $[10; 20)$ với tần số $6$. Số trung bình $\\bar{x}$ của mẫu bằng:",
+      "options": [
+        "A. $10$",
+        "B. $11$",
+        "C. $12$",
+        "D. $15$"
+      ],
+      "ans": "B",
+      "explain": "Giá trị đại diện hai nhóm là $5$ và $15$, cỡ mẫu $n = 10$ nên $\\bar{x} = \\frac{4 \\cdot 5 + 6 \\cdot 15}{10} = 11$."
+    },
+    "tf": {
+      "stem": "Cho mẫu số liệu ghép nhóm cỡ mẫu $n = 20$ gồm ba nhóm: $[0; 10)$ có tần số $6$; $[10; 20)$ có tần số $8$; $[20; 30)$ có tần số $6$.",
+      "aText": "Nhóm chứa trung vị $M_e$ của mẫu số liệu là nhóm $[10; 20)$.",
+      "aAns": true,
+      "bText": "Trong công thức $M_e = 10 + \\frac{10 - C}{8} \\cdot 10$, tần số tích lũy $C$ nhận giá trị bằng $14$.",
+      "bAns": false,
+      "explain": "a) Đúng vì $\\frac{n}{2} = 10$, nhóm $[10; 20)$ là nhóm đầu tiên có tần số tích lũy $6 + 8 = 14 \\ge 10$. b) Sai vì $C$ là tần số tích lũy của nhóm liền trước nhóm chứa $M_e$, nên $C = 6$ (không phải $14$)."
+    },
+    "sa": {
+      "q": "Cho mẫu số liệu ghép nhóm cỡ mẫu $n = 20$ gồm 3 nhóm: $[0; 10)$ tần số $6$; $[10; 20)$ tần số $8$; $[20; 30)$ tần số $6$. Trung vị $M_e$ của mẫu bằng bao nhiêu?",
+      "ans": "15",
+      "explain": "Nhóm chứa $M_e$ là $[10; 20)$ với $C = 6, n_2 = 8$, suy ra $M_e = 10 + \\frac{10 - 6}{8} \\cdot 10 = 15$."
+    }
+  },
+  "11-10": {
+    "mcq": {
+      "q": "Trong không gian, có một và chỉ một mặt phẳng đi qua:",
+      "options": [
+        "A. Hai điểm phân biệt bất kì",
+        "B. Ba điểm phân biệt bất kì",
+        "C. Bốn điểm không đồng phẳng",
+        "D. Ba điểm không thẳng hàng"
+      ],
+      "ans": "D",
+      "explain": "Theo tính chất thừa nhận của hình học không gian, có duy nhất một mặt phẳng đi qua ba điểm không thẳng hàng."
+    },
+    "tf": {
+      "stem": "Cho hình chóp tứ giác $S.ABCD$ có đáy $ABCD$ là tứ giác lồi, hai đường chéo $AC$ và $BD$ cắt nhau tại $O$.",
+      "aText": "Giao tuyến của hai mặt phẳng $(SAC)$ và $(SBD)$ là đường thẳng $SO$.",
+      "aAns": true,
+      "bText": "Hai đường thẳng $SA$ và $BC$ cắt nhau vì trên hình biểu diễn phẳng chúng có giao điểm.",
+      "bAns": false,
+      "explain": "a) Đúng vì $S$ và $O = AC \\cap BD$ là hai điểm chung phân biệt của $(SAC)$ và $(SBD)$. b) Sai vì $S \\notin (ABCD)$ nên $SA$ và $BC$ không đồng phẳng, không thể cắt nhau."
+    },
+    "sa": {
+      "q": "Một hình tứ diện có tổng số đỉnh và số cạnh bằng bao nhiêu?",
+      "ans": "10",
+      "explain": "Hình tứ diện có $4$ đỉnh và $6$ cạnh nên tổng bằng $4 + 6 = 10$."
+    }
+  },
+  "11-11": {
+    "mcq": {
+      "q": "Trong không gian, hai đường thẳng không có điểm chung thì vị trí tương đối của chúng là:",
+      "options": [
+        "A. Song song hoặc chéo nhau",
+        "B. Chắc chắn song song với nhau",
+        "C. Chắc chắn chéo nhau",
+        "D. Cắt nhau hoặc trùng nhau"
+      ],
+      "ans": "A",
+      "explain": "Hai đường thẳng không có điểm chung nếu đồng phẳng thì song song, nếu không đồng phẳng thì chéo nhau."
+    },
+    "tf": {
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$.",
+      "aText": "Hai đường thẳng $AB$ và $CD$ song song với nhau.",
+      "aAns": true,
+      "bText": "Giao tuyến của $(SAB)$ và $(SCD)$ là đường thẳng nối $S$ với giao điểm của $AB$ và $CD$.",
+      "bAns": false,
+      "explain": "a) Đúng vì hai cạnh đối hình bình hành song song. b) Sai vì $AB \\parallel CD$ không cắt nhau; giao tuyến của $(SAB)$ và $(SCD)$ là đường thẳng qua $S$ và song song với $AB, CD$."
+    },
+    "sa": {
+      "q": "Cho tứ diện $ABCD$ có $AB = 8$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $AC$ và $BC$. Độ dài đoạn thẳng $MN$ bằng bao nhiêu?",
+      "ans": "4",
+      "explain": "Đoạn $MN$ là đường trung bình của tam giác $ABC$ nên $MN = \\frac{1}{2}AB = 4$."
+    }
+  },
+  "11-12": {
+    "mcq": {
+      "q": "Cho đường thẳng $a \\not\\subset (\\alpha)$. Điều kiện đủ để đường thẳng $a$ song song với mặt phẳng $(\\alpha)$ là:",
+      "options": [
+        "A. $a$ song song với mọi đường thẳng nằm trong $(\\alpha)$",
+        "B. $a$ song song với một đường thẳng $b$ nằm trong $(\\alpha)$",
+        "C. $a$ chéo nhau với một đường thẳng $b$ nằm trong $(\\alpha)$",
+        "D. $a$ và $(\\alpha)$ cùng cắt một đường thẳng $c$"
+      ],
+      "ans": "B",
+      "explain": "Theo định lí nhận biết, nếu $a \\not\\subset (\\alpha)$, $a \\parallel b$ và $b \\subset (\\alpha)$ thì $a \\parallel (\\alpha)$."
+    },
+    "tf": {
+      "stem": "Cho đường thẳng $a$ song song với mặt phẳng $(\\alpha)$ và đường thẳng $b$ nằm trong mặt phẳng $(\\alpha)$.",
+      "aText": "Đường thẳng $a$ và đường thẳng $b$ không có điểm chung.",
+      "aAns": true,
+      "bText": "Đường thẳng $a$ bắt buộc phải song song với đường thẳng $b$.",
+      "bAns": false,
+      "explain": "a) Đúng vì $a \\cap (\\alpha) = \\varnothing$ và $b \\subset (\\alpha)$ nên $a \\cap b = \\varnothing$. b) Sai vì $a$ và $b$ không có điểm chung nhưng hoàn toàn có thể chéo nhau."
+    },
+    "sa": {
+      "q": "Cho hình chóp $S.ABC$ có $BC = 10$. Trên cạnh $SB$ lấy điểm $M$ sao cho $\\frac{SM}{SB} = \\frac{2}{5}$. Đường thẳng qua $M$ nằm trong $(SBC)$ và song song với $(ABC)$ cắt $SC$ tại $N$. Tính độ dài đoạn $MN$.",
+      "ans": "4",
+      "explain": "Vì $MN \\parallel (ABC)$ và $(SBC) \\cap (ABC) = BC$ nên $MN \\parallel BC$; theo định lí Thalès $\\frac{MN}{BC} = \\frac{SM}{SB} = \\frac{2}{5} \\Rightarrow MN = 4$."
+    }
+  },
+  "11-13": {
+    "mcq": {
+      "q": "Cho hai mặt phẳng phân biệt $(\\alpha)$ và $(\\beta)$. Khẳng định nào sau đây đúng?",
+      "options": [
+        "A. Nếu $(\\alpha)$ chứa một đường thẳng song song với $(\\beta)$ thì $(\\alpha) \\parallel (\\beta)$",
+        "B. Nếu $(\\alpha)$ chứa hai đường thẳng song song cùng song song với $(\\beta)$ thì $(\\alpha) \\parallel (\\beta)$",
+        "C. Nếu $(\\alpha)$ chứa hai đường thẳng cắt nhau cùng song song với $(\\beta)$ thì $(\\alpha) \\parallel (\\beta)$",
+        "D. Hai mặt phẳng phân biệt cùng cắt mặt phẳng $(\\gamma)$ thì song song với nhau"
+      ],
+      "ans": "C",
+      "explain": "Nếu mặt phẳng $(\\alpha)$ chứa hai đường thẳng cắt nhau và cả hai cùng song song với $(\\beta)$ thì $(\\alpha) \\parallel (\\beta)$."
+    },
+    "tf": {
+      "stem": "Xét các mệnh đề về hai mặt phẳng song song và hình hộp $ABCD.A'B'C'D'$:",
+      "aText": "Trong hình hộp $ABCD.A'B'C'D'$, hai mặt phẳng $(ADD'A')$ và $(BCC'B')$ song song với nhau.",
+      "aAns": true,
+      "bText": "Nếu hai đường thẳng phân biệt $a, b \\subset (\\alpha)$ cùng song song với $(\\beta)$ thì luôn suy ra $(\\alpha) \\parallel (\\beta)$.",
+      "bAns": false,
+      "explain": "a) Đúng vì các cặp mặt đối diện của hình hộp song song với nhau. b) Sai vì thiếu điều kiện $a$ cắt $b$; nếu $a \\parallel b$ thì $(\\alpha)$ vẫn có thể cắt $(\\beta)$ theo giao tuyến song song với $a, b$."
+    },
+    "sa": {
+      "q": "Ba mặt phẳng đôi một song song lần lượt chắn trên cát tuyến $d_1$ các điểm $A, B, C$ và trên cát tuyến $d_2$ các điểm $A', B', C'$. Biết $AB = 3, BC = 6$ và $A'B' = 2$, tính độ dài $B'C'$.",
+      "ans": "4",
+      "explain": "Theo định lí Thalès trong không gian: $\\frac{AB}{A'B'} = \\frac{BC}{B'C'} \\Rightarrow \\frac{3}{2} = \\frac{6}{B'C'} \\Rightarrow B'C' = 4$."
+    }
+  },
+  "11-14": {
+    "mcq": {
+      "q": "Qua phép chiếu song song theo phương $\\Delta$ lên mặt phẳng $(P)$, hình biểu diễn của một hình chữ nhật (nằm trong mặt phẳng không song song với $\\Delta$) nói chung là:",
+      "options": [
+        "A. Hình bình hành",
+        "B. Hình thang vuông",
+        "C. Luôn là hình chữ nhật",
+        "D. Tứ giác lồi không có cạnh đối song song"
+      ],
+      "ans": "A",
+      "explain": "Phép chiếu song song bảo toàn tính song song của các cặp cạnh đối nên biến hình chữ nhật thành hình bình hành."
+    },
+    "tf": {
+      "stem": "Xét phép chiếu song song lên mặt phẳng $(P)$ theo phương chiếu $\\Delta$ đối với các đường thẳng không song song với $\\Delta$:",
+      "aText": "Phép chiếu song song biến trung điểm của một đoạn thẳng thành trung điểm của đoạn thẳng hình chiếu.",
+      "aAns": true,
+      "bText": "Phép chiếu song song luôn bảo toàn độ lớn của góc vuông.",
+      "bAns": false,
+      "explain": "a) Đúng vì phép chiếu song song bảo toàn thứ tự thẳng hàng và tỉ số hai đoạn thẳng cùng phương. b) Sai vì phép chiếu song song nói chung không bảo toàn độ lớn góc (góc vuông thường chiếu thành góc nhọn hoặc tù)."
+    },
+    "sa": {
+      "q": "Cho hai đoạn thẳng song song $AB = 6$ và $CD = 4$ (không song song với phương chiếu) có hình chiếu song song trên $(P)$ lần lượt là $A'B'$ và $C'D'$. Biết $C'D' = 3$, tính độ dài $A'B'$.",
+      "ans": "4,5",
+      "explain": "Phép chiếu song song bảo toàn tỉ số hai đoạn song song: $\\frac{A'B'}{C'D'} = \\frac{AB}{CD} = 1{,}5 \\Rightarrow A'B' = 1{,}5 \\cdot 3 = 4{,}5$."
+    }
+  },
+  "11-15": {
+    "mcq": {
+      "q": "Giá trị của giới hạn $\\lim_{n\\to+\\infty}\\frac{3n - 1}{n + 2}$ bằng:",
+      "options": [
+        "A. $-0{,}5$",
+        "B. $0$",
+        "C. $1$",
+        "D. $3$"
+      ],
+      "ans": "D",
+      "explain": "Chia cả tử và mẫu cho $n$, ta có $\\lim_{n\\to+\\infty}\\frac{3 - \\frac{1}{n}}{1 + \\frac{2}{n}} = 3$."
+    },
+    "tf": {
+      "stem": "Xét giới hạn của các dãy số khi $n \\to +\\infty$:",
+      "aText": "$\\lim_{n\\to+\\infty}\\left(\\frac{2}{3}\\right)^n = 0$.",
+      "aAns": true,
+      "bText": "$\\lim_{n\\to+\\infty}\\left(\\sqrt{n^2 + 2n} - n\\right) = 0$.",
+      "bAns": false,
+      "explain": "a) Đúng vì $\\left|\\frac{2}{3}\\right| < 1$. b) Sai vì đây là dạng $\\infty - \\infty$; nhân lượng liên hợp được $\\lim_{n\\to+\\infty}\\frac{2n}{\\sqrt{n^2+2n} + n} = \\frac{2}{1 + 1} = 1 \\neq 0$."
+    },
+    "sa": {
+      "q": "Tính tổng của cấp số nhân lùi vô hạn $S = 1 + \\frac{1}{2} + \\frac{1}{4} + \\dots + \\frac{1}{2^{n-1}} + \\dots$",
+      "ans": "2",
+      "explain": "Cấp số nhân lùi vô hạn có $u_1 = 1$, công bội $q = \\frac{1}{2}$ ($|q| < 1$) nên $S = \\frac{u_1}{1 - q} = \\frac{1}{1 - \\frac{1}{2}} = 2$."
+    }
+  },
+  "11-16": {
+    "mcq": {
+      "q": "Giá trị của giới hạn $\\lim_{x\\to 2}\\frac{x^2 - 4}{x - 2}$ bằng:",
+      "options": [
+        "A. $0$",
+        "B. $2$",
+        "C. $4$",
+        "D. $+\\infty$"
+      ],
+      "ans": "C",
+      "explain": "Với $x \\neq 2$, $\\frac{x^2 - 4}{x - 2} = x + 2$ nên $\\lim_{x\\to 2}\\frac{x^2 - 4}{x - 2} = \\lim_{x\\to 2}(x + 2) = 4$."
+    },
+    "tf": {
+      "stem": "Cho hàm số $f(x) = \\frac{\\sqrt{x^2 + 1}}{x}$ với $x \\neq 0$.",
+      "aText": "Khi $x < 0$, ta biến đổi được $\\sqrt{x^2 + 1} = x\\sqrt{1 + \\frac{1}{x^2}}$.",
+      "aAns": false,
+      "bText": "Giới hạn tại âm vô cực của hàm số là $\\lim_{x\\to-\\infty} f(x) = -1$.",
+      "bAns": true,
+      "explain": "a) Sai vì khi $x < 0$ thì $\\sqrt{x^2} = |x| = -x$, phải là $-x\\sqrt{1 + \\frac{1}{x^2}}$. b) Đúng vì $\\lim_{x\\to-\\infty}\\frac{-x\\sqrt{1 + \\frac{1}{x^2}}}{x} = -1$."
+    },
+    "sa": {
+      "q": "Tính giới hạn $\\lim_{x\\to 3}\\frac{\\sqrt{x + 1} - 2}{x - 3}$ (viết kết quả dưới dạng số thập phân).",
+      "ans": "0,25",
+      "explain": "Nhân lượng liên hợp: $\\lim_{x\\to 3}\\frac{x - 3}{(x - 3)(\\sqrt{x + 1} + 2)} = \\lim_{x\\to 3}\\frac{1}{\\sqrt{x + 1} + 2} = \\frac{1}{4} = 0{,}25$."
+    }
+  },
+  "11-17": {
+    "mcq": {
+      "q": "Hàm số $f(x) = \\frac{x + 1}{x - 2}$ bị gián đoạn tại điểm nào dưới đây?",
+      "options": [
+        "A. $x = -1$",
+        "B. $x = 0$",
+        "C. $x = 1$",
+        "D. $x = 2$"
+      ],
+      "ans": "D",
+      "explain": "Hàm phân thức hữu tỉ không xác định tại $x = 2$ nên gián đoạn tại $x = 2$."
+    },
+    "tf": {
+      "stem": "Xét điều kiện tồn tại nghiệm của phương trình dựa trên tính liên tục của hàm số:",
+      "aText": "Nếu $f(x)$ liên tục trên đoạn $[a; b]$ và $f(a) \\cdot f(b) < 0$ thì phương trình $f(x) = 0$ có ít nhất một nghiệm trong khoảng $(a; b)$.",
+      "aAns": true,
+      "bText": "Cho $g(x) = \\frac{1}{x}$. Vì $g(-1) \\cdot g(1) = -1 < 0$ nên phương trình $g(x) = 0$ có ít nhất một nghiệm thuộc $(-1; 1)$.",
+      "bAns": false,
+      "explain": "a) Đúng theo định lí giá trị trung gian. b) Sai vì hàm số $g(x) = \\frac{1}{x}$ gián đoạn tại $x = 0 \\in [-1; 1]$ nên không thỏa mãn giả thiết liên tục trên đoạn $[-1; 1]$."
+    },
+    "sa": {
+      "q": "Tìm giá trị thực của $m$ để hàm số $f(x)$ xác định bởi $f(x) = 2x + 1$ (khi $x \\neq 1$) và $f(1) = m$ liên tục tại $x = 1$.",
+      "ans": "3",
+      "explain": "Hàm số liên tục tại $x = 1 \\Leftrightarrow f(1) = \\lim_{x\\to 1}(2x + 1) \\Leftrightarrow m = 3$."
+    }
+  },
+  "11-18": {
+    "mcq": {
+      "q": "Với số thực dương $a$, biểu thức $\\sqrt[3]{a^2}$ viết dưới dạng lũy thừa với số mũ hữu tỉ là:",
+      "options": [
+        "A. $a^{\\frac{3}{2}}$",
+        "B. $a^{\\frac{2}{3}}$",
+        "C. $a^6$",
+        "D. $a^{-\\frac{2}{3}}$"
+      ],
+      "ans": "B",
+      "explain": "Với $a > 0$, theo định nghĩa ta có $\\sqrt[3]{a^2} = a^{\\frac{2}{3}}$."
+    },
+    "tf": {
+      "stem": "Xét các tính chất của căn bậc $n$ và lũy thừa với số mũ thực:",
+      "aText": "Với hai số thực $\\alpha, \\beta$ bất kì, $\\left(\\frac{1}{2}\\right)^\\alpha > \\left(\\frac{1}{2}\\right)^\\beta \\Leftrightarrow \\alpha > \\beta$.",
+      "aAns": false,
+      "bText": "Với mọi số thực $a \\in \\mathbb{R}$, đẳng thức $\\sqrt[4]{a^4} = |a|$ luôn đúng.",
+      "bAns": true,
+      "explain": "a) Sai vì cơ số $0 < \\frac{1}{2} < 1$ nên khi so sánh số mũ phải đảo chiều thành $\\alpha < \\beta$. b) Đúng vì căn bậc chẵn $\\sqrt[2k]{a^{2k}} = |a|$ với mọi $a \\in \\mathbb{R}$."
+    },
+    "sa": {
+      "q": "Tính giá trị của biểu thức $P = 8^{\\frac{2}{3}} + 9^{0{,}5}$.",
+      "ans": "7",
+      "explain": "Ta có $8^{\\frac{2}{3}} = (2^3)^{\\frac{2}{3}} = 4$ và $9^{0{,}5} = \\sqrt{9} = 3$, suy ra $P = 4 + 3 = 7$."
+    }
+  },
+  "11-19": {
+    "mcq": {
+      "q": "Với $a > 0, a \\neq 1$ và $M, N > 0$, công thức nào dưới đây đúng?",
+      "options": [
+        "A. $\\log_a(MN) = \\log_a M + \\log_a N$",
+        "B. $\\log_a(MN) = \\log_a M \\cdot \\log_a N$",
+        "C. $\\log_a(M + N) = \\log_a M + \\log_a N$",
+        "D. $\\log_a\\left(\\frac{M}{N}\\right) = \\frac{\\log_a M}{\\log_a N}$"
+      ],
+      "ans": "A",
+      "explain": "Lôgarit của một tích hai số dương bằng tổng các lôgarit: $\\log_a(MN) = \\log_a M + \\log_a N$."
+    },
+    "tf": {
+      "stem": "Cho $a > 0, a \\neq 1$. Xét tính đúng sai của các đẳng thức lôgarit sau:",
+      "aText": "Với mọi $b > 0$, ta có $\\log_{a^2} b = \\frac{1}{2}\\log_a b$.",
+      "aAns": true,
+      "bText": "Với mọi số thực $x \\neq 0$, ta luôn có $\\log_2(x^2) = 2\\log_2 x$.",
+      "bAns": false,
+      "explain": "a) Đúng theo công thức $\\log_{a^\\alpha} b = \\frac{1}{\\alpha}\\log_a b$. b) Sai vì khi $x < 0$ thì $\\log_2 x$ không xác định; với $x \\neq 0$ phải viết $\\log_2(x^2) = 2\\log_2|x|$."
+    },
+    "sa": {
+      "q": "Cho số thực dương $a$ thỏa mãn $\\log_2 a = 3$. Tính giá trị của $\\log_2(4a)$.",
+      "ans": "5",
+      "explain": "Ta có $\\log_2(4a) = \\log_2 4 + \\log_2 a = 2 + 3 = 5$."
+    }
+  },
+  "11-20": {
+    "mcq": {
+      "q": "Tập xác định của hàm số $y = \\log_3(x - 2)$ là:",
+      "options": [
+        "A. $\\mathbb{R}$",
+        "B. $[2; +\\infty)$",
+        "C. $(2; +\\infty)$",
+        "D. $(0; +\\infty)$"
+      ],
+      "ans": "C",
+      "explain": "Biểu thức dưới dấu lôgarit phải dương nghiêm ngặt: $x - 2 > 0 \\Leftrightarrow x > 2$, tức $D = (2; +\\infty)$."
+    },
+    "tf": {
+      "stem": "Xét tính chất và đồ thị của hàm số mũ và hàm số lôgarit:",
+      "aText": "Hàm số $y = \\left(\\frac{1}{3}\\right)^x$ nghịch biến trên $\\mathbb{R}$, còn hàm số $y = \\log_3 x$ đồng biến trên $(0; +\\infty)$.",
+      "aAns": true,
+      "bText": "Đồ thị hàm số mũ $y = 3^x$ đi qua điểm $(1; 0)$ và nhận trục tung $Oy$ làm đường tiệm cận đứng.",
+      "bAns": false,
+      "explain": "a) Đúng vì $0 < \\frac{1}{3} < 1$ (nghịch biến) và $3 > 1$ (đồng biến). b) Sai vì đồ thị $y = 3^x$ đi qua $(0; 1)$ và nhận trục hoành $Ox$ làm tiệm cận ngang."
+    },
+    "sa": {
+      "q": "Bác An gửi tiết kiệm $100$ triệu đồng theo thể thức lãi kép kì hạn $1$ năm với lãi suất $10\\%$/năm. Sau $2$ năm không rút gốc và lãi, tổng số tiền cả gốc lẫn lãi bác nhận được là bao nhiêu triệu đồng?",
+      "ans": "121",
+      "explain": "Áp dụng công thức lãi kép $A = P(1 + r)^n = 100 \\cdot (1 + 0{,}1)^2 = 121$ (triệu đồng)."
+    }
+  },
+  "11-21": {
+    "mcq": {
+      "q": "Nghiệm của phương trình mũ $2^{x - 1} = 8$ là:",
+      "options": [
+        "A. $x = 2$",
+        "B. $x = 3$",
+        "C. $x = 4$",
+        "D. $x = 5$"
+      ],
+      "ans": "C",
+      "explain": "Ta có $2^{x - 1} = 2^3 \\Leftrightarrow x - 1 = 3 \\Leftrightarrow x = 4$."
+    },
+    "tf": {
+      "stem": "Cho bất phương trình lôgarit $\\log_{\\frac{1}{2}}(x - 1) > -2$.",
+      "aText": "Điều kiện xác định của bất phương trình là $x > 1$.",
+      "aAns": true,
+      "bText": "Tập nghiệm của bất phương trình là $S = (5; +\\infty)$.",
+      "bAns": false,
+      "explain": "a) Đúng vì cần $x - 1 > 0 \\Leftrightarrow x > 1$. b) Sai vì cơ số $0 < \\frac{1}{2} < 1$ phải đảo chiều: $0 < x - 1 < \\left(\\frac{1}{2}\\right)^{-2} = 4 \\Leftrightarrow 1 < x < 5$."
+    },
+    "sa": {
+      "q": "Bất phương trình $\\log_2 x \\le 2$ có tất cả bao nhiêu nghiệm nguyên?",
+      "ans": "4",
+      "explain": "Kết hợp ĐKXĐ $x > 0$, ta có $\\log_2 x \\le 2 \\Leftrightarrow 0 < x \\le 4$; có $4$ nghiệm nguyên là $1; 2; 3; 4$."
+    }
+  },
+  "11-22": {
+    "mcq": {
+      "q": "Trong không gian, góc $\\varphi$ giữa hai đường thẳng bất kì luôn thỏa mãn:",
+      "options": [
+        "A. $0^\\circ \\le \\varphi \\le 90^\\circ$",
+        "B. $0^\\circ \\le \\varphi \\le 180^\\circ$",
+        "C. $0^\\circ < \\varphi < 90^\\circ$",
+        "D. $0^\\circ < \\varphi \\le 180^\\circ$"
+      ],
+      "ans": "A",
+      "explain": "Theo định nghĩa, góc giữa hai đường thẳng trong không gian không bao giờ là góc tù: $0^\\circ \\le \\varphi \\le 90^\\circ$."
+    },
+    "tf": {
+      "stem": "Xét góc giữa hai đường thẳng và quan hệ vuông góc trong không gian:",
+      "aText": "Nếu hai vectơ chỉ phương $\\vec{u}, \\vec{v}$ của hai đường thẳng $a, b$ có $(\\vec{u}, \\vec{v}) = 120^\\circ$ thì góc giữa hai đường thẳng $a$ và $b$ bằng $120^\\circ$.",
+      "aAns": false,
+      "bText": "Trong hình lập phương $ABCD.A'B'C'D'$, hai đường thẳng $AB$ và $CC'$ chéo nhau và vuông góc với nhau.",
+      "bAns": true,
+      "explain": "a) Sai vì $(a, b) \\le 90^\\circ$ nên $(a, b) = 180^\\circ - 120^\\circ = 60^\\circ$. b) Đúng vì $CC' \\parallel BB'$ và $AB \\perp BB'$ nên $AB \\perp CC'$, đồng thời chúng không đồng phẳng."
+    },
+    "sa": {
+      "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Số đo góc giữa hai đường thẳng $AC$ và $B'D'$ bằng bao nhiêu độ?",
+      "ans": "90",
+      "explain": "Vì $B'D' \\parallel BD$ và hai đường chéo hình vuông $ABCD$ vuông góc ($AC \\perp BD$) nên $(AC, B'D') = 90^\\circ$."
+    }
+  },
+  "11-23": {
+    "mcq": {
+      "q": "Đường thẳng $d$ vuông góc với mặt phẳng $(\\alpha)$ khi $d$ vuông góc với:",
+      "options": [
+        "A. Một đường thẳng bất kì nằm trong $(\\alpha)$",
+        "B. Hai đường thẳng song song nằm trong $(\\alpha)$",
+        "C. Một đường thẳng song song với $(\\alpha)$",
+        "D. Hai đường thẳng cắt nhau nằm trong $(\\alpha)$"
+      ],
+      "ans": "D",
+      "explain": "Nếu đường thẳng $d$ vuông góc với hai đường thẳng cắt nhau cùng nằm trong $(\\alpha)$ thì $d \\perp (\\alpha)$."
+    },
+    "tf": {
+      "stem": "Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$ và đáy $ABC$ là tam giác vuông tại $B$.",
+      "aText": "Đường thẳng $BC$ vuông góc với mặt phẳng $(SAB)$.",
+      "aAns": true,
+      "bText": "Mọi đường thẳng $d$ vuông góc với hai đường thẳng phân biệt $a, b$ nằm trong mặt phẳng $(P)$ thì đều vuông góc với $(P)$.",
+      "bAns": false,
+      "explain": "a) Đúng vì $BC \\perp AB$ và $BC \\perp SA$ (do $SA \\perp (ABC)$), mà $SA \\cap AB = A$ trong $(SAB)$. b) Sai vì nếu $a \\parallel b$ thì chưa đủ điều kiện kết luận $d \\perp (P)$ (cần $a$ cắt $b$)."
+    },
+    "sa": {
+      "q": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $3$ và $SA \\perp (ABCD)$, $SA = 4$. Độ dài đoạn thẳng $SB$ bằng bao nhiêu?",
+      "ans": "5",
+      "explain": "Vì $SA \\perp (ABCD) \\Rightarrow SA \\perp AB$; tam giác $SAB$ vuông tại $A$ nên $SB = \\sqrt{SA^2 + AB^2} = \\sqrt{4^2 + 3^2} = 5$."
+    }
+  },
+  "11-24": {
+    "mcq": {
+      "q": "Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$. Hình chiếu vuông góc của đường thẳng $SB$ trên mặt phẳng $(ABC)$ là:",
+      "options": [
+        "A. Đường thẳng $SA$",
+        "B. Đường thẳng $AB$",
+        "C. Đường thẳng $BC$",
+        "D. Đường thẳng $AC$"
+      ],
+      "ans": "B",
+      "explain": "Vì $SA \\perp (ABC)$ nên $A$ là hình chiếu vuông góc của $S$ trên $(ABC)$, suy ra hình chiếu của $SB$ trên $(ABC)$ là $AB$."
+    },
+    "tf": {
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông và $SA \\perp (ABCD)$.",
+      "aText": "Góc giữa đường thẳng $SC$ và mặt phẳng $(ABCD)$ là góc $\\widehat{SCA}$.",
+      "aAns": true,
+      "bText": "Góc giữa đường thẳng $SB$ và mặt phẳng $(ABCD)$ là góc $\\widehat{ASB}$.",
+      "bAns": false,
+      "explain": "a) Đúng vì $AC$ là hình chiếu vuông góc của $SC$ trên $(ABCD)$. b) Sai vì đỉnh góc phải nằm tại giao điểm $B = SB \\cap (ABCD)$, nên góc đúng là $\\widehat{SBA}$ (không phải $\\widehat{ASB}$)."
+    },
+    "sa": {
+      "q": "Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$, $SA = \\sqrt{3}$ và $AB = 1$. Góc giữa đường thẳng $SB$ và mặt phẳng $(ABC)$ bằng bao nhiêu độ?",
+      "ans": "60",
+      "explain": "Góc cần tìm là $\\widehat{SBA}$ với $\\tan\\widehat{SBA} = \\frac{SA}{AB} = \\sqrt{3} \\Rightarrow \\widehat{SBA} = 60^\\circ$."
+    }
+  },
+  "11-25": {
+    "mcq": {
+      "q": "Khẳng định nào dưới đây mô tả đúng hình lăng trụ tam giác đều?",
+      "options": [
+        "A. Hình lăng trụ đứng có đáy là tam giác đều",
+        "B. Hình lăng trụ có tất cả các mặt đều là tam giác đều",
+        "C. Hình lăng trụ xiên có hai đáy là tam giác đều",
+        "D. Hình chóp có đáy là tam giác đều"
+      ],
+      "ans": "A",
+      "explain": "Hình lăng trụ đều là hình lăng trụ đứng (cạnh bên vuông góc với đáy) có đáy là đa giác đều."
+    },
+    "tf": {
+      "stem": "Xét các tính chất về góc nhị diện và hai mặt phẳng vuông góc:",
+      "aText": "Nếu hai mặt phẳng $(P)$ và $(Q)$ cùng vuông góc với mặt phẳng $(R)$ và cắt nhau theo giao tuyến $d$ thì $d \\perp (R)$.",
+      "aAns": true,
+      "bText": "Số đo của một góc nhị diện bất kì luôn thuộc đoạn $[0^\\circ; 90^\\circ]$.",
+      "bAns": false,
+      "explain": "a) Đúng theo định lí hai mặt phẳng cắt nhau cùng vuông góc với mặt phẳng thứ ba. b) Sai vì số đo góc nhị diện thuộc đoạn $[0^\\circ; 180^\\circ]$ (có thể là góc tù), còn góc giữa hai mặt phẳng mới thuộc $[0^\\circ; 90^\\circ]$."
+    },
+    "sa": {
+      "q": "Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy $AB = 6$ và cạnh bên $SA = \\sqrt{34}$. Tính độ dài đường cao $SO$ của hình chóp (với $O$ là tâm đáy).",
+      "ans": "4",
+      "explain": "Đáy là hình vuông cạnh $6 \\Rightarrow OA = \\frac{AC}{2} = 3\\sqrt{2}$; vì $SO \\perp (ABCD)$ nên $SO = \\sqrt{SA^2 - OA^2} = \\sqrt{34 - 18} = 4$."
+    }
+  },
+  "11-26": {
+    "mcq": {
+      "q": "Cho đường thẳng $a$ song song với mặt phẳng $(P)$. Khoảng cách giữa $a$ và $(P)$ bằng:",
+      "options": [
+        "A. $0$",
+        "B. Độ dài đoạn thẳng nối hai điểm bất kì trên $a$ và $(P)$",
+        "C. Khoảng cách từ một điểm $M$ bất kì thuộc $a$ đến mặt phẳng $(P)$",
+        "D. Hai lần khoảng cách từ một điểm thuộc $a$ đến $(P)$"
+      ],
+      "ans": "C",
+      "explain": "Khi $a \\parallel (P)$, khoảng cách giữa $a$ và $(P)$ bằng khoảng cách từ một điểm $M$ bất kì thuộc $a$ đến $(P)$."
+    },
+    "tf": {
+      "stem": "Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$ và đáy $ABC$ là tam giác nhọn. Trong $(ABC)$, kẻ $AH \\perp BC$ tại $H$.",
+      "aText": "Đường thẳng $BC$ vuông góc với mặt phẳng $(SAH)$.",
+      "aAns": true,
+      "bText": "Khoảng cách từ điểm $A$ đến mặt phẳng $(SBC)$ đúng bằng độ dài đoạn thẳng $AH$.",
+      "bAns": false,
+      "explain": "a) Đúng vì $BC \\perp AH$ và $BC \\perp SA$ ($SA \\cap AH = A$). b) Sai vì $AH$ chưa vuông góc với $SH \\subset (SBC)$; phải kẻ thêm $AK \\perp SH$ tại $K$ thì $d(A, (SBC)) = AK < AH$."
+    },
+    "sa": {
+      "q": "Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$, $SA = 3$. Trong mặt phẳng $(ABC)$ kẻ $AH \\perp BC$ tại $H$, biết $AH = 4$. Tính khoảng cách từ $A$ đến mặt phẳng $(SBC)$.",
+      "ans": "2,4",
+      "explain": "Kẻ $AK \\perp SH \\Rightarrow d(A, (SBC)) = AK$ với $\\frac{1}{AK^2} = \\frac{1}{SA^2} + \\frac{1}{AH^2} = \\frac{1}{9} + \\frac{1}{16} = \\frac{25}{144} \\Rightarrow AK = \\frac{12}{5} = 2{,}4$."
+    }
+  },
+  "11-27": {
+    "mcq": {
+      "q": "Thể tích $V$ của khối chóp có diện tích đáy $S$ và chiều cao $h$ được tính bởi công thức:",
+      "options": [
+        "A. $V = S \\cdot h$",
+        "B. $V = \\frac{1}{2} S \\cdot h$",
+        "C. $V = \\frac{1}{6} S \\cdot h$",
+        "D. $V = \\frac{1}{3} S \\cdot h$"
+      ],
+      "ans": "D",
+      "explain": "Thể tích khối chóp bằng một phần ba tích diện tích đáy và chiều cao: $V = \\frac{1}{3} S \\cdot h$."
+    },
+    "tf": {
+      "stem": "Cho khối lăng trụ $ABC.A'B'C'$ có diện tích đáy $S = 6$ và độ dài cạnh bên $AA' = 5$.",
+      "aText": "Nếu $ABC.A'B'C'$ là lăng trụ đứng thì thể tích của khối lăng trụ bằng $30$.",
+      "aAns": true,
+      "bText": "Nếu $ABC.A'B'C'$ là lăng trụ xiên có cạnh bên tạo với đáy góc $60^\\circ$ thì thể tích của khối lăng trụ vẫn bằng $30$.",
+      "bAns": false,
+      "explain": "a) Đúng vì lăng trụ đứng có chiều cao $h = AA' = 5 \\Rightarrow V = 6 \\cdot 5 = 30$. b) Sai vì lăng trụ xiên có chiều cao $h = AA'\\sin 60^\\circ = \\frac{5\\sqrt{3}}{2} < 5$ nên $V = 15\\sqrt{3} \\neq 30$."
+    },
+    "sa": {
+      "q": "Tính thể tích của khối chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $3$ và $SA \\perp (ABCD)$, $SA = 4$.",
+      "ans": "12",
+      "explain": "Diện tích đáy $S = 3^2 = 9$, chiều cao $h = SA = 4$, suy ra $V = \\frac{1}{3} \\cdot 9 \\cdot 4 = 12$."
+    }
+  },
+  "11-28": {
+    "mcq": {
+      "q": "Cho hai biến cố $A$ và $B$ cùng liên quan đến một phép thử. Biến cố \"Có ít nhất một trong hai biến cố $A$ hoặc $B$ xảy ra\" được kí hiệu là:",
+      "options": [
+        "A. $A \\cap B$",
+        "B. $A \\cup B$",
+        "C. $\\overline{A}$",
+        "D. $\\overline{B}$"
+      ],
+      "ans": "B",
+      "explain": "Biến cố hợp $A \\cup B$ xảy ra khi và chỉ khi có ít nhất một trong hai biến cố $A$ hoặc $B$ xảy ra."
+    },
+    "tf": {
+      "stem": "Gieo một con xúc xắc cân đối, đồng chất một lần. Gọi $A$ là biến cố \"Số chấm xuất hiện là số chẵn\" và $B$ là biến cố \"Số chấm xuất hiện là số lẻ\".",
+      "aText": "Hai biến cố $A$ và $B$ là hai biến cố xung khắc ($A \\cap B = \\varnothing$).",
+      "aAns": true,
+      "bText": "Hai biến cố $A$ và $B$ là hai biến cố độc lập.",
+      "bAns": false,
+      "explain": "a) Đúng vì không thể đồng thời ra cả số chẵn và số lẻ trong một lần gieo. b) Sai vì $A$ xảy ra thì chắc chắn $B$ không xảy ra (xác suất của $B$ đổi từ $0{,}5$ thành $0$), nên $A, B$ phụ thuộc nhau."
+    },
+    "sa": {
+      "q": "Chọn ngẫu nhiên một số từ tập hợp $\\{1; 2; 3; 4; 5; 6; 7; 8\\}$. Gọi $A$ là biến cố \"Số được chọn là số chẵn\" và $B$ là biến cố \"Số được chọn lớn hơn $5$\". Biến cố giao $AB$ có bao nhiêu kết quả thuận lợi?",
+      "ans": "2",
+      "explain": "Ta có $A = \\{2; 4; 6; 8\\}$ và $B = \\{6; 7; 8\\}$ nên $AB = A \\cap B = \\{6; 8\\}$, có $2$ kết quả thuận lợi."
+    }
+  },
+  "11-29": {
+    "mcq": {
+      "q": "Với hai biến cố $A$ và $B$ bất kì, công thức cộng xác suất nào sau đây luôn đúng?",
+      "options": [
+        "A. $P(A \\cup B) = P(A) + P(B) - P(AB)$",
+        "B. $P(A \\cup B) = P(A) + P(B)$",
+        "C. $P(A \\cup B) = P(A) + P(B) + P(AB)$",
+        "D. $P(A \\cup B) = P(A) \\cdot P(B)$"
+      ],
+      "ans": "A",
+      "explain": "Theo công thức cộng xác suất tổng quát cho hai biến cố bất kì, $P(A \\cup B) = P(A) + P(B) - P(AB)$."
+    },
+    "tf": {
+      "stem": "Một lớp có $40$ học sinh, gồm $20$ em thích Toán (biến cố $A$), $16$ em thích Tin (biến cố $B$) và $8$ em thích cả hai môn. Chọn ngẫu nhiên $1$ học sinh của lớp.",
+      "aText": "Xác suất chọn được học sinh thích cả hai môn Toán và Tin là $P(AB) = 0{,}2$.",
+      "aAns": true,
+      "bText": "Xác suất chọn được học sinh thích ít nhất một trong hai môn là $P(A \\cup B) = 0{,}9$.",
+      "bAns": false,
+      "explain": "a) Đúng vì $P(AB) = \\frac{8}{40} = 0{,}2$. b) Sai vì quên trừ phần giao $P(AB)$: kết quả đúng là $P(A \\cup B) = 0{,}5 + 0{,}4 - 0{,}2 = 0{,}7 \\neq 0{,}9$."
+    },
+    "sa": {
+      "q": "Cho hai biến cố $A, B$ có $P(A) = 0{,}5$, $P(B) = 0{,}4$ và $P(AB) = 0{,}15$. Tính xác suất $P(A \\cup B)$ (viết kết quả dưới dạng số thập phân).",
+      "ans": "0,75",
+      "explain": "Ta có $P(A \\cup B) = P(A) + P(B) - P(AB) = 0{,}5 + 0{,}4 - 0{,}15 = 0{,}75$."
+    }
+  },
+  "11-30": {
+    "mcq": {
+      "q": "Cho hai biến cố độc lập $A$ và $B$ với $P(A) = 0{,}6$ và $P(B) = 0{,}5$. Xác suất $P(AB)$ bằng:",
+      "options": [
+        "A. $0{,}1$",
+        "B. $0{,}3$",
+        "C. $0{,}8$",
+        "D. $1{,}1$"
+      ],
+      "ans": "B",
+      "explain": "Vì $A$ và $B$ độc lập nên áp dụng công thức nhân: $P(AB) = P(A) \\cdot P(B) = 0{,}6 \\cdot 0{,}5 = 0{,}3$."
+    },
+    "tf": {
+      "stem": "Hai xạ thủ bắn độc lập vào một mục tiêu (mỗi người bắn $1$ viên). Xác suất bắn trúng của người thứ nhất là $0{,}7$ và của người thứ hai là $0{,}6$.",
+      "aText": "Xác suất mục tiêu bị bắn trúng (ít nhất một người bắn trúng) là $0{,}7 \\cdot 0{,}6 = 0{,}42$.",
+      "aAns": false,
+      "bText": "Xác suất mục tiêu bị bắn trúng bằng $1 - (1 - 0{,}7)(1 - 0{,}6) = 0{,}88$.",
+      "bAns": true,
+      "explain": "a) Sai vì $0{,}42$ là xác suất cả hai người cùng bắn trúng $P(AB)$. b) Đúng vì xác suất cả hai cùng trượt là $0{,}3 \\cdot 0{,}4 = 0{,}12$, nên xác suất có ít nhất một người trúng là $1 - 0{,}12 = 0{,}88$."
+    },
+    "sa": {
+      "q": "Hai động cơ hoạt động độc lập với xác suất hoạt động tốt lần lượt là $0{,}8$ và $0{,}5$. Tính xác suất có ít nhất một động cơ hoạt động tốt (viết kết quả dưới dạng số thập phân).",
+      "ans": "0,9",
+      "explain": "Xác suất cả hai động cơ đều hỏng là $(1 - 0{,}8)(1 - 0{,}5) = 0{,}1$, suy ra xác suất có ít nhất một động cơ tốt là $1 - 0{,}1 = 0{,}9$."
+    }
+  },
+  "11-31": {
+    "mcq": {
+      "q": "Cho hàm số $y = f(x)$ có đạo hàm tại $x_0$. Hệ số góc của tiếp tuyến với đồ thị hàm số tại tiếp điểm $M(x_0; f(x_0))$ bằng:",
+      "options": [
+        "A. $f(x_0)$",
+        "B. $-f'(x_0)$",
+        "C. $f'(x_0)$",
+        "D. $x_0$"
+      ],
+      "ans": "C",
+      "explain": "Theo ý nghĩa hình học của đạo hàm, hệ số góc của tiếp tuyến tại $M(x_0; f(x_0))$ là $k = f'(x_0)$."
+    },
+    "tf": {
+      "stem": "Xét mối quan hệ giữa đạo hàm và tính liên tục của hàm số tại điểm $x_0$:",
+      "aText": "Nếu hàm số $y = f(x)$ có đạo hàm tại $x_0$ thì nó chắc chắn liên tục tại $x_0$.",
+      "aAns": true,
+      "bText": "Mọi hàm số liên tục tại điểm $x_0$ đều có đạo hàm tại điểm $x_0$.",
+      "bAns": false,
+      "explain": "a) Đúng vì khả vi tại $x_0$ kéo theo liên tục tại $x_0$. b) Sai vì chiều ngược lại không đúng, chẳng hạn hàm số $y = |x|$ liên tục tại $x_0 = 0$ nhưng không có đạo hàm tại $x_0 = 0$."
+    },
+    "sa": {
+      "q": "Cho hàm số $y = f(x)$ có đồ thị $(C)$ thỏa mãn $f(1) = 2$ và $f'(1) = 3$. Tiếp tuyến của $(C)$ tại điểm $M(1; 2)$ cắt trục tung tại điểm có tung độ bằng bao nhiêu?",
+      "ans": "-1",
+      "explain": "Phương trình tiếp tuyến tại $M(1; 2)$ là $y = 3(x - 1) + 2 = 3x - 1$; cho $x = 0$ được tung độ giao điểm với $Oy$ là $y = -1$."
+    }
+  },
+  "11-32": {
+    "mcq": {
+      "q": "Đạo hàm của hàm số $y = x^3 - 2\\cos x$ trên $\\mathbb{R}$ là:",
+      "options": [
+        "A. $y' = 3x^2 - 2\\sin x$",
+        "B. $y' = x^2 + 2\\sin x$",
+        "C. $y' = 3x^2 + \\sin x$",
+        "D. $y' = 3x^2 + 2\\sin x$"
+      ],
+      "ans": "D",
+      "explain": "Ta có $(x^3)' = 3x^2$ và $(\\cos x)' = -\\sin x$, suy ra $y' = 3x^2 - 2(-\\sin x) = 3x^2 + 2\\sin x$."
+    },
+    "tf": {
+      "stem": "Xét quy tắc tính đạo hàm của hàm hợp và hàm số mũ:",
+      "aText": "Đạo hàm của hàm hợp $y = e^{2x}$ trên $\\mathbb{R}$ là $y' = e^{2x}$.",
+      "aAns": false,
+      "bText": "Đạo hàm của hàm số mũ $y = 3^x$ trên $\\mathbb{R}$ là $y' = 3^x \\ln 3$.",
+      "bAns": true,
+      "explain": "a) Sai vì quên nhân đạo hàm hàm trung gian $(2x)' = 2$, kết quả đúng là $(e^{2x})' = 2e^{2x}$. b) Đúng theo công thức $(a^x)' = a^x \\ln a$."
+    },
+    "sa": {
+      "q": "Cho hàm số $f(x) = \\frac{2x + 1}{x + 1}$ ($x \\neq -1$). Tính giá trị của $f'(0)$.",
+      "ans": "1",
+      "explain": "Áp dụng quy tắc đạo hàm thương: $f'(x) = \\frac{2(x + 1) - (2x + 1)}{(x + 1)^2} = \\frac{1}{(x + 1)^2} \\Rightarrow f'(0) = 1$."
+    }
+  },
+  "11-33": {
+    "mcq": {
+      "q": "Đạo hàm cấp hai của hàm số $y = x^4 - 3x^2 + 5$ trên $\\mathbb{R}$ là:",
+      "options": [
+        "A. $y'' = 4x^3 - 6x$",
+        "B. $y'' = 12x^2 - 3$",
+        "C. $y'' = 12x^2 - 6$",
+        "D. $y'' = 24x$"
+      ],
+      "ans": "C",
+      "explain": "Ta có $y' = 4x^3 - 6x$, đạo hàm tiếp lần hai được $y'' = (4x^3 - 6x)' = 12x^2 - 6$."
+    },
+    "tf": {
+      "stem": "Cho hàm số $f(x) = \\sin 2x$ xác định trên $\\mathbb{R}$.",
+      "aText": "Đạo hàm cấp một của hàm số là $f'(x) = 2\\cos 2x$.",
+      "aAns": true,
+      "bText": "Đạo hàm cấp hai của hàm số là $f''(x) = -2\\sin 2x$.",
+      "bAns": false,
+      "explain": "a) Đúng vì $(\\sin 2x)' = (2x)'\\cos 2x = 2\\cos 2x$. b) Sai vì đạo hàm lần hai phải tiếp tục nhân $(2x)' = 2$: $f''(x) = (2\\cos 2x)' = -4\\sin 2x$."
+    },
+    "sa": {
+      "q": "Một vật chuyển động thẳng có phương trình quãng đường $s(t) = t^3 - 3t^2 + 5t$ ($s$ tính bằng mét, $t$ tính bằng giây). Gia tốc tức thời của vật tại thời điểm $t = 2\\text{ s}$ bằng bao nhiêu $\\text{m/s}^2$?",
+      "ans": "6",
+      "explain": "Vận tốc $v(t) = s'(t) = 3t^2 - 6t + 5$; gia tốc $a(t) = s''(t) = 6t - 6$, nên tại $t = 2$ có $a(2) = 6\\text{ m/s}^2$."
+    }
+  },
+  "12-01": {
+    "mcq": {
+      "q": "Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ và có đạo hàm $f'(x) = (x - 1)(x + 2)^2$ với mọi $x \\in \\mathbb{R}$. Số điểm cực trị của hàm số đã cho là:",
+      "options": [
+        "A. $0$",
+        "B. $1$",
+        "C. $2$",
+        "D. $3$"
+      ],
+      "ans": "B",
+      "explain": "Đạo hàm $f'(x)$ chỉ đổi dấu khi đi qua nghiệm đơn $x = 1$ (không đổi dấu qua nghiệm kép $x = -2$) nên hàm số có đúng $1$ điểm cực trị."
+    },
+    "tf": {
+      "stem": "Cho hàm số bậc ba $y = x^3 - 3x + 2$ xác định trên $\\mathbb{R}$.",
+      "aText": "Hàm số nghịch biến trên khoảng $(-1; 1)$.",
+      "aAns": true,
+      "bText": "Điểm cực đại của hàm số đã cho là $x = 4$.",
+      "bAns": false,
+      "explain": "Ta có $y' = 3x^2 - 3 < 0 \\Leftrightarrow x \\in (-1; 1)$ nên a) Đúng; tại $x = -1$ hàm số đạt cực đại nên điểm cực đại của hàm số là $x = -1$ (còn $y = 4$ là giá trị cực đại), do đó b) Sai."
+    },
+    "sa": {
+      "q": "Cho hàm số $y = -x^3 + 3x^2 + 5$. Tính tổng giá trị cực đại và giá trị cực tiểu của hàm số đã cho.",
+      "ans": "14",
+      "explain": "Giải $y' = -3x^2 + 6x = 0 \\Leftrightarrow x = 0$ hoặc $x = 2$; hàm số đạt cực tiểu $y(0) = 5$ và cực đại $y(2) = 9$, suy ra tổng bằng $9 + 5 = 14$."
+    }
+  },
+  "12-02": {
+    "mcq": {
+      "q": "Giá trị nhỏ nhất của hàm số $f(x) = x^3 - 3x + 4$ trên đoạn $[0; 2]$ bằng:",
+      "options": [
+        "A. $4$",
+        "B. $1$",
+        "C. $2$",
+        "D. $6$"
+      ],
+      "ans": "C",
+      "explain": "Trên $(0; 2)$, $f'(x) = 3x^2 - 3 = 0 \\Leftrightarrow x = 1$; so sánh $f(0) = 4$, $f(1) = 2$, $f(2) = 6$ suy ra $\\min_{[0; 2]} f(x) = 2$."
+    },
+    "tf": {
+      "stem": "Xét hàm số $f(x) = x + \\frac{4}{x}$ trên khoảng $(0; +\\infty)$.",
+      "aText": "Giá trị nhỏ nhất của hàm số $f(x)$ trên khoảng $(0; +\\infty)$ bằng $4$.",
+      "aAns": true,
+      "bText": "Trên đoạn $[1; 3]$, giá trị lớn nhất của hàm số $f(x)$ đạt được tại đầu mút $x = 3$.",
+      "bAns": false,
+      "explain": "Trên $(0; +\\infty)$, $f'(x) = 1 - \\frac{4}{x^2} = 0 \\Leftrightarrow x = 2$ và BBT cho $\\min_{(0; +\\infty)} f(x) = f(2) = 4$ nên a) Đúng; trên $[1; 3]$ ta có $f(1) = 5 > f(3) = \\frac{13}{3} > f(2) = 4$ nên GTLN đạt tại $x = 1$, do đó b) Sai."
+    },
+    "sa": {
+      "q": "Gọi $M$ và $m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y = \\frac{2x - 1}{x + 1}$ trên đoạn $[0; 2]$. Tính giá trị của $M - m$.",
+      "ans": "2",
+      "explain": "Vì $y' = \\frac{3}{(x + 1)^2} > 0$ trên $[0; 2]$ nên $m = y(0) = -1$ và $M = y(2) = 1$, suy ra $M - m = 1 - (-1) = 2$."
+    }
+  },
+  "12-03": {
+    "mcq": {
+      "q": "Tiệm cận ngang của đồ thị hàm số $y = \\frac{3x - 2}{x + 1}$ là đường thẳng có phương trình:",
+      "options": [
+        "A. $y = 3$",
+        "B. $x = -1$",
+        "C. $y = -2$",
+        "D. $x = 3$"
+      ],
+      "ans": "A",
+      "explain": "Ta có $\\lim_{x \\to \\pm\\infty} \\frac{3x - 2}{x + 1} = 3$ nên đường thẳng $y = 3$ là tiệm cận ngang của đồ thị hàm số."
+    },
+    "tf": {
+      "stem": "Cho hàm số $y = \\frac{2x^2 - x + 1}{x - 1}$ có đồ thị $(C)$.",
+      "aText": "Đường thẳng $y = 2x + 1$ là tiệm cận xiên của đồ thị $(C)$.",
+      "aAns": true,
+      "bText": "Đồ thị $(C)$ có tất cả $3$ đường tiệm cận (gồm $1$ tiệm cận đứng, $1$ tiệm cận ngang và $1$ tiệm cận xiên).",
+      "bAns": false,
+      "explain": "Viết $y = 2x + 1 + \\frac{2}{x - 1}$, suy ra $\\lim_{x \\to \\pm\\infty} [y - (2x + 1)] = 0$ nên a) Đúng; vì $\\lim_{x \\to \\pm\\infty} y = \\pm\\infty$ nên $(C)$ không có tiệm cận ngang (chỉ có $2$ tiệm cận là $x = 1$ và $y = 2x + 1$), do đó b) Sai."
+    },
+    "sa": {
+      "q": "Biết đường thẳng $y = ax + b$ là tiệm cận xiên của đồ thị hàm số $y = \\frac{x^2 + 3x + 5}{x + 1}$. Tính giá trị của $a + b$.",
+      "ans": "3",
+      "explain": "Chia đa thức được $y = x + 2 + \\frac{3}{x + 1}$ nên tiệm cận xiên là $y = x + 2$, suy ra $a = 1, b = 2$ và $a + b = 3$."
+    }
+  },
+  "12-04": {
+    "mcq": {
+      "q": "Tâm đối xứng của đồ thị hàm số $y = \\frac{2x - 1}{x + 3}$ là điểm có tọa độ:",
+      "options": [
+        "A. $(3; 2)$",
+        "B. $(2; -3)$",
+        "C. $(-3; -1)$",
+        "D. $(-3; 2)$"
+      ],
+      "ans": "D",
+      "explain": "Tâm đối xứng của đồ thị hàm nhất biến là giao điểm của tiệm cận đứng $x = -3$ và tiệm cận ngang $y = 2$, tức điểm $(-3; 2)$."
+    },
+    "tf": {
+      "stem": "Cho hàm số phân thức $y = \\frac{x - 2}{x + 1}$ có đồ thị $(C)$.",
+      "aText": "Đồ thị $(C)$ cắt trục tung tại điểm $(0; -2)$ và cắt trục hoành tại điểm $(2; 0)$.",
+      "aAns": true,
+      "bText": "Vì $y' = \\frac{3}{(x + 1)^2} > 0$ với mọi $x \\neq -1$ nên hàm số đồng biến trên tập $\\mathbb{R} \\setminus \\{-1\\}$.",
+      "bAns": false,
+      "explain": "Thay $x = 0 \\Rightarrow y = -2$ và $y = 0 \\Rightarrow x = 2$ nên a) Đúng; hàm số chỉ đồng biến trên từng khoảng xác định $(-\\infty; -1)$ và $(-1; +\\infty)$ chứ không đồng biến trên hợp hai khoảng $\\mathbb{R} \\setminus \\{-1\\}$, do đó b) Sai."
+    },
+    "sa": {
+      "q": "Gọi $I(x_0; y_0)$ là tâm đối xứng của đồ thị hàm số bậc ba $y = x^3 - 6x^2 + 9x + 1$. Tính giá trị của $x_0 + y_0$.",
+      "ans": "5",
+      "explain": "Giải $y'' = 6x - 12 = 0 \\Leftrightarrow x_0 = 2$, suy ra $y_0 = 2^3 - 6 \\cdot 2^2 + 9 \\cdot 2 + 1 = 3$; vậy $x_0 + y_0 = 2 + 3 = 5$."
+    }
+  },
+  "12-05": {
+    "mcq": {
+      "q": "Một chất điểm chuyển động thẳng theo phương trình $s(t) = t^3 - 3t^2 + 9t + 2$, trong đó $t$ tính bằng giây ($\\text{s}$) và $s$ tính bằng mét ($\\text{m}$). Vận tốc tức thời của chất điểm tại thời điểm $t = 2\\text{ s}$ bằng:",
+      "options": [
+        "A. $16\\text{ m/s}$",
+        "B. $9\\text{ m/s}$",
+        "C. $6\\text{ m/s}$",
+        "D. $12\\text{ m/s}$"
+      ],
+      "ans": "B",
+      "explain": "Ta có hàm vận tốc $v(t) = s'(t) = 3t^2 - 6t + 9$, suy ra $v(2) = 3 \\cdot 2^2 - 6 \\cdot 2 + 9 = 9\\text{ (m/s)}$."
+    },
+    "tf": {
+      "stem": "Một xưởng sản xuất $x$ sản phẩm mỗi ngày ($x \\in \\mathbb{N}^*$, $x \\le 20$) với tổng chi phí $C(x) = x^2 + 10x + 100$ (triệu đồng) và tổng doanh thu $R(x) = 40x$ (triệu đồng).",
+      "aText": "Hàm lợi nhuận thu được mỗi ngày của xưởng là $P(x) = -x^2 + 30x - 100$ (triệu đồng).",
+      "aAns": true,
+      "bText": "Xưởng đạt lợi nhuận lớn nhất khi sản xuất tối đa công suất $20$ sản phẩm mỗi ngày.",
+      "bAns": false,
+      "explain": "Lợi nhuận $P(x) = R(x) - C(x) = -x^2 + 30x - 100$ nên a) Đúng; $P'(x) = -2x + 30 = 0 \\Leftrightarrow x = 15$ cho lợi nhuận cực đại $P(15) = 125$ triệu đồng lớn hơn $P(20) = 100$ triệu đồng, do đó b) Sai."
+    },
+    "sa": {
+      "q": "Từ tấm bìa hình vuông cạnh $12\\text{ cm}$, người ta cắt bỏ bốn hình vuông nhỏ bằng nhau cạnh $x\\text{ cm}$ ($0 < x < 6$) ở bốn góc rồi gấp lên thành hình hộp chữ nhật không nắp. Tìm $x$ để thể tích hộp lớn nhất.",
+      "ans": "2",
+      "explain": "Thể tích hộp $V(x) = x(12 - 2x)^2 = 4(x^3 - 12x^2 + 36x)$ với $x \\in (0; 6)$; giải $V'(x) = 12(x^2 - 8x + 12) = 0$ trên $(0; 6)$ được $x = 2$ làm $V(x)$ đạt GTLN."
+    }
+  },
+  "12-06": {
+    "mcq": {
+      "q": "Cho hình hộp $ABCD.A'B'C'D'$. Theo quy tắc hình hộp, tổng $\\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA'}$ bằng vectơ nào sau đây?",
+      "options": [
+        "A. $\\overrightarrow{AC}$",
+        "B. $\\overrightarrow{CA'}$",
+        "C. $\\overrightarrow{AC'}$",
+        "D. $\\overrightarrow{BD'}$"
+      ],
+      "ans": "C",
+      "explain": "Theo quy tắc hình hộp, tổng ba vectơ cạnh xuất phát từ đỉnh $A$ bằng vectơ đường chéo chính $\\overrightarrow{AC'}$."
+    },
+    "tf": {
+      "stem": "Cho tứ diện đều $ABCD$ có tất cả các cạnh bằng $2$ và $G$ là trọng tâm của tứ diện.",
+      "aText": "Ta luôn có đẳng thức $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\vec{0}$.",
+      "aAns": true,
+      "bText": "Tích vô hướng $\\overrightarrow{AB} \\cdot \\overrightarrow{BC}$ bằng $2$.",
+      "bAns": false,
+      "explain": "Tính chất trọng tâm tứ diện cho $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\vec{0}$ nên a) Đúng; góc $(\\overrightarrow{AB}, \\overrightarrow{BC}) = 180^\\circ - 60^\\circ = 120^\\circ$ nên $\\overrightarrow{AB} \\cdot \\overrightarrow{BC} = 2 \\cdot 2 \\cdot \\cos 120^\\circ = -2 \\neq 2$, do đó b) Sai."
+    },
+    "sa": {
+      "q": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AB = 2$, $AD = 3$ và $AA' = 6$. Tính độ dài của vectơ $\\vec{u} = \\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA'}$.",
+      "ans": "7",
+      "explain": "Theo quy tắc hình hộp $\\vec{u} = \\overrightarrow{AC'}$, suy ra $|\\vec{u}| = AC' = \\sqrt{2^2 + 3^2 + 6^2} = \\sqrt{49} = 7$."
+    }
+  },
+  "12-07": {
+    "mcq": {
+      "q": "Trong không gian $Oxyz$, cho vectơ $\\vec{u} = 3\\vec{i} - 4\\vec{k}$. Tọa độ của vectơ $\\vec{u}$ là:",
+      "options": [
+        "A. $(3; 0; -4)$",
+        "B. $(3; -4; 0)$",
+        "C. $(0; 3; -4)$",
+        "D. $(3; 1; -4)$"
+      ],
+      "ans": "A",
+      "explain": "Ta viết $\\vec{u} = 3\\vec{i} + 0\\vec{j} - 4\\vec{k}$ (khuyết $\\vec{j}$ nên tung độ bằng $0$), suy ra $\\vec{u} = (3; 0; -4)$."
+    },
+    "tf": {
+      "stem": "Trong không gian $Oxyz$, cho điểm $M(2; -3; 5)$.",
+      "aText": "Hình chiếu vuông góc của điểm $M$ trên mặt phẳng $(Oxy)$ là điểm $H(2; -3; 0)$.",
+      "aAns": true,
+      "bText": "Điểm đối xứng của điểm $M$ qua trục $Oy$ có tọa độ là $(-2; 3; -5)$.",
+      "bAns": false,
+      "explain": "Chiếu vuông góc lên $(Oxy)$ giữ nguyên $x, y$ và cho $z = 0$ nên a) Đúng; đối xứng qua trục $Oy$ phải giữ nguyên tung độ $y = -3$ và đổi dấu $x, z$ thành $(-2; -3; -5)$, do đó b) Sai."
+    },
+    "sa": {
+      "q": "Trong không gian $Oxyz$, gọi $M'(a; b; c)$ là điểm đối xứng của điểm $M(1; -2; 4)$ qua mặt phẳng $(Oxy)$. Tính giá trị của $a + b + c$.",
+      "ans": "-5",
+      "explain": "Điểm đối xứng của $M(1; -2; 4)$ qua $(Oxy)$ là $M'(1; -2; -4)$, suy ra $a + b + c = 1 + (-2) + (-4) = -5$."
+    }
+  },
+  "12-08": {
+    "mcq": {
+      "q": "Trong không gian $Oxyz$, cho hai điểm $A(1; -2; 3)$ và $B(3; 2; -1)$. Tọa độ trung điểm $I$ của đoạn thẳng $AB$ là:",
+      "options": [
+        "A. $(2; 4; -4)$",
+        "B. $(1; 2; -2)$",
+        "C. $(4; 0; 2)$",
+        "D. $(2; 0; 1)$"
+      ],
+      "ans": "D",
+      "explain": "Trung điểm $I$ có tọa độ $\\left(\\frac{1 + 3}{2}; \\frac{-2 + 2}{2}; \\frac{3 + (-1)}{2}\\right) = (2; 0; 1)$."
+    },
+    "tf": {
+      "stem": "Trong không gian $Oxyz$, cho ba điểm $A(1; 0; 2)$, $B(2; 1; 1)$ và $C(0; 2; 3)$.",
+      "aText": "Tam giác $ABC$ vuông tại đỉnh $A$.",
+      "aAns": true,
+      "bText": "Để tứ giác $ABCD$ là hình bình hành thì tọa độ điểm $D$ là $(1; 3; 2)$.",
+      "bAns": false,
+      "explain": "Ta có $\\overrightarrow{AB} = (1; 1; -1)$ và $\\overrightarrow{AC} = (-1; 2; 1)$ không cùng phương, thỏa mãn $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = -1 + 2 - 1 = 0$ nên a) Đúng; hình bình hành $ABCD$ cần $\\overrightarrow{AB} = \\overrightarrow{DC} \\Rightarrow D = A + C - B = (-1; 1; 4) \\neq (1; 3; 2)$, do đó b) Sai."
+    },
+    "sa": {
+      "q": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{a} = (2; -1; 2)$ và $\\vec{b} = (m; 4; -3)$. Tìm giá trị của $m$ để $\\vec{a} \\perp \\vec{b}$.",
+      "ans": "5",
+      "explain": "Điều kiện $\\vec{a} \\perp \\vec{b} \\Leftrightarrow \\vec{a} \\cdot \\vec{b} = 0 \\Leftrightarrow 2m - 4 - 6 = 0 \\Leftrightarrow m = 5$."
+    }
+  },
+  "12-09": {
+    "mcq": {
+      "q": "Thời gian tự học mỗi tối (phút) của một nhóm học sinh được ghép thành $4$ nhóm $[30; 45)$, $[45; 60)$, $[60; 75)$, $[75; 90)$ với tần số lần lượt là $4; 10; 12; 6$. Khoảng biến thiên $R$ của mẫu số liệu ghép nhóm trên bằng:",
+      "options": [
+        "A. $15$",
+        "B. $45$",
+        "C. $60$",
+        "D. $32$"
+      ],
+      "ans": "C",
+      "explain": "Khoảng biến thiên bằng đầu mút phải nhóm cuối trừ đầu mút trái nhóm đầu: $R = 90 - 30 = 60$."
+    },
+    "tf": {
+      "stem": "Khảo sát chiều cao ($\\text{cm}$) của $40$ cây giống thu được các nhóm $[10; 20)$, $[20; 30)$, $[30; 40)$, $[40; 50)$ có tần số tương ứng là $6; 10; 20; 4$.",
+      "aText": "Tứ phân vị thứ nhất của mẫu số liệu ghép nhóm là $Q_1 = 24$.",
+      "aAns": true,
+      "bText": "Nếu thay $1$ cây thuộc nhóm $[40; 50)$ bằng $1$ cây cao vượt trội thuộc nhóm $[50; 60)$ thì khoảng biến thiên $R$ tăng lên nhưng khoảng tứ phân vị $\\Delta_Q$ không đổi.",
+      "bAns": true,
+      "explain": "Vị trí $\\frac{n}{4} = 10$ thuộc $[20; 30)$ nên $Q_1 = 20 + \\frac{10 - 6}{10} \\cdot 10 = 24$, suy ra a) Đúng; khi dịch chuyển $1$ giá trị ở nhóm cuối lên $[50; 60)$ thì $R$ tăng từ $40$ lên $50$, còn tần số và tích lũy đến hết nhóm $[30; 40)$ giữ nguyên nên $Q_1 = 24, Q_3 = 37$ và $\\Delta_Q = 13$ không bị ảnh hưởng bởi giá trị ngoại lệ, do đó b) Đúng."
+    },
+    "sa": {
+      "q": "Cho mẫu số liệu ghép nhóm cỡ $n = 20$ gồm $4$ nhóm $[2; 6)$, $[6; 10)$, $[10; 14)$, $[14; 18)$ với tần số lần lượt là $2; 8; 8; 2$. Tính khoảng tứ phân vị $\\Delta_Q$ của mẫu số liệu.",
+      "ans": "5",
+      "explain": "Ta có $Q_1 = 6 + \\frac{5 - 2}{8} \\cdot 4 = 7{,}5$ và $Q_3 = 10 + \\frac{15 - 10}{8} \\cdot 4 = 12{,}5$, suy ra $\\Delta_Q = 12{,}5 - 7{,}5 = 5$."
+    }
+  },
+  "12-10": {
+    "mcq": {
+      "q": "Khi tính số trung bình và phương sai của mẫu số liệu ghép nhóm, giá trị đại diện của nhóm $[15; 25)$ bằng:",
+      "options": [
+        "A. $10$",
+        "B. $20$",
+        "C. $15$",
+        "D. $40$"
+      ],
+      "ans": "B",
+      "explain": "Giá trị đại diện của nhóm $[15; 25)$ là trung bình cộng hai đầu mút: $c_i = \\frac{15 + 25}{2} = 20$."
+    },
+    "tf": {
+      "stem": "Hai giống lúa $A$ và $B$ trồng thử nghiệm có cùng năng suất trung bình $\\bar{x}_A = \\bar{x}_B = 65$ (tạ/ha), nhưng phương sai của mẫu ghép nhóm lần lượt là $s_A^2 = 2{,}4$ và $s_B^2 = 5{,}8$.",
+      "aText": "Giống lúa $A$ có năng suất ổn định và đồng đều hơn giống lúa $B$.",
+      "aAns": true,
+      "bText": "Phương sai $s_A^2$ có đơn vị đo là tạ/ha (cùng đơn vị với số trung bình $\\bar{x}_A$).",
+      "bAns": false,
+      "explain": "Vì $s_A^2 < s_B^2$ nên mức độ phân tán của giống $A$ nhỏ hơn (ổn định hơn), suy ra a) Đúng; độ lệch chuẩn $s_A$ mới cùng đơn vị tạ/ha với dữ liệu gốc, còn phương sai $s_A^2$ mang bình phương đơn vị gốc nên b) Sai."
+    },
+    "sa": {
+      "q": "Khảo sát thời gian chờ xe buýt (phút) của $10$ hành khách thu được $3$ nhóm $[0; 4)$, $[4; 8)$, $[8; 12)$ với tần số lần lượt là $2; 6; 2$. Tính phương sai $s^2$ của mẫu số liệu ghép nhóm trên.",
+      "ans": "6,4",
+      "explain": "Các giá trị đại diện là $2; 6; 10$ cho $\\bar{x} = 6$, suy ra $s^2 = \\frac{1}{10}[2(2 - 6)^2 + 6(6 - 6)^2 + 2(10 - 6)^2] = \\frac{64}{10} = 6{,}4$."
+    }
+  },
+  "12-11": {
+    "mcq": {
+      "q": "Họ tất cả các nguyên hàm của hàm số $f(x) = 3x^2 - \\sin x$ trên $\\mathbb{R}$ là:",
+      "options": [
+        "A. $x^3 + \\cos x + C$",
+        "B. $x^3 - \\cos x + C$",
+        "C. $6x - \\cos x + C$",
+        "D. $6x + \\cos x + C$"
+      ],
+      "ans": "A",
+      "explain": "Ta có $\\int (3x^2 - \\sin x)\\,\\mathrm{d}x = x^3 - (-\\cos x) + C = x^3 + \\cos x + C$."
+    },
+    "tf": {
+      "stem": "Xét bài toán tìm nguyên hàm của các hàm số sơ cấp.",
+      "aText": "Trên khoảng $(0; +\\infty)$, ta có $\\int \\frac{1}{x^2}\\,\\mathrm{d}x = \\ln(x^2) + C$.",
+      "aAns": false,
+      "bText": "Nguyên hàm $F(x)$ của hàm số $f(x) = e^{2x}$ trên $\\mathbb{R}$ thỏa mãn $F(0) = \\frac{3}{2}$ là $F(x) = \\frac{1}{2}e^{2x} + 1$.",
+      "bAns": true,
+      "explain": "Ta có $\\int x^{-2}\\,\\mathrm{d}x = -\\frac{1}{x} + C \\neq \\ln(x^2) + C$ nên a) Sai; với $F(x) = \\frac{1}{2}e^{2x} + 1$ thì $F'(x) = e^{2x}$ và $F(0) = \\frac{1}{2} + 1 = \\frac{3}{2}$ nên b) Đúng."
+    },
+    "sa": {
+      "q": "Cho hàm số $f(x) = 2x + 1$. Biết $F(x)$ là một nguyên hàm của $f(x)$ trên $\\mathbb{R}$ thỏa mãn $F(1) = 5$. Tính giá trị của $F(3)$.",
+      "ans": "15",
+      "explain": "Ta có $F(x) = x^2 + x + C$; từ $F(1) = 1 + 1 + C = 5 \\Rightarrow C = 3$, suy ra $F(3) = 3^2 + 3 + 3 = 15$."
+    }
+  },
+  "12-12": {
+    "mcq": {
+      "q": "Biết $\\int_1^3 f(x)\\,\\mathrm{d}x = 5$ và $\\int_1^3 g(x)\\,\\mathrm{d}x = -2$. Giá trị của $\\int_1^3 [2f(x) - g(x)]\\,\\mathrm{d}x$ bằng:",
+      "options": [
+        "A. $8$",
+        "B. $3$",
+        "C. $7$",
+        "D. $12$"
+      ],
+      "ans": "D",
+      "explain": "Áp dụng tính chất tuyến tính: $2\\int_1^3 f(x)\\,\\mathrm{d}x - \\int_1^3 g(x)\\,\\mathrm{d}x = 2 \\cdot 5 - (-2) = 12$."
+    },
+    "tf": {
+      "stem": "Một vật chuyển động thẳng có vận tốc $v(t) = 2t - 4\\text{ (m/s)}$ với $t \\in [0; 3]$ (tính bằng giây).",
+      "aText": "Độ dịch chuyển của vật từ $t = 0$ đến $t = 3$ bằng $-3\\text{ m}$.",
+      "aAns": true,
+      "bText": "Tổng quãng đường vật đi được từ $t = 0$ đến $t = 3$ bằng $3\\text{ m}$.",
+      "bAns": false,
+      "explain": "Độ dịch chuyển là $\\int_0^3 (2t - 4)\\,\\mathrm{d}t = (t^2 - 4t)\\big|_0^3 = -3\\text{ m}$ nên a) Đúng; quãng đường đi được là $\\int_0^3 |2t - 4|\\,\\mathrm{d}t = \\int_0^2 (4 - 2t)\\,\\mathrm{d}t + \\int_2^3 (2t - 4)\\,\\mathrm{d}t = 4 + 1 = 5\\text{ m} \\neq 3\\text{ m}$ nên b) Sai."
+    },
+    "sa": {
+      "q": "Tính giá trị của tích phân $I = \\int_0^2 (3x^2 - 2x + 1)\\,\\mathrm{d}x$.",
+      "ans": "6",
+      "explain": "Theo công thức Newton–Leibniz: $I = (x^3 - x^2 + x)\\big|_0^2 = (8 - 4 + 2) - 0 = 6$."
+    }
+  },
+  "12-13": {
+    "mcq": {
+      "q": "Cho hàm số $y = f(x)$ liên tục trên đoạn $[a; b]$. Diện tích hình phẳng giới hạn bởi đồ thị $y = f(x)$, trục hoành $Ox$ và hai đường thẳng $x = a$, $x = b$ là:",
+      "options": [
+        "A. $S = \\int_a^b f(x)\\,\\mathrm{d}x$",
+        "B. $S = \\pi \\int_a^b [f(x)]^2\\,\\mathrm{d}x$",
+        "C. $S = \\int_a^b |f(x)|\\,\\mathrm{d}x$",
+        "D. $S = \\int_a^b [f(x)]^2\\,\\mathrm{d}x$"
+      ],
+      "ans": "C",
+      "explain": "Diện tích hình phẳng giới hạn bởi $y = f(x)$, trục $Ox$ và $x = a, x = b$ được tính bằng $S = \\int_a^b |f(x)|\\,\\mathrm{d}x$."
+    },
+    "tf": {
+      "stem": "Xét hình phẳng và vật thể nằm giữa hai mặt phẳng vuông góc với trục $Ox$ tại $x = 0$ và $x = 2$.",
+      "aText": "Quay hình phẳng giới hạn bởi $y = \\sqrt{x}$, trục $Ox$, $x = 0$, $x = 2$ quanh trục $Ox$ tạo thành khối tròn xoay có thể tích bằng $2\\pi$.",
+      "aAns": true,
+      "bText": "Một vật thể nằm giữa $x = 0$ và $x = 2$ có thiết diện vuông góc với trục $Ox$ tại hoành độ $x$ là hình vuông cạnh $x$ thì có thể tích bằng $\\frac{8\\pi}{3}$.",
+      "bAns": false,
+      "explain": "Khối tròn xoay có $V = \\pi \\int_0^2 (\\sqrt{x})^2\\,\\mathrm{d}x = 2\\pi$ nên a) Đúng; thể tích theo diện tích thiết diện $S(x) = x^2$ là $V = \\int_0^2 x^2\\,\\mathrm{d}x = \\frac{8}{3}$ (không có thừa số $\\pi$), do đó b) Sai."
+    },
+    "sa": {
+      "q": "Tính diện tích hình phẳng giới hạn bởi parabol $y = 3x^2 - 3$ và trục hoành $Ox$.",
+      "ans": "4",
+      "explain": "Hoành độ giao điểm $3x^2 - 3 = 0 \\Leftrightarrow x = \\pm 1$; diện tích $S = \\int_{-1}^1 |3x^2 - 3|\\,\\mathrm{d}x = \\int_{-1}^1 (3 - 3x^2)\\,\\mathrm{d}x = (3x - x^3)\\big|_{-1}^1 = 4$."
+    }
+  },
+  "12-14": {
+    "mcq": {
+      "q": "Trong không gian $Oxyz$, một vectơ pháp tuyến của mặt phẳng $(P): 2x - 3y + 5 = 0$ có tọa độ là:",
+      "options": [
+        "A. $(2; -3; 5)$",
+        "B. $(2; -3; 0)$",
+        "C. $(2; 3; 5)$",
+        "D. $(-2; 3; 5)$"
+      ],
+      "ans": "B",
+      "explain": "Phương trình $2x - 3y + 0z + 5 = 0$ khuyết biến $z$ nên một vectơ pháp tuyến là $\\vec{n} = (2; -3; 0)$."
+    },
+    "tf": {
+      "stem": "Trong không gian $Oxyz$, cho ba điểm $A(2; 0; 0)$, $B(0; -3; 0)$, $C(0; 0; 6)$ và mặt phẳng $(Q): 6x - 4y + 2z - 12 = 0$.",
+      "aText": "Phương trình mặt phẳng $(ABC)$ viết theo đoạn chắn là $\\frac{x}{2} + \\frac{y}{-3} + \\frac{z}{6} = 1$.",
+      "aAns": true,
+      "bText": "Mặt phẳng $(ABC)$ song song với mặt phẳng $(Q)$.",
+      "bAns": false,
+      "explain": "Áp dụng công thức mặt phẳng theo đoạn chắn được $\\frac{x}{2} + \\frac{y}{-3} + \\frac{z}{6} = 1 \\Leftrightarrow 3x - 2y + z - 6 = 0$ nên a) Đúng; vì $\\frac{6}{3} = \\frac{-4}{-2} = \\frac{2}{1} = \\frac{-12}{-6} = 2$ nên $(ABC)$ trùng với $(Q)$ chứ không song song, do đó b) Sai."
+    },
+    "sa": {
+      "q": "Trong không gian $Oxyz$, tính khoảng cách từ điểm $M(1; -2; 2)$ đến mặt phẳng $(P): 2x - 2y + z + 1 = 0$.",
+      "ans": "3",
+      "explain": "Ta có $d(M, (P)) = \\frac{|2 \\cdot 1 - 2 \\cdot (-2) + 2 + 1|}{\\sqrt{2^2 + (-2)^2 + 1^2}} = \\frac{9}{3} = 3$."
+    }
+  },
+  "12-15": {
+    "mcq": {
+      "q": "Trong không gian $Oxyz$, cho đường thẳng $d: \\frac{x - 1}{2} = \\frac{y + 3}{-1} = \\frac{z}{4}$. Điểm nào dưới đây thuộc đường thẳng $d$?",
+      "options": [
+        "A. $M(1; -3; 0)$",
+        "B. $N(-1; 3; 0)$",
+        "C. $P(2; -1; 4)$",
+        "D. $Q(1; -3; 4)$"
+      ],
+      "ans": "A",
+      "explain": "Thay tọa độ $M(1; -3; 0)$ vào phương trình chính tắc của $d$ đều được giá trị $0$ ở cả ba vế nên $M \\in d$."
+    },
+    "tf": {
+      "stem": "Trong không gian $Oxyz$, cho đường thẳng $\\Delta: \\frac{2 - x}{3} = \\frac{y + 1}{2} = \\frac{z - 4}{-1}$.",
+      "aText": "Vectơ $\\vec{u} = (3; 2; -1)$ là một vectơ chỉ phương của đường thẳng $\\Delta$.",
+      "aAns": false,
+      "bText": "Đường thẳng $\\Delta$ vuông góc với mặt phẳng $(\\alpha): 6x - 4y + 2z - 5 = 0$.",
+      "bAns": true,
+      "explain": "Đổi dấu phân thức đầu thành $\\frac{x - 2}{-3}$ suy ra VTCP của $\\Delta$ là $\\vec{u}_\\Delta = (-3; 2; -1)$ không cùng phương với $(3; 2; -1)$ nên a) Sai; VTPT của $(\\alpha)$ là $\\vec{n}_\\alpha = (6; -4; 2) = -2\\vec{u}_\\Delta$ nên $\\Delta \\perp (\\alpha)$, do đó b) Đúng."
+    },
+    "sa": {
+      "q": "Trong không gian $Oxyz$, tìm tung độ giao điểm của đường thẳng $d: \\frac{x - 1}{1} = \\frac{y + 2}{3} = \\frac{z - 3}{-1}$ với mặt phẳng $(P): x + y + z - 8 = 0$.",
+      "ans": "4",
+      "explain": "Đặt tham số $x = 1 + t, y = -2 + 3t, z = 3 - t$; thay vào $(P)$ được $(1 + t) + (-2 + 3t) + (3 - t) - 8 = 0 \\Leftrightarrow t = 2$, suy ra tung độ $y = -2 + 3 \\cdot 2 = 4$."
+    }
+  },
+  "12-16": {
+    "mcq": {
+      "q": "Trong không gian $Oxyz$, gọi $\\varphi$ là góc giữa đường thẳng $d$ có vectơ chỉ phương $\\vec{u}$ và mặt phẳng $(P)$ có vectơ pháp tuyến $\\vec{n}$. Công thức nào sau đây đúng?",
+      "options": [
+        "A. $\\cos\\varphi = \\frac{|\\vec{u} \\cdot \\vec{n}|}{|\\vec{u}| \\cdot |\\vec{n}|}$",
+        "B. $\\sin\\varphi = \\frac{\\vec{u} \\cdot \\vec{n}}{|\\vec{u}| \\cdot |\\vec{n}|}$",
+        "C. $\\sin\\varphi = \\frac{|\\vec{u} \\cdot \\vec{n}|}{|\\vec{u}| \\cdot |\\vec{n}|}$",
+        "D. $\\cos\\varphi = \\frac{\\vec{u} \\cdot \\vec{n}}{|\\vec{u}| \\cdot |\\vec{n}|}$"
+      ],
+      "ans": "C",
+      "explain": "Góc giữa đường thẳng và mặt phẳng ($0^\\circ \\le \\varphi \\le 90^\\circ$) được tính bằng công thức $\\sin\\varphi = |\\cos(\\vec{u}, \\vec{n})| = \\frac{|\\vec{u} \\cdot \\vec{n}|}{|\\vec{u}| \\cdot |\\vec{n}|}$."
+    },
+    "tf": {
+      "stem": "Trong không gian $Oxyz$, cho đường thẳng $d$ có vectơ chỉ phương $\\vec{u} = (1; 0; \\sqrt{3})$.",
+      "aText": "Góc giữa đường thẳng $d$ và trục $Oz$ bằng $30^\\circ$.",
+      "aAns": true,
+      "bText": "Góc giữa đường thẳng $d$ và mặt phẳng $(Oxy)$ cũng bằng $30^\\circ$.",
+      "bAns": false,
+      "explain": "Trục $Oz$ có VTCP $\\vec{k} = (0; 0; 1)$ nên $\\cos(d, Oz) = \\frac{|\\vec{u} \\cdot \\vec{k}|}{|\\vec{u}| \\cdot |\\vec{k}|} = \\frac{\\sqrt{3}}{2} \\Rightarrow (d, Oz) = 30^\\circ$, a) Đúng; mặt phẳng $(Oxy)$ có VTPT $\\vec{k}$ nên $\\sin(d, (Oxy)) = \\frac{\\sqrt{3}}{2} \\Rightarrow (d, (Oxy)) = 60^\\circ \\neq 30^\\circ$, b) Sai."
+    },
+    "sa": {
+      "q": "Trong không gian $Oxyz$, tính số đo góc (đơn vị: độ) giữa hai mặt phẳng $(P): x + y - 2 = 0$ và $(Q): y + z + 5 = 0$.",
+      "ans": "60",
+      "explain": "Với $\\vec{n}_P = (1; 1; 0)$ và $\\vec{n}_Q = (0; 1; 1)$, ta có $\\cos((P), (Q)) = \\frac{|0 + 1 + 0|}{\\sqrt{2} \\cdot \\sqrt{2}} = \\frac{1}{2}$, suy ra góc giữa hai mặt phẳng bằng $60^\\circ$."
+    }
+  },
+  "12-17": {
+    "mcq": {
+      "q": "Trong không gian $Oxyz$, mặt cầu $(S): (x - 2)^2 + (y + 1)^2 + z^2 = 16$ có tâm $I$ và bán kính $R$ lần lượt là:",
+      "options": [
+        "A. $I(-2; 1; 0), R = 4$",
+        "B. $I(2; -1; 0), R = 16$",
+        "C. $I(-2; 1; 0), R = 16$",
+        "D. $I(2; -1; 0), R = 4$"
+      ],
+      "ans": "D",
+      "explain": "Đối chiếu dạng $(x - a)^2 + (y - b)^2 + (z - c)^2 = R^2$ suy ra tâm $I(2; -1; 0)$ và bán kính $R = \\sqrt{16} = 4$."
+    },
+    "tf": {
+      "stem": "Trong không gian $Oxyz$, xét phương trình $2x^2 + 2y^2 + 2z^2 - 4x + 8y - 6 = 0\\;(1)$ và phương trình $x^2 + y^2 + z^2 - 2x + 4y + 6 = 0\\;(2)$.",
+      "aText": "Phương trình $(1)$ là phương trình của một mặt cầu có tâm $I(1; -2; 0)$.",
+      "aAns": true,
+      "bText": "Phương trình $(2)$ là phương trình của một mặt cầu có bán kính $R = 1$.",
+      "bAns": false,
+      "explain": "Chia hai vế của $(1)$ cho $2$ được $x^2 + y^2 + z^2 - 2x + 4y - 3 = 0$ có tâm $I(1; -2; 0)$ và $1^2 + (-2)^2 + 0^2 - (-3) = 8 > 0$ nên a) Đúng; ở $(2)$ ta có $1^2 + (-2)^2 + 0^2 - 6 = -1 < 0$ nên $(2)$ không phải phương trình mặt cầu, do đó b) Sai."
+    },
+    "sa": {
+      "q": "Trong không gian $Oxyz$, mặt phẳng $(P): 2x - y + 2z - 9 = 0$ cắt mặt cầu $(S): x^2 + y^2 + z^2 = 25$ theo một đường tròn. Tính bán kính $r$ của đường tròn giao tuyến đó.",
+      "ans": "4",
+      "explain": "Mặt cầu $(S)$ có tâm $O(0; 0; 0)$, $R = 5$; khoảng cách $d = d(O, (P)) = \\frac{|-9|}{\\sqrt{4 + 1 + 4}} = 3$, suy ra $r = \\sqrt{R^2 - d^2} = \\sqrt{25 - 9} = 4$."
+    }
+  },
+  "12-18": {
+    "mcq": {
+      "q": "Cho hai biến cố $A$ và $B$ có $P(B) = 0{,}5$ và $P(AB) = 0{,}2$. Xác suất có điều kiện $P(A|B)$ bằng:",
+      "options": [
+        "A. $0{,}1$",
+        "B. $0{,}4$",
+        "C. $0{,}7$",
+        "D. $0{,}3$"
+      ],
+      "ans": "B",
+      "explain": "Theo định nghĩa xác suất có điều kiện: $P(A|B) = \\frac{P(AB)}{P(B)} = \\frac{0{,}2}{0{,}5} = 0{,}4$."
+    },
+    "tf": {
+      "stem": "Cho hai biến cố $A$ và $B$ thỏa mãn $0 < P(B) < 1$ và $P(A|B) = 0{,}7$.",
+      "aText": "Xác suất của biến cố đối $\\overline{A}$ với điều kiện $B$ đã xảy ra là $P(\\overline{A}|B) = 0{,}3$.",
+      "aAns": true,
+      "bText": "Xác suất của biến cố $A$ với điều kiện $\\overline{B}$ đã xảy ra luôn bằng $P(A|\\overline{B}) = 1 - P(A|B) = 0{,}3$.",
+      "bAns": false,
+      "explain": "Trên cùng điều kiện $B$, ta luôn có $P(\\overline{A}|B) = 1 - P(A|B) = 0{,}3$ nên a) Đúng; công thức phần bù không áp dụng cho biến cố điều kiện phía sau dấu gạch đứng (ví dụ nếu $A, B$ độc lập thì $P(A|\\overline{B}) = P(A|B) = 0{,}7$), do đó b) Sai."
+    },
+    "sa": {
+      "q": "Một lớp học có $40$ học sinh, gồm $25$ em thích Toán, $20$ em thích Tin học và $15$ em thích cả hai môn. Chọn ngẫu nhiên $1$ học sinh của lớp. Tính xác suất để em đó thích Toán, biết rằng em đó thích Tin học.",
+      "ans": "0,75",
+      "explain": "Gọi $A$: \"thích Toán\", $B$: \"thích Tin học\"; ta có $P(A|B) = \\frac{n(AB)}{n(B)} = \\frac{15}{20} = 0{,}75$."
+    }
+  },
+  "12-19": {
+    "mcq": {
+      "q": "Cho hai biến cố $A$ và $B$ với $0 < P(B) < 1$. Theo công thức xác suất toàn phần, $P(A)$ bằng biểu thức nào sau đây?",
+      "options": [
+        "A. $P(B)P(A|B) - P(\\overline{B})P(A|\\overline{B})$",
+        "B. $P(A|B) + P(A|\\overline{B})$",
+        "C. $P(B)P(B|A) + P(\\overline{B})P(\\overline{B}|A)$",
+        "D. $P(B)P(A|B) + P(\\overline{B})P(A|\\overline{B})$"
+      ],
+      "ans": "D",
+      "explain": "Theo công thức xác suất toàn phần: $P(A) = P(B)P(A|B) + P(\\overline{B})P(A|\\overline{B})$."
+    },
+    "tf": {
+      "stem": "Một nhà máy có hai dây chuyền $I$ và $II$ lần lượt sản xuất $60\\%$ và $40\\%$ sản lượng, với tỉ lệ phế phẩm tương ứng là $2\\%$ và $5\\%$. Lấy ngẫu nhiên $1$ sản phẩm của nhà máy; gọi $B$ là biến cố \"sản phẩm từ dây chuyền $I$\" và $A$ là biến cố \"sản phẩm là phế phẩm\".",
+      "aText": "Xác suất lấy được phế phẩm của nhà máy là $P(A) = 0{,}032$.",
+      "aAns": true,
+      "bText": "Nếu sản phẩm lấy ra là phế phẩm thì khả năng nó do dây chuyền $I$ sản xuất cao hơn do dây chuyền $II$ sản xuất.",
+      "bAns": false,
+      "explain": "Theo xác suất toàn phần $P(A) = 0{,}6 \\cdot 0{,}02 + 0{,}4 \\cdot 0{,}05 = 0{,}032$ nên a) Đúng; theo Bayes $P(B|A) = \\frac{0{,}012}{0{,}032} = 0{,}375 < P(\\overline{B}|A) = 0{,}625$ nên khả năng từ dây chuyền $II$ cao hơn, do đó b) Sai."
+    },
+    "sa": {
+      "q": "Hộp $I$ có $3$ bi đỏ, $7$ bi xanh; hộp $II$ có $2$ bi đỏ, $8$ bi xanh. Chọn ngẫu nhiên $1$ hộp (đồng khả năng) rồi lấy ngẫu nhiên $1$ viên bi từ hộp đó. Biết viên bi lấy ra màu đỏ, tính xác suất nó thuộc hộp $I$.",
+      "ans": "0,6",
+      "explain": "Gọi $A$ là biến cố chọn hộp $I$ và $B$ là biến cố lấy được bi đỏ; ta có $P(B) = 0{,}5 \\cdot 0{,}3 + 0{,}5 \\cdot 0{,}2 = 0{,}25$, suy ra $P(A|B) = \\frac{0{,}5 \\cdot 0{,}3}{0{,}25} = 0{,}6$."
+    }
+  }
+}
