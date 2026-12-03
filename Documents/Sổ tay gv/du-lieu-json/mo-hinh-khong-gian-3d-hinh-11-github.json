@@ -1,0 +1,162 @@
+{
+  "title": "Bộ 12 Mô Hình Hình Học Không Gian 11 (KNTT) & Các Kho Mã Nguồn Mở 3D Trên GitHub",
+  "updatedAt": "2026-12-03T15:32:03.899Z",
+  "githubRepositories": [
+    {
+      "id": "T37",
+      "category": "graph3d",
+      "categoryLabel": "Đồ thị 2D/3D & Hình học động",
+      "solid11Featured": true,
+      "builtInSpace11Model": "m11_10",
+      "emoji": "🧊",
+      "name": "Three.js Stereometry & Clipping Planes — Cắt Thiết Diện 3D Động",
+      "creator": "Ricardo Cabello (mrdoob) & Cộng đồng Three.js",
+      "licenseBadge": "Mã nguồn mở MIT • 100k+ ⭐ GitHub",
+      "grades": [
+        "11",
+        "12"
+      ],
+      "webUrl": "https://threejs.org/examples/#webgl_clipping_intersection",
+      "githubUrl": "https://github.com/mrdoob/three.js",
+      "knttMapping": "Toán 11 (Chương IV — Bài 10, 11, 12, 13: Giao tuyến hai mặt phẳng, Thiết diện hình chóp & hình lăng trụ cắt bởi mặt phẳng $(\\alpha)$; Chương VII — Bài 27: Thể tích khối đa diện)",
+      "summary": "Thư viện đồ họa 3D WebGL số 1 thế giới trên GitHub. Cơ chế Clipping Planes (`localClippingEnabled`) kết hợp `OrbitControls` cho phép giáo viên dịch chuyển mặt phẳng cắt $(\\alpha)$ xuyên qua khối chóp, lăng trụ, hình hộp theo thời gian thực để làm lộ rõ đa giác thiết diện từ mọi góc nhìn.",
+      "classroomSteps": [
+        "Bước 1: Bấm nút '🧊 Chiếu 3D Hình 11 Ngay' ngay trên thẻ này để mở Sân khấu Hình không gian 11 Full màn hình tích hợp sẵn (hoặc mở ví dụ `webgl_clipping_intersection` của Three.js).",
+        "Bước 2: Chọn mô hình Bài 10 (Thiết diện chóp $S.ABCD$) hoặc Bài 12 (Thiết diện song song), kéo thanh trượt vị trí điểm cắt $t$ để cả lớp quan sát đa giác thiết diện tự động biến đổi.",
+        "Bước 3: Xoay 360° để học sinh đối chiếu cạnh nhìn thấy (nét liền) và cạnh khuất (nét đứt) trước khi vẽ hình vào vở."
+      ],
+      "proTip": "Khi dạy học sinh mới làm quen Hình không gian 11 ở Bài 10, hãy bật chế độ 'Bảng Đen Neon' + cỡ nét 'A++ Cuối lớp' trên máy chiếu rồi xoay từ góc nhìn trực diện sang góc nhìn xiên SGK để học sinh hiểu tại sao hai đường chéo nhau trên giấy lại cắt nhau giả tạo!",
+      "sharePrompt": "🧊 Khám phá công nghệ dựng và cắt khối đa diện 3D bằng WebGL trên GitHub tại https://github.com/mrdoob/three.js — tối nay các em thử xoay mô hình Thiết diện chóp S.ABCD trong Sổ tay lớp mình nhé!"
+    },
+    {
+      "id": "T38",
+      "category": "graph3d",
+      "categoryLabel": "Đồ thị 2D/3D & Hình học động",
+      "solid11Featured": true,
+      "builtInSpace11Model": "m11_27",
+      "emoji": "🔪",
+      "name": "Three-BVH-CSG — Giao & Cắt Khối Đa Diện Chóp Cụt, Lăng Trụ",
+      "creator": "Garrett Johnson (NASA JPL / Open Source GitHub)",
+      "licenseBadge": "Mã nguồn mở MIT • GitHub CSG 3D",
+      "grades": [
+        "11",
+        "12"
+      ],
+      "webUrl": "https://gkjohnson.github.io/three-bvh-csg/example/bundle/simple.html",
+      "githubUrl": "https://github.com/gkjohnson/three-bvh-csg",
+      "knttMapping": "Toán 11 (Chương IV: Thiết diện cắt khối lăng trụ & hình hộp; Chương VII — Bài 27: Phân chia khối đa diện, Khối chóp cụt đều $V = \\frac{1}{3}h(S + \\sqrt{SS'} + S')$)",
+      "summary": "Thư viện Constructive Solid Geometry (CSG) hiệu năng cao trên nền cấu trúc cây BVH của Garrett Johnson trên GitHub, cho phép thực hiện phép giao, hợp, hiệu giữa hai khối không gian 3D cực mượt — lý tưởng để minh họa bài toán cắt khối chóp thành chóp cụt đều hoặc tách khối lăng trụ thành các tứ diện.",
+      "classroomSteps": [
+        "Bước 1: Mở mô phỏng CSG trực tiếp trên GitHub Pages hoặc bật ngay mô hình Bài 27 (Khối chóp cụt đều) ở chế độ Full màn hình trong ứng dụng.",
+        "Bước 2: Kéo thanh trượt tỉ số cắt $k = \\frac{SA'}{SA}$ để tách phần chóp nhỏ phía trên và giữ lại khối chóp cụt tứ giác đều $ABCD.A'B'C'D'$ bên dưới.",
+        "Bước 3: Cho học sinh nhận xét mối liên hệ diện tích $S' = k^2 S$ và chứng minh nhanh công thức thể tích khối chóp cụt đều."
+      ],
+      "proTip": "Rất hiệu quả khi giải các bài toán tỉ số thể tích Simson $\\frac{V_{S.A'B'C'}}{V_{S.ABC}} = \\frac{SA'}{SA}\\cdot\\frac{SB'}{SB}\\cdot\\frac{SC'}{SC}$ trong Chương VII Toán 11!",
+      "sharePrompt": "🔪 Xem cách máy tính cắt gọt khối đa diện 3D thời gian thực bằng thuật toán BVH-CSG mã nguồn mở tại https://gkjohnson.github.io/three-bvh-csg/example/bundle/simple.html nhé các em!"
+    },
+    {
+      "id": "T39",
+      "category": "graph3d",
+      "categoryLabel": "Đồ thị 2D/3D & Hình học động",
+      "solid11Featured": true,
+      "builtInSpace11Model": "m11_14",
+      "emoji": "📽️",
+      "name": "MathBox 3D — Trình Chiếu Phép Chiếu Song Song, Vuông Góc & Nhị Diện",
+      "creator": "Steven Wittens (unconed) • WebGL ShaderGraph",
+      "licenseBadge": "Mã nguồn mở MIT • Chuẩn Trình Chiếu 3D",
+      "grades": [
+        "11",
+        "12"
+      ],
+      "webUrl": "https://github.com/unconed/mathbox",
+      "githubUrl": "https://github.com/unconed/mathbox",
+      "knttMapping": "Toán 11 (Chương IV — Bài 14: Phép chiếu song song & Hình biểu diễn; Chương VII — Bài 23, 24, 25, 26: Phép chiếu vuông góc, Góc đường - mặt, Góc nhị diện, Khoảng cách)",
+      "summary": "Thư viện trình chiếu không gian toán học 3D huyền thoại trên GitHub được thiết kế riêng cho các bài giảng trực quan độ phân giải cao (vector-crisp WebGL lines, nhãn tọa độ, mặt phẳng trong suốt và hoạt cảnh chuyển tiếp mượt giữa không gian 3D và mặt phẳng chiếu 2D).",
+      "classroomSteps": [
+        "Bước 1: Mở Sân khấu 3D Hình 11 Full màn hình tích hợp ngay trong sổ tay, chọn mô hình Bài 14 (Phép chiếu song song) hoặc Bài 25 (Góc phẳng nhị diện).",
+        "Bước 2: Bấm lần lượt các nút '1️⃣ Khối gốc' → '2️⃣ Kẻ nét phụ' → '3️⃣ Chốt kết quả' để dẫn dắt từng nét dựng hình đúng tiến độ ghi bài của học sinh.",
+        "Bước 3: Chuyển đổi giữa góc nhìn 3D tổng quát và góc nhìn trực diện vuông góc để học sinh thấy rõ góc phẳng nhị diện $\\widehat{SMH}$."
+      ],
+      "proTip": "Khi dạy Bài 14 (Phép chiếu song song), hãy xoay góc nhìn sao cho tia chiếu trùng hướng mắt người quan sát: học sinh sẽ vỡ òa vì sao hình vuông thực tế lại được vẽ thành hình bình hành trong SGK!",
+      "sharePrompt": "📽️ Khám phá thư viện trình chiếu đồ họa Toán học 3D MathBox trên GitHub: https://github.com/unconed/mathbox!"
+    },
+    {
+      "id": "T40",
+      "category": "manipulatives",
+      "categoryLabel": "Học cụ ảo & Mô phỏng trực quan",
+      "solid11Featured": true,
+      "builtInSpace11Model": "m11_unfold",
+      "emoji": "📦",
+      "name": "PolyNet GitHub — Gập & Trải Phẳng Đa Diện 3D ↔ 2D Động",
+      "creator": "GS. David Bachman (Pitzer College • GitHub)",
+      "licenseBadge": "Mã nguồn mở MIT • Trải Phẳng Đa Diện",
+      "grades": [
+        "11",
+        "12"
+      ],
+      "webUrl": "https://github.com/davbachman/PolyNet",
+      "githubUrl": "https://github.com/davbachman/PolyNet",
+      "knttMapping": "Toán 11 (Chương IV & VII: Hình lăng trụ, Hình hộp, Hình chóp đều, Tứ diện đều, Bài toán thực tế đường đi ngắn nhất trên bề mặt khối đa diện)",
+      "summary": "Dự án mã nguồn mở trên GitHub chuyên biến đổi và trải phẳng (unfolding) các khối đa diện 3D thành lưới đa giác phẳng 2D không chồng lấp. Đã được tích hợp trực tiếp mô phỏng Gập/Mở 0%→100% cho Hình lập phương, Chóp tứ giác đều và Tứ diện đều ngay trong Sân khấu 3D của Sổ tay!",
+      "classroomSteps": [
+        "Bước 1: Bấm '🧊 Chiếu 3D Hình 11 Ngay' (Mô hình số 12: Trải phẳng đa diện PolyNet 3D ↔ 2D), chọn Hình lập phương hoặc Hình chóp tứ giác đều.",
+        "Bước 2: Kéo thanh trượt 'Độ mở trải phẳng' từ $0\\%$ (khối 3D kín) sang $100\\%$ (hình phẳng 2D trên mặt bàn) hoặc bấm '▶ Tự động Gập/Mở'.",
+        "Bước 3: Áp dụng giải ngay bài toán thực tế vận dụng cao: Tìm quãng đường ngắn nhất chú kiến bò từ đỉnh $A$ vòng qua các mặt bên tới đỉnh $C'$!"
+      ],
+      "proTip": "Chỉ mất 10 giây kéo thanh trượt trải phẳng trên màn chiếu Full màn hình, cả lớp sẽ tự rút ra công thức diện tích xung quanh và hiểu ngay nguyên lý trải phẳng mặt bên để nối đoạn thẳng ngắn nhất!",
+      "sharePrompt": "📦 Xem thuật toán trải phẳng khối đa diện 3D thành lưới 2D của GS. David Bachman trên GitHub: https://github.com/davbachman/PolyNet!"
+    },
+    {
+      "id": "T41",
+      "category": "manipulatives",
+      "categoryLabel": "Học cụ ảo & Mô phỏng trực quan",
+      "solid11Featured": true,
+      "builtInSpace11Model": "m11_22",
+      "emoji": "🔮",
+      "name": "Polyhedra WebGL & AR Explorer — Kho 100+ Khối Đa Diện GitHub Pages",
+      "creator": "GS. Paulo Henrique Siqueira (UFPR • GitHub)",
+      "licenseBadge": "Mã nguồn mở • Có Thực Tế Tăng Cường AR/VR",
+      "grades": [
+        "11",
+        "12"
+      ],
+      "webUrl": "https://paulohscwb.github.io/polyhedra/",
+      "githubUrl": "https://github.com/paulohscwb/polyhedra",
+      "knttMapping": "Toán 11 (Chương IV: Hình tứ diện, Hình chóp, Hình lăng trụ, Hình hộp; Chương VII: Tứ diện đều, Hình lập phương, Bát diện đều và Quan hệ vuông góc các cặp cạnh đối)",
+      "summary": "Bộ bảo tàng số mã nguồn mở trên GitHub Pages quy tụ hơn 100 mô hình khối đa diện (Platonic, Archimedean, Lăng trụ, Chóp, Khối đối ngẫu) dựng bằng WebGL/A-Frame sắc nét, cho phép chiếu toàn màn hình trên bảng tương tác hoặc quét camera điện thoại đặt khối hình nổi AR ngay trên trang sách học sinh.",
+      "classroomSteps": [
+        "Bước 1: Truy cập `paulohscwb.github.io/polyhedra/` trên máy chiếu lớp học, chọn nhóm Platonic Solids hoặc Prisms & Pyramids.",
+        "Bước 2: Phóng to toàn màn hình khối Tứ diện đều (Tetrahedron) và Bát diện đều (Octahedron), yêu cầu học sinh đếm số đỉnh $V$, số cạnh $E$, số mặt $F$ để kiểm nghiệm công thức Euler $V - E + F = 2$.",
+        "Bước 3: Kết hợp mở mô hình Bài 22 trong Sổ tay để chứng minh cặp cạnh đối $AB \\perp CD$ của tứ diện đều bằng mặt phẳng trung trực $(ABM)$."
+      ],
+      "proTip": "Dùng làm hoạt động Khởi động (Warm-up) 3 phút đầu Chương IV hoặc Chương VII Toán 11 cực kỳ cuốn hút: tắt bớt đèn đầu lớp và xoay khối đa diện toàn màn hình để kích thích trí tưởng tượng không gian.",
+      "sharePrompt": "🔮 Bảo tàng 100+ khối đa diện 3D & AR mã nguồn mở trên GitHub dành cho phần Hình học không gian 11: https://paulohscwb.github.io/polyhedra/ — các em mở xem thử trên điện thoại nhé!"
+    },
+    {
+      "id": "T42",
+      "category": "graph3d",
+      "categoryLabel": "Đồ thị 2D/3D & Hình học động",
+      "solid11Featured": true,
+      "builtInSpace11Model": "m11_26",
+      "emoji": "💎",
+      "name": "Stemkoski Three.js Virtual Polyhedra — Khung Dây & Mặt Đa Diện Trong Suốt",
+      "creator": "GS. Lee Stemkoski (Adelphi University • GitHub)",
+      "licenseBadge": "Mã nguồn mở MIT • GitHub Three.js",
+      "grades": [
+        "11"
+      ],
+      "webUrl": "https://stemkoski.github.io/Three.js/Polyhedra.html",
+      "githubUrl": "https://github.com/stemkoski/stemkoski.github.io",
+      "knttMapping": "Toán 11 (Chương IV & Chương VII: Quan sát xuyên thấu các mặt bên, đường chéo trong, tâm đối xứng và khoảng cách trong khối đa diện)",
+      "summary": "Ứng dụng WebGL mã nguồn mở nổi tiếng của GS. Lee Stemkoski trên GitHub chuyển thể bộ dữ liệu đa diện kinh điển của George W. Hart sang Three.js, cho phép bật/tắt độ trong suốt của mặt đa giác, làm nổi bật khung cạnh 3D và nhãn thông số hình học trực tiếp trên màn hình rộng.",
+      "classroomSteps": [
+        "Bước 1: Mở trang `stemkoski.github.io/Three.js/Polyhedra.html` hoặc bấm nút '🧊 Chiếu 3D Hình 11 Ngay' để mở bài toán Khoảng cách Bài 26 trong Sổ tay.",
+        "Bước 2: Bật chế độ nhìn xuyên mặt (Translucent Faces) để học sinh thấy đồng thời cả mặt bên phía trước và các đường cao, đường phân giác/trung tuyến nằm sâu bên trong khối.",
+        "Bước 3: Luyện kỹ năng đọc hình không gian nhanh: Giáo viên chỉ vào 2 cạnh bất kỳ trên màn chiếu, học sinh hô nhanh 'Cắt nhau / Song song / Chéo nhau / Vuông góc'!"
+      ],
+      "proTip": "Kết hợp công cụ này với trò chơi 'Đấu Trường Phản Xạ Cạnh Chéo Nhau' ở phần Luyện tập Bài 10 và Bài 22 giúp 100% học sinh trung bình - yếu hết sợ nhìn hình không gian!",
+      "sharePrompt": "💎 Rèn mắt nhìn xuyên không gian 3D với bộ mô hình Three.js mã nguồn mở của GS. Stemkoski tại https://stemkoski.github.io/Three.js/Polyhedra.html!"
+    }
+  ],
+  "builtInModelsCount": 12
+}
