@@ -155,6 +155,21 @@
         display: none;
       }
     }
+    dialog.projector-stage-modal {
+      margin: 0 !important;
+      width: 100vw !important;
+      max-width: 100vw !important;
+      height: 100dvh !important;
+      max-height: 100dvh !important;
+      inset: 0 !important;
+    }
+    dialog.projector-stage-modal > div {
+      width: 100vw !important;
+      height: 100dvh !important;
+      max-height: 100dvh !important;
+      border-radius: 0 !important;
+      border: none !important;
+    }
     @keyframes sheetSlideUp {
       from {
         transform: translateY(100%);
@@ -660,7 +675,7 @@
   <!-- FULLSCREEN INTERACTIVE LAB & 180s EXIT TICKET PROJECTOR MODAL -->
   <dialog id="interactiveLabModal" closedby="any" aria-labelledby="interactiveLabModalTitle" class="bottom-sheet desktop-wide-modal">
     <div class="w-full h-[94dvh] bg-slate-50 dark:bg-slate-900 text-slate-800 dark:text-slate-100 rounded-t-3xl shadow-2xl flex flex-col overflow-hidden border-t border-slate-200 dark:border-slate-700">
-      <div class="px-4 py-2.5 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between gap-2 shrink-0">
+      <div id="interactiveLabModalHeader" class="px-4 py-2.5 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between gap-2 shrink-0">
         <div>
           <div id="interactiveLabModalBadge" class="text-[10.5px] font-extrabold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
             🖥️ Chế Độ Trình Chiếu Bục Giảng Toàn Màn Hình
@@ -8605,14 +8620,43 @@
     }
 
     function openFullscreenMathLabModal() {
+      const dlg = document.getElementById("interactiveLabModal");
+      dlg.classList.remove("projector-stage-modal");
+      const hdr = document.getElementById("interactiveLabModalHeader");
+      if (hdr) hdr.classList.remove("hidden");
+      const bodyEl = document.getElementById("interactiveLabModalBody");
+      bodyEl.className = "flex-1 overflow-y-auto px-4 py-4";
       document.getElementById("interactiveLabModalBadge").textContent = "📈 Phòng Thí Nghiệm Đồ Thị 2D & Hình Học 3D Tương Tác";
       document.getElementById("interactiveLabModalTitle").textContent = "Mô Phỏng Trực Quan Trên Máy Chiếu (100% Offline)";
-      const bodyEl = document.getElementById("interactiveLabModalBody");
-      bodyEl.innerHTML = `<div class="max-w-5xl mx-auto">${renderInteractiveLabControlsHtml(state.mathLab, true)}</div>`;
+      bodyEl.innerHTML = `<div class="max-w-6xl mx-auto">${renderInteractiveLabControlsHtml(state.mathLab, true)}</div>`;
       renderMath(bodyEl);
-      const dlg = document.getElementById("interactiveLabModal");
       if (!dlg.open) dlg.showModal();
       requestAnimationFrame(() => drawAllVisibleMathLabCanvases());
+    }
+
+    function renderGiantProjectorFourBoxGrid(ansStr, reveal) {
+      const clean = String(ansStr || "").trim().slice(0, 4);
+      const chars = reveal ? clean.padEnd(4, " ").split("") : ["?", "?", "?", "?"];
+      return `
+        <div class="grid grid-cols-4 gap-2.5 max-w-[280px]">
+          ${chars.map((ch, idx) => {
+            const hasVal = reveal && ch.trim() !== "";
+            const isBlankAfter = reveal && ch.trim() === "";
+            return `
+              <div class="h-16 xl:h-20 rounded-2xl border-2 ${
+                hasVal
+                  ? "border-emerald-500 bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 shadow-sm"
+                  : isBlankAfter
+                  ? "border-dashed border-slate-300 dark:border-slate-700 bg-slate-100/50 dark:bg-slate-900/40 text-slate-400"
+                  : "border-amber-400/80 dark:border-amber-500/60 bg-amber-50/50 dark:bg-slate-900 text-amber-400/60"
+              } font-mono text-2xl xl:text-3xl font-black flex flex-col items-center justify-center relative">
+                <span class="absolute top-1 left-2 text-[9px] font-bold opacity-50">Ô ${idx + 1}</span>
+                <span>${escapeHtml(reveal ? ch.trim() : "?")}</span>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `;
     }
 
     function openExitTicketProjectorModal(lessonId) {
@@ -8621,99 +8665,373 @@
       if (!meta || !ticket) return;
 
       clearInterval(exitTicketProjectorTimer);
-      state.exitTicketUI.projectorSeconds = 180;
-      state.exitTicketUI.projectorRunning = true;
-      state.exitTicketUI.projectorReveal = false;
+      const ui = state.exitTicketUI;
+      ui.projLessonId = meta.lesson.id;
+      ui.projectorTotal = 180;
+      ui.projectorSeconds = 180;
+      ui.projectorRunning = true;
+      ui.projectorReveal = false;
+      ui.rev1 = false;
+      ui.rev2 = false;
+      ui.rev3 = false;
+      ui.projPickedMcq = "";
+      ui.projPickedTfA = null;
+      ui.projPickedTfB = null;
+      ui.projSaInput = "";
+      if (!ui.projScale) ui.projScale = "lg"; // "md" | "lg" | "xl"
 
       const lessonDlg = document.getElementById("lessonModal");
       if (lessonDlg && lessonDlg.open) lessonDlg.close();
 
-      document.getElementById("interactiveLabModalBadge").textContent = `🎟️ VÉ RA CỬA 3 PHÚT CUỐI TIẾT • ${meta.gradeName.toUpperCase()}`;
-      document.getElementById("interactiveLabModalTitle").textContent = `Bài ${meta.lesson.num}: ${meta.lesson.title}`;
+      const dlg = document.getElementById("interactiveLabModal");
+      dlg.classList.add("projector-stage-modal");
+      const hdr = document.getElementById("interactiveLabModalHeader");
+      if (hdr) hdr.classList.add("hidden");
+      const bodyEl = document.getElementById("interactiveLabModalBody");
+      bodyEl.className = "flex-1 min-h-0 flex flex-col overflow-y-auto lg:overflow-hidden p-0 bg-slate-100 dark:bg-slate-950";
 
       const renderProjectorBody = () => {
-        const bodyEl = document.getElementById("interactiveLabModalBody");
-        const rev = state.exitTicketUI.projectorReveal;
-        bodyEl.innerHTML = `
-          <div class="max-w-6xl mx-auto space-y-4">
-            <div class="flex flex-wrap items-center justify-between gap-3 p-4 rounded-2xl bg-slate-900 text-white shadow-md">
-              <div class="flex items-center gap-3">
-                <span id="exitProjTimerDisplay" class="font-mono text-4xl font-black text-amber-300">${formatMMSS(state.exitTicketUI.projectorSeconds)}</span>
-                <span class="text-xs text-slate-300">Hoàn thành cả 3 câu vào giấy nháp / bảng con trước khi chuông reo!</span>
-              </div>
-              <div class="flex items-center gap-2">
-                <button type="button" id="btnExitProjToggleTimer" class="px-3.5 py-2 rounded-xl bg-indigo-600 font-extrabold text-xs">
-                  ${state.exitTicketUI.projectorRunning ? "⏸ Tạm dừng" : "▶ Tiếp tục"}
-                </button>
-                <button type="button" id="btnExitProjReveal" class="px-4 py-2 rounded-xl bg-emerald-600 font-extrabold text-xs">
-                  ${rev ? "🙈 Ẩn đáp án" : "👁️ Công bố Đáp án & Chốt bài"}
-                </button>
-              </div>
-            </div>
+        const curMeta = findLessonMeta(ui.projLessonId) || meta;
+        const curTicket = getExitTicketForLesson(curMeta.lesson.id) || ticket;
+        const adj = getAdjacentLessonIds(curMeta.lesson.id);
 
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 items-stretch">
-              <div class="p-5 rounded-2xl bg-white dark:bg-slate-800 border-2 border-indigo-200 dark:border-slate-700 space-y-3">
-                <div class="text-xs font-black uppercase text-indigo-600 dark:text-indigo-400">Câu 1 • Trắc nghiệm 4 lựa chọn</div>
-                <div class="text-base font-bold leading-relaxed">${formatRichText(ticket.mcq.q)}</div>
-                <div class="space-y-2 text-sm">
-                  ${ticket.mcq.options.map((o) => `
-                    <div class="p-2.5 rounded-xl border ${
-                      rev && o.trim().startsWith(ticket.mcq.ans)
-                        ? "border-emerald-500 bg-emerald-50 dark:bg-emerald-950 font-extrabold text-emerald-800 dark:text-emerald-200"
-                        : "border-slate-200 dark:border-slate-700"
-                    }">${formatRichText(o)}</div>
+        const r1 = ui.projectorReveal || ui.rev1;
+        const r2 = ui.projectorReveal || ui.rev2;
+        const r3 = ui.projectorReveal || ui.rev3;
+        const allRevealed = r1 && r2 && r3;
+
+        const pct = ui.projectorTotal > 0 ? Math.max(0, Math.min(100, (ui.projectorSeconds / ui.projectorTotal) * 100)) : 0;
+        const timerColor =
+          ui.projectorSeconds <= 20
+            ? "text-rose-400 animate-pulse"
+            : ui.projectorSeconds <= 60
+            ? "text-amber-300"
+            : "text-emerald-300";
+        const barGradient =
+          pct > 50
+            ? "from-emerald-400 via-teal-400 to-cyan-400"
+            : pct > 20
+            ? "from-amber-400 to-orange-500"
+            : "from-rose-500 to-red-600";
+
+        const qSizeCls =
+          ui.projScale === "xl"
+            ? "text-xl xl:text-2xl"
+            : ui.projScale === "md"
+            ? "text-base xl:text-lg"
+            : "text-lg xl:text-[21px]";
+        const optSizeCls =
+          ui.projScale === "xl"
+            ? "text-lg xl:text-xl"
+            : ui.projScale === "md"
+            ? "text-sm xl:text-base"
+            : "text-base xl:text-[17.5px]";
+
+        const isFs = Boolean(document.fullscreenElement);
+
+        bodyEl.innerHTML = `
+          <!-- TOP FULL-WIDTH PROJECTOR COMMAND & COUNTDOWN BAR -->
+          <div class="shrink-0 bg-gradient-to-r from-slate-950 via-indigo-950 to-slate-900 text-white shadow-xl relative">
+            <div class="px-4 lg:px-7 py-3 flex flex-wrap items-center justify-between gap-3">
+              <!-- Left: Lesson Title & Quick Prev/Next -->
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="flex items-center gap-1 shrink-0">
+                  <button type="button" ${adj.prevId ? `data-proj-jump="${adj.prevId}"` : "disabled"} title="Bài trước"
+                    class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 disabled:opacity-30 flex items-center justify-center text-xs">
+                    <i class="fa-solid fa-chevron-left"></i>
+                  </button>
+                  <button type="button" ${adj.nextId ? `data-proj-jump="${adj.nextId}"` : "disabled"} title="Bài tiếp theo"
+                    class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 disabled:opacity-30 flex items-center justify-center text-xs">
+                    <i class="fa-solid fa-chevron-right"></i>
+                  </button>
+                </div>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-wider text-indigo-300">
+                    <span class="px-2 py-0.5 rounded-full bg-indigo-500/30 border border-indigo-400/40 text-amber-300">🎟️ VÉ RA CỬA 3 PHÚT</span>
+                    <span>${escapeHtml(curMeta.gradeName)} • ${escapeHtml(curMeta.chapter.code)}</span>
+                  </div>
+                  <h2 class="text-base lg:text-xl font-black truncate mt-0.5">
+                    Bài ${curMeta.lesson.num}: ${escapeHtml(curMeta.lesson.title)}
+                  </h2>
+                </div>
+              </div>
+
+              <!-- Center: Giant Countdown Timer Cluster -->
+              <div class="flex items-center gap-2.5 bg-black/35 border border-white/15 rounded-2xl px-4 py-1.5 shadow-inner">
+                <i class="fa-solid fa-stopwatch text-xl text-amber-300"></i>
+                <span id="exitProjTimerDisplay" class="font-mono text-4xl lg:text-5xl font-black tracking-wider ${timerColor}">
+                  ${formatMMSS(ui.projectorSeconds)}
+                </span>
+                <div class="flex items-center gap-1.5 pl-2 border-l border-white/15">
+                  <button type="button" id="btnExitProjToggleTimer"
+                    class="px-3 py-1.5 rounded-xl font-extrabold text-xs ${ui.projectorRunning ? "bg-amber-500 hover:bg-amber-600 text-slate-950" : "bg-emerald-500 hover:bg-emerald-600 text-slate-950"} transition active:scale-95">
+                    ${ui.projectorRunning ? "⏸ Dừng" : "▶ Chạy"}
+                  </button>
+                  <button type="button" id="btnExitProjAdd30" title="Cộng thêm 30 giây"
+                    class="px-2.5 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-extrabold transition active:scale-95">
+                    +30s
+                  </button>
+                  <button type="button" id="btnExitProjReset180" title="Đặt lại 3 phút (180s)"
+                    class="px-2.5 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-extrabold transition active:scale-95">
+                    ↺ 3p
+                  </button>
+                </div>
+              </div>
+
+              <!-- Right: Font Zoom + Reveal All + Native Fullscreen F11 + Close -->
+              <div class="flex items-center gap-2 flex-wrap">
+                <div class="inline-flex items-center bg-white/10 rounded-xl p-0.5 border border-white/10">
+                  ${[
+                    { id: "md", label: "A" },
+                    { id: "lg", label: "A+" },
+                    { id: "xl", label: "A++" }
+                  ].map((sc) => `
+                    <button type="button" data-proj-scale="${sc.id}"
+                      class="px-2.5 py-1 rounded-lg text-xs font-black transition ${ui.projScale === sc.id ? "bg-white text-slate-950 shadow" : "text-slate-200 hover:text-white"}">
+                      ${sc.label}
+                    </button>
                   `).join("")}
                 </div>
-                ${rev ? `<div class="text-xs text-emerald-700 dark:text-emerald-300 pt-1"><strong>Giải thích:</strong> ${formatRichText(ticket.mcq.explain)}</div>` : ""}
-              </div>
 
-              <div class="p-5 rounded-2xl bg-white dark:bg-slate-800 border-2 border-violet-200 dark:border-slate-700 space-y-3">
-                <div class="text-xs font-black uppercase text-violet-600 dark:text-violet-400">Câu 2 • Đúng / Sai Bẫy Bản Chất</div>
-                <div class="text-base font-bold leading-relaxed">${formatRichText(ticket.tf.stem)}</div>
-                <div class="space-y-2.5 text-sm">
-                  <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700">
-                    <strong>a)</strong> ${formatRichText(ticket.tf.aText)}
-                    ${rev ? `<span class="ml-2 px-2 py-0.5 rounded bg-indigo-600 text-white text-xs font-black">${ticket.tf.aAns ? "ĐÚNG" : "SAI"}</span>` : ""}
-                  </div>
-                  <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700">
-                    <strong>b)</strong> ${formatRichText(ticket.tf.bText)}
-                    ${rev ? `<span class="ml-2 px-2 py-0.5 rounded bg-indigo-600 text-white text-xs font-black">${ticket.tf.bAns ? "ĐÚNG" : "SAI"}</span>` : ""}
-                  </div>
-                </div>
-                ${rev ? `<div class="text-xs text-violet-700 dark:text-violet-300 pt-1"><strong>Giải thích:</strong> ${formatRichText(ticket.tf.explain)}</div>` : ""}
-              </div>
+                <button type="button" id="btnExitProjReveal"
+                  class="px-4 py-2 rounded-xl font-extrabold text-xs shadow-md transition active:scale-95 ${
+                    allRevealed
+                      ? "bg-slate-700 hover:bg-slate-600 text-white"
+                      : "bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-600 hover:to-teal-600 text-white"
+                  }">
+                  ${allRevealed ? "🙈 Ẩn tất cả đáp án" : "👁️ Mở cả 3 đáp án"}
+                </button>
 
-              <div class="p-5 rounded-2xl bg-white dark:bg-slate-800 border-2 border-amber-200 dark:border-slate-700 space-y-3 flex flex-col justify-between">
-                <div class="space-y-3">
-                  <div class="text-xs font-black uppercase text-amber-600 dark:text-amber-400">Câu 3 • Trả Lời Ngắn (Phiếu 4 Ô)</div>
-                  <div class="text-base font-bold leading-relaxed">${formatRichText(ticket.sa.q)}</div>
-                </div>
-                <div class="pt-3 space-y-2">
-                  <div class="text-xs font-bold text-slate-500">Đáp số chuẩn 4 ô ký tự:</div>
-                  ${renderFourBoxShortAnswerGrid(ticket.sa.ans, rev)}
-                  ${rev ? `<div class="text-xs text-amber-800 dark:text-amber-300 pt-1"><strong>Cách tính:</strong> ${formatRichText(ticket.sa.explain)}</div>` : ""}
-                </div>
+                <button type="button" id="btnExitProjBrowserFs" title="Phóng tràn viền toàn màn hình (F11)"
+                  class="px-3 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-extrabold transition active:scale-95 inline-flex items-center gap-1.5">
+                  <i class="fa-solid ${isFs ? "fa-compress" : "fa-expand"}"></i>
+                  <span class="hidden sm:inline">${isFs ? "Thu nhỏ" : "Tràn viền"}</span>
+                </button>
+
+                <button type="button" id="btnExitProjClose" title="Đóng trình chiếu (ESC)"
+                  class="w-9 h-9 rounded-xl bg-rose-500/80 hover:bg-rose-600 text-white flex items-center justify-center text-sm font-black transition active:scale-95">
+                  <i class="fa-solid fa-xmark"></i>
+                </button>
               </div>
             </div>
+
+            <!-- Live Full-Width Countdown Progress Bar -->
+            <div class="h-2 w-full bg-slate-800/90 overflow-hidden">
+              <div id="exitProjProgressBar" class="h-full bg-gradient-to-r ${barGradient} transition-all duration-500" style="width: ${pct}%"></div>
+            </div>
+          </div>
+
+          <!-- MAIN 3-COLUMN FULL-VIEWPORT VISUAL STAGE -->
+          <div class="flex-1 min-h-0 grid grid-cols-1 lg:grid-cols-3 gap-4 xl:gap-6 p-4 xl:p-6 items-stretch overflow-y-auto lg:overflow-hidden">
+            
+            <!-- CARD 1: MULTIPLE CHOICE (PHẦN I) -->
+            <section class="rounded-3xl bg-white dark:bg-slate-900 border-2 ${r1 ? "border-emerald-500" : "border-indigo-200 dark:border-indigo-900/70"} shadow-lg flex flex-col overflow-hidden min-h-0">
+              <div class="px-5 py-3 bg-gradient-to-r from-indigo-600 to-blue-600 text-white flex items-center justify-between gap-2 shrink-0">
+                <div class="flex items-center gap-2">
+                  <span class="w-7 h-7 rounded-xl bg-white/20 font-black text-sm flex items-center justify-center">1</span>
+                  <span class="text-xs xl:text-sm font-black uppercase tracking-wide">Trắc Nghiệm 4 Lựa Chọn</span>
+                </div>
+                <button type="button" data-proj-rev-card="rev1"
+                  class="px-2.5 py-1 rounded-lg bg-white/20 hover:bg-white/30 text-[11px] font-extrabold transition">
+                  ${r1 ? "🙈 Ẩn" : "👁️ Mở Câu 1"}
+                </button>
+              </div>
+
+              <div class="flex-1 min-h-0 overflow-y-auto p-5 xl:p-6 flex flex-col justify-between gap-4">
+                <div class="${qSizeCls} font-extrabold text-slate-900 dark:text-white leading-snug">
+                  ${formatRichText(curTicket.mcq.q)}
+                </div>
+
+                <div class="grid grid-cols-1 gap-2.5 my-auto">
+                  ${curTicket.mcq.options.map((o) => {
+                    const letter = o.trim().charAt(0).toUpperCase();
+                    const restText = o.trim().replace(/^[A-D]\s*[.:)\-]\s*/i, "");
+                    const isRight = curTicket.mcq.ans.toUpperCase() === letter;
+                    const isPicked = ui.projPickedMcq === letter;
+
+                    let cardCls = "border-slate-200 dark:border-slate-700 bg-slate-50/90 dark:bg-slate-800/80 hover:border-indigo-400 text-slate-800 dark:text-slate-100";
+                    let badgeCls = "bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300";
+
+                    if (r1 && isRight) {
+                      cardCls = "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/70 text-emerald-950 dark:text-emerald-200 ring-2 ring-emerald-500/30 font-extrabold";
+                      badgeCls = "bg-emerald-600 text-white";
+                    } else if (isPicked && isRight) {
+                      cardCls = "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/70 font-extrabold";
+                      badgeCls = "bg-emerald-600 text-white";
+                    } else if (isPicked && !isRight) {
+                      cardCls = "border-rose-500 bg-rose-50 dark:bg-rose-950/60 text-rose-900 dark:text-rose-200";
+                      badgeCls = "bg-rose-600 text-white";
+                    }
+
+                    return `
+                      <button type="button" data-proj-mcq="${letter}"
+                        class="w-full text-left p-3 xl:p-3.5 rounded-2xl border-2 ${cardCls} transition flex items-center gap-3 active:scale-[0.99]">
+                        <span class="w-9 h-9 rounded-xl ${badgeCls} font-black text-base flex items-center justify-center shrink-0">${letter}</span>
+                        <span class="${optSizeCls} leading-snug flex-1">${formatRichText(restText)}</span>
+                        ${r1 && isRight ? `<i class="fa-solid fa-circle-check text-emerald-600 text-xl shrink-0"></i>` : ""}
+                      </button>
+                    `;
+                  }).join("")}
+                </div>
+
+                ${
+                  r1
+                    ? `<div class="p-3.5 rounded-2xl bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-300 dark:border-emerald-800 text-sm text-emerald-950 dark:text-emerald-200 leading-relaxed">
+                        <strong>✅ Đáp án ${escapeHtml(curTicket.mcq.ans)}:</strong> ${formatRichText(curTicket.mcq.explain)}
+                      </div>`
+                    : `<div class="text-xs font-semibold text-slate-400 dark:text-slate-500 text-center">💡 Chạm trực tiếp vào phương án A, B, C, D để chọn thử trên bảng chiếu</div>`
+                }
+              </div>
+            </section>
+
+            <!-- CARD 2: TRUE / FALSE TRAP (PHẦN II) -->
+            <section class="rounded-3xl bg-white dark:bg-slate-900 border-2 ${r2 ? "border-violet-500" : "border-violet-200 dark:border-violet-900/70"} shadow-lg flex flex-col overflow-hidden min-h-0">
+              <div class="px-5 py-3 bg-gradient-to-r from-violet-600 to-purple-600 text-white flex items-center justify-between gap-2 shrink-0">
+                <div class="flex items-center gap-2">
+                  <span class="w-7 h-7 rounded-xl bg-white/20 font-black text-sm flex items-center justify-center">2</span>
+                  <span class="text-xs xl:text-sm font-black uppercase tracking-wide">Đúng / Sai Săn Bẫy Bản Chất</span>
+                </div>
+                <button type="button" data-proj-rev-card="rev2"
+                  class="px-2.5 py-1 rounded-lg bg-white/20 hover:bg-white/30 text-[11px] font-extrabold transition">
+                  ${r2 ? "🙈 Ẩn" : "👁️ Mở Câu 2"}
+                </button>
+              </div>
+
+              <div class="flex-1 min-h-0 overflow-y-auto p-5 xl:p-6 flex flex-col justify-between gap-4">
+                <div class="${qSizeCls} font-extrabold text-slate-900 dark:text-white leading-snug">
+                  ${formatRichText(curTicket.tf.stem)}
+                </div>
+
+                <div class="space-y-3.5 my-auto">
+                  ${[
+                    { key: "A", label: "Mệnh đề a)", text: curTicket.tf.aText, ans: curTicket.tf.aAns, picked: ui.projPickedTfA },
+                    { key: "B", label: "Mệnh đề b)", text: curTicket.tf.bText, ans: curTicket.tf.bAns, picked: ui.projPickedTfB }
+                  ].map((item) => `
+                    <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/85 border-2 ${
+                      r2
+                        ? item.ans
+                          ? "border-emerald-500 bg-emerald-50/50 dark:bg-emerald-950/30"
+                          : "border-rose-500 bg-rose-50/50 dark:bg-rose-950/30"
+                        : "border-slate-200 dark:border-slate-700"
+                    } space-y-3">
+                      <div class="flex items-center justify-between">
+                        <span class="text-xs font-black uppercase tracking-wider text-violet-600 dark:text-violet-400">${item.label}</span>
+                        ${
+                          r2
+                            ? `<span class="px-3 py-1 rounded-lg text-xs font-black ${item.ans ? "bg-emerald-600 text-white" : "bg-rose-600 text-white"}">ĐÁP ÁN: ${item.ans ? "ĐÚNG ✓" : "SAI ✕"}</span>`
+                            : ""
+                        }
+                      </div>
+                      <div class="${optSizeCls} font-semibold text-slate-900 dark:text-slate-100 leading-relaxed">
+                        ${formatRichText(item.text)}
+                      </div>
+                      <div class="grid grid-cols-2 gap-2 pt-1">
+                        <button type="button" data-proj-tf="${item.key}:true"
+                          class="py-2 rounded-xl font-black text-xs border-2 transition ${
+                            item.picked === true
+                              ? "bg-emerald-600 text-white border-emerald-600"
+                              : "bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 text-emerald-700 dark:text-emerald-400 hover:border-emerald-400"
+                          }">
+                          👍 ĐÚNG
+                        </button>
+                        <button type="button" data-proj-tf="${item.key}:false"
+                          class="py-2 rounded-xl font-black text-xs border-2 transition ${
+                            item.picked === false
+                              ? "bg-rose-600 text-white border-rose-600"
+                              : "bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 text-rose-700 dark:text-rose-400 hover:border-rose-400"
+                          }">
+                          👎 SAI
+                        </button>
+                      </div>
+                    </div>
+                  `).join("")}
+                </div>
+
+                ${
+                  r2
+                    ? `<div class="p-3.5 rounded-2xl bg-violet-50 dark:bg-violet-950/50 border border-violet-300 dark:border-violet-800 text-sm text-violet-950 dark:text-violet-200 leading-relaxed">
+                        <strong>💡 Phân tích bẫy:</strong> ${formatRichText(curTicket.tf.explain)}
+                      </div>`
+                    : `<div class="text-xs font-semibold text-slate-400 dark:text-slate-500 text-center">💡 Khảo sát nhanh cả lớp giơ tay biểu quyết Đúng / Sai cho từng ý a, b</div>`
+                }
+              </div>
+            </section>
+
+            <!-- CARD 3: 4-BOX SHORT ANSWER (PHẦN III) -->
+            <section class="rounded-3xl bg-white dark:bg-slate-900 border-2 ${r3 ? "border-amber-500" : "border-amber-200 dark:border-amber-900/70"} shadow-lg flex flex-col overflow-hidden min-h-0">
+              <div class="px-5 py-3 bg-gradient-to-r from-amber-500 to-orange-600 text-white flex items-center justify-between gap-2 shrink-0">
+                <div class="flex items-center gap-2">
+                  <span class="w-7 h-7 rounded-xl bg-white/20 font-black text-sm flex items-center justify-center">3</span>
+                  <span class="text-xs xl:text-sm font-black uppercase tracking-wide">Trả Lời Ngắn (Phiếu 4 Ô)</span>
+                </div>
+                <button type="button" data-proj-rev-card="rev3"
+                  class="px-2.5 py-1 rounded-lg bg-white/20 hover:bg-white/30 text-[11px] font-extrabold transition">
+                  ${r3 ? "🙈 Ẩn" : "👁️ Mở Câu 3"}
+                </button>
+              </div>
+
+              <div class="flex-1 min-h-0 overflow-y-auto p-5 xl:p-6 flex flex-col justify-between gap-4">
+                <div class="${qSizeCls} font-extrabold text-slate-900 dark:text-white leading-snug">
+                  ${formatRichText(curTicket.sa.q)}
+                </div>
+
+                <div class="my-auto p-5 rounded-3xl bg-amber-50/70 dark:bg-slate-800/80 border-2 border-dashed border-amber-300 dark:border-amber-700/70 flex flex-col items-center text-center space-y-3">
+                  <div class="text-xs font-black uppercase tracking-wider text-amber-800 dark:text-amber-300">
+                    📝 Mô Phỏng 4 Ô Điền Đáp Số Chuẩn Bộ GD&amp;ĐT
+                  </div>
+                  ${renderGiantProjectorFourBoxGrid(curTicket.sa.ans, r3)}
+                  <div class="flex items-center gap-2 pt-1 w-full max-w-[280px]">
+                    <input id="inpProjSaCheck" type="text" maxlength="4" value="${escapeHtml(ui.projSaInput || "")}"
+                      placeholder="Nhập đáp số lớp..."
+                      class="flex-1 px-3 py-2.5 rounded-xl bg-white dark:bg-slate-900 border-2 border-slate-300 dark:border-slate-600 font-mono text-base font-black text-center outline-none focus:border-amber-500">
+                    <button type="button" id="btnProjSaVerify"
+                      class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-black text-xs shrink-0 active:scale-95 transition">
+                      Chốt!
+                    </button>
+                  </div>
+                </div>
+
+                ${
+                  r3
+                    ? `<div class="p-3.5 rounded-2xl bg-amber-50 dark:bg-amber-950/50 border border-amber-300 dark:border-amber-800 text-sm text-amber-950 dark:text-amber-200 leading-relaxed">
+                        <strong>🎯 Đáp số chính xác: <code class="px-2 py-0.5 rounded bg-amber-200/70 dark:bg-amber-900 font-black">${escapeHtml(curTicket.sa.ans)}</code></strong><br/>
+                        ${formatRichText(curTicket.sa.explain)}
+                      </div>`
+                    : `<div class="text-xs font-semibold text-slate-400 dark:text-slate-500 text-center">💡 Mỗi chữ số, dấu trừ (-) hoặc dấu phẩy (,) chiếm 1 ô từ trái sang phải</div>`
+                }
+              </div>
+            </section>
+
           </div>
         `;
         renderMath(bodyEl);
       };
 
       renderProjectorBody();
-      const dlg = document.getElementById("interactiveLabModal");
       if (!dlg.open) dlg.showModal();
 
       exitTicketProjectorTimer = setInterval(() => {
         if (!dlg.open) { clearInterval(exitTicketProjectorTimer); return; }
-        if (!state.exitTicketUI.projectorRunning) return;
-        state.exitTicketUI.projectorSeconds = Math.max(0, state.exitTicketUI.projectorSeconds - 1);
+        if (!ui.projectorRunning) return;
+        ui.projectorSeconds = Math.max(0, ui.projectorSeconds - 1);
         const disp = document.getElementById("exitProjTimerDisplay");
-        if (disp) disp.textContent = formatMMSS(state.exitTicketUI.projectorSeconds);
-        if (state.exitTicketUI.projectorSeconds <= 0) {
-          state.exitTicketUI.projectorRunning = false;
+        const bar = document.getElementById("exitProjProgressBar");
+        if (disp) {
+          disp.textContent = formatMMSS(ui.projectorSeconds);
+          if (ui.projectorSeconds <= 20) {
+            disp.className = "font-mono text-4xl lg:text-5xl font-black tracking-wider text-rose-400 animate-pulse";
+          } else if (ui.projectorSeconds <= 60) {
+            disp.className = "font-mono text-4xl lg:text-5xl font-black tracking-wider text-amber-300";
+          }
+        }
+        if (bar && ui.projectorTotal > 0) {
+          const p = Math.max(0, (ui.projectorSeconds / ui.projectorTotal) * 100);
+          bar.style.width = p + "%";
+        }
+        if (ui.projectorSeconds <= 0) {
+          ui.projectorRunning = false;
           playTimerBell();
-          showToast("⏰ Hết 3 phút làm Vé ra cửa! Hãy giơ bảng đáp án!");
+          showToast("⏰ Đã hết 180 giây làm Vé ra cửa! Cả lớp giơ đáp án!");
           renderProjectorBody();
         }
       }, 1000);
@@ -19116,17 +19434,121 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           return;
         }
 
-        if (e.target.closest("#btnExitProjToggleTimer")) {
-          state.exitTicketUI.projectorRunning = !state.exitTicketUI.projectorRunning;
+        const rerenderProjIfOpen = () => {
           const dlg = document.getElementById("interactiveLabModal");
           if (dlg && dlg._rerenderExitProj) dlg._rerenderExitProj();
+        };
+
+        if (e.target.closest("#btnExitProjClose")) {
+          clearInterval(exitTicketProjectorTimer);
+          if (document.fullscreenElement) {
+            document.exitFullscreen().catch(() => {});
+          }
+          const dlg = document.getElementById("interactiveLabModal");
+          if (dlg && dlg.open) dlg.close();
+          return;
+        }
+
+        if (e.target.closest("#btnExitProjBrowserFs")) {
+          const dlg = document.getElementById("interactiveLabModal");
+          if (!document.fullscreenElement) {
+            (dlg.requestFullscreen ? dlg.requestFullscreen() : document.documentElement.requestFullscreen?.())
+              ?.then(() => rerenderProjIfOpen())
+              .catch(() => {});
+          } else {
+            document.exitFullscreen?.().then(() => rerenderProjIfOpen()).catch(() => {});
+          }
+          return;
+        }
+
+        if (e.target.closest("#btnExitProjToggleTimer")) {
+          state.exitTicketUI.projectorRunning = !state.exitTicketUI.projectorRunning;
+          rerenderProjIfOpen();
+          return;
+        }
+
+        if (e.target.closest("#btnExitProjAdd30")) {
+          state.exitTicketUI.projectorSeconds += 30;
+          state.exitTicketUI.projectorTotal = Math.max(state.exitTicketUI.projectorTotal || 180, state.exitTicketUI.projectorSeconds);
+          rerenderProjIfOpen();
+          return;
+        }
+
+        if (e.target.closest("#btnExitProjReset180")) {
+          state.exitTicketUI.projectorTotal = 180;
+          state.exitTicketUI.projectorSeconds = 180;
+          state.exitTicketUI.projectorRunning = true;
+          rerenderProjIfOpen();
           return;
         }
 
         if (e.target.closest("#btnExitProjReveal")) {
-          state.exitTicketUI.projectorReveal = !state.exitTicketUI.projectorReveal;
-          const dlg = document.getElementById("interactiveLabModal");
-          if (dlg && dlg._rerenderExitProj) dlg._rerenderExitProj();
+          const ui = state.exitTicketUI;
+          const nextState = !(ui.projectorReveal || (ui.rev1 && ui.rev2 && ui.rev3));
+          ui.projectorReveal = nextState;
+          ui.rev1 = nextState;
+          ui.rev2 = nextState;
+          ui.rev3 = nextState;
+          rerenderProjIfOpen();
+          return;
+        }
+
+        const revCardBtn = e.target.closest("[data-proj-rev-card]");
+        if (revCardBtn) {
+          const key = revCardBtn.dataset.projRevCard;
+          state.exitTicketUI[key] = !state.exitTicketUI[key];
+          if (!state.exitTicketUI[key]) state.exitTicketUI.projectorReveal = false;
+          rerenderProjIfOpen();
+          return;
+        }
+
+        const scaleBtn = e.target.closest("[data-proj-scale]");
+        if (scaleBtn) {
+          state.exitTicketUI.projScale = scaleBtn.dataset.projScale;
+          rerenderProjIfOpen();
+          return;
+        }
+
+        const jumpProjBtn = e.target.closest("[data-proj-jump]");
+        if (jumpProjBtn && jumpProjBtn.dataset.projJump) {
+          openExitTicketProjectorModal(jumpProjBtn.dataset.projJump);
+          return;
+        }
+
+        const projMcqBtn = e.target.closest("[data-proj-mcq]");
+        if (projMcqBtn) {
+          const letter = projMcqBtn.dataset.projMcq;
+          state.exitTicketUI.projPickedMcq = letter;
+          const tk = getExitTicketForLesson(state.exitTicketUI.projLessonId);
+          if (tk) {
+            const ok = tk.mcq.ans.toUpperCase() === letter;
+            if (ok) state.exitTicketUI.rev1 = true;
+            showToast(ok ? "🎉 Câu 1 chính xác! Đáp án " + tk.mcq.ans : "❌ Phương án " + letter + " chưa đúng!", !ok);
+          }
+          rerenderProjIfOpen();
+          return;
+        }
+
+        const projTfBtn = e.target.closest("[data-proj-tf]");
+        if (projTfBtn) {
+          const [which, valStr] = projTfBtn.dataset.projTf.split(":");
+          const boolVal = valStr === "true";
+          if (which === "A") state.exitTicketUI.projPickedTfA = boolVal;
+          else state.exitTicketUI.projPickedTfB = boolVal;
+          rerenderProjIfOpen();
+          return;
+        }
+
+        if (e.target.closest("#btnProjSaVerify")) {
+          const inp = document.getElementById("inpProjSaCheck");
+          state.exitTicketUI.projSaInput = (inp?.value || "").trim();
+          const tk = getExitTicketForLesson(state.exitTicketUI.projLessonId);
+          if (tk) {
+            const ok = state.exitTicketUI.projSaInput.replace(".", ",") === String(tk.sa.ans).trim().replace(".", ",");
+            state.exitTicketUI.rev3 = true;
+            showToast(ok ? "🎯 Chính xác tuyệt đối: " + tk.sa.ans : "🔑 Đáp số chuẩn là: " + tk.sa.ans, !ok);
+          }
+          rerenderProjIfOpen();
           return;
         }
       });
