@@ -1,0 +1,365 @@
+{
+  "11-01": {
+    "tagline": "Làm chủ đường tròn lượng giác — Đọc dấu & góc liên kết trong 3 giây!",
+    "keyPoints": [
+      "**1. Đổi độ & radian:** $\\alpha^\\circ = \\frac{\\pi\\alpha}{180}\\text{ rad}$, $a\\text{ rad} = \\left(\\frac{180a}{\\pi}\\right)^\\circ$; độ dài cung tròn $l = R\\alpha$ ($\\alpha$ tính bằng $\\text{rad}$).",
+      "**2. Đường tròn lượng giác:** Điểm biểu diễn $M(x_0; y_0)$ ứng với góc $\\alpha$ có $\\cos\\alpha = x_0$, $\\sin\\alpha = y_0$, $\\tan\\alpha = \\frac{\\sin\\alpha}{\\cos\\alpha}$, $\\cot\\alpha = \\frac{\\cos\\alpha}{\\sin\\alpha}$.",
+      "**3. Hệ thức cơ bản:** $\\sin^2\\alpha + \\cos^2\\alpha = 1$; $1 + \\tan^2\\alpha = \\frac{1}{\\cos^2\\alpha}$; $1 + \\cot^2\\alpha = \\frac{1}{\\sin^2\\alpha}$; $\\tan\\alpha \\cdot \\cot\\alpha = 1$.",
+      "**4. Góc liên kết:** Đối $(-\\alpha)$ giữ $\\cos$; bù $(\\pi-\\alpha)$ giữ $\\sin$; phụ $\\left(\\frac{\\pi}{2}-\\alpha\\right)$ đổi chéo $\\sin\\leftrightarrow\\cos$; hơn kém $\\pi$ giữ $\\tan, \\cot$."
+    ],
+    "mnemonic": "Dấu 4 góc phần tư: \"Nhất cả – Nhì sin – Tam tan – Tứ cos\" (chỉ các giá trị mang dấu $+$). Góc liên kết: \"Cos đối – Sin bù – Phụ chéo – Khác pi tan (và cot)!\"",
+    "pitfall": "Khi khai căn $\\cos\\alpha = \\pm\\sqrt{1-\\sin^2\\alpha}$ quên xét góc $\\alpha$ thuộc góc phần tư nào để chọn dấu $\\pm$; hoặc bấm Casio quên đổi chế độ Deg (D) sang Rad (R) khi tính $l = R\\alpha$."
+  },
+  "11-02": {
+    "tagline": "Trọn bộ biến đổi lượng giác — Thuộc thơ là thuộc sạch công thức!",
+    "keyPoints": [
+      "**1. Công thức cộng:** $\\cos(a \\mp b) = \\cos a\\cos b \\pm \\sin a\\sin b$; $\\sin(a \\pm b) = \\sin a\\cos b \\pm \\cos a\\sin b$; $\\tan(a \\pm b) = \\frac{\\tan a \\pm \\tan b}{1 \\mp \\tan a\\tan b}$.",
+      "**2. Nhân đôi & Hạ bậc:** $\\sin 2a = 2\\sin a\\cos a$; $\\cos 2a = 2\\cos^2 a - 1 = 1 - 2\\sin^2 a$; hạ bậc $\\cos^2 a = \\frac{1+\\cos 2a}{2}$, $\\sin^2 a = \\frac{1-\\cos 2a}{2}$.",
+      "**3. Tích thành tổng:** $\\cos a\\cos b = \\frac{1}{2}[\\cos(a-b)+\\cos(a+b)]$; $\\sin a\\sin b = \\frac{1}{2}[\\cos(a-b)-\\cos(a+b)]$; $\\sin a\\cos b = \\frac{1}{2}[\\sin(a-b)+\\sin(a+b)]$.",
+      "**4. Tổng thành tích:** $\\cos u + \\cos v = 2\\cos\\frac{u+v}{2}\\cos\\frac{u-v}{2}$; $\\cos u - \\cos v = -2\\sin\\frac{u+v}{2}\\sin\\frac{u-v}{2}$; $\\sin u \\pm \\sin v = 2\\sin\\frac{u\\pm v}{2}\\cos\\frac{u\\mp v}{2}$."
+    ],
+    "mnemonic": "\"Cos thì cos cos sin sin (dấu trừ) / Sin thì sin cos cos sin (dấu cùng)\". Tổng thành tích: \"Cos cộng cos bằng hai cos cos / Cos trừ cos bằng trừ hai sin sin / Sin cộng sin bằng hai sin cos / Sin trừ sin bằng hai cos sin!\"",
+    "pitfall": "Quên dấu trừ đằng trước ở $\\cos u - \\cos v = -2\\sin\\frac{u+v}{2}\\sin\\frac{u-v}{2}$ và nhầm dấu giữa tử với mẫu trong $\\tan(a+b) = \\frac{\\tan a + \\tan b}{1 - \\tan a\\tan b}$."
+  },
+  "11-03": {
+    "tagline": "Bốn hàm số lượng giác — Nắm chắc tập xác định, tập giá trị & chu kì!",
+    "keyPoints": [
+      "**1. Hàm $y=\\sin x$ & $y=\\cos x$:** Cùng có TXĐ $D = \\mathbb{R}$, tập giá trị $[-1; 1]$ ($-1 \\le \\sin x, \\cos x \\le 1$) và tuần hoàn chu kì $T = 2\\pi$.",
+      "**2. Hàm $y=\\tan x$:** TXĐ $D = \\mathbb{R}\\setminus\\left\\{\\frac{\\pi}{2}+k\\pi \\mid k\\in\\mathbb{Z}\\right\\}$, TGT $\\mathbb{R}$, chu kì $T = \\pi$, đồng biến trên mỗi khoảng $\\left(-\\frac{\\pi}{2}+k\\pi; \\frac{\\pi}{2}+k\\pi\\right)$.",
+      "**3. Hàm $y=\\cot x$:** TXĐ $D = \\mathbb{R}\\setminus\\{k\\pi \\mid k\\in\\mathbb{Z}\\}$, TGT $\\mathbb{R}$, chu kì $T = \\pi$, nghịch biến trên mỗi khoảng $(k\\pi; \\pi+k\\pi)$.",
+      "**4. Tính chẵn lẻ & Hàm hợp:** Chỉ $y=\\cos x$ chẵn (đối xứng qua $Oy$), còn $\\sin x, \\tan x, \\cot x$ đều lẻ (đối xứng qua $O$). Chu kì của $\\sin(ax+b)$ là $\\frac{2\\pi}{|a|}$, của $\\tan(ax+b)$ là $\\frac{\\pi}{|a|}$."
+    ],
+    "mnemonic": "\"Một mình anh Cos hàm chẵn (đối xứng trục tung $Oy$), ba nàng Sin – Tan – Cot đều lẻ (đối xứng gốc $O$); Sin – Cos quay đủ vòng $T=2\\pi$, Tan – Cot nửa vòng $T=\\pi$ đã lặp!\"",
+    "pitfall": "Kết luận sai \"$y=\\tan x$ đồng biến trên toàn tập xác định $D$\" (chỉ đồng biến trên từng khoảng xác định!) và quên kiểm tra tính đối xứng của TXĐ trước khi xét chẵn lẻ."
+  },
+  "11-04": {
+    "tagline": "Phương trình lượng giác cơ bản — Đúng họ nghiệm, chuẩn đuôi chu kì!",
+    "keyPoints": [
+      "**1. Phương trình $\\sin x = m$ ($|m|\\le 1$):** $\\sin x = \\sin\\alpha \\Leftrightarrow x = \\alpha + k2\\pi$ hoặc $x = \\pi - \\alpha + k2\\pi$ ($k\\in\\mathbb{Z}$); khi $|m| > 1$ thì vô nghiệm.",
+      "**2. Phương trình $\\cos x = m$ ($|m|\\le 1$):** $\\cos x = \\cos\\alpha \\Leftrightarrow x = \\pm\\alpha + k2\\pi$ ($k\\in\\mathbb{Z}$); khi $|m| > 1$ thì vô nghiệm.",
+      "**3. Phương trình $\\tan x = m$ & $\\cot x = m$:** Có nghiệm với mọi $m\\in\\mathbb{R}$: $\\tan x = \\tan\\alpha \\Leftrightarrow x = \\alpha + k\\pi$; $\\cot x = \\cot\\alpha \\Leftrightarrow x = \\alpha + k\\pi$ ($k\\in\\mathbb{Z}$).",
+      "**4. Trường hợp đặc biệt ($0, \\pm 1$):** $\\sin x = 0 \\Leftrightarrow x = k\\pi$; $\\cos x = 0 \\Leftrightarrow x = \\frac{\\pi}{2}+k\\pi$; $\\sin x = \\pm 1 \\Leftrightarrow x = \\pm\\frac{\\pi}{2}+k2\\pi$; $\\cos x = 1 \\Leftrightarrow x = k2\\pi$; $\\cos x = -1 \\Leftrightarrow x = \\pi+k2\\pi$."
+    ],
+    "mnemonic": "\"Sin bù ($\\alpha$ và $\\pi-\\alpha$) – Cos đối ($\\pm\\alpha$) đuôi $k2\\pi$; Tan – Cot một họ đuôi $k\\pi$; đặc biệt bằng $0$ đuôi $k\\pi$, bằng $\\pm 1$ đuôi $k2\\pi$!\"",
+    "pitfall": "Bẫy kinh điển số 1: Trộn độ với radian trong cùng một nghiệm (viết $x = 30^\\circ + k2\\pi$ mất sạch điểm!). Bẫy số 2: Nhầm $\\sin x = 1 \\Leftrightarrow x = \\frac{\\pi}{2}+k\\pi$ (phải là $+k2\\pi$)."
+  },
+  "11-05": {
+    "tagline": "Dãy số $(u_n)$ — Xét tính đơn điệu và chặn trên, chặn dưới chuẩn xác!",
+    "keyPoints": [
+      "**1. Ba cách cho dãy số:** Liệt kê các số hạng; công thức số hạng tổng quát $u_n = f(n)$ ($n\\in\\mathbb{N}^*$); hoặc hệ thức truy hồi (cho $u_1$ và quy tắc tính $u_{n+1}$ theo $u_n$).",
+      "**2. Dãy tăng & Dãy giảm:** $(u_n)$ tăng khi $u_{n+1} > u_n$ ($\\forall n\\in\\mathbb{N}^*$), tức $u_{n+1} - u_n > 0$; $(u_n)$ giảm khi $u_{n+1} < u_n$ ($\\forall n\\in\\mathbb{N}^*$), tức $u_{n+1} - u_n < 0$.",
+      "**3. Bị chặn trên & Bị chặn dưới:** Bị chặn trên nếu $\\exists M: u_n \\le M$ ($\\forall n\\in\\mathbb{N}^*$); bị chặn dưới nếu $\\exists m: u_n \\ge m$ ($\\forall n\\in\\mathbb{N}^*$).",
+      "**4. Dãy số bị chặn:** $(u_n)$ bị chặn khi và chỉ khi vừa bị chặn trên vừa bị chặn dưới, tức $\\exists m, M$ sao cho $m \\le u_n \\le M, \\forall n\\in\\mathbb{N}^*$."
+    ],
+    "mnemonic": "\"Xét tăng giảm: Lấy sau trừ trước ($u_{n+1}-u_n$), dương thì tăng – âm thì giảm. Bị chặn đủ đôi đường: Vừa có trần $M$ ở trên, vừa có sàn $m$ ở dưới!\"",
+    "pitfall": "Xét tỉ số $\\frac{u_{n+1}}{u_n} > 1$ kết luận dãy tăng khi chưa chứng minh $u_n > 0$ ($\\forall n\\in\\mathbb{N}^*$); hoặc nhầm dãy chỉ bị chặn dưới (như $u_n = n^2 \\ge 1$) là \"dãy bị chặn\"."
+  },
+  "11-06": {
+    "tagline": "Cấp số cộng — Bước nhảy không đổi $d$ và quy tắc ghép cặp Gauss!",
+    "keyPoints": [
+      "**1. Định nghĩa:** $(u_n)$ là cấp số cộng (CSC) khi $u_{n+1} = u_n + d$ ($\\forall n\\in\\mathbb{N}^*$), với hằng số $d = u_{n+1} - u_n$ là công sai.",
+      "**2. Số hạng tổng quát:** $u_n = u_1 + (n - 1)d$ với $n \\ge 2$ (mở rộng: $u_n = u_k + (n - k)d \\Rightarrow d = \\frac{u_n - u_k}{n - k}$).",
+      "**3. Tính chất trung bình cộng:** Ba số hạng liên tiếp luôn thỏa mãn $u_k = \\frac{u_{k-1} + u_{k+1}}{2}$ hay $2u_k = u_{k-1} + u_{k+1}$ ($\\forall k \\ge 2$).",
+      "**4. Tổng $n$ số hạng đầu:** $S_n = \\frac{n(u_1 + u_n)}{2} = \\frac{n[2u_1 + (n - 1)d]}{2}$."
+    ],
+    "mnemonic": "\"Từ tầng $1$ lên tầng $n$ bước $(n-1)$ bậc $d$: $u_n = u_1+(n-1)d$. Tính tổng Gauss: Lấy (Số đầu + Số cuối) nhân Số số hạng rồi chia đôi!\"",
+    "pitfall": "Viết nhầm $u_n = u_1 + nd$ (thừa $1$ công sai $d$!) và quên hệ số $2$ trước $u_1$ trong công thức tổng $S_n = \\frac{n[2u_1+(n-1)d]}{2}$."
+  },
+  "11-07": {
+    "tagline": "Cấp số nhân — Sức mạnh nhân bội $q$ và bẫy công bội $q = 1$!",
+    "keyPoints": [
+      "**1. Định nghĩa:** $(u_n)$ là cấp số nhân (CSN) khi $u_{n+1} = u_n \\cdot q$ ($\\forall n\\in\\mathbb{N}^*$), với hằng số $q$ không đổi gọi là công bội.",
+      "**2. Số hạng tổng quát:** $u_n = u_1 \\cdot q^{n-1}$ với $n \\ge 2$ (liên hệ hai số hạng bất kì: $u_n = u_k \\cdot q^{n-k}$).",
+      "**3. Tính chất trung bình nhân:** Bình phương mỗi số hạng (trừ $u_1$) bằng tích hai số hạng kề nó: $u_k^2 = u_{k-1} \\cdot u_{k+1}$ ($\\forall k \\ge 2$).",
+      "**4. Tổng $n$ số hạng đầu:** Khi $q \\neq 1$ thì $S_n = \\frac{u_1(1 - q^n)}{1 - q}$; đặc biệt khi $q = 1$ thì $S_n = n \\cdot u_1$."
+    ],
+    "mnemonic": "\"Số hạng thứ $n$ mũ giảm một ($q^{n-1}$), còn tổng $n$ số hạng mũ giữ nguyên ($1-q^n$)! Ở giữa bình phương bằng hai bên nhân lại!\"",
+    "pitfall": "Nhầm mũ $q^{n-1}$ vào công thức tổng $S_n$, quên xét riêng $q = 1$ trước khi chia cho $(1-q)$, và khai căn $u_k = \\pm\\sqrt{u_{k-1}u_{k+1}}$ bỏ sót trường hợp dấu âm!"
+  },
+  "11-08": {
+    "tagline": "Mẫu số liệu ghép nhóm — Đọc chuẩn nửa khoảng và hiệu chỉnh rời rạc!",
+    "keyPoints": [
+      "**1. Nửa khoảng $[a_i; a_{i+1})$:** Gồm các giá trị $x$ thỏa mãn $a_i \\le x < a_{i+1}$ (tính mút trái, không tính mút phải; nhóm cuối có thể đóng $[a_k; a_{k+1}]$).",
+      "**2. Độ dài nhóm & Cỡ mẫu:** Độ dài nhóm $[a_i; a_{i+1})$ là $d_i = a_{i+1} - a_i$; cỡ mẫu $n = n_1 + n_2 + \\dots + n_k$ là tổng tất cả các tần số.",
+      "**3. Giá trị đại diện $x_i$:** Là trung điểm của hai đầu mút nhóm: $x_i = \\frac{a_i + a_{i+1}}{2}$, đại diện cho các số liệu trong nhóm khi tính trung bình.",
+      "**4. Hiệu chỉnh nhóm rời rạc:** Dữ liệu nguyên chia nhóm dạng $k_1 - k_2, (k_2+1) - k_3$ phải hiệu chỉnh thành nửa khoảng liên tục $[k_1 - 0{,}5;\\, k_2 + 0{,}5)$."
+    ],
+    "mnemonic": "\"Đầu đóng – Đuôi mở $[a; b)$, đại diện lấy trung điểm cộng đôi chia hai; gặp số nguyên rời rạc nhớ lùi $0{,}5$ đầu, tiến $0{,}5$ đuôi!\"",
+    "pitfall": "Đếm nhầm số liệu bằng đúng đầu mút $a_{i+1}$ vào nhóm $[a_i; a_{i+1})$ thay vì $[a_{i+1}; a_{i+2})$, hoặc quên hiệu chỉnh $\\mp 0{,}5$ cho dữ liệu nguyên khiến tính sai $M_e, Q_k, M_o$."
+  },
+  "11-09": {
+    "tagline": "Xu thế trung tâm ghép nhóm — Một khung công thức cân trọn $M_e, Q_k$!",
+    "keyPoints": [
+      "**1. Số trung bình $\\bar{x}$:** Với giá trị đại diện $x_i = \\frac{a_i+a_{i+1}}{2}$ của mỗi nhóm, $\\bar{x} = \\frac{n_1 x_1 + n_2 x_2 + \\dots + n_k x_k}{n}$.",
+      "**2. Trung vị $M_e$ ($= Q_2$):** Nhóm $[u_m; u_{m+1})$ đầu tiên có tần số tích lũy $\\ge \\frac{n}{2}$ cho $M_e = u_m + \\frac{\\frac{n}{2} - C}{n_m}(u_{m+1} - u_m)$ ($C$: tần số tích lũy trước nhóm $m$).",
+      "**3. Tứ phân vị $Q_1, Q_2, Q_3$:** Với $k\\in\\{1;2;3\\}$, nhóm $[u_m; u_{m+1})$ đầu tiên có tần số tích lũy $\\ge \\frac{kn}{4}$ cho $Q_k = u_m + \\frac{\\frac{kn}{4} - C}{n_m}(u_{m+1} - u_m)$.",
+      "**4. Mốt $M_o$:** Tại nhóm $[u_m; u_{m+1})$ có tần số lớn nhất $n_m$: $M_o = u_m + \\frac{n_m - n_{m-1}}{(n_m - n_{m-1}) + (n_m - n_{m+1})}(u_{m+1} - u_m)$ (nếu $m=1$ lấy $n_0=0$)."
+    ],
+    "mnemonic": "Khung vàng $Q_k$: \"Đầu nhóm $u_m$ + (Mốc $\\frac{kn}{4}$ trừ tích lũy trước $C$) chia tần số nhóm $n_m$, nhân độ dài nhóm!\" Mốt: \"Hiệu trước chia tổng hai hiệu kề, nhân độ dài nhóm!\"",
+    "pitfall": "Thay nhầm $C$ bằng tần số tích lũy của chính nhóm chứa $Q_k$ thay vì nhóm liền trước $m - 1$ (nếu nhóm chứa $Q_k$ là nhóm 1 thì phải lấy $C = 0$!)."
+  },
+  "11-10": {
+    "tagline": "Nhập môn Hình không gian — Tìm giao tuyến & giao điểm chuẩn bài bản!",
+    "keyPoints": [
+      "**1. Ba cách xác định mặt phẳng:** Qua $3$ điểm không thẳng hàng; qua $1$ đường thẳng và $1$ điểm không thuộc nó; qua $2$ đường thẳng cắt nhau.",
+      "**2. Tìm giao tuyến $(P) \\cap (Q)$:** Tìm $2$ điểm chung phân biệt $A, B$ cùng thuộc hai mặt phẳng (nhờ 2 đường đồng phẳng cắt nhau), suy ra $(P)\\cap(Q) = AB$.",
+      "**3. Tìm giao điểm $I = d \\cap (P)$:** Chọn mặt phẳng phụ $(Q) \\supset d$, tìm giao tuyến $\\Delta = (P)\\cap(Q)$, rồi cho $I = d \\cap \\Delta$ ngay trong $(Q)$.",
+      "**4. Hình chóp & Tứ diện:** Hình chóp $S.A_1A_2\\dots A_n$ có đáy là đa giác, mặt bên là các tam giác chung đỉnh $S$; tứ diện có $4$ đỉnh, $6$ cạnh, $4$ mặt tam giác."
+    ],
+    "mnemonic": "\"Giao tuyến hai mặt: Săn 2 điểm chung. Giao điểm đường – mặt: Nhốt đường vào mặt phụ $\\to$ Tìm giao tuyến $\\to$ Cho cắt giao tuyến!\"",
+    "pitfall": "Ngộ nhận hai đường nhìn cắt nhau trên giấy là cắt nhau thật — chỉ được lấy giao điểm hai đường khi đã chỉ rõ chúng đồng phẳng! Nhớ vẽ nét đứt cho cạnh khuất."
+  },
+  "11-11": {
+    "tagline": "Hai đường thẳng song song — Phân biệt rạch ròi với chéo nhau!",
+    "keyPoints": [
+      "**1. Vị trí tương đối của $a, b$:** Đồng phẳng gồm cắt nhau ($1$ điểm chung), song song ($0$ điểm chung), trùng nhau; Không đồng phẳng là **chéo nhau** ($0$ điểm chung).",
+      "**2. Tính chất bắc cầu:** Qua $M \\notin a$ có duy nhất $b \\parallel a$; hai đường phân biệt cùng song song với đường thứ ba thì song song nhau ($a \\parallel c, b \\parallel c \\Rightarrow a \\parallel b$).",
+      "**3. Định lí giao tuyến 3 mặt phẳng:** Ba mặt phẳng đôi một cắt nhau theo ba giao tuyến phân biệt $a, b, c$ thì $a, b, c$ hoặc đồng quy, hoặc đôi một song song.",
+      "**4. Hệ quả tìm giao tuyến song song:** Nếu $a \\subset (P), b \\subset (Q)$ có $a \\parallel b$ và $(P)\\cap(Q) = \\Delta$ thì giao tuyến $\\Delta \\parallel a \\parallel b$."
+    ],
+    "mnemonic": "\"Không điểm chung chưa chắc song song — ĐỒNG PHẲNG mới song song, lệch mặt phẳng là CHÉO NHAU! Hai mặt chứa hai đường song song thì giao tuyến song song theo!\"",
+    "pitfall": "Thấy $a \\cap b = \\varnothing$ vội kết luận $a \\parallel b$ (quên kiểm tra đồng phẳng!), hoặc tìm giao tuyến của $(SAB)$ và $(SCD)$ (có $AB \\parallel CD$) mà không kẻ qua $S$ song song với $AB$."
+  },
+  "11-12": {
+    "tagline": "Đường thẳng song song mặt phẳng — Bắt cầu qua một đường nằm trong mặt!",
+    "keyPoints": [
+      "**1. Ba vị trí tương đối của $a$ và $(\\alpha)$:** $a \\subset (\\alpha)$ (vô số điểm chung); $a$ cắt $(\\alpha)$ ($1$ điểm chung); $a \\parallel (\\alpha)$ (không có điểm chung).",
+      "**2. Dấu hiệu nhận biết vàng:** Nếu $a \\not\\subset (\\alpha)$, $a \\parallel b$ và $b \\subset (\\alpha)$ thì $a \\parallel (\\alpha)$ (thường dựng $b$ bằng đường trung bình hoặc định lí Thalès đảo).",
+      "**3. Định lí giao tuyến:** Nếu $a \\parallel (\\alpha)$ và mặt phẳng $(\\beta) \\supset a$ cắt $(\\alpha)$ theo giao tuyến $b$ thì $b \\parallel a$.",
+      "**4. Hai mặt cắt nhau cùng song song $a$:** Nếu $(\\alpha) \\cap (\\beta) = b$ mà cả $(\\alpha)$ và $(\\beta)$ đều song song với $a$ thì giao tuyến $b \\parallel a$."
+    ],
+    "mnemonic": "\"Chứng minh đường ngoài song song mặt: Đủ 3 dòng $a \\not\\subset (\\alpha)$, $a \\parallel b$, $b \\subset (\\alpha) \\Rightarrow a \\parallel (\\alpha)$!\"",
+    "pitfall": "Trình bày tự luận bỏ sót điều kiện $a \\not\\subset (\\alpha)$ và ngộ nhận ngược: \"$a \\parallel (\\alpha), b \\subset (\\alpha) \\Rightarrow a \\parallel b$\" (sai! $a$ và $b$ hoàn toàn có thể chéo nhau)."
+  },
+  "11-13": {
+    "tagline": "Hai mặt phẳng song song — Đủ cặp đường cắt nhau mới khóa được mặt!",
+    "keyPoints": [
+      "**1. Định nghĩa:** Hai mặt phẳng $(\\alpha)$ và $(\\beta)$ song song, kí hiệu $(\\alpha) \\parallel (\\beta)$, nếu chúng không có điểm chung: $(\\alpha) \\cap (\\beta) = \\varnothing$.",
+      "**2. Điều kiện nhận biết:** Nếu $(\\alpha)$ chứa **hai đường thẳng cắt nhau** $a, b$ và cả $a, b$ đều song song với $(\\beta)$ thì $(\\alpha) \\parallel (\\beta)$.",
+      "**3. Giao tuyến & Định lí Thalès:** Mặt phẳng $(\\gamma)$ cắt $(\\alpha) \\parallel (\\beta)$ theo hai giao tuyến $a, b$ thì $a \\parallel b$. Ba mặt phẳng đôi một song song chắn trên hai cát tuyến các đoạn thẳng tương ứng tỉ lệ.",
+      "**4. Hình lăng trụ & Hình hộp:** Lăng trụ có hai đáy song song bằng nhau, các cạnh bên song song bằng nhau, mặt bên là hình bình hành; hình hộp là lăng trụ có đáy là hình bình hành."
+    ],
+    "mnemonic": "\"Hai đường CẮT NHAU trong mặt này cùng song song mặt kia $\\Rightarrow$ Hai mặt song song! Mặt thứ ba chém qua hai mặt song song luôn tạo cặp giao tuyến song song!\"",
+    "pitfall": "Chứng minh hai đường $a, b \\subset (\\alpha)$ cùng song song $(\\beta)$ nhưng quên kiểm tra $a$ **cắt** $b$ (nếu $a \\parallel b$ thì $(\\alpha)$ vẫn có thể cắt $(\\beta)$!)."
+  },
+  "11-14": {
+    "tagline": "Phép chiếu song song — Cái gì bảo toàn, cái gì đổi dạng khi vẽ hình?",
+    "keyPoints": [
+      "**1. Định nghĩa:** Cho mặt phẳng chiếu $(\\alpha)$ và phương chiếu $\\Delta$ cắt $(\\alpha)$; đường thẳng qua $M$ song song (hoặc trùng) $\\Delta$ cắt $(\\alpha)$ tại hình chiếu $M'$.",
+      "**2. Bảo toàn thẳng hàng & thứ tự:** Ba điểm thẳng hàng (không thuộc đường song song $\\Delta$) chiếu thành ba điểm thẳng hàng và giữ nguyên thứ tự điểm nằm giữa.",
+      "**3. Bảo toàn tính song song:** Hai đường thẳng song song (không song song $\\Delta$) chiếu thành hai đường thẳng song song hoặc trùng nhau.",
+      "**4. Bảo toàn tỉ số đoạn cùng phương:** Tỉ số hai đoạn thẳng **song song** (hoặc cùng thuộc một đường) không đổi: $\\frac{A'B'}{C'D'} = \\frac{AB}{CD}$ (trung điểm chiếu thành trung điểm!)."
+    ],
+    "mnemonic": "\"Thẳng hàng – Thứ tự – Song song – Trung điểm – Tỉ số cùng phương: GIỮ NGUYÊN! Độ lớn góc vuông, hình vuông, hình thoi, hình chữ nhật: VẼ THÀNH HÌNH BÌNH HÀNH!\"",
+    "pitfall": "Áp dụng nhầm bảo toàn tỉ số cho hai đoạn cắt nhau khác phương, hoặc quên rằng nếu đường thẳng $a \\parallel \\Delta$ (cùng phương chiếu) thì hình chiếu của $a$ suy biến thành $1$ điểm."
+  },
+  "11-15": {
+    "tagline": "Giới hạn dãy số — Rút bậc cao nhất & tính tổng CSN lùi vô hạn!",
+    "keyPoints": [
+      "**1. Giới hạn cơ bản về $0$:** $\\lim_{n\\to+\\infty}\\frac{1}{n^k} = 0$ ($k\\in\\mathbb{N}^*$); $\\lim_{n\\to+\\infty} q^n = 0$ khi $|q| < 1$; $\\lim_{n\\to+\\infty} c = c$.",
+      "**2. Phân thức $\\lim\\frac{P(n)}{Q(n)}$:** Chia tử và mẫu cho $n^k$ bậc cao nhất: bậc tử $<$ bậc mẫu $\\to 0$; bậc tử $=$ bậc mẫu $\\to$ tỉ số hệ số đầu; bậc tử $>$ bậc mẫu $\\to \\pm\\infty$.",
+      "**3. Dạng mũ $a^n$ & Căn thức:** Gặp mũ $a^n$ chia tử và mẫu cho cơ số lớn nhất $a_{\\max}^n$; gặp dạng $\\infty - \\infty$ chứa căn ($\\sqrt{n^2+an} - n$) thì nhân lượng liên hợp.",
+      "**4. Tổng CSN lùi vô hạn ($|q| < 1$):** $S = u_1 + u_2 + \\dots + u_n + \\dots = \\frac{u_1}{1 - q}$ (ứng dụng đổi số thập phân vô hạn tuần hoàn sang phân số)."
+    ],
+    "mnemonic": "\"Đa thức chia $n$ bậc to nhất, mũ $a^n$ chia cơ số to nhất, căn trừ nhau ($\\infty-\\infty$) nhân liên hợp; tổng CSN lùi vô hạn $|q|<1$: Số đầu chia $(1 - q)$!\"",
+    "pitfall": "Dùng $S = \\frac{u_1}{1-q}$ khi chưa kiểm tra $|q| < 1$, hoặc gặp $\\lim(\\sqrt{n^2+2n} - n)$ rút tắt $n - n = 0$ (sai! nhân liên hợp phải ra kết quả bằng $1$)."
+  },
+  "11-16": {
+    "tagline": "Giới hạn hàm số — Khử gọn $0/0$ & canh bẫy căn khi $x \\to -\\infty$!",
+    "keyPoints": [
+      "**1. Giới hạn hữu hạn & một bên:** $\\lim_{x\\to x_0} f(x) = L \\Leftrightarrow \\lim_{x\\to x_0^-} f(x) = \\lim_{x\\to x_0^+} f(x) = L$ (trái khác phải thì không tồn tại giới hạn tại $x_0$).",
+      "**2. Khử dạng vô định $\\frac{0}{0}$ ($x \\to x_0$):** Phân tích đa thức thành nhân tử chứa $(x - x_0)$ hoặc nhân lượng liên hợp để giản ước nhân tử $(x - x_0)$.",
+      "**3. Giới hạn tại vô cực ($x \\to \\pm\\infty$):** Rút lũy thừa bậc cao nhất của $x$ ở tử và mẫu; gặp dạng $\\infty - \\infty$ chứa căn thì nhân liên hợp trước.",
+      "**4. Đưa $x$ ra khỏi căn bậc chẵn:** Luôn có $\\sqrt{x^2} = |x|$; khi $x \\to +\\infty$ thì $|x| = x$, nhưng khi $x \\to -\\infty$ bắt buộc $|x| = -x$!"
+    ],
+    "mnemonic": "\"$x \\to x_0$ ra $\\frac{0}{0}$: Tách nhân tử / liên hợp diệt $(x-x_0)$. $x \\to -\\infty$ lôi $x^2$ khỏi căn chẵn: BẮT BUỘC THÊM DẤU TRỪ ($\\sqrt{x^2} = -x$)!\"",
+    "pitfall": "Bẫy mất điểm nhiều nhất lớp 11: Tính $\\lim_{x\\to-\\infty}\\frac{\\sqrt{x^2+1}}{x}$ viết $\\sqrt{x^2+1} = x\\sqrt{1+\\frac{1}{x^2}}$ ra $+1$ thay vì $-x\\sqrt{1+\\frac{1}{x^2}}$ ra $-1$!"
+  },
+  "11-17": {
+    "tagline": "Hàm số liên tục — Nối liền đồ thị & chứng minh phương trình có nghiệm!",
+    "keyPoints": [
+      "**1. Liên tục tại điểm $x_0$:** Hàm $f(x)$ xác định tại $x_0$ và $\\lim_{x\\to x_0} f(x) = f(x_0) \\Leftrightarrow \\lim_{x\\to x_0^-} f(x) = \\lim_{x\\to x_0^+} f(x) = f(x_0)$.",
+      "**2. Liên tục trên khoảng & đoạn:** Liên tục trên $(a; b)$ nếu liên tục tại mọi điểm thuộc $(a; b)$; trên đoạn $[a; b]$ cần thêm $\\lim_{x\\to a^+} f(x) = f(a)$ và $\\lim_{x\\to b^-} f(x) = f(b)$.",
+      "**3. Hàm sơ cấp:** Hàm đa thức, phân thức hữu tỉ, căn thức, lượng giác đều liên tục trên từng khoảng xác định của chúng.",
+      "**4. Định lí giá trị trung gian:** Nếu $f(x)$ **liên tục trên đoạn $[a; b]$** và $f(a) \\cdot f(b) < 0$ thì phương trình $f(x) = 0$ có ít nhất một nghiệm $c \\in (a; b)$."
+    ],
+    "mnemonic": "\"Liên tục tại $x_0$: Giới hạn Trái = Phải = $f(x_0)$! Chứng minh có nghiệm trên $(a; b)$: Đủ 2 chìa khóa LIÊN TỤC trên $[a; b]$ + Tích hai đầu mút $f(a)f(b) < 0$!\"",
+    "pitfall": "Chứng minh PT có nghiệm chỉ tính $f(a)\\cdot f(b) < 0$ mà quên nêu \"$f(x)$ liên tục trên đoạn $[a; b]$\" (mất nửa điểm tự luận hoặc sập bẫy hàm gián đoạn giữa khoảng!)."
+  },
+  "11-18": {
+    "tagline": "Lũy thừa mũ thực — Đổi căn sang mũ phân số & nhớ điều kiện $a > 0$!",
+    "keyPoints": [
+      "**1. Mũ nguyên & mũ hữu tỉ:** Với $a \\neq 0, n\\in\\mathbb{N}^*$: $a^0 = 1$, $a^{-n} = \\frac{1}{a^n}$; với $a > 0$: $a^{\\frac{m}{n}} = \\sqrt[n]{a^m}$ ($m\\in\\mathbb{Z}, n\\in\\mathbb{N}, n \\ge 2$).",
+      "**2. Khử căn bậc $n$:** Khi $n$ lẻ thì $\\sqrt[n]{a^n} = a$ ($\\forall a\\in\\mathbb{R}$); khi $n$ chẵn thì $\\sqrt[n]{a^n} = |a|$ ($\\forall a\\in\\mathbb{R}$, bắt buộc có trị tuyệt đối!).",
+      "**3. Năm phép toán lũy thừa ($a, b > 0; \\alpha, \\beta \\in \\mathbb{R}$):** $a^\\alpha \\cdot a^\\beta = a^{\\alpha+\\beta}$; $\\frac{a^\\alpha}{a^\\beta} = a^{\\alpha-\\beta}$; $(a^\\alpha)^\\beta = a^{\\alpha\\beta}$; $(ab)^\\alpha = a^\\alpha b^\\alpha$; $\\left(\\frac{a}{b}\\right)^\\alpha = \\frac{a^\\alpha}{b^\\alpha}$.",
+      "**4. So sánh lũy thừa ($a > 0$):** Cơ số $a > 1$: $a^\\alpha > a^\\beta \\Leftrightarrow \\alpha > \\beta$ (cùng chiều); cơ số $0 < a < 1$: $a^\\alpha > a^\\beta \\Leftrightarrow \\alpha < \\beta$ (ngược chiều)."
+    ],
+    "mnemonic": "\"Mũ âm lật xuống mẫu ($a^{-n}=\\frac{1}{a^n}$); căn sang mũ phân số nhớ Tử trong – Mẫu ngoài ($a^{m/n}=\\sqrt[n]{a^m}$); cơ số $0 < a < 1$ so mũ phải ĐẢO CHIỀU!\"",
+    "pitfall": "Viết $(-8)^{\\frac{1}{3}} = -2$ là SAI định nghĩa SGK (mũ không nguyên bắt buộc cơ số $a > 0$; cơ số âm chỉ dùng ký hiệu căn lẻ $\\sqrt[3]{-8} = -2$), và quên trị tuyệt đối ở $\\sqrt[4]{x^4} = |x|$."
+  },
+  "11-19": {
+    "tagline": "Lôgarit — Biến nhân thành cộng, chia thành trừ & đổi cơ số cực mượt!",
+    "keyPoints": [
+      "**1. Định nghĩa & ĐKXĐ:** Với $0 < a \\neq 1, b > 0$: $\\log_a b = c \\Leftrightarrow a^c = b$. Hằng đẳng thức gốc: $\\log_a 1 = 0$, $\\log_a a = 1$, $a^{\\log_a b} = b$, $\\log_a(a^\\alpha) = \\alpha$.",
+      "**2. Tích, thương, lũy thừa ($M, N > 0$):** $\\log_a(MN) = \\log_a M + \\log_a N$; $\\log_a\\left(\\frac{M}{N}\\right) = \\log_a M - \\log_a N$; $\\log_a(M^\\alpha) = \\alpha\\log_a M$.",
+      "**3. Công thức đổi cơ số ($0 < a, c \\neq 1; b > 0$):** $\\log_a b = \\frac{\\log_c b}{\\log_c a}$; hệ quả vàng: $\\log_a b = \\frac{1}{\\log_b a}$ ($b\\neq 1$) và $\\log_{a^\\alpha} b = \\frac{1}{\\alpha}\\log_a b$ ($\\alpha \\neq 0$).",
+      "**4. Hai lôgarit đặc biệt:** Lôgarit thập phân cơ số $10$ kí hiệu $\\log b$ (hoặc $\\lg b$); lôgarit tự nhiên cơ số $e \\approx 2{,}71828$ kí hiệu $\\ln b$."
+    ],
+    "mnemonic": "\"Tích tách tổng – Thương tách hiệu; mũ trên đầu rơi nguyên ($\\alpha$), mũ dưới chân rơi nghịch đảo ($\\frac{1}{\\alpha}$); đổi cơ số chèn $c$: Trên tử phần dưới mẫu ($\\frac{\\log_c b}{\\log_c a}$)!\"",
+    "pitfall": "Hạ mũ chẵn $\\log_a(x^2) = 2\\log_a x$ khi chưa biết $x > 0$ (đúng phải là $2\\log_a|x|$ với $x \\neq 0$!), và chế công thức sai $\\log_a(M + N) = \\log_a M + \\log_a N$."
+  },
+  "11-20": {
+    "tagline": "Hàm số mũ & lôgarit — Đối xứng qua $y = x$, nhìn cơ số $a$ đọc chiều!",
+    "keyPoints": [
+      "**1. Hàm số mũ $y = a^x$ ($0 < a \\neq 1$):** TXĐ $D = \\mathbb{R}$, TGT $(0; +\\infty)$; đồ thị nằm hẳn phía trên $Ox$, đi qua $(0; 1)$ và nhận trục hoành $Ox$ ($y = 0$) làm tiệm cận ngang.",
+      "**2. Hàm số lôgarit $y = \\log_a x$ ($0 < a \\neq 1$):** TXĐ $D = (0; +\\infty)$, TGT $\\mathbb{R}$; đồ thị nằm hẳn bên phải $Oy$, đi qua $(1; 0)$ và nhận trục tung $Oy$ ($x = 0$) làm tiệm cận đứng.",
+      "**3. Chiều biến thiên chung:** Cả hai hàm $y = a^x$ và $y = \\log_a x$ đều **đồng biến** khi $a > 1$, và **nghịch biến** khi $0 < a < 1$ trên TXĐ.",
+      "**4. Đối xứng & Ứng dụng lãi kép:** Hai đồ thị $y = a^x$ và $y = \\log_a x$ đối xứng nhau qua $y = x$. Lãi kép định kì: $A = P(1 + r)^n$; lãi kép liên tục: $A = Pe^{rt}$."
+    ],
+    "mnemonic": "\"Mũ ngang ($Ox$) qua $(0;1)$ luôn dương; Lô đứng ($Oy$) qua $(1;0)$ $x$ dương; cơ số $a > 1$ đi lên (đồng biến), cơ số $0 < a < 1$ đi xuống (nghịch biến)!\"",
+    "pitfall": "Nhầm tiệm cận của hai hàm ($y=a^x$ tiệm cận ngang $Ox$, $y=\\log_a x$ tiệm cận đứng $Oy$), hoặc tìm TXĐ của $y = \\ln(f(x))$ đặt $f(x) \\ge 0$ thay vì $f(x) > 0$ nghiêm ngặt!"
+  },
+  "11-21": {
+    "tagline": "PT & BPT Mũ – Lôgarit — Đặt ĐKXĐ trước, đảo chiều khi $0 < a < 1$!",
+    "keyPoints": [
+      "**1. Phương trình cơ bản ($0 < a \\neq 1$):** $a^x = b \\Leftrightarrow x = \\log_a b$ khi $b > 0$ (nếu $b \\le 0$ thì vô nghiệm!); $\\log_a x = b \\Leftrightarrow x = a^b > 0$ ($\\forall b \\in \\mathbb{R}$).",
+      "**2. Đưa về cùng cơ số:** $a^{f(x)} = a^{g(x)} \\Leftrightarrow f(x) = g(x)$; $\\log_a f(x) = \\log_a g(x) \\Leftrightarrow f(x) = g(x) > 0$ (kèm mũ hóa, lôgarit hóa hoặc đặt ẩn phụ $t = a^x > 0$).",
+      "**3. Bất phương trình mũ $a^{f(x)} > a^{g(x)}$:** Khi $a > 1 \\Leftrightarrow f(x) > g(x)$ (giữ chiều); khi $0 < a < 1 \\Leftrightarrow f(x) < g(x)$ (**đảo chiều**).",
+      "**4. Bất phương trình lôgarit $\\log_a f(x) > \\log_a g(x)$:** Khi $a > 1 \\Leftrightarrow f(x) > g(x) > 0$; khi $0 < a < 1 \\Leftrightarrow 0 < f(x) < g(x)$ (vừa **đảo chiều** vừa chặn $> 0$!)."
+    ],
+    "mnemonic": "\"Gặp Lôgarit bước 1 đặt ngay ĐKXĐ $> 0$! Giải BPT mũ và lôgarit thấy cơ số $0 < a < 1$: ĐẢO CHIỀU BẤT ĐẲNG THỨC NGAY LẬP TỨC!\"",
+    "pitfall": "Giải $\\log_{\\frac{1}{2}}(x - 1) > -2$ mắc kép 2 bẫy chí mạng: quên đảo chiều thành $x - 1 < \\left(\\frac{1}{2}\\right)^{-2} = 4$ và quên chặn ĐKXĐ $x - 1 > 0$ (nghiệm đúng là $1 < x < 5$)!"
+  },
+  "11-22": {
+    "tagline": "Hai đường vuông góc — Góc tối đa $90^\\circ$, chéo nhau vẫn vuông!",
+    "keyPoints": [
+      "**1. Góc giữa hai đường thẳng $a, b$:** Từ $O$ kẻ $a' \\parallel a, b' \\parallel b$ thì $(a, b) = (a', b')$, luôn thỏa mãn $0^\\circ \\le (a, b) \\le 90^\\circ$ (không bao giờ tù!).",
+      "**2. Công thức cosin góc:** Với $\\vec{u}, \\vec{v}$ là hai vectơ chỉ phương của $a, b$: $\\cos(a, b) = |\\cos(\\vec{u}, \\vec{v})| = \\frac{|\\vec{u}\\cdot\\vec{v}|}{|\\vec{u}|\\cdot|\\vec{v}|}$.",
+      "**3. Hai đường thẳng vuông góc:** $a \\perp b \\Leftrightarrow (a, b) = 90^\\circ$; trong không gian, hai đường vuông góc có thể **cắt nhau** hoặc **chéo nhau**.",
+      "**4. Ba hướng chứng minh $a \\perp b$:** (1) Bắc cầu song song: $a \\parallel c$ và $c \\perp b \\Rightarrow a \\perp b$; (2) Tích vô hướng $\\vec{AB}\\cdot\\vec{CD} = 0$; (3) Định lí Pythagore đảo / tam giác cân, đều."
+    ],
+    "mnemonic": "\"Góc hai đường thẳng không vượt quá $90^\\circ$ — giải tam giác hay tích vô hướng ra góc tù $\\alpha > 90^\\circ$ phải lấy bù $180^\\circ - \\alpha$ (nhớ trị tuyệt đối $|\\vec{u}\\cdot\\vec{v}|$)!\"",
+    "pitfall": "Quên dấu giá trị tuyệt đối trên tử số công thức $\\cos(a, b) = \\frac{|\\vec{u}\\cdot\\vec{v}|}{|\\vec{u}|\\cdot|\\vec{v}|}$ dẫn đến kết luận góc giữa hai đường thẳng bằng $120^\\circ$!"
+  },
+  "11-23": {
+    "tagline": "Đường vuông góc mặt — Chốt 2 đường cắt nhau là vuông mọi đường!",
+    "keyPoints": [
+      "**1. Định nghĩa & Hệ quả vàng:** $d \\perp (\\alpha)$ khi $d$ vuông góc với mọi đường thẳng nằm trong $(\\alpha)$; hễ đã có $d \\perp (\\alpha)$ và $a \\subset (\\alpha)$ thì suy ra ngay $d \\perp a$!",
+      "**2. Dấu hiệu nhận biết cốt lõi:** Nếu $d$ vuông góc với **hai đường thẳng cắt nhau** $a, b$ cùng nằm trong $(\\alpha)$ thì $d \\perp (\\alpha)$.",
+      "**3. Quan hệ vuông góc & song song:** Hai đường phân biệt cùng $\\perp (\\alpha)$ thì song song; hai mặt phân biệt cùng $\\perp d$ thì song song; $d \\perp (\\alpha)$ và $a \\parallel (\\alpha) \\Rightarrow d \\perp a$.",
+      "**4. Mặt phẳng trung trực đoạn $AB$:** Đi qua trung điểm $I$ của $AB$ và vuông góc với $AB$, là tập hợp mọi điểm cách đều hai đầu mút $A, B$."
+    ],
+    "mnemonic": "\"Chứng minh $a \\perp b$ chéo nhau: Nhốt $b$ vào mặt $(\\alpha)$ rồi chứng minh $a \\perp (\\alpha)$ nhờ 2 đường CẮT NHAU trong $(\\alpha)$ (thường là 1 cạnh đáy + 1 đường cao $SH$)!\"",
+    "pitfall": "Chỉ ra $d \\perp a, d \\perp b$ trong $(\\alpha)$ nhưng quên kiểm tra $a$ **cắt** $b$ (nếu $a \\parallel b$ thì $d$ chưa chắc vuông góc với $(\\alpha)$!)."
+  },
+  "11-24": {
+    "tagline": "Góc đường và mặt — Thần chú \"Giao – Chân – Nối\" tìm hình chiếu!",
+    "keyPoints": [
+      "**1. Phép chiếu vuông góc:** Là phép chiếu song song lên $(\\alpha)$ theo phương $\\Delta \\perp (\\alpha)$; chân đường vuông góc $H$ hạ từ $M$ xuống $(\\alpha)$ là hình chiếu vuông góc của $M$.",
+      "**2. Định nghĩa góc $(d, (\\alpha))$:** Nếu $d \\perp (\\alpha)$ thì góc bằng $90^\\circ$; nếu không, $(d, (\\alpha)) = (d, d')$ với $d'$ là hình chiếu vuông góc của $d$ trên $(\\alpha)$ ($0^\\circ \\le \\varphi \\le 90^\\circ$).",
+      "**3. Ba bước tìm góc $(AM, (\\alpha))$:** Bước 1: Giao điểm $A = d \\cap (\\alpha)$; Bước 2: Hạ $MH \\perp (\\alpha)$ tại $H$; Bước 3: Góc là $\\widehat{MAH}$ với $\\sin\\widehat{MAH} = \\frac{MH}{AM}$.",
+      "**4. Định lí ba đường vuông góc:** Cho $a \\subset (\\alpha)$ và đường xiên $b$ có hình chiếu vuông góc $b'$ trên $(\\alpha)$; khi đó $a \\perp b \\Leftrightarrow a \\perp b'$."
+    ],
+    "mnemonic": "\"Tìm góc đường $AM$ với mặt $(\\alpha)$: Đỉnh góc nằm ngay tại GIAO ĐIỂM $A$! Nhẩm nhanh: Giao ($A$) – Chân ($H$) – Nối ($AH$) $\\Rightarrow$ Góc $\\widehat{MAH}$, tính $\\sin = \\frac{MH}{AM}$!\"",
+    "pitfall": "Kẻ $MH$ vuông góc với 1 cạnh trong $(\\alpha)$ đã vội coi $H$ là hình chiếu (phải chứng minh $MH \\perp (\\alpha)$!), hoặc đặt nhầm đỉnh góc ở chân đường cao $H$ thay vì giao điểm $A$."
+  },
+  "11-25": {
+    "tagline": "Góc nhị diện & Hai mặt vuông góc — Kẻ vuông giao tuyến ra đường cao!",
+    "keyPoints": [
+      "**1. Góc nhị diện $[P, d, Q]$:** Lấy $O \\in d$, kẻ tia $Ox \\subset (P), Oy \\subset (Q)$ cùng $\\perp d$ thì số đo góc nhị diện bằng $\\widehat{xOy} \\in [0^\\circ; 180^\\circ]$ (góc giữa hai mặt phẳng thì thuộc $[0^\\circ; 90^\\circ]$).",
+      "**2. Dấu hiệu hai mặt vuông góc:** Nếu mặt phẳng $(\\alpha)$ chứa một đường thẳng $d \\perp (\\beta)$ thì $(\\alpha) \\perp (\\beta)$.",
+      "**3. Hai định lí dựng đường cao $SH$:** (1) $(\\alpha) \\perp (\\beta)$ theo giao tuyến $\\Delta$, kẻ $SH \\subset (\\alpha), SH \\perp \\Delta \\Rightarrow SH \\perp (\\beta)$; (2) $(\\alpha)\\cap(\\beta) = d$ cùng $\\perp (\\gamma) \\Rightarrow d \\perp (\\gamma)$.",
+      "**4. Hình lăng trụ đứng, đều & Chóp đều:** Lăng trụ đứng có cạnh bên $\\perp$ đáy (lăng trụ đều có thêm đáy là đa giác đều); chóp đều có đáy là đa giác đều và chân đường cao trùng tâm đáy."
+    ],
+    "mnemonic": "\"Mặt bên vuông đáy: Từ đỉnh hạ vuông góc GIAO TUYẾN là vuông đáy! Hai mặt bên cùng vuông đáy: GIAO TUYẾN của chúng chính là đường cao vuông đáy!\"",
+    "pitfall": "Nhầm số đo góc nhị diện $[0^\\circ; 180^\\circ]$ (có thể tù!) với góc giữa hai mặt phẳng $[0^\\circ; 90^\\circ]$, và tưởng nhầm \"chóp tam giác đều\" có cạnh bên bằng cạnh đáy (đó là tứ diện đều!)."
+  },
+  "11-26": {
+    "tagline": "Khoảng cách không gian — Đổi điểm bất kì về chân đường cao cực gọn!",
+    "keyPoints": [
+      "**1. Định nghĩa cơ bản:** $d(M, \\Delta) = MH$ ($MH \\perp \\Delta$); $d(M, (P)) = MH$ ($MH \\perp (P)$). Nếu $a \\parallel (P)$ thì $d(a, (P)) = d(M, (P))$ ($M \\in a$); nếu $(P) \\parallel (Q)$ thì $d((P),(Q)) = d(M,(Q))$.",
+      "**2. Bài toán gốc từ chân đường cao $H$ đến mặt bên $(SBC)$:** Kẻ $HK \\perp BC$ tại $K$, rồi kẻ $HE \\perp SK$ tại $E \\Rightarrow d(H, (SBC)) = HE$ với $\\frac{1}{HE^2} = \\frac{1}{SH^2} + \\frac{1}{HK^2}$.",
+      "**3. Kỹ thuật đổi điểm $A$ về chân đường cao $H$:** Nếu $AH \\parallel (P)$ thì $d(A, (P)) = d(H, (P))$; nếu $AH \\cap (P) = I$ thì $\\frac{d(A, (P))}{d(H, (P))} = \\frac{IA}{IH}$.",
+      "**4. Hai đường chéo nhau $a, b$:** Tính độ dài đoạn vuông góc chung $MN$, hoặc dựng mặt phẳng $(P) \\supset b$ song song với $a$ để quy về $d(a, b) = d(a, (P)) = d(M, (P))$ ($M \\in a$)."
+    ],
+    "mnemonic": "\"Từ chân đường cao $H$ đến mặt xiên: Kẻ 2 nét vuông góc ($HK \\perp$ cạnh đáy, $HE \\perp SK$)! Điểm khó $A$ quy hết về chân đường cao $H$ qua tỉ số giao điểm $\\frac{IA}{IH}$!\"",
+    "pitfall": "Mới kẻ 1 nét $HK \\perp BC$ đã vội kết luận $d(H, (SBC)) = HK$ (bỏ quên nét thứ hai $HE \\perp SK$!), hoặc áp dụng sai đỉnh tỉ số $\\frac{IA}{IH}$ khi cắt mặt phẳng tại $I$."
+  },
+  "11-27": {
+    "tagline": "Thể tích đa diện — Nhớ $1/3$ khối chóp & công thức chóp cụt đều!",
+    "keyPoints": [
+      "**1. Thể tích khối chóp:** $V = \\frac{1}{3} S \\cdot h$, với $S$ là diện tích đáy và $h$ là chiều cao hạ từ đỉnh vuông góc xuống đáy.",
+      "**2. Thể tích khối lăng trụ:** $V = S \\cdot h$ (lăng trụ đứng có $h$ bằng cạnh bên; hộp chữ nhật $V = abc$; lập phương cạnh $a$ có $V = a^3$).",
+      "**3. Thể tích khối chóp cụt đều:** $V = \\frac{1}{3} h \\left(S + \\sqrt{S \\cdot S'} + S'\\right)$, với $S, S'$ là diện tích hai đáy và $h$ là khoảng cách giữa hai đáy.",
+      "**4. Tỉ số thể tích chóp tam giác (Simson):** Với $A'\\in SA, B'\\in SB, C'\\in SC$: $\\frac{V_{S.A'B'C'}}{V_{S.ABC}} = \\frac{SA'}{SA} \\cdot \\frac{SB'}{SB} \\cdot \\frac{SC'}{SC}$ (diện tích tam giác đều cạnh $a$: $S = \\frac{a^2\\sqrt{3}}{4}$)."
+    ],
+    "mnemonic": "\"Lăng trụ hai đáy giữ nguyên $S\\cdot h$; Khối chóp nhọn đầu chia ba $\\frac{1}{3}S\\cdot h$; Chóp cụt đều kẹp thêm trung bình nhân $\\sqrt{S\\cdot S'}$ ở giữa!\"",
+    "pitfall": "Quên hệ số $\\frac{1}{3}$ khi tính thể tích chóp, lấy nhầm cạnh bên của lăng trụ xiên làm chiều cao $h$, và dùng công thức tỉ số Simson thẳng cho chóp tứ giác mà không tách đôi đáy!"
+  },
+  "11-28": {
+    "tagline": "Biến cố hợp, giao, độc lập — Đừng bao giờ đánh đồng với xung khắc!",
+    "keyPoints": [
+      "**1. Biến cố hợp $A \\cup B$:** Xảy ra khi có **ít nhất một** trong hai biến cố $A$ hoặc $B$ xảy ra (từ khóa nhận diện: *\"hoặc\"*, *\"ít nhất một\"*).",
+      "**2. Biến cố giao $AB$ ($A \\cap B$):** Xảy ra khi **cả hai** biến cố $A$ và $B$ đồng thời xảy ra (từ khóa nhận diện: *\"và\"*, *\"đồng thời\"*, *\"cả hai\"*).",
+      "**3. Hai biến cố xung khắc:** $A \\cap B = \\varnothing$, tức $A$ và $B$ **không thể đồng thời xảy ra** trong cùng một phép thử.",
+      "**4. Hai biến cố độc lập:** Việc xảy ra hay không xảy ra của biến cố này **không làm ảnh hưởng** tới xác suất xảy ra của biến cố kia ($A, B$ độc lập $\\Rightarrow A,\\overline{B}$; $\\overline{A},B$; $\\overline{A},\\overline{B}$ cũng độc lập)."
+    ],
+    "mnemonic": "\"Hợp ($\\cup$) là HOẶC – Giao ($\\cap$) là VÀ. Xung khắc là KHÔNG THỂ ĐI CHUNG ($A\\cap B=\\varnothing$); Độc lập là MẠNH AI NẤY LÀM (không đổi xác suất của nhau)!\"",
+    "pitfall": "Sai lầm chí mạng nhất chương Xác suất: Tưởng \"Xung khắc\" là \"Độc lập\"! Với $P(A)>0, P(B)>0$: nếu $A, B$ xung khắc ($P(AB)=0 \\neq P(A)P(B)$) thì chúng KHÔNG độc lập!"
+  },
+  "11-29": {
+    "tagline": "Công thức cộng xác suất — Cộng hai biến cố nhớ trừ phần giao chung!",
+    "keyPoints": [
+      "**1. Công thức cộng xung khắc:** Nếu $A$ và $B$ xung khắc ($A \\cap B = \\varnothing$) thì $P(A \\cup B) = P(A) + P(B)$.",
+      "**2. Xác suất biến cố đối $\\overline{A}$:** Vì $A \\cap \\overline{A} = \\varnothing$ và $A \\cup \\overline{A} = \\Omega$ nên luôn có $P(\\overline{A}) = 1 - P(A)$.",
+      "**3. Công thức cộng tổng quát (bất kì):** $P(A \\cup B) = P(A) + P(B) - P(AB)$ (trừ $P(AB)$ để không đếm trùng phần giao hai lần).",
+      "**4. Hệ quả đảo & Biểu đồ Venn:** $P(AB) = P(A) + P(B) - P(A \\cup B)$; xác suất cả hai cùng không xảy ra là $P(\\overline{A}\\overline{B}) = 1 - P(A \\cup B)$."
+    ],
+    "mnemonic": "\"Xung khắc mới cộng thẳng $P(A)+P(B)$; còn tổng quát hễ tính xác suất HỢP là phải TRỪ GIAO: $P(A\\cup B) = P(A) + P(B) - P(AB)$!\"",
+    "pitfall": "Áp dụng nhầm $P(A \\cup B) = P(A) + P(B)$ khi $A, B$ có phần chung (ví dụ rút 1 lá bài \"chất Cơ hoặc quân Át\" mà quên trừ xác suất lá Át Cơ $\\frac{1}{52}$!)."
+  },
+  "11-30": {
+    "tagline": "Công thức nhân xác suất — Dùng biến cố đối trị gọn \"ít nhất 1 lần\"!",
+    "keyPoints": [
+      "**1. Công thức nhân hai biến cố độc lập:** Nếu $A, B$ độc lập thì $P(AB) = P(A) \\cdot P(B)$ (suy ra $P(A\\overline{B}) = P(A)P(\\overline{B})$ và $P(\\overline{A}\\overline{B}) = P(\\overline{A})P(\\overline{B})$).",
+      "**2. Mở rộng nhiều biến cố độc lập:** Nếu $A_1, A_2, \\dots, A_n$ độc lập thì $P(A_1 A_2 \\dots A_n) = P(A_1)\\cdot P(A_2)\\cdots P(A_n)$.",
+      "**3. Kiểm tra tính độc lập bằng đẳng thức:** $A$ và $B$ độc lập $\\Leftrightarrow P(AB) = P(A) \\cdot P(B)$; nếu $P(AB) \\neq P(A)P(B)$ thì hai biến cố phụ thuộc.",
+      "**4. Chiến thuật bài toán bắn bia / động cơ:** Xác suất có **ít nhất một** lần trúng / hoạt động: $P(A \\cup B) = 1 - P(\\overline{A}\\overline{B}) = 1 - P(\\overline{A})\\cdot P(\\overline{B})$."
+    ],
+    "mnemonic": "\"VÀ độc lập thì NHÂN: $P(AB)=P(A)P(B)$. Gặp cụm từ 'ÍT NHẤT MỘT trúng / hoạt động': Lấy ngay $1 - P(\\text{Tất cả cùng trượt})$ nhanh gấp 3 lần chia trường hợp!\"",
+    "pitfall": "Nhân $P(AB) = P(A)P(B)$ cho phép thử lấy liên tiếp KHÔNG hoàn lại (không độc lập!), hoặc tính \"2 xạ thủ bắn độc lập có ít nhất 1 người trúng\" lại cộng $P(A)+P(B)$ quên trừ $P(A)P(B)$!"
+  },
+  "11-31": {
+    "tagline": "Định nghĩa & Ý nghĩa đạo hàm — Hệ số góc tiếp tuyến & vận tốc $s'(t)$!",
+    "keyPoints": [
+      "**1. Định nghĩa đạo hàm tại $x_0$:** $f'(x_0) = \\lim_{x\\to x_0}\\frac{f(x)-f(x_0)}{x-x_0} = \\lim_{\\Delta x\\to 0}\\frac{f(x_0+\\Delta x)-f(x_0)}{\\Delta x}$ (với $\\Delta x = x - x_0$).",
+      "**2. Đạo hàm và tính liên tục:** Hàm số có đạo hàm tại $x_0$ thì chắc chắn **liên tục** tại $x_0$ (nhưng liên tục chưa chắc có đạo hàm, điển hình $y = |x|$ tại $x_0 = 0$).",
+      "**3. Ý nghĩa hình học (Tiếp tuyến):** $f'(x_0)$ là hệ số góc tiếp tuyến của đồ thị $(C)$ tại tiếp điểm $M(x_0; f(x_0))$; phương trình tiếp tuyến: $y = f'(x_0)(x - x_0) + f(x_0)$.",
+      "**4. Ý nghĩa vật lí:** Quãng đường $s = s(t)$ có vận tốc tức thời $v(t_0) = s'(t_0)$; điện lượng $Q = Q(t)$ có cường độ dòng điện tức thời $I(t_0) = Q'(t_0)$."
+    ],
+    "mnemonic": "\"Tiếp tuyến tại tiếp điểm $(x_0; y_0)$: $y = f'(x_0)(x - x_0) + y_0$. Đạo hàm quãng đường ra vận tốc ($v = s'$); Khả vi suy ra liên tục, nhưng điểm nhọn $|x|$ liên tục không khả vi!\"",
+    "pitfall": "Nhầm \"tiếp tuyến TẠI $M(x_0; y_0)$\" với \"tiếp tuyến ĐI QUA $A$\" ($A$ chưa chắc là tiếp điểm nên cấm thay thẳng $x_A$ vào $f'(x_A)$!), hoặc chép cả biến $x$ của $f'(x)$ vào chỗ hệ số góc $f'(x_0)$."
+  },
+  "11-32": {
+    "tagline": "Quy tắc tính đạo hàm — Thuộc bảng gốc, gặp hàm hợp nhớ nhân $u'$!",
+    "keyPoints": [
+      "**1. Đạo hàm sơ cấp 1:** $(c)' = 0$, $(x^n)' = nx^{n-1}$, $(\\sqrt{x})' = \\frac{1}{2\\sqrt{x}}$; $(\\sin x)' = \\cos x$, $(\\cos x)' = -\\sin x$, $(\\tan x)' = \\frac{1}{\\cos^2 x}$, $(\\cot x)' = -\\frac{1}{\\sin^2 x}$.",
+      "**2. Đạo hàm mũ & lôgarit:** $(e^x)' = e^x$, $(a^x)' = a^x \\ln a$; $(\\ln x)' = \\frac{1}{x}$, $(\\log_a x)' = \\frac{1}{x \\ln a}$ ($x > 0, 0 < a \\neq 1$).",
+      "**3. Tổng, hiệu, tích, thương:** $(u \\pm v)' = u' \\pm v'$; $(ku)' = ku'$; $(uv)' = u'v + uv'$; $\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$ và $\\left(\\frac{1}{v}\\right)' = -\\frac{v'}{v^2}$.",
+      "**4. Đạo hàm hàm hợp $y = f(u(x))$:** $(f(u))' = f'(u) \\cdot u'$ — mọi công thức khi thay biến $x$ bằng biểu thức $u(x)$ đều phải **nhân thêm $u'$** (như $(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$, $(\\sin u)' = u'\\cos u$)."
+    ],
+    "mnemonic": "\"Họ chữ C ($\\cos, \\cot$) đạo hàm luôn có DẤU TRỪ! Tích: $u'v + uv'$; Thương: $\\frac{u'v - uv'}{v^2}$ (tử phẩy trước trừ mẫu phẩy sau). Gặp hàm hợp $u(x)$: ĐẠO XONG NHỚ NHÂN $u'$!\"",
+    "pitfall": "Đạo hàm hàm hợp quên nhân $u'$ (viết $(\\sin 2x)' = \\cos 2x$ thiếu số $2$, $(e^{3x})' = e^{3x}$ thiếu số $3$), ngược dấu tử số đạo hàm thương thành $uv' - u'v$, hoặc nhầm $(a^x)' = x \\cdot a^{x-1}$!"
+  },
+  "11-33": {
+    "tagline": "Đạo hàm cấp hai — Đạo hai nhịp tìm ngay gia tốc $a(t) = s''(t)$!",
+    "keyPoints": [
+      "**1. Định nghĩa:** Cho hàm số $y = f(x)$ có đạo hàm $f'(x)$; đạo hàm của hàm $f'(x)$ (nếu có) là đạo hàm cấp hai của $f(x)$, kí hiệu $f''(x) = [f'(x)]'$ hay $y''$.",
+      "**2. Quy trình 3 bước tính $f''(x_0)$:** Bước 1: Tính và rút gọn hàm $f'(x)$; Bước 2: Đạo hàm tiếp $f'(x)$ theo biến $x$ được $f''(x)$; Bước 3: Thay $x = x_0$ vào $f''(x)$.",
+      "**3. Ý nghĩa cơ học (Gia tốc tức thời):** Phương trình chuyển động $s = s(t)$ có vận tốc $v(t) = s'(t)$ và **gia tốc tức thời** tại thời điểm $t$ là $a(t) = v'(t) = s''(t)$.",
+      "**4. Mẫu đạo hàm cấp hai hay gặp:** $(x^n)'' = n(n-1)x^{n-2}$; $(e^{kx})'' = k^2 e^{kx}$; dao động điều hòa $x(t) = A\\cos(\\omega t + \\varphi)$ có gia tốc $a(t) = x''(t) = -\\omega^2 x(t)$."
+    ],
+    "mnemonic": "\"Quãng đường $s(t)$ đạo lần 1 ra Vận tốc $v(t) = s'(t)$, đạo lần 2 ra Gia tốc $a(t) = v'(t) = s''(t)$! Vật dừng lại $\\Leftrightarrow v(t)=0$; gia tốc bằng không $\\Leftrightarrow a(t)=0$!\"",
+    "pitfall": "Thay số $x_0$ vào $f'(x_0)$ ra hằng số sớm rồi đem đạo hàm hằng số đó thành $0$! Và tính $(\\sin 2x)''$ quên nhân $u'=2$ đủ hai lần nên viết $-2\\sin 2x$ thay vì $-4\\sin 2x$."
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "12-01": {
+    "tagline": "Đọc dấu đạo hàm — bắt trọn chiều biến thiên và mọi đỉnh cực trị!",
+    "keyPoints": [
+      "**1. Định lý đơn điệu mở rộng:** Trên khoảng $K$, nếu $f'(x) \\ge 0$ (hoặc $\\le 0$) và chỉ bằng $0$ tại hữu hạn điểm thì $f(x)$ đồng biến (hoặc nghịch biến) trên $K$.",
+      "**2. Quy tắc đổi dấu tìm cực trị:** Qua điểm $x_0 \\in K$ (hàm liên tục tại $x_0$), nếu $f'(x)$ đổi dấu từ $+ \\to -$ thì $x_0$ là điểm cực đại; đổi từ $- \\to +$ là điểm cực tiểu.",
+      "**3. Phân biệt 3 thuật ngữ vàng:** Điểm cực trị của hàm số là $x_0$; Giá trị cực trị (cực đại/cực tiểu) là $y_0 = f(x_0)$; Điểm cực trị của đồ thị là $M(x_0; f(x_0))$.",
+      "**4. Tính chất nghiệm đạo hàm:** Qua nghiệm đơn (hoặc bội lẻ) thì $f'(x)$ đổi dấu (có cực trị); qua nghiệm kép (hoặc bội chẵn) thì $f'(x)$ giữ nguyên dấu (không là cực trị)."
+    ],
+    "mnemonic": "\"Đạo hàm dương đi lên, đạo hàm âm đi xuống; Qua nghiệm lẻ đổi dấu sinh cực trị, qua nghiệm chẵn giữ dấu bước đi luôn!\"",
+    "pitfall": "Tuyệt đối KHÔNG dùng ký hiệu hợp $\\cup$ để nối các khoảng đơn điệu rời nhau (phải ghi chữ \"và\" hoặc dấu chấm phẩy \";\"); đừng ngộ nhận cứ $f'(x_0) = 0$ là có cực trị (ví dụ $y = x^3$ tại $x = 0$ không đổi dấu)."
+  },
+  "12-02": {
+    "tagline": "Đỉnh cao nhất và đáy thấp nhất toàn miền — đừng bỏ quên đầu mút!",
+    "keyPoints": [
+      "**1. Định nghĩa chuẩn:** $M = \\max_D f(x)$ nếu $f(x) \\le M, \\forall x \\in D$ và tồn tại $x_0 \\in D$ sao cho $f(x_0) = M$ (tương tự với $m = \\min_D f(x)$).",
+      "**2. Quy tắc 3 bước trên đoạn $[a;b]$:** (B1) Tìm $x_i \\in (a;b)$ làm $f'(x_i) = 0$ hoặc không xác định; (B2) Tính $f(a), f(b), f(x_i)$; (B3) Số lớn nhất là $\\max$, nhỏ nhất là $\\min$.",
+      "**3. Tìm $\\max/\\min$ trên khoảng, nửa khoảng:** Không được bỏ qua bảng biến thiên! Phải tính thêm các giới hạn tại đầu mút mở $\\lim_{x \\to a^+} f(x), \\lim_{x \\to +\\infty} f(x)$ để kết luận.",
+      "**4. Hàm đơn điệu trên đoạn $[a;b]$:** Nếu $f(x)$ đồng biến trên $[a;b]$ thì $\\min_{[a;b]} f(x) = f(a)$ và $\\max_{[a;b]} f(x) = f(b)$ (nghịch biến thì đảo ngược lại)."
+    ],
+    "mnemonic": "\"Trên ĐOẠN đọ sức: nghiệm trong cùng hai mút; Trên KHOẢNG vẽ bảng: nhìn giới hạn quyết định ngay!\"",
+    "pitfall": "Quên loại những nghiệm $x_i \\notin (a;b)$ trước khi thay số; hoặc trên khoảng mở $(a;b)$ thấy giới hạn tiến tới $+\\infty$ nhưng vẫn kết luận cực đại địa phương là $\\max$ (hàm số lúc đó KHÔNG tồn tại GTLN!)."
+  },
+  "12-03": {
+    "tagline": "Ba đường chuẩn dẫn nhánh đồ thị ra vô tận: Ngang – Đứng – Xiên!",
+    "keyPoints": [
+      "**1. Tiệm cận ngang (TCN):** Đường thẳng $y = y_0$ là TCN nếu $\\lim_{x \\to +\\infty} f(x) = y_0$ hoặc $\\lim_{x \\to -\\infty} f(x) = y_0$ (một đồ thị hàm số có tối đa $2$ TCN).",
+      "**2. Tiệm cận đứng (TCĐ):** Đường thẳng $x = x_0$ là TCĐ nếu ít nhất một trong bốn giới hạn một bên $\\lim_{x \\to x_0^+} f(x)$ hoặc $\\lim_{x \\to x_0^-} f(x)$ bằng $+\\infty$ hoặc $-\\infty$.",
+      "**3. Tiệm cận xiên (TCX):** Đường thẳng $y = ax + b$ ($a \\neq 0$) là TCX nếu $\\lim_{x \\to +\\infty} [f(x) - (ax + b)] = 0$ hoặc $\\lim_{x \\to -\\infty} [f(x) - (ax + b)] = 0$.",
+      "**4. Cách tìm nhanh TCX:** Tính $a = \\lim_{x \\to \\pm\\infty} \\frac{f(x)}{x} \\neq 0$, $b = \\lim_{x \\to \\pm\\infty} [f(x) - ax]$; riêng hàm $\\frac{P_2(x)}{Q_1(x)}$ chia đa thức thành $ax + b + \\frac{r}{px+q}$ thì $y = ax + b$ là TCX (khi $r \\neq 0$)."
+    ],
+    "mnemonic": "\"Ích ($x$) ra vô cực sinh TIỆM CẬN NGANG; Y ($y$) ra vô cực dựng TIỆM CẬN ĐỨNG; Bậc tử hơn mẫu 1 bậc chia nhanh ra TIỆM CẬN XIÊN!\"",
+    "pitfall": "Nghiệm của mẫu số bị triệt tiêu hoàn toàn với tử làm $\\lim_{x \\to x_0} f(x)$ hữu hạn thì $x = x_0$ KHÔNG phải TCĐ; quên kiểm tra TXĐ chứa $+\\infty$ hay $-\\infty$ (như hàm chứa căn $\\sqrt{4 - x^2}$ không có TCN và TCX!)."
+  },
+  "12-04": {
+    "tagline": "Nhận diện thần tốc 3 dáng đồ thị cốt lõi chuẩn SGK Toán 12 KNTT!",
+    "keyPoints": [
+      "**1. Hàm bậc ba $y = ax^3 + bx^2 + cx + d$ ($a \\neq 0$):** Có $2$ cực trị khi $b^2 - 3ac > 0$, không có cực trị khi $b^2 - 3ac \\le 0$; tâm đối xứng là điểm uốn $I\\left(-\\frac{b}{3a}; y_I\\right)$ (nghiệm $y'' = 0$).",
+      "**2. Hàm nhất biến $y = \\frac{ax+b}{cx+d}$ ($c \\neq 0, ad - bc \\neq 0$):** Có $y' = \\frac{ad-bc}{(cx+d)^2}$ luôn giữ một dấu trên từng khoảng xác định (không có cực trị); tâm đối xứng là giao $2$ tiệm cận $I\\left(-\\frac{d}{c}; \\frac{a}{c}\\right)$.",
+      "**3. Hàm bậc hai trên bậc nhất $y = \\frac{ax^2+bx+c}{px+q}$:** Khi tử không chia hết cho mẫu, đồ thị có TCĐ $x = -\\frac{q}{p}$, TCX $y = mx + n$ và nhận giao điểm của TCĐ với TCX làm tâm đối xứng.",
+      "**4. Đọc dấu hệ số từ đồ thị:** Nhánh tận cùng bên phải đi lên $\\Rightarrow$ hệ số bậc cao nhất $a > 0$ (đi xuống $\\Rightarrow a < 0$); giao điểm với trục tung $Oy$ cho ngay dấu hệ số tự do tại $x = 0$."
+    ],
+    "mnemonic": "\"Nhìn nhánh PHẢI biết dấu $a$, cắt trục TUNG biết số tự do, nhìn ĐỈNH/TIỆM CẬN khóa chặt toàn bộ hệ số!\"",
+    "pitfall": "Khẳng định hàm $y = \\frac{ax+b}{cx+d}$ đồng biến trên $\\mathbb{R} \\setminus \\{-\\frac{d}{c}\\}$ là SAI (phải nói đồng biến trên từng khoảng xác định); hoặc quên điều kiện $ad - bc \\neq 0$ (nếu $ad - bc = 0$ hàm suy biến thành hằng số!)."
+  },
+  "12-05": {
+    "tagline": "Đưa bài toán thực tế về hàm một biến — đạo hàm chốt phương án tối ưu!",
+    "keyPoints": [
+      "**1. Quy trình 4 bước giải toán tối ưu:** (1) Chọn ẩn $x$ và đặt điều kiện thực tế; (2) Biểu diễn đại lượng cần tối ưu thành hàm $f(x)$; (3) Tìm $\\max/\\min$ của $f(x)$; (4) Đối chiếu và kết luận.",
+      "**2. Tốc độ biến thiên tức thời:** Đại lượng $y = f(t)$ có tốc độ thay đổi tức thời tại $t_0$ là $f'(t_0)$; vật lý: vận tốc $v(t) = s'(t)$, gia tốc $a(t) = v'(t)$, cường độ dòng điện $I(t) = q'(t)$.",
+      "**3. Bài toán tối ưu kinh tế:** Sản xuất $x$ đơn vị hàng có chi phí $C(x)$, hàm cầu (giá bán) $p(x)$, doanh thu $R(x) = x \\cdot p(x)$ và lợi nhuận $P(x) = R(x) - C(x)$.",
+      "**4. Các mô hình hình học hay thi:** Hộp không nắp cắt góc vuông cạnh $x$ có $V(x) = x(a - 2x)(b - 2x)$; lon trụ thể tích $V$ tốn ít vật liệu toàn phần nhất khi chiều cao bằng đường kính đáy ($h = 2R$)."
+    ],
+    "mnemonic": "\"Đặt ẩn kèm điều kiện – Quy hết về một biến – Đạo hàm lập bảng liền – Đổi đơn vị ăn điểm!\"",
+    "pitfall": "Quên điều kiện nguyên dương $x \\in \\mathbb{N}^*$ khi $x$ là số căn hộ, số xe, số sản phẩm (nếu nghiệm $x_0$ lẻ phải thử $2$ số nguyên kề bên!); hoặc không đồng nhất đơn vị (nghìn đồng với triệu đồng, $\\text{cm}$ với $\\text{m}$)."
+  },
+  "12-06": {
+    "tagline": "Chinh phục vectơ 3D với Quy tắc Hình hộp và Trọng tâm tứ diện!",
+    "keyPoints": [
+      "**1. Quy tắc 3 điểm & Hình bình hành:** Với mọi $A, B, C$: $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$ và $\\overrightarrow{AB} - \\overrightarrow{AC} = \\overrightarrow{CB}$; hình bình hành $ABCD$: $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$.",
+      "**2. Quy tắc hình hộp (đặc sản 3D):** Trong hình hộp $ABCD.A'B'C'D'$, tổng $3$ vectơ cạnh xuất phát từ $1$ đỉnh bằng vectơ đường chéo chính: $\\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA'} = \\overrightarrow{AC'}$.",
+      "**3. Trọng tâm $G$ của tứ diện $ABCD$:** $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\vec{0}$, và với mọi điểm $O$: $\\overrightarrow{OG} = \\frac{1}{4}(\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD})$.",
+      "**4. Tích vô hướng trong không gian:** $\\vec{a} \\cdot \\vec{b} = |\\vec{a}| \\cdot |\\vec{b}| \\cdot \\cos(\\vec{a}, \\vec{b})$ với $0^\\circ \\le (\\vec{a}, \\vec{b}) \\le 180^\\circ$; đặc biệt $\\vec{a} \\perp \\vec{b} \\Leftrightarrow \\vec{a} \\cdot \\vec{b} = 0$ (với $\\vec{a}, \\vec{b} \\neq \\vec{0}$)."
+    ],
+    "mnemonic": "\"Cộng nối đuôi (3 điểm) – Trừ chung gốc lật ngược – Ba cạnh chung đỉnh hộp gộp thành đường chéo chính!\"",
+    "pitfall": "Xác định sai góc giữa hai vectơ chưa chung điểm đầu: trong $\\triangle ABC$ đều, góc $(\\overrightarrow{AB}, \\overrightarrow{BC}) = 120^\\circ$ (bù với $\\widehat{B} = 60^\\circ$), lấy $60^\\circ$ là sai dấu tích vô hướng ngay lập tức!"
+  },
+  "12-07": {
+    "tagline": "Định vị mọi điểm và vectơ trong không gian $Oxyz$ chỉ trong 3 giây!",
+    "keyPoints": [
+      "**1. Hệ trục tọa độ $Oxyz$:** Gồm $3$ trục $Ox, Oy, Oz$ đôi một vuông góc với các vectơ đơn vị $\\vec{i} = (1;0;0)$, $\\vec{j} = (0;1;0)$, $\\vec{k} = (0;0;1)$ thỏa mãn $|\\vec{i}| = |\\vec{j}| = |\\vec{k}| = 1$.",
+      "**2. Tọa độ điểm & vectơ:** $\\vec{u} = (x;y;z) \\Leftrightarrow \\vec{u} = x\\vec{i} + y\\vec{j} + z\\vec{k}$; điểm $M(x;y;z) \\Leftrightarrow \\overrightarrow{OM} = x\\vec{i} + y\\vec{j} + z\\vec{k}$ (tọa độ vectơ gốc $O$ trùng khít tọa độ điểm $M$).",
+      "**3. Hình chiếu vuông góc của $M(x;y;z)$:** Lên trục $Ox, Oy, Oz$ lần lượt là $(x;0;0), (0;y;0), (0;0;z)$; lên mặt phẳng $(Oxy), (Oyz), (Oxz)$ lần lượt là $(x;y;0), (0;y;z), (x;0;z)$.",
+      "**4. Điểm đối xứng của $M(x;y;z)$:** Qua trục/mặt tọa độ nào thì giữ nguyên tọa độ có tên trong trục/mặt đó và đổi dấu các tọa độ còn lại (ví dụ đối xứng qua $(Oxz)$ là $(x;-y;z)$)."
+    ],
+    "mnemonic": "\"Chiếu vuông góc: CÓ TÊN giữ nguyên, VẮNG TÊN bằng $0$! Lấy đối xứng: CÓ TÊN giữ nguyên, VẮNG TÊN đổi dấu!\"",
+    "pitfall": "Đọc sai tọa độ khi biểu thức khuyết vectơ đơn vị: ví dụ $\\vec{u} = 2\\vec{i} - 5\\vec{k}$ phải là $(2; 0; -5)$ chứ không phải $(2; -5; 0)$; hoặc nhầm lẫn giữa \"hình chiếu\" (cho bằng $0$) với \"điểm đối xứng\" (đổi dấu)."
+  },
+  "12-08": {
+    "tagline": "Biến hình học không gian hóc búa thành phép tính tọa độ cực gọn!",
+    "keyPoints": [
+      "**1. Phép toán tuyến tính & cùng phương:** $\\vec{a} \\pm \\vec{b} = (a_1 \\pm b_1; a_2 \\pm b_2; a_3 \\pm b_3)$, $k\\vec{a} = (ka_1; ka_2; ka_3)$; hai vectơ cùng phương $\\Leftrightarrow \\vec{a} = k\\vec{b}$ (tỉ lệ từng cặp tọa độ).",
+      "**2. Vectơ $\\overrightarrow{AB}$ & độ dài đoạn thẳng:** $\\overrightarrow{AB} = (x_B - x_A; y_B - y_A; z_B - z_A)$ và khoảng cách $AB = |\\overrightarrow{AB}| = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2 + (z_B - z_A)^2}$.",
+      "**3. Trung điểm & Trọng tâm:** Trung điểm $I$ của $AB$ là $\\left(\\frac{x_A+x_B}{2}; \\frac{y_A+y_B}{2}; \\frac{z_A+z_B}{2}\\right)$; trọng tâm $G$ của $\\triangle ABC$ cộng $3$ đỉnh chia $3$, của tứ diện $ABCD$ cộng $4$ đỉnh chia $4$.",
+      "**4. Biểu thức tọa độ tích vô hướng & góc:** $\\vec{a} \\cdot \\vec{b} = a_1b_1 + a_2b_2 + a_3b_3$; độ dài $|\\vec{a}| = \\sqrt{a_1^2 + a_2^2 + a_3^2}$ và $\\cos(\\vec{a}, \\vec{b}) = \\frac{a_1b_1 + a_2b_2 + a_3b_3}{|\\vec{a}| \\cdot |\\vec{b}|}$."
+    ],
+    "mnemonic": "\"Vectơ $\\overrightarrow{AB}$ lấy SAU trừ TRƯỚC – Trung điểm chia ĐÔI – Tam giác chia BA – Tứ diện chia BỐN – Vô hướng nhân ngang cộng dồn!\"",
+    "pitfall": "Tính $\\overrightarrow{AB}$ nhưng lấy nhầm tọa độ $A$ trừ $B$; hoặc trong hình bình hành $ABCD$ quên thứ tự vòng đỉnh dẫn đến lập sai phương trình $\\overrightarrow{AB} = \\overrightarrow{CD}$ (đúng phải là $\\overrightarrow{AB} = \\overrightarrow{DC}$, suy ra $D = A + C - B$)."
+  },
+  "12-09": {
+    "tagline": "Đo độ phân tán mẫu ghép nhóm cực chuẩn bằng $R$ và $\\Delta_Q$!",
+    "keyPoints": [
+      "**1. Khoảng biến thiên $R$ (mẫu ghép nhóm):** Với các nhóm $[u_1; u_2), \\dots, [u_k; u_{k+1})$ (nhóm đầu và nhóm cuối có tần số $> 0$), ta có $R = u_{k+1} - u_1$.",
+      "**2. Công thức tứ phân vị $Q_k$ ($k \\in \\{1; 2; 3\\}$):** Xác định nhóm $[u_m; u_{m+1})$ đầu tiên có tần số tích lũy $\\ge \\frac{kn}{4}$, khi đó $Q_k = u_m + \\frac{\\frac{kn}{4} - C}{n_m}(u_{m+1} - u_m)$.",
+      "**3. Giải nghĩa các ký hiệu sống còn:** $n$ là cỡ mẫu; $n_m$ là tần số của riêng nhóm chứa $Q_k$; $C$ là tần số tích lũy của nhóm **ngay trước** nhóm chứa $Q_k$ (nếu rơi vào nhóm $1$ thì $C = 0$).",
+      "**4. Khoảng tứ phân vị $\\Delta_Q$:** $\\Delta_Q = Q_3 - Q_1$ đo mức độ phân tán của $50\\%$ số liệu nằm chính giữa mẫu và **không bị ảnh hưởng** bởi các giá trị bất thường (ngoại lệ) ở hai đầu."
+    ],
+    "mnemonic": "\"Tìm vị trí $\\frac{kn}{4}$ rơi vào nhóm nào — lấy ĐẦU MÚT TRÁI cộng phần thiếu chia tần số nhóm nhân độ dài nhóm!\"",
+    "pitfall": "Thay nhầm $C$ là tần số tích lũy của chính nhóm chứa $Q_k$ (làm tử số $\\frac{kn}{4} - C$ bị âm!); hoặc gặp nhóm có tần số bằng $0$ ở bìa bảng mà vẫn lấy đầu mút của nhóm rỗng đó để tính $R = u_{k+1} - u_1$."
+  },
+  "12-10": {
+    "tagline": "Thước đo vàng đánh giá độ đồng đều và ổn định của mẫu ghép nhóm!",
+    "keyPoints": [
+      "**1. Giá trị đại diện & Số trung bình:** Nhóm $[u_i; u_{i+1})$ có giá trị đại diện $c_i = \\frac{u_i + u_{i+1}}{2}$; số trung bình mẫu ghép nhóm cỡ $n$ là $\\bar{x} = \\frac{1}{n}(n_1c_1 + n_2c_2 + \\dots + n_kc_k)$.",
+      "**2. Công thức phương sai $s^2$:** $s^2 = \\frac{1}{n}\\sum_{i=1}^k n_i(c_i - \\bar{x})^2$, hoặc tính siêu nhanh bằng công thức thu gọn: $s^2 = \\frac{1}{n}(n_1c_1^2 + \\dots + n_kc_k^2) - \\bar{x}^2$.",
+      "**3. Độ lệch chuẩn $s$:** $s = \\sqrt{s^2}$ có **cùng đơn vị đo** với dữ liệu gốc (trong khi phương sai $s^2$ mang đơn vị bình phương nên khó đối chiếu trực tiếp với $\\bar{x}$).",
+      "**4. Ý nghĩa so sánh thực tiễn:** Phương sai $s^2$ và độ lệch chuẩn $s$ càng nhỏ thì các số liệu càng tập trung sát quanh $\\bar{x}$ (chất lượng đồng đều hơn, ít rủi ro biến động hơn)."
+    ],
+    "mnemonic": "\"Cưa đôi hai mút ra ĐẠI DIỆN $c_i$ — Phương sai chia đúng cỡ mẫu $n$: Trung bình của bình phương trừ bình phương của trung bình!\"",
+    "pitfall": "Bấm máy tính Casio đọc nhầm dòng $s_x$ (chia cho $n - 1$) thay vì dòng $\\sigma_x$ (chia cho $n$ chuẩn SGK Toán 12 KNTT!); hoặc làm tròn $\\bar{x}$ quá sớm trước khi thay vào tính $s^2$ khiến sai lệch chữ số thập phân cuối."
+  },
+  "12-11": {
+    "tagline": "Đi ngược chiều đạo hàm — đừng bao giờ quên $+ C$ và dấu $|x|$!",
+    "keyPoints": [
+      "**1. Định nghĩa & Tuyến tính:** $\\int f(x)\\,\\mathrm{d}x = F(x) + C \\Leftrightarrow F'(x) = f(x)$; $\\int kf(x)\\,\\mathrm{d}x = k\\int f(x)\\,\\mathrm{d}x$ ($k \\neq 0$) và $\\int [f(x) \\pm g(x)]\\,\\mathrm{d}x = \\int f(x)\\,\\mathrm{d}x \\pm \\int g(x)\\,\\mathrm{d}x$.",
+      "**2. Nguyên hàm lũy thừa & phân thức:** $\\int x^\\alpha\\,\\mathrm{d}x = \\frac{x^{\\alpha+1}}{\\alpha+1} + C$ ($\\alpha \\neq -1$); đặc biệt $\\int \\frac{1}{x}\\,\\mathrm{d}x = \\ln|x| + C$ và $\\int \\frac{1}{\\sqrt{x}}\\,\\mathrm{d}x = 2\\sqrt{x} + C$.",
+      "**3. Nguyên hàm hàm số mũ:** $\\int e^x\\,\\mathrm{d}x = e^x + C$ và $\\int a^x\\,\\mathrm{d}x = \\frac{a^x}{\\ln a} + C$ ($0 < a \\neq 1$); mở rộng bậc nhất: $\\int e^{kx+b}\\,\\mathrm{d}x = \\frac{1}{k}e^{kx+b} + C$ ($k \\neq 0$).",
+      "**4. Nguyên hàm lượng giác cốt lõi:** $\\int \\cos x\\,\\mathrm{d}x = \\sin x + C$; $\\int \\sin x\\,\\mathrm{d}x = -\\cos x + C$; $\\int \\frac{1}{\\cos^2 x}\\,\\mathrm{d}x = \\tan x + C$; $\\int \\frac{1}{\\sin^2 x}\\,\\mathrm{d}x = -\\cot x + C$."
+    ],
+    "mnemonic": "\"Nguyên hàm SIN ra TRỪ COS, nguyên hàm COS ra CỘNG SIN; Một phần ích ($\\frac{1}{x}$) nhớ đóng khung TRỊ TUYỆT ĐỐI trong $\\ln|x| + C$!\"",
+    "pitfall": "Ngộ nhận nguyên hàm của tích bằng tích các nguyên hàm ($\\int f(x)g(x)\\,\\mathrm{d}x \\neq \\int f\\,\\mathrm{d}x \\cdot \\int g\\,\\mathrm{d}x$ — bắt buộc phải nhân bung thành tổng/hiệu!); hoặc quên tách riêng hằng số $C_1, C_2$ trên hai khoảng xác định rời nhau."
+  },
+  "12-12": {
+    "tagline": "Công thức Newton–Leibniz kết nối nguyên hàm với tích lũy thực tế!",
+    "keyPoints": [
+      "**1. Công thức Newton–Leibniz:** Với $f(x)$ liên tục trên $[a;b]$ và $F(x)$ là một nguyên hàm của $f(x)$, ta có $\\int_a^b f(x)\\,\\mathrm{d}x = F(x)\\Big|_a^b = F(b) - F(a)$ (không phụ thuộc ký hiệu biến).",
+      "**2. Quy tắc cận tích phân:** $\\int_a^a f(x)\\,\\mathrm{d}x = 0$; đổi chỗ hai cận thì đổi dấu tích phân: $\\int_b^a f(x)\\,\\mathrm{d}x = -\\int_a^b f(x)\\,\\mathrm{d}x$.",
+      "**3. Tính chất tách cận nối đuôi:** $\\int_a^c f(x)\\,\\mathrm{d}x + \\int_c^b f(x)\\,\\mathrm{d}x = \\int_a^b f(x)\\,\\mathrm{d}x$ — vũ khí chủ lực để khử trị tuyệt đối $\\int_a^b |f(x)|\\,\\mathrm{d}x$ và tính hàm nhiều nhánh.",
+      "**4. Ý nghĩa vật lý (chuyển động thẳng):** Với vận tốc $v(t)$, **độ dịch chuyển** từ $t_1$ đến $t_2$ là $s = \\int_{t_1}^{t_2} v(t)\\,\\mathrm{d}t$, còn **tổng quãng đường đi được** là $S = \\int_{t_1}^{t_2} |v(t)|\\,\\mathrm{d}t$."
+    ],
+    "mnemonic": "\"Cận TRÊN thay trước trừ cận DƯỚI thay sau; Đổi cận đổi dấu, nối đuôi cộng liền; Quãng đường phải đóng TRỊ TUYỆT ĐỐI vận tốc!\"",
+    "pitfall": "Nhầm lẫn giữa \"độ dịch chuyển\" $\\int_{t_1}^{t_2} v(t)\\,\\mathrm{d}t$ và \"quãng đường đi được\" $\\int_{t_1}^{t_2} |v(t)|\\,\\mathrm{d}t$ khi vật đổi chiều chuyển động ($v(t)$ âm); hoặc để máy tính ở chế độ Độ ($\\text{D}$) thay vì Radian ($\\text{R}$) khi tính tích phân lượng giác!"
+  },
+  "12-13": {
+    "tagline": "Cắt lát vô cùng bé để tính diện tích phẳng và thể tích tròn xoay!",
+    "keyPoints": [
+      "**1. Diện tích hình phẳng giới hạn bởi 2 đồ thị:** Hình phẳng giới hạn bởi $y = f(x), y = g(x)$ và $x = a, x = b$ ($a < b$) có diện tích $S = \\int_a^b |f(x) - g(x)|\\,\\mathrm{d}x$ (với trục $Ox$ thì $g(x) = 0$).",
+      "**2. Khi đề bài chưa cho sẵn hai cận $a, b$:** Giải phương trình hoành độ giao điểm $f(x) = g(x)$, sắp xếp nghiệm từ nhỏ nhất $x_1$ đến lớn nhất $x_n$, khi đó $S = \\int_{x_1}^{x_n} |f(x) - g(x)|\\,\\mathrm{d}x$.",
+      "**3. Thể tích vật thể theo mặt cắt $S(x)$:** Cắt vật thể bởi mặt phẳng vuông góc trục $Ox$ tại $x \\in [a;b]$ được thiết diện có diện tích $S(x)$ liên tục thì $V = \\int_a^b S(x)\\,\\mathrm{d}x$ (**không** có $\\pi$!).",
+      "**4. Thể tích khối tròn xoay quanh trục $Ox$:** Quay hình phẳng giới hạn bởi $y = f(x), y = 0, x = a, x = b$ quanh trục $Ox$ tạo khối tròn xoay có thể tích $V = \\pi \\int_a^b [f(x)]^2\\,\\mathrm{d}x$."
+    ],
+    "mnemonic": "\"Diện tích đóng TRỊ TUYỆT ĐỐI; Thiết diện tích phân TRẦN $S(x)$; Tròn xoay quanh $Ox$ nhớ NHÂN $\\pi$ và BÌNH PHƯƠNG hàm!\"",
+    "pitfall": "Bẫy mất điểm kinh điển nhất đề thi THPT: quên chữ $\\pi$ ở công thức tròn xoay hoặc ngược lại thừa chữ $\\pi$ ở bài toán thiết diện vuông/tam giác đều; và viết sai $V = \\pi \\int_a^b [f(x) - g(x)]^2\\,\\mathrm{d}x$ (đúng khi cùng phía $Ox$ là $\\pi \\int_a^b |f^2(x) - g^2(x)|\\,\\mathrm{d}x$!)."
+  },
+  "12-14": {
+    "tagline": "Lập phương trình mặt phẳng: chỉ cần 1 điểm đi qua và 1 VTPT!",
+    "keyPoints": [
+      "**1. Vectơ pháp tuyến (VTPT) & Tích có hướng:** $\\vec{n} = (A;B;C) \\neq \\vec{0}$ có giá vuông góc với $(\\alpha)$; nếu biết cặp VTCP không cùng phương $\\vec{u}, \\vec{v}$ thì $\\vec{n} = [\\vec{u}, \\vec{v}] = (u_2v_3 - u_3v_2; u_3v_1 - u_1v_3; u_1v_2 - u_2v_1)$.",
+      "**2. Phương trình tổng quát của mặt phẳng:** Qua $M_0(x_0;y_0;z_0)$ có VTPT $\\vec{n} = (A;B;C)$ là $A(x - x_0) + B(y - y_0) + C(z - z_0) = 0 \\Leftrightarrow Ax + By + Cz + D = 0$ ($A^2+B^2+C^2 > 0$).",
+      "**3. Phương trình mặt phẳng theo đoạn chắn:** Cắt $3$ trục tại $A(a;0;0), B(0;b;0), C(0;0;c)$ với $abc \\neq 0$ có dạng cực gọn: $\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1$.",
+      "**4. Khoảng cách từ điểm đến mặt phẳng:** $d(M_0, (\\alpha)) = \\frac{|Ax_0 + By_0 + Cz_0 + D|}{\\sqrt{A^2 + B^2 + C^2}}$; khoảng cách giữa $2$ mặt phẳng song song bằng khoảng cách từ $1$ điểm trên mặt này tới mặt kia."
+    ],
+    "mnemonic": "\"Tích có hướng CHE CỘT $2 - 3 - 1$ (nhân chéo huyền trừ sắc); Phương trình đoạn chắn chia lần lượt $a, b, c$ cộng lại bằng $1$!\"",
+    "pitfall": "Xét hai mặt phẳng song song chỉ cho tỉ lệ $\\frac{A_1}{A_2} = \\frac{B_1}{B_2} = \\frac{C_1}{C_2}$ mà quên điều kiện $\\neq \\frac{D_1}{D_2}$ khiến dính nghiệm hai mặt phẳng trùng nhau; hoặc viết nhầm vế phải phương trình đoạn chắn bằng $0$ thay vì bằng $1$!"
+  },
+  "12-15": {
+    "tagline": "Nắm 1 điểm và 1 vectơ chỉ phương — làm chủ mọi đường thẳng $Oxyz$!",
+    "keyPoints": [
+      "**1. Vectơ chỉ phương (VTCP) & PT tham số:** Đường thẳng $\\Delta$ qua $M_0(x_0;y_0;z_0)$ có VTCP $\\vec{u} = (a;b;c) \\neq \\vec{0}$ có PT tham số: $x = x_0 + at,\\; y = y_0 + bt,\\; z = z_0 + ct$ ($t \\in \\mathbb{R}$).",
+      "**2. Phương trình chính tắc:** Khi cả ba thành phần $abc \\neq 0$, khử tham số $t$ được PT chính tắc: $\\frac{x - x_0}{a} = \\frac{y - y_0}{b} = \\frac{z - z_0}{c}$.",
+      "**3. Vị trí tương đối khi $\\vec{u}_1, \\vec{u}_2$ cùng phương:** Lấy $M_1 \\in \\Delta_1$ thay vào $\\Delta_2$: nếu $M_1 \\notin \\Delta_2$ thì $\\Delta_1 \\parallel \\Delta_2$; nếu $M_1 \\in \\Delta_2$ thì $\\Delta_1 \\equiv \\Delta_2$.",
+      "**4. Vị trí tương đối khi $\\vec{u}_1, \\vec{u}_2$ không cùng phương:** Xét tích hỗn tạp $[\\vec{u}_1, \\vec{u}_2] \\cdot \\overrightarrow{M_1M_2}$: bằng $0$ thì $\\Delta_1$ cắt $\\Delta_2$ (đồng phẳng); khác $0$ thì $\\Delta_1$ và $\\Delta_2$ chéo nhau."
+    ],
+    "mnemonic": "\"Mặt phẳng cần PHÁP TUYẾN $\\vec{n}$, Đường thẳng cần CHỈ PHƯƠNG $\\vec{u}$; Vuông mặt $\\Rightarrow \\vec{u}_\\Delta = \\vec{n}_P$, Giao hai mặt $\\Rightarrow \\vec{u}_\\Delta = [\\vec{n}_P, \\vec{n}_Q]$!\"",
+    "pitfall": "Bẫy đổi dấu trên PT chính tắc: gặp $\\frac{3 - x}{2} = \\frac{y + 1}{4} = \\frac{z}{5}$ phải đổi thành $\\frac{x - 3}{-2}$ nên VTCP là $(-2; 4; 5)$ chứ không phải $(2; 4; 5)$! Khi giải hệ tìm giao điểm hai đường tham số, bắt buộc đổi tham số đường thứ hai thành $t'$!"
+  },
+  "12-16": {
+    "tagline": "Bộ ba công thức góc trong $Oxyz$ — nhớ 1 khẩu quyết dùng trọn đời!",
+    "keyPoints": [
+      "**1. Góc giữa hai đường thẳng ($0^\\circ \\le \\varphi \\le 90^\\circ$):** Với VTCP $\\vec{u}_1, \\vec{u}_2$: $\\cos(\\Delta_1, \\Delta_2) = |\\cos(\\vec{u}_1, \\vec{u}_2)| = \\frac{|\\vec{u}_1 \\cdot \\vec{u}_2|}{|\\vec{u}_1| \\cdot |\\vec{u}_2|}$.",
+      "**2. Góc giữa hai mặt phẳng ($0^\\circ \\le \\varphi \\le 90^\\circ$):** Với VTPT $\\vec{n}_1, \\vec{n}_2$: $\\cos((\\alpha), (\\beta)) = |\\cos(\\vec{n}_1, \\vec{n}_2)| = \\frac{|\\vec{n}_1 \\cdot \\vec{n}_2|}{|\\vec{n}_1| \\cdot |\\vec{n}_2|}$.",
+      "**3. Góc giữa đường thẳng và mặt phẳng ($0^\\circ \\le \\varphi \\le 90^\\circ$):** Với VTCP $\\vec{u}$ của $\\Delta$ và VTPT $\\vec{n}$ của $(\\alpha)$, dùng **SIN**: $\\sin(\\Delta, (\\alpha)) = |\\cos(\\vec{u}, \\vec{n})| = \\frac{|\\vec{u} \\cdot \\vec{n}|}{|\\vec{u}| \\cdot |\\vec{n}|}$.",
+      "**4. Phân biệt với góc nhị diện:** Góc giữa đường – đường, mặt – mặt, đường – mặt luôn không tù ($\\le 90^\\circ$); riêng số đo góc nhị diện $[P, d, Q]$ có thể nhận giá trị từ $0^\\circ$ đến $180^\\circ$."
+    ],
+    "mnemonic": "\"Cùng loại (Đường–Đường, Mặt–Mặt) dùng COS — Khác loại (Đường–Mặt) dùng SIN — Tử số luôn khóa chặt TRỊ TUYỆT ĐỐI!\"",
+    "pitfall": "Theo quán tính dùng nhầm $\\cos$ thay vì $\\sin$ khi tính góc giữa đường thẳng và mặt phẳng (dẫn đến chọn nhầm góc phụ $90^\\circ - \\varphi$ mà đáp án nhiễu luôn chờ sẵn!); hoặc quên trị tuyệt đối làm $\\cos$ âm."
+  },
+  "12-17": {
+    "tagline": "Tâm $I$ và bán kính $R$ — chìa khóa mở mọi bài toán mặt cầu $Oxyz$!",
+    "keyPoints": [
+      "**1. Phương trình mặt cầu dạng chính tắc:** Mặt cầu $(S)$ tâm $I(a;b;c)$, bán kính $R > 0$ có phương trình $(x - a)^2 + (y - b)^2 + (z - c)^2 = R^2$.",
+      "**2. Dạng khai triển & Điều kiện tồn tại:** $x^2 + y^2 + z^2 - 2ax - 2by - 2cz + d = 0$ là PT mặt cầu khi và chỉ khi $a^2 + b^2 + c^2 - d > 0$; khi đó tâm $I(a;b;c)$ và $R = \\sqrt{a^2 + b^2 + c^2 - d}$.",
+      "**3. Vị trí điểm $M$ đối với mặt cầu $(S)$:** Tính $IM$: nếu $IM < R$ thì $M$ nằm trong $(S)$; $IM = R$ thì $M \\in (S)$; $IM > R$ thì $M$ nằm ngoài $(S)$.",
+      "**4. Mặt phẳng tiếp xúc & cắt mặt cầu:** Mặt phẳng $(\\alpha)$ tiếp xúc $(S) \\Leftrightarrow d(I, (\\alpha)) = R$; cắt $(S)$ theo đường tròn bán kính $r$ khi $d = d(I, (\\alpha)) < R$ với hệ thức Pytago $R^2 = d^2 + r^2$."
+    ],
+    "mnemonic": "\"Đưa hệ số $x^2, y^2, z^2$ về đúng số $1$ — lấy hệ số trước $x, y, z$ CHIA CHO $-2$ bật ra ngay tọa độ tâm $I(a;b;c)$!\"",
+    "pitfall": "Quên chia hai vế cho hệ số đứng trước $x^2 + y^2 + z^2$ (ví dụ $2x^2 + 2y^2 + 2z^2 - 4x + \\dots = 0$) trước khi chia $-2$ tìm tâm; hoặc đọc phương trình $(x-1)^2 + y^2 + z^2 = 9$ kết luận vội $R = 9$ thay vì $R = 3$!"
+  },
+  "12-18": {
+    "tagline": "Thu hẹp không gian mẫu bằng điều kiện — vẽ cây nhân dọc cực dễ!",
+    "keyPoints": [
+      "**1. Công thức xác suất có điều kiện:** Xác suất của $A$ biết $B$ đã xảy ra (với $P(B) > 0$) là $P(A|B) = \\frac{P(AB)}{P(B)}$; nếu không gian mẫu đồng khả năng thì tính nhanh $P(A|B) = \\frac{n(AB)}{n(B)}$.",
+      "**2. Công thức nhân xác suất tổng quát:** Với hai biến cố $A, B$ bất kỳ: $P(AB) = P(B) \\cdot P(A|B) = P(A) \\cdot P(B|A)$.",
+      "**3. Liên hệ biến cố độc lập & biến cố đối:** $A, B$ độc lập $\\Leftrightarrow P(A|B) = P(A) = P(A|\\overline{B})$; trên **cùng một điều kiện** $B$, ta luôn có $P(\\overline{A}|B) = 1 - P(A|B)$.",
+      "**4. Phương pháp sơ đồ hình cây:** Tầng $1$ tách $B$ và $\\overline{B}$; tầng $2$ tách $A$ và $\\overline{A}$ kèm xác suất điều kiện tương ứng; nhân các xác suất dọc theo $1$ nhánh sẽ cho xác suất biến cố giao."
+    ],
+    "mnemonic": "\"Sau chữ BIẾT RẰNG / NẾU / TRONG SỐ là điều kiện nằm DƯỚI MẪU; Tử số là phần GIAO đồng thời cả hai!\"",
+    "pitfall": "Bẫy chí mạng ở câu Đúng/Sai: $P(\\overline{A}|B) = 1 - P(A|B)$ là ĐÚNG, nhưng $P(A|\\overline{B}) = 1 - P(A|B)$ là SAI HOÀN TOÀN (không được lấy phần bù dưới phần điều kiện!); và đừng nhầm $P(AB)$ với $P(A|B)$ trong đề văn xuôi."
+  },
+  "12-19": {
+    "tagline": "Đi xuôi dùng Xác suất Toàn phần — truy ngược nguồn dùng Bayes!",
+    "keyPoints": [
+      "**1. Công thức xác suất toàn phần:** Với biến cố $B$ chia không gian mẫu thành $2$ nhánh $B$ và $\\overline{B}$, xác suất của kết quả $A$ là $P(A) = P(B)P(A|B) + P(\\overline{B})P(A|\\overline{B})$.",
+      "**2. Công thức Bayes (truy tìm nguyên nhân):** Khi kết quả $A$ đã xảy ra ($P(A) > 0$), xác suất để nguyên nhân $B$ xảy ra là $P(B|A) = \\frac{P(B)P(A|B)}{P(A)}$ (thay mẫu $P(A)$ bằng công thức toàn phần).",
+      "**3. Mở rộng cho $n$ nguyên nhân xung khắc $B_1, \\dots, B_n$:** Nếu $B_1 \\cup \\dots \\cup B_n = \\Omega$ đôi một xung khắc thì $P(A) = \\sum_{i=1}^n P(B_i)P(A|B_i)$ và $P(B_k|A) = \\frac{P(B_k)P(A|B_k)}{P(A)}$.",
+      "**4. Bài toán thực tế trọng tâm:** Kiểm định phế phẩm từ nhiều nhà máy/lô hàng, chẩn đoán y khoa (phân biệt độ nhạy $P(\\text{Dương}|\\text{Bệnh})$ với tỉ lệ dương tính giả $P(\\text{Dương}|\\text{Khỏe})$)."
+    ],
+    "mnemonic": "\"Vẽ sơ đồ cây 2 tầng: TOÀN PHẦN = Cộng hết các nhánh trúng đích $A$; BAYES = Lấy đúng 1 nhánh cần hỏi chia Tổng các nhánh trúng đích!\"",
+    "pitfall": "Nhầm lẫn giữa $P(\\text{Dương}|\\text{Bệnh})$ (đề bài cho sẵn, thường như $99\\%$) với xác suất cần tính $P(\\text{Bệnh}|\\text{Dương})$ (phải dùng Bayes!); hoặc đổi sai phần trăm nhỏ sang số thập phân (ví dụ $0{,}2\\% = 0{,}002$ chứ không phải $0{,}2$!)."
+  }
+}

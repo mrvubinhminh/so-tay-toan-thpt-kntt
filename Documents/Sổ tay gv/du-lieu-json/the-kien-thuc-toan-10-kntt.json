@@ -1,0 +1,299 @@
+{
+  "10-01": {
+    "tagline": "Tư duy logic chuẩn xác: Đúng hay Sai rạch ròi, không lưng chừng!",
+    "keyPoints": [
+      "**1. Mệnh đề & Phủ định:** Khẳng định đúng hoặc sai (không vừa đúng vừa sai). Mệnh đề phủ định $\\overline{P}$ có tính đúng sai ngược với $P$.",
+      "**2. Kéo theo $P \\Rightarrow Q$:** Chỉ **SAI** duy nhất khi $P$ đúng mà $Q$ sai ($P$: điều kiện đủ để có $Q$; $Q$: điều kiện cần để có $P$).",
+      "**3. Đảo & Tương đương:** Đảo của $P \\Rightarrow Q$ là $Q \\Rightarrow P$. Nếu cả hai cùng đúng thì $P \\Leftrightarrow Q$ ($P$ là ĐK cần và đủ).",
+      "**4. Lượng từ $\\forall$ và $\\exists$:** Phủ định của $\\forall x \\in X, P(x)$ là $\\exists x \\in X, \\overline{P(x)}$; phủ định của $\\exists x \\in X, P(x)$ là $\\forall x \\in X, \\overline{P(x)}$."
+    ],
+    "mnemonic": "\"Thầy hứa đạt giải ($P$) thì thưởng quà ($Q$): chỉ thất hứa (SAI) khi trò đạt giải ($P$ đúng) mà thầy không thưởng ($Q$ sai)! Phủ định nhớ đổi cặp đôi: $\\forall \\leftrightarrow \\exists$ và tính chất ngược lại!\"",
+    "pitfall": "Phủ định mệnh đề chứa $\\forall, \\exists$ chỉ đổi lượng từ mà quên phủ định $P(x)$, hoặc phủ định nhầm dấu $>$ thành $<$ (đúng phải là $\\le$!)."
+  },
+  "10-02": {
+    "tagline": "Giao lấy chung, Hợp gom hết, Hiệu giữ riêng phần mình!",
+    "keyPoints": [
+      "**1. Tập con & Bằng nhau:** $A \\subset B \\Leftrightarrow (\\forall x \\in A \\Rightarrow x \\in B)$, quy ước $\\varnothing \\subset A$. Hai tập bằng nhau: $A = B \\Leftrightarrow (A \\subset B \\text{ và } B \\subset A)$.",
+      "**2. Phép Giao & Hợp:** Giao $A \\cap B = \\{x \\mid x \\in A \\text{ và } x \\in B\\}$; Hợp $A \\cup B = \\{x \\mid x \\in A \\text{ hoặc } x \\in B\\}$.",
+      "**3. Phép Hiệu & Phần bù:** Hiệu $A \\setminus B = \\{x \\mid x \\in A \\text{ và } x \\notin B\\}$. Khi $A \\subset E$ thì phần bù là $C_E A = E \\setminus A$.",
+      "**4. Công thức đếm phần tử:** Với hai tập hữu hạn: $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$ (kết hợp biểu đồ Venn giải toán thực tế)."
+    ],
+    "mnemonic": "\"Úp ($\\cap$) là GIAO lấy phần chung – Ngửa ($\\cup$) là HỢP hứng tất cả – Gạch chéo ($\\setminus$) là HIỆU gạch sạch những gì thuộc tập sau!\"",
+    "pitfall": "Gạch trục số tìm $A \\setminus B$ hay sai đầu mút: nếu $B = (2; 5]$ không chứa $2$ thì $\\mathbb{R} \\setminus B = (-\\infty; 2] \\cup (5; +\\infty)$ phải đổi ngoặc tròn $\\leftrightarrow$ ngoặc vuông!"
+  },
+  "10-03": {
+    "tagline": "Một đường bờ chia đôi mặt phẳng — Thử 1 điểm biết ngay miền nghiệm!",
+    "keyPoints": [
+      "**1. Dạng tổng quát:** BPT bậc nhất hai ẩn có dạng $ax + by < c$ (hoặc $>$, $\\le$, $\\ge$) với $a, b$ không đồng thời bằng $0$ ($a^2 + b^2 > 0$).",
+      "**2. Bản chất miền nghiệm:** Cặp $(x_0; y_0)$ thỏa mãn BPT là một nghiệm; tập nghiệm biểu diễn trên $Oxy$ là một nửa mặt phẳng bờ $d: ax + by = c$.",
+      "**3. Quy tắc 3 bước biểu diễn:** Vẽ đường bờ $d: ax + by = c \\to$ Lấy $M_0 \\notin d$ (ưu tiên $O(0;0)$ nếu $c \\ne 0$) $\\to$ Thay vào gạch bỏ nửa sai.",
+      "**4. Quy ước lấy bờ:** Dấu $\\le$ hoặc $\\ge$ thì miền nghiệm **kể cả bờ** (vẽ nét liền); dấu $<$ hoặc $>$ thì **không kể bờ** (vẽ nét đứt)."
+    ],
+    "mnemonic": "\"Vẽ bờ trước – Thử gốc $O(0;0)$ sau – Thay vào ĐÚNG giữ lại, SAI gạch bỏ – Có dấu bằng lấy bờ, không dấu bằng bỏ bờ!\"",
+    "pitfall": "Đường bờ đi qua gốc tọa độ $O(0;0)$ (khi $c = 0$) mà vẫn chọn $O(0;0)$ làm điểm thử dẫn đến lúng túng (lúc này phải thử $M(1;0)$ hoặc $(0;1)$!)."
+  },
+  "10-04": {
+    "tagline": "Giao các nửa mặt phẳng tạo đa giác — Cực trị luôn nằm ở ĐỈNH!",
+    "keyPoints": [
+      "**1. Hệ BPT bậc nhất hai ẩn:** Gồm hai hay nhiều BPT bậc nhất hai ẩn; cặp $(x_0; y_0)$ nghiệm đúng đồng thời tất cả các BPT là nghiệm của hệ.",
+      "**2. Miền nghiệm của hệ:** Vẽ chung trên một mặt phẳng $Oxy$, gạch bỏ miền sai của từng BPT; phần **không bị gạch** là miền nghiệm (thường là đa giác lồi).",
+      "**3. Mô hình hóa bài toán tối ưu:** Đổi các giới hạn nguyên liệu, giờ công, diện tích thành hệ BPT (nhớ kèm điều kiện thực tế $x \\ge 0, y \\ge 0$).",
+      "**4. Định lí cực trị tại đỉnh:** Biểu thức bậc nhất $F(x; y) = ax + by$ đạt GTLN và GTNN trên miền đa giác tại một trong các **đỉnh** của đa giác đó."
+    ],
+    "mnemonic": "\"Gạch sạch miền sai chừa đa giác trắng – Giải hệ giao hai bờ tìm tọa độ ĐỈNH – Thay hết đỉnh vào $F(x; y)$ so lớn nhất, nhỏ nhất!\"",
+    "pitfall": "Lập hệ từ bài toán thực tế nhưng quên điều kiện ngầm định $x \\ge 0, y \\ge 0$ (số lượng, khối lượng không âm) khiến miền nghiệm không khép kín!"
+  },
+  "10-05": {
+    "tagline": "Tung độ là Sin, hoành độ là Cos — Sang góc tù chỉ mình Sin dương!",
+    "keyPoints": [
+      "**1. Trên nửa đường tròn đơn vị:** Điểm $M(x_0; y_0)$ ứng góc $\\alpha \\in [0^\\circ; 180^\\circ]$ có $\\sin\\alpha = y_0$, $\\cos\\alpha = x_0$, $\\tan\\alpha = \\frac{y_0}{x_0}$ ($\\alpha \\ne 90^\\circ$), $\\cot\\alpha = \\frac{x_0}{y_0}$.",
+      "**2. Dấu theo góc nhọn – tù:** Góc nhọn ($0^\\circ < \\alpha < 90^\\circ$) cả $4$ giá trị đều dương; góc tù ($90^\\circ < \\alpha < 180^\\circ$) chỉ $\\sin\\alpha > 0$, còn $\\cos, \\tan, \\cot < 0$.",
+      "**3. Hai góc bù nhau ($\\alpha$ và $180^\\circ - \\alpha$):** $\\sin(180^\\circ - \\alpha) = \\sin\\alpha$, còn $\\cos(180^\\circ - \\alpha) = -\\cos\\alpha$, $\\tan(180^\\circ - \\alpha) = -\\tan\\alpha$, $\\cot(180^\\circ - \\alpha) = -\\cot\\alpha$.",
+      "**4. Hệ thức cơ bản:** $\\sin^2\\alpha + \\cos^2\\alpha = 1$; $\\tan\\alpha \\cdot \\cot\\alpha = 1$; $1 + \\tan^2\\alpha = \\frac{1}{\\cos^2\\alpha}$; $1 + \\cot^2\\alpha = \\frac{1}{\\sin^2\\alpha}$."
+    ],
+    "mnemonic": "\"Tung sin – Hoành cos; SIN BÙ – Phụ chéo!\" (Hai góc bù nhau tổng $180^\\circ$: chỉ duy nhất $\\sin$ giữ nguyên dấu, còn $\\cos, \\tan, \\cot$ đều thêm dấu trừ!).",
+    "pitfall": "Biết $\\sin\\alpha$ tính $\\cos\\alpha = \\pm\\sqrt{1 - \\sin^2\\alpha}$ mà quên xét góc tù: khi $90^\\circ < \\alpha < 180^\\circ$ thì bắt buộc $\\cos\\alpha < 0$!"
+  },
+  "10-06": {
+    "tagline": "Biết cạnh góc xen giữa dùng Côsin — Biết cặp cạnh góc đối dùng Sin!",
+    "keyPoints": [
+      "**1. Định lí côsin:** $a^2 = b^2 + c^2 - 2bc\\cos A$. Hệ quả tính góc: $\\cos A = \\frac{b^2 + c^2 - a^2}{2bc}$ (góc $A$ tù khi và chỉ khi $b^2 + c^2 < a^2$).",
+      "**2. Định lí sin:** $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R$ ($R$ là bán kính đường tròn ngoại tiếp $\\triangle ABC$), suy ra $a = 2R\\sin A$.",
+      "**3. Năm công thức diện tích:** $S = \\frac{1}{2}ah_a = \\frac{1}{2}bc\\sin A = \\frac{abc}{4R} = pr = \\sqrt{p(p-a)(p-b)(p-c)}$ (Hê-rông, nửa chu vi $p = \\frac{a+b+c}{2}$).",
+      "**4. Cầu nối tính $h_a, R, r$:** Biết $3$ cạnh $\\to$ dùng Hê-rông tính $S$, rồi suy nhanh $h_a = \\frac{2S}{a}$, $R = \\frac{abc}{4S}$ và $r = \\frac{S}{p}$."
+    ],
+    "mnemonic": "\"Hai cạnh kẹp góc xen giữa $\\to$ gọi CÔSIN; Cặp cạnh – góc đối diện $\\to$ gọi SIN hai $R$; Cho đủ $3$ cạnh $\\to$ bấm HÊ-RÔNG tìm $S$ mở khóa tất cả!\"",
+    "pitfall": "Nhầm dấu trừ thành cộng trong định lí côsin ($b^2 + c^2 - 2bc\\cos A$), hoặc quên hệ số $2$ ở định lí sin $\\frac{a}{\\sin A} = 2R$ (viết nhầm bằng $R$)."
+  },
+  "10-07": {
+    "tagline": "Vectơ có gốc, có ngọn, có hướng — Đừng nhầm với đoạn thẳng vô hướng!",
+    "keyPoints": [
+      "**1. Khái niệm cốt lõi:** Vectơ $\\overrightarrow{AB}$ là đoạn thẳng có hướng (đầu $A$, cuối $B$); đường thẳng $AB$ gọi là **giá**; độ dài $|\\overrightarrow{AB}| = AB$.",
+      "**2. Cùng phương & Cùng hướng:** Hai vectơ **cùng phương** khi giá song song hoặc trùng nhau. Hai vectơ cùng phương chỉ có thể cùng hướng hoặc ngược hướng.",
+      "**3. Bằng nhau & Đối nhau:** $\\vec{a} = \\vec{b} \\Leftrightarrow$ cùng hướng và $|\\vec{a}| = |\\vec{b}|$. Đối nhau khi ngược hướng và cùng độ dài ($\\overrightarrow{BA} = -\\overrightarrow{AB}$).",
+      "**4. Vectơ-không $\\vec{0}$:** Có điểm đầu trùng điểm cuối ($\\overrightarrow{AA} = \\vec{0}$), độ dài $|\\vec{0}| = 0$, quy ước **cùng phương và cùng hướng** với mọi vectơ."
+    ],
+    "mnemonic": "\"Xét CÙNG PHƯƠNG nhìn GIÁ (song song hay trùng) – Xét BẰNG NHAU phải đủ đôi: CÙNG HƯỚNG và CÙNG ĐỘ DÀI!\"",
+    "pitfall": "Trong hình bình hành $ABCD$, viết $\\overrightarrow{AB} = \\overrightarrow{CD}$ là SAI CHÍ MẠNG vì hai vectơ ngược hướng (đúng thứ tự đỉnh phải là $\\overrightarrow{AB} = \\overrightarrow{DC}$!)."
+  },
+  "10-08": {
+    "tagline": "Cộng nối đuôi giữ đầu cuối — Trừ chung gốc lật ngược chiều!",
+    "keyPoints": [
+      "**1. Quy tắc ba điểm (nối đuôi):** Với $3$ điểm $A, B, C$ bất kì: $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$ (cuối vectơ trước nối liền đầu vectơ sau).",
+      "**2. Quy tắc hình bình hành:** Nếu $ABCD$ là hình bình hành thì tổng hai vectơ cạnh chung gốc $A$ bằng vectơ đường chéo: $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$.",
+      "**3. Quy tắc hiệu chung gốc:** Với $3$ điểm $O, A, B$ bất kì: $\\overrightarrow{OA} - \\overrightarrow{OB} = \\overrightarrow{BA}$ (chung gốc $O$, kết quả đi từ ngọn sau về ngọn trước).",
+      "**4. Độ dài tổng – hiệu:** $|\\vec{a} + \\vec{b}| \\le |\\vec{a}| + |\\vec{b}|$. Muốn tính $|\\vec{u}|$, hãy thu gọn biểu thức $\\vec{u}$ về một vectơ duy nhất $\\overrightarrow{MN}$ để lấy độ dài $MN$."
+    ],
+    "mnemonic": "\"Cộng NỐI ĐUÔI xuôi chiều ($\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$) – Trừ CHUNG GỐC giật lùi ($\\overrightarrow{OA} - \\overrightarrow{OB} = \\overrightarrow{BA}$: sau về trước)!\"",
+    "pitfall": "Trừ ngược chiều $\\overrightarrow{OA} - \\overrightarrow{OB} = \\overrightarrow{AB}$ (sai dấu!), hoặc tính $|\\overrightarrow{AB} + \\overrightarrow{AC}| = AB + AC$ khi hai vectơ không cùng hướng!"
+  },
+  "10-09": {
+    "tagline": "Nhân số dương giữ hướng, số âm đổi chiều — Chìa khóa thẳng hàng!",
+    "keyPoints": [
+      "**1. Tích vectơ với một số $k\\vec{a}$:** Độ dài $|k\\vec{a}| = |k|\\cdot|\\vec{a}|$; cùng hướng $\\vec{a}$ khi $k > 0$, ngược hướng $\\vec{a}$ khi $k < 0$; bằng $\\vec{0}$ khi $k=0$ hoặc $\\vec{a}=\\vec{0}$.",
+      "**2. Cùng phương & Thẳng hàng:** $\\vec{b}$ cùng phương $\\vec{a} \\ne \\vec{0} \\Leftrightarrow \\exists! k \\in \\mathbb{R}: \\vec{b} = k\\vec{a}$. Ba điểm $A, B, C$ thẳng hàng $\\Leftrightarrow \\overrightarrow{AB} = k\\overrightarrow{AC}$.",
+      "**3. Hệ thức trung điểm $I$ của $AB$:** $\\overrightarrow{IA} + \\overrightarrow{IB} = \\vec{0}$ và với điểm $M$ bất kì: $\\overrightarrow{MA} + \\overrightarrow{MB} = 2\\overrightarrow{MI}$.",
+      "**4. Hệ thức trọng tâm $G$ của $\\triangle ABC$:** $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$ và với điểm $M$ bất kì: $\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} = 3\\overrightarrow{MG}$."
+    ],
+    "mnemonic": "\"Hai vectơ chung gốc gom về $2$ lần TRUNG ĐIỂM – Ba vectơ chung gốc gom về $3$ lần TRỌNG TÂM – Chứng minh thẳng hàng cứ phân tích theo $2$ vectơ cạnh!\"",
+    "pitfall": "Quên dấu trị tuyệt đối khi lấy độ dài $|k\\vec{a}| = k|\\vec{a}|$ lúc $k < 0$ (làm độ dài bị âm!), hoặc suy thẳng hàng từ hai vectơ cùng phương không có điểm chung."
+  },
+  "10-10": {
+    "tagline": "Mọi bài hình phẳng hóa đại số chỉ với khẩu quyết: Sau trừ Trước!",
+    "keyPoints": [
+      "**1. Tọa độ trên $Oxy$:** $\\vec{u} = x\\vec{i} + y\\vec{j} \\Leftrightarrow \\vec{u} = (x; y)$; điểm $M(x; y) \\Leftrightarrow \\overrightarrow{OM} = (x; y)$. Hai vectơ bằng nhau khi hoành bằng hoành, tung bằng tung.",
+      "**2. Vectơ $\\overrightarrow{AB}$ & Độ dài:** $\\overrightarrow{AB} = (x_B - x_A; y_B - y_A)$ và khoảng cách $AB = |\\overrightarrow{AB}| = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$.",
+      "**3. Phép toán & Cùng phương:** $\\vec{u} \\pm \\vec{v} = (x_1 \\pm x_2; y_1 \\pm y_2)$, $k\\vec{u} = (kx_1; ky_1)$. Hai vectơ cùng phương $\\Leftrightarrow x_1 y_2 - x_2 y_1 = 0$.",
+      "**4. Trung điểm & Trọng tâm:** Trung điểm $I\\left(\\frac{x_A+x_B}{2}; \\frac{y_A+y_B}{2}\\right)$; trọng tâm $G\\left(\\frac{x_A+x_B+x_C}{3}; \\frac{y_A+y_B+y_C}{3}\\right)$."
+    ],
+    "mnemonic": "\"Tìm vectơ lấy SAU trừ TRƯỚC – Trung điểm cộng đôi chia HAI – Trọng tâm cộng ba chia BA – Cùng phương nhân chéo trừ nhau bằng KHÔNG!\"",
+    "pitfall": "Tìm đỉnh $D$ để $ABCD$ là hình bình hành mà giải $\\overrightarrow{AB} = \\overrightarrow{CD}$ (sai hướng! Phải vẽ vòng đỉnh để lập đúng $\\overrightarrow{AB} = \\overrightarrow{DC}$)."
+  },
+  "10-11": {
+    "tagline": "Nhân hai vectơ ra một SỐ — Tích bằng 0 là vuông góc ngay!",
+    "keyPoints": [
+      "**1. Định nghĩa tích vô hướng:** Kéo hai vectơ về **chung gốc** xác định $(\\vec{a}, \\vec{b}) \\in [0^\\circ; 180^\\circ]$. Khi đó $\\vec{a} \\cdot \\vec{b} = |\\vec{a}|\\cdot|\\vec{b}|\\cos(\\vec{a}, \\vec{b})$ (kết quả là một số).",
+      "**2. Biểu thức tọa độ:** Với $\\vec{a} = (x_1; y_1), \\vec{b} = (x_2; y_2)$ thì $\\vec{a} \\cdot \\vec{b} = x_1 x_2 + y_1 y_2$. Bình phương vô hướng: $\\vec{a}^2 = |\\vec{a}|^2 = x_1^2 + y_1^2$.",
+      "**3. Điều kiện vuông góc:** Với $\\vec{a}, \\vec{b} \\ne \\vec{0}$: $\\vec{a} \\perp \\vec{b} \\Leftrightarrow \\vec{a} \\cdot \\vec{b} = 0 \\Leftrightarrow x_1 x_2 + y_1 y_2 = 0$.",
+      "**4. Côsin góc giữa hai vectơ:** $\\cos(\\vec{a}, \\vec{b}) = \\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{a}|\\cdot|\\vec{b}|} = \\frac{x_1 x_2 + y_1 y_2}{\\sqrt{x_1^2 + y_1^2}\\sqrt{x_2^2 + y_2^2}}$ (dấu âm khi góc tù!)."
+    ],
+    "mnemonic": "\"Hoành nhân hoành CỘNG tung nhân tung – Vuông góc tích bằng KHÔNG – Đọc góc giữa hai vectơ bắt buộc đưa về CHUNG ĐIỂM ĐẦU!\"",
+    "pitfall": "Bẫy kinh điển nhất lớp 10: Trong $\\triangle ABC$, góc $(\\overrightarrow{AB}, \\overrightarrow{BC})$ KHÔNG PHẢI góc $B$, vì chưa chung gốc nên $(\\overrightarrow{AB}, \\overrightarrow{BC}) = 180^\\circ - B$!"
+  },
+  "10-12": {
+    "tagline": "Biết độ chính xác $d$ — Quy tròn lùi sang trái đúng $1$ hàng!",
+    "keyPoints": [
+      "**1. Sai số tuyệt đối & Độ chính xác:** $\\Delta_a = |\\bar{a} - a|$. Nếu $\\Delta_a \\le d$ thì $d$ là độ chính xác, viết $\\bar{a} = a \\pm d \\Leftrightarrow a - d \\le \\bar{a} \\le a + d$.",
+      "**2. Sai số tương đối:** $\\delta_a = \\frac{\\Delta_a}{|a|} \\le \\frac{d}{|a|}$ (thường đổi ra $\\%$). Tỉ số $\\frac{d}{|a|}$ càng nhỏ thì phép đo càng chính xác.",
+      "**3. Quy tròn $a$ theo độ chính xác $d$:** Tìm hàng của chữ số khác $0$ đầu tiên bên trái của $d$, rồi quy tròn $a$ ở **hàng gấp $10$ lần** hàng đó.",
+      "**4. Thao tác làm tròn:** Nhìn chữ số ngay bên phải hàng quy tròn: $< 5$ giữ nguyên, $\\ge 5$ cộng thêm $1$ (phần nguyên thay các số sau bởi $0$, thập phân bỏ đi)."
+    ],
+    "mnemonic": "\"Chữ số khác $0$ đầu tiên của $d$ ở hàng nào $\\to$ LÙI SANG TRÁI 1 HÀNG để làm tròn $a$!\" (VD: $d = 0{,}02$ hàng phần trăm $\\to$ tròn $a$ đến hàng phần mười).",
+    "pitfall": "Quy tròn $a$ ngay tại hàng của $d$ thay vì hàng gấp $10$ lần (VD: $a = 1782{,}4$ với $d = 50$ hàng chục phải tròn đến hàng trăm được $1800$, không phải $1780$!)."
+  },
+  "10-13": {
+    "tagline": "Mẫu đều dùng Trung bình — Có giá trị đột biến hãy gọi Trung vị!",
+    "keyPoints": [
+      "**1. Số trung bình $\\bar{x}$:** $\\bar{x} = \\frac{x_1 + x_2 + \\dots + x_n}{n}$ (bảng tần số: $\\bar{x} = \\frac{m_1 x_1 + \\dots + m_k x_k}{n}$); rất nhạy cảm khi mẫu có số đột biến.",
+      "**2. Trung vị $M_e$:** Sắp mẫu **không giảm** $x_1 \\le x_2 \\le \\dots \\le x_n$. Nếu $n$ lẻ thì $M_e$ là số đứng giữa; nếu $n$ chẵn thì $M_e$ là trung bình cộng $2$ số giữa.",
+      "**3. Tứ phân vị $Q_1, Q_2, Q_3$:** $Q_2 = M_e$; $Q_1$ là trung vị nửa số liệu bên trái $Q_2$ (không gồm $Q_2$ nếu $n$ lẻ); $Q_3$ là trung vị nửa bên phải $Q_2$.",
+      "**4. Mốt $M_o$:** Giá trị có tần số xuất hiện **lớn nhất** trong mẫu số liệu (mẫu có thể có nhiều hơn một mốt)."
+    ],
+    "mnemonic": "\"Tìm $M_e, Q_1, Q_2, Q_3$ bước SỐ 1 sống còn: SẮP XẾP TĂNG DẦN! Cỡ mẫu $n$ lẻ nhớ TÁCH RIÊNG số giữa $Q_2$ ra rồi mới chia đôi tìm $Q_1, Q_3$!\"",
+    "pitfall": "Quên sắp xếp mẫu theo thứ tự không giảm trước khi tìm $M_e, Q_1, Q_3$, hoặc nhầm giá trị của Mốt $M_o$ với tần số lớn nhất (Mốt là giá trị $x_i$, không phải tần số $m_i$!)."
+  },
+  "10-14": {
+    "tagline": "Số đo độ ổn định: Phân tán càng nhỏ, phong độ càng đều!",
+    "keyPoints": [
+      "**1. Khoảng biến thiên & Tứ phân vị:** Khoảng biến thiên $R = x_{\\max} - x_{\\min}$; khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1$ (đo độ phân tán $50\\%$ số liệu giữa).",
+      "**2. Phương sai $s^2$ & Độ lệch chuẩn $s$:** $s^2 = \\frac{1}{n}[(x_1 - \\bar{x})^2 + \\dots + (x_n - \\bar{x})^2] = \\frac{1}{n}(x_1^2 + \\dots + x_n^2) - \\bar{x}^2$; độ lệch chuẩn $s = \\sqrt{s^2}$.",
+      "**3. Ý nghĩa đọc số liệu:** $R, \\Delta_Q, s^2, s$ càng **nhỏ** thì các giá trị càng chụm quanh trung tâm (độ đồng đều, độ ổn định càng cao).",
+      "**4. Giá trị bất thường (ngoại lệ):** Phần tử $x$ của mẫu là giá trị bất thường nếu nằm ngoài đoạn $[Q_1 - 1{,}5\\Delta_Q;\\; Q_3 + 1{,}5\\Delta_Q]$."
+    ],
+    "mnemonic": "\"So độ ỔN ĐỊNH chọn anh có $s$ nhỏ hơn! Bắt NGOẠI LỆ dựng hàng rào $[Q_1 - 1{,}5\\Delta_Q;\\; Q_3 + 1{,}5\\Delta_Q]$ — ai nhảy ra ngoài là bất thường!\"",
+    "pitfall": "Tính xong phương sai $s^2$ quên khai căn ra độ lệch chuẩn $s$, hoặc khi có bảng tần số lại quên nhân tần số $m_i$ vào từng bình phương độ lệch $m_i(x_i - \\bar{x})^2$!"
+  },
+  "10-15": {
+    "tagline": "Mỗi $x$ cho duy nhất một $y$ — Lên đồng biến, xuống nghịch biến!",
+    "keyPoints": [
+      "**1. Khái niệm & Tập xác định:** Mỗi $x \\in D$ cho tương ứng **duy nhất** một $y \\in \\mathbb{R}$. TXĐ $D$ là tập mọi giá trị $x$ làm biểu thức $f(x)$ có nghĩa.",
+      "**2. Ba điều kiện xác định quen thuộc:** Có mẫu $\\frac{1}{B(x)} \\Rightarrow B(x) \\ne 0$; căn chẵn $\\sqrt{A(x)} \\Rightarrow A(x) \\ge 0$; căn dưới mẫu $\\frac{1}{\\sqrt{A(x)}} \\Rightarrow A(x) > 0$.",
+      "**3. Đồ thị & Tập giá trị:** Đồ thị gồm các điểm $M(x; f(x))$ với $x \\in D$; chiếu đồ thị lên $Ox$ được TXĐ, chiếu vuông góc lên $Oy$ được tập giá trị.",
+      "**4. Đồng biến – Nghịch biến trên $(a; b)$:** Với mọi $x_1 < x_2$: $f(x_1) < f(x_2) \\Leftrightarrow$ đồng biến (đi lên từ trái sang phải); $f(x_1) > f(x_2) \\Leftrightarrow$ nghịch biến (đi xuống)."
+    ],
+    "mnemonic": "\"Mẫu khác $0$ – Căn lớn hơn bằng $0$ – Căn dưới mẫu lớn hẳn hơn $0$! Đọc đồ thị luôn quét mắt từ TRÁI sang PHẢI: lên đồng, xuống nghịch!\"",
+    "pitfall": "Đọc khoảng đồng biến/nghịch biến trên đồ thị lại nhìn nhầm giá trị $y$ trên trục tung thay vì khoảng của $x$ trên trục hoành, hoặc nối hai khoảng đơn điệu bằng dấu $\\cup$!"
+  },
+  "10-16": {
+    "tagline": "Parabol xoay quanh đỉnh $I$ — Bề lõm quay lên khi $a > 0$!",
+    "keyPoints": [
+      "**1. Đỉnh & Trục đối xứng:** Hàm $y = ax^2 + bx + c$ ($a \\ne 0$) có đồ thị Parabol đỉnh $I\\left(-\\frac{b}{2a}; -\\frac{\\Delta}{4a}\\right)$ (thay $x_I$ vào hàm tìm $y_I$ siêu nhanh), trục đối xứng $x = -\\frac{b}{2a}$.",
+      "**2. Bề lõm & Sự biến thiên:** Khi $a > 0$: bề lõm quay lên, nghịch biến trên $\\left(-\\infty; -\\frac{b}{2a}\\right)$, đồng biến trên $\\left(-\\frac{b}{2a}; +\\infty\\right)$; khi $a < 0$ thì ngược lại.",
+      "**3. Cực trị trên $\\mathbb{R}$:** Nếu $a > 0$ hàm đạt GTNN $y_{\\min} = -\\frac{\\Delta}{4a}$ tại $x = -\\frac{b}{2a}$; nếu $a < 0$ hàm đạt GTLN $y_{\\max} = -\\frac{\\Delta}{4a}$ tại $x = -\\frac{b}{2a}$.",
+      "**4. Đọc nhanh dấu $a, b, c$ từ đồ thị:** Nhánh cuối đi lên $\\Leftrightarrow a > 0$; cắt $Oy$ tại $(0; c)$ cho dấu $c$; vị trí trục đối xứng $x_I = -\\frac{b}{2a}$ so với $0$ cho dấu $b$."
+    ],
+    "mnemonic": "\"$a$ dương mỉm cười ($\\cup$, đáy là Min) – $a$ âm buồn rầu ($\\cap$, đỉnh là Max) – Hoành độ đỉnh $-\\frac{b}{2a}$, thế ngược vào $f(x)$ ra ngay tung độ đỉnh!\"",
+    "pitfall": "Tìm GTLN/GTNN của hàm bậc hai trên đoạn $[m; n]$ mà bê nguyên tung độ đỉnh $y_I$ khi hoành độ đỉnh $x_I \\notin [m; n]$ (bắt buộc lập bảng biến thiên trên $[m; n]$!)."
+  },
+  "10-17": {
+    "tagline": "Vô nghiệm cùng dấu $a$ — Hai nghiệm nhớ: Trong trái, Ngoài cùng!",
+    "keyPoints": [
+      "**1. Khi $\\Delta \\le 0$ ($\\Delta = b^2 - 4ac$):** Với $f(x) = ax^2 + bx + c$ ($a \\ne 0$): nếu $\\Delta < 0$ thì $f(x)$ cùng dấu $a, \\forall x \\in \\mathbb{R}$; nếu $\\Delta = 0$ thì $f(x)$ cùng dấu $a, \\forall x \\ne -\\frac{b}{2a}$.",
+      "**2. Khi $\\Delta > 0$ (hai nghiệm $x_1 < x_2$):** Trong khoảng $(x_1; x_2)$ thì $f(x)$ **trái dấu** $a$; ngoài hai khoảng $(-\\infty; x_1)$ và $(x_2; +\\infty)$ thì $f(x)$ **cùng dấu** $a$.",
+      "**3. Điều kiện luôn dương trên $\\mathbb{R}$:** $f(x) > 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow (a > 0 \\text{ và } \\Delta < 0)$; còn $f(x) \\ge 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow (a > 0 \\text{ và } \\Delta \\le 0)$.",
+      "**4. Điều kiện luôn âm trên $\\mathbb{R}$:** $f(x) < 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow (a < 0 \\text{ và } \\Delta < 0)$; còn $f(x) \\le 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow (a < 0 \\text{ và } \\Delta \\le 0)$."
+    ],
+    "mnemonic": "\"Hai nghiệm phân biệt hô vang: TRONG TRÁI – NGOÀI CÙNG! Muốn $f(x)$ không đổi dấu trên toàn $\\mathbb{R}$ thì $\\Delta$ PHẢI ÂM (BPT có dấu bằng mới cho $\\Delta \\le 0$)!\"",
+    "pitfall": "Gặp biểu thức $mx^2 + bx + c$ chứa tham số $m$ ở $x^2$ mà xét ngay $\\Delta < 0$ quên tách riêng trường hợp $m = 0$ (khi đó chưa phải tam thức bậc hai) làm sót nghiệm!"
+  },
+  "10-18": {
+    "tagline": "Bình phương hai vế khử căn — Đặt điều kiện hoặc thử lại nghiệm!",
+    "keyPoints": [
+      "**1. Dạng $\\sqrt{ax^2 + bx + c} = \\sqrt{dx^2 + ex + f}$:** Bình phương hai vế được $ax^2 + bx + c = dx^2 + ex + f \\to$ giải PT bậc hai $\\to$ **thử lại nghiệm** vào PT đầu.",
+      "**2. Dạng $\\sqrt{ax^2 + bx + c} = dx + e$:** Bình phương hai vế được $ax^2 + bx + c = (dx + e)^2$ kèm điều kiện $dx + e \\ge 0$ (hoặc giải xong thử lại trực tiếp vào PT gốc).",
+      "**3. Bản chất phép biến đổi hệ quả:** Bình phương hai vế có thể làm xuất hiện **nghiệm ngoại lai**, nên thử lại nghiệm (hoặc kiểm tra $dx + e \\ge 0$) là bước sống còn.",
+      "**4. Kỹ thuật đặt ẩn phụ:** Nếu PT chứa cả cụm $ax^2 + bx$ và $\\sqrt{ax^2 + bx + c}$, đặt $t = \\sqrt{ax^2 + bx + c}$ ($t \\ge 0$) đưa về PT bậc hai ẩn $t$."
+    ],
+    "mnemonic": "\"Căn bằng Căn: bình phương giải xong THỬ LẠI NGHIỆM – Căn bằng Nhị thức: khóa chặt vế phải KHÔNG ÂM ($dx + e \\ge 0$) rồi mới bình phương!\"",
+    "pitfall": "Giải $\\sqrt{ax^2 + bx + c} = dx + e$ chỉ đặt ĐK trong căn $\\ge 0$ mà quên $dx + e \\ge 0$ và không thử lại, dẫn đến kết luận thừa nghiệm làm vế phải âm!"
+  },
+  "10-19": {
+    "tagline": "Đảo vị trí, đổi một dấu: Đổi siêu tốc giữa VTPT và VTCP!",
+    "keyPoints": [
+      "**1. Cặp đôi VTPT & VTCP:** VTCP $\\vec{u} \\ne \\vec{0}$ có giá song song/trùng $\\Delta$; VTPT $\\vec{n} \\ne \\vec{0}$ có giá vuông góc $\\Delta$. Đổi nhanh: $\\vec{n} = (a; b) \\leftrightarrow \\vec{u} = (-b; a)$.",
+      "**2. Phương trình tham số:** Đường thẳng $\\Delta$ đi qua $M_0(x_0; y_0)$ và có VTCP $\\vec{u} = (u_1; u_2)$ có PTTS: $x = x_0 + u_1 t,\\; y = y_0 + u_2 t$ ($t \\in \\mathbb{R}$).",
+      "**3. Phương trình tổng quát:** Đường thẳng $\\Delta$ đi qua $M_0(x_0; y_0)$ và có VTPT $\\vec{n} = (a; b)$ có PTTQ: $a(x - x_0) + b(y - y_0) = 0 \\Leftrightarrow ax + by + c = 0$.",
+      "**4. Hệ số góc & Đoạn chắn:** Hệ số góc $k = \\frac{u_2}{u_1}$ ($u_1 \\ne 0$): $y - y_0 = k(x - x_0)$. Qua $A(a;0), B(0;b)$ ($ab \\ne 0$) có PT đoạn chắn $\\frac{x}{a} + \\frac{y}{b} = 1$."
+    ],
+    "mnemonic": "\"THAM SỐ đi với CHỈ PHƯƠNG $\\vec{u}$ – TỔNG QUÁT đi với PHÁP TUYẾN $\\vec{n}$ – Đổi qua lại $\\vec{n} \\leftrightarrow \\vec{u}$ chỉ cần LẬT ĐÔI, ĐỔI DẤU MỘT SỐ!\"",
+    "pitfall": "Tính $\\overrightarrow{AB} = (u_1; u_2)$ là VTCP nhưng lại lắp nhầm thẳng vào PTTQ $u_1(x - x_A) + u_2(y - y_A) = 0$ quên đổi sang VTPT $(-u_2; u_1)$!"
+  },
+  "10-20": {
+    "tagline": "Góc hai đường thẳng luôn nhọn hoặc vuông — Tử số nhớ trị tuyệt đối!",
+    "keyPoints": [
+      "**1. Vị trí tương đối:** Giải hệ gồm $\\Delta_1: a_1x + b_1y + c_1 = 0$ và $\\Delta_2: a_2x + b_2y + c_2 = 0$: $1$ nghiệm $\\Leftrightarrow$ cắt nhau; vô nghiệm $\\Leftrightarrow$ song song; vô số nghiệm $\\Leftrightarrow$ trùng nhau.",
+      "**2. Xét tỉ số nhanh ($a_2 b_2 c_2 \\ne 0$):** Cắt $\\Leftrightarrow \\frac{a_1}{a_2} \\ne \\frac{b_1}{b_2}$; Song song $\\Leftrightarrow \\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\ne \\frac{c_1}{c_2}$; Trùng $\\Leftrightarrow \\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$.",
+      "**3. Góc giữa hai đường thẳng $\\varphi \\in [0^\\circ; 90^\\circ]$:** $\\cos(\\Delta_1, \\Delta_2) = \\frac{|a_1 a_2 + b_1 b_2|}{\\sqrt{a_1^2 + b_1^2}\\sqrt{a_2^2 + b_2^2}}$. Vuông góc $\\Delta_1 \\perp \\Delta_2 \\Leftrightarrow a_1 a_2 + b_1 b_2 = 0$.",
+      "**4. Khoảng cách từ $M_0(x_0; y_0)$ đến $\\Delta$:** Với $\\Delta: ax + by + c = 0$ thì $d(M_0, \\Delta) = \\frac{|ax_0 + by_0 + c|}{\\sqrt{a^2 + b^2}}$."
+    ],
+    "mnemonic": "\"Góc hai đường thẳng $\\le 90^\\circ$ nên tử số $\\cos$ PHẢI CÓ TRỊ TUYỆT ĐỐI! Tính khoảng cách nhớ chuyển vế đưa $\\Delta$ về dạng $ax + by + c = 0$ trước khi thay điểm!\"",
+    "pitfall": "Quên dấu trị tuyệt đối trên tử công thức $\\cos(\\Delta_1, \\Delta_2)$ ra góc tù, hoặc lập $\\Delta' \\parallel \\Delta: ax + by + m = 0$ mà quên kiểm tra $m \\ne c$ để loại trùng nhau!"
+  },
+  "10-21": {
+    "tagline": "Tìm đúng tâm $I$ và bán kính $R$ là nắm trọn đường tròn!",
+    "keyPoints": [
+      "**1. Phương trình chính tắc:** Đường tròn $(C)$ tâm $I(a; b)$, bán kính $R > 0$ có phương trình: $(x - a)^2 + (y - b)^2 = R^2$.",
+      "**2. Dạng khai triển:** $x^2 + y^2 - 2ax - 2by + c = 0$ là PT đường tròn $\\Leftrightarrow a^2 + b^2 - c > 0$; khi đó tâm $I(a; b)$ và bán kính $R = \\sqrt{a^2 + b^2 - c}$.",
+      "**3. Tiếp tuyến tại điểm $M_0(x_0; y_0) \\in (C)$:** Nhận $\\overrightarrow{IM_0} = (x_0 - a; y_0 - b)$ làm VTPT, có PT: $(x_0 - a)(x - a) + (y_0 - b)(y - b) = R^2$.",
+      "**4. Điều kiện tiếp xúc tổng quát:** Đường thẳng $\\Delta$ là tiếp tuyến của đường tròn $(C)$ tâm $I$, bán kính $R$ khi và chỉ khi $d(I, \\Delta) = R$."
+    ],
+    "mnemonic": "\"Đọc tâm từ dạng khai triển: lấy hệ số $x, y$ CHIA CHO $-2$ ra $(a; b)$ – Thử ngay $a^2 + b^2 - c > 0$ – Tiếp tuyến chưa biết tiếp điểm cứ giải $d(I, \\Delta) = R$!\"",
+    "pitfall": "Gặp $2x^2 + 2y^2 - 4x + 8y - 2 = 0$ quên chia hai vế cho $2$ để đưa hệ số của $x^2, y^2$ về $1$ trước khi chia hệ số $x, y$ cho $-2$, dẫn đến sai hoàn toàn tâm $I$ và $R$!"
+  },
+  "10-22": {
+    "tagline": "Elip trừ, Hypebol cộng, Parabol nhớ tiêu điểm $F(p/2; 0)$!",
+    "keyPoints": [
+      "**1. Elip $(E): \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b > 0$):** $MF_1 + MF_2 = 2a$; hệ thức $c^2 = a^2 - b^2$; tiêu điểm $F_1(-c;0), F_2(c;0)$; trục lớn $2a$, trục nhỏ $2b$, tiêu cự $2c$.",
+      "**2. Hypebol $(H): \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ ($a, b > 0$):** $|MF_1 - MF_2| = 2a$; hệ thức $c^2 = a^2 + b^2$; tiêu điểm $F_1(-c;0), F_2(c;0)$; trục thực $2a$, trục ảo $2b$, tiêu cự $2c$.",
+      "**3. Parabol $(P): y^2 = 2px$ ($p > 0$):** Tập điểm $M$ cách đều tiêu điểm $F\\left(\\frac{p}{2}; 0\\right)$ và đường chuẩn $\\Delta: x = -\\frac{p}{2}$ ($MF = d(M, \\Delta) = x_M + \\frac{p}{2}$).",
+      "**4. Chuẩn hóa PT chính tắc:** Vế phải của Elip và Hypebol bắt buộc bằng $1$ (nếu dạng $mx^2 + ny^2 = k$ phải chia hai vế cho $k$ trước khi đọc $a^2, b^2$)."
+    ],
+    "mnemonic": "\"PT dấu CỘNG (Elip) thì $c^2 = a^2 - b^2$ (TRỪ); PT dấu TRỪ (Hypebol) thì $c^2 = a^2 + b^2$ (CỘNG); Parabol $y^2 = 2px$ lấy hệ số của $x$ CHIA $4$ ra ngay $\\frac{p}{2}$!\"",
+    "pitfall": "Đề cho tiêu cự bằng $6$, độ dài trục lớn bằng $10$ lại gán nhầm $c = 6, a = 10$ (đúng phải là $2c = 6 \\Rightarrow c = 3$ và $2a = 10 \\Rightarrow a = 5$!); hoặc ở $y^2 = 8x$ tưởng nhầm $p = 8$."
+  },
+  "10-23": {
+    "tagline": "Xong việc bằng nhiều hướng: CỘNG — Nối tiếp từng bước: NHÂN!",
+    "keyPoints": [
+      "**1. Quy tắc cộng (Chia phương án):** Công việc hoàn thành bởi một trong các phương án rời nhau $A$ ($m$ cách) **hoặc** $B$ ($n$ cách) thì có $m + n$ cách.",
+      "**2. Quy tắc nhân (Chia công đoạn):** Công việc phải hoàn thành liên tiếp qua bước $A$ ($m$ cách) **và** bước $B$ ($n$ cách) thì có $m \\cdot n$ cách.",
+      "**3. Sơ đồ hình cây:** Vẽ nhánh liệt kê trực quan từng bước chọn, cực kỳ hiệu quả khi số cách chọn bước sau phụ thuộc kết quả bước trước.",
+      "**4. Nguyên tắc đếm phần bù:** Khi đếm trực tiếp vướng quá nhiều trường hợp (như \"có ít nhất một...\"), hãy lấy **Tổng số cách trừ đi số cách không thỏa mãn**."
+    ],
+    "mnemonic": "\"Chọn 1 hướng đã XONG VIỆC (Hoặc) $\\to$ CỘNG; Phải đi ĐỦ CÁC BƯỚC mới xong (Và) $\\to$ NHÂN; Lập số có điều kiện $\\to$ ưu tiên CHỌN VỊ TRÍ KHÓ TRƯỚC!\"",
+    "pitfall": "Lập số tự nhiên chẵn có các chữ số đôi một khác nhau chứa tập có số $0$: nếu không tách riêng $2$ trường hợp (tận cùng bằng $0$ và tận cùng $\\ne 0$) sẽ đếm sai chữ số đầu $a_1 \\ne 0$!"
+  },
+  "10-24": {
+    "tagline": "Chọn tập con dùng Tổ hợp — Chọn rồi xếp chỗ dùng Chỉnh hợp!",
+    "keyPoints": [
+      "**1. Hoán vị $P_n$:** Xếp thứ tự **tất cả** $n$ phần tử ($n \\ge 1$) vào $n$ vị trí: $P_n = n! = n(n-1)\\dots 2\\cdot 1$ (quy ước $0! = 1$).",
+      "**2. Chỉnh hợp $A_n^k$:** Lấy $k$ phần tử từ $n$ phần tử ($1 \\le k \\le n$) và **sắp xếp có thứ tự** (phân chức vụ, vị trí): $A_n^k = \\frac{n!}{(n-k)!}$ (bấm máy `nPr`).",
+      "**3. Tổ hợp $C_n^k$:** Lấy tập con $k$ phần tử từ $n$ phần tử ($0 \\le k \\le n$) **không phân biệt thứ tự**: $C_n^k = \\frac{n!}{k!(n-k)!} = \\frac{A_n^k}{k!}$ (bấm máy `nCr`).",
+      "**4. Hai tính chất cốt lõi:** Đối xứng $C_n^k = C_n^{n-k}$ và công thức Pascal $C_{n-1}^{k-1} + C_{n-1}^k = C_n^k$."
+    ],
+    "mnemonic": "\"Thử ĐỔI CHỖ hai phần tử vừa chọn: nếu sinh ra KẾT QUẢ MỚI (xếp ghế, trao giải Nhất–Nhì) $\\to$ dùng $A_n^k$; nếu VẪN NHƯ CŨ (cử nhóm trực nhật, chọn đỉnh tam giác) $\\to$ dùng $C_n^k$!\"",
+    "pitfall": "Dùng nhầm $A_n^k$ thay cho $C_n^k$ trong bài toán chọn nhóm đồng vai trò làm kết quả gấp $k!$ lần, hoặc giải PT tổ hợp quên điều kiện $n, k \\in \\mathbb{N}$ và $k \\le n$!"
+  },
+  "10-25": {
+    "tagline": "Mũ $a$ giảm, mũ $b$ tăng — Hệ số lấy thẳng Tam giác Pascal!",
+    "keyPoints": [
+      "**1. Khai triển bậc 4 chuẩn KNTT:** $(a + b)^4 = C_4^0 a^4 + C_4^1 a^3 b + C_4^2 a^2 b^2 + C_4^3 a b^3 + C_4^4 b^4 = a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4$.",
+      "**2. Khai triển bậc 5 chuẩn KNTT:** $(a + b)^5 = C_5^0 a^5 + C_5^1 a^4 b + C_5^2 a^3 b^2 + C_5^3 a^2 b^3 + C_5^4 a b^4 + C_5^5 b^5 = a^5 + 5a^4b + 10a^3b^2 + 10a^2b^3 + 5ab^4 + b^5$.",
+      "**3. Quy luật số mũ & Số hạng tổng quát:** Bậc $n$ có $n + 1$ số hạng; mũ $a$ giảm $n \\to 0$, mũ $b$ tăng $0 \\to n$ (tổng hai mũ luôn bằng $n$); số hạng thứ $k+1$ là $T_{k+1} = C_n^k a^{n-k} b^k$.",
+      "**4. Tam giác Pascal & Tổng tổ hợp:** Dòng 4: `1 – 4 – 6 – 4 – 1`; Dòng 5: `1 – 5 – 10 – 10 – 5 – 1`. Thay $a = b = 1$ suy ra $C_n^0 + C_n^1 + \\dots + C_n^n = 2^n$."
+    ],
+    "mnemonic": "\"Bậc $4$: Một – Bốn – Sáu – Bốn – Một; Bậc $5$: Một – Năm – Mười – Mười – Năm – Một! Gặp hiệu $(a - b)^n$ thì dấu đan xen $+, -, +, -, \\dots$ từ đầu tới cuối!\"",
+    "pitfall": "Đề hỏi **hệ số** của $x^3$ lại trả lời cả biến (VD ghi $40x^3$ thay vì $40$!), hoặc khai triển $(2x - 3)^5$ quên đóng ngoặc lũy thừa cả phần số $(2x)^{5-k}(-3)^k$."
+  },
+  "10-26": {
+    "tagline": "Kết quả đồng khả năng: Xác suất bằng Thuận lợi chia Không gian mẫu!",
+    "keyPoints": [
+      "**1. Không gian mẫu $\\Omega$ & Biến cố:** Tập hợp tất cả kết quả có thể của phép thử ngẫu nhiên là $\\Omega$; mỗi biến cố $A$ là một tập con của $\\Omega$ ($A \\subset \\Omega$).",
+      "**2. Biến cố đặc biệt & Biến cố đối:** Không thể $\\varnothing$ ($P(\\varnothing) = 0$); chắc chắn $\\Omega$ ($P(\\Omega) = 1$); biến cố đối $\\overline{A} = \\Omega \\setminus A$ xảy ra khi và chỉ khi $A$ không xảy ra.",
+      "**3. Định nghĩa cổ điển của xác suất:** Khi mọi kết quả trong $\\Omega$ **đồng khả năng**, $P(A) = \\frac{n(A)}{n(\\Omega)}$, luôn thỏa mãn $0 \\le P(A) \\le 1$.",
+      "**4. Quy tắc xác suất biến cố đối:** $P(\\overline{A}) = 1 - P(A) \\Leftrightarrow P(A) = 1 - \\frac{n(\\overline{A})}{n(\\Omega)}$."
+    ],
+    "mnemonic": "\"Chốt $n(\\Omega)$ chuẩn chỉnh trước – Đếm $n(A)$ cùng quy chuẩn với $\\Omega$ (cùng $C$ hoặc cùng $A$) – Tính xong liếc ngay xem có nằm gọn trong $[0; 1]$ không!\"",
+    "pitfall": "Đếm $n(\\Omega)$ theo không thứ tự ($C_n^k$) nhưng đếm $n(A)$ lại theo có thứ tự ($A_n^k$) làm lệch bản chất không gian mẫu, hoặc phủ định sai \"tất cả đều trắng\" thành \"tất cả đều đen\"!"
+  },
+  "10-27": {
+    "tagline": "Ít nhánh vẽ Cây & kẻ Bảng — Gặp 'ít nhất một' gọi ngay Biến cố đối!",
+    "keyPoints": [
+      "**1. Sơ đồ hình cây:** Dành cho phép thử gồm $2$–$3$ bước liên tiếp ít nhánh (tung đồng xu $3$ lần có $n(\\Omega) = 2^3 = 8$ nhánh) giúp liệt kê trực quan không bỏ sót.",
+      "**2. Bảng ô vuông $2$ chiều:** Dành cho phép thử gồm $2$ thành phần độc lập (gieo $2$ con xúc xắc cân đối: kẻ bảng $6 \\times 6$ có $n(\\Omega) = 36$ ô đồng khả năng).",
+      "**3. Tuyệt chiêu Biến cố đối $\\overline{A}$:** Gặp từ khóa **\"ít nhất một\"**, **\"không cùng màu\"** $\\to$ gọi $\\overline{A}$ (\"không có...\", \"cùng màu\") rồi tính $P(A) = 1 - \\frac{n(\\overline{A})}{n(\\Omega)}$.",
+      "**4. Kết hợp Tổ hợp cho mẫu lớn:** Bài toán rút thẻ, lấy bi, chọn đoàn dùng $C_n^k$ kết hợp quy tắc cộng (chia trường hợp rời nhau) và quy tắc nhân (chọn đủ các loại)."
+    ],
+    "mnemonic": "\"Hai xúc xắc kẻ BẢNG $36$ ô – Tung đồng xu vẽ CÂY rẽ nhánh – Gặp chữ 'ÍT NHẤT MỘT' lập tức lấy $1$ trừ đi 'KHÔNG CÓ ANH NÀO'!\"",
+    "pitfall": "Gieo $2$ con xúc xắc gộp nhầm $(1; 2)$ với $(2; 1)$ thành $1$ kết quả nên chia cho $21$ (SAI! Phải phân biệt xúc xắc 1 và xúc xắc 2 nên $n(\\Omega) = 6 \\cdot 6 = 36$ đồng khả năng!)."
+  }
+}

@@ -22,15 +22,17 @@
   <!-- Google Fonts: Be Vietnam Pro -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet" crossorigin="anonymous">
 
   <!-- FontAwesome 6 CDN -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous">
 
   <!-- KaTeX CDN -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <!-- High-DPI DOM-to-PNG Exporter for Mobile Knowledge Cards -->
+  <script defer src="https://cdn.jsdelivr.net/npm/modern-screenshot@4.6.0/dist/index.js"></script>
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -339,7 +341,7 @@
           <span>📤 Sao lưu JSON</span>
         </button>
       </div>
-      <p>79 Bài giảng KNTT • 18 Phương pháp tích cực • 28 Trò chơi (In PDF A4) • 36 Công cụ Thế giới & GitHub • 8 Công cụ Đứng lớp</p>
+      <p>79 Bài giảng & 79 Thẻ Ảnh Kiến Thức KNTT • 18 Phương pháp • 28 Trò chơi PDF • 36 Công cụ Quốc tế</p>
     </footer>
 
     <!-- Sticky Bottom Navigation Bar -->
@@ -398,8 +400,18 @@
           </div>
         </div>
 
+        <!-- Lesson Mode Segmented Control: Opening Hooks vs Student Knowledge Card PNG -->
+        <div class="mt-2.5 grid grid-cols-2 gap-1 p-1 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-extrabold hide-in-teleprompter">
+          <button type="button" data-lesson-modal-tab="hooks" class="lesson-modal-tab-btn py-1.5 px-2 rounded-lg transition flex items-center justify-center gap-1.5">
+            <span>🎭 Mở đầu bài giảng</span>
+          </button>
+          <button type="button" data-lesson-modal-tab="card" class="lesson-modal-tab-btn py-1.5 px-2 rounded-lg transition flex items-center justify-center gap-1.5">
+            <span>📸 Thẻ Kiến Thức (Tải Ảnh)</span>
+          </button>
+        </div>
+
         <!-- Teleprompter & Style Filter Toolbar -->
-        <div id="modalToolbar" class="mt-3 flex flex-wrap items-center justify-between gap-2">
+        <div id="modalToolbar" class="mt-2.5 flex flex-wrap items-center justify-between gap-2">
           <button id="btnTeleprompter" type="button"
             class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition active:scale-95">
             <i class="fa-solid fa-chalkboard-user text-indigo-500"></i>
@@ -3639,6 +3651,1250 @@
     // =========================================================================
     // 3B. KHO 14 PHƯƠNG PHÁP DẠY HỌC TÍCH CỰC & 16 TRÒ CHƠI TOÁN HỌC + GITHUB
     // =========================================================================
+    // =========================================================================
+    // 3A. BỘ 79 THẺ KIẾN THỨC TRỌNG TÂM & MẸO NHỚ NHANH (TOÁN 10 • 11 • 12 KNTT)
+    // =========================================================================
+    const KNOWLEDGE_CARDS = {
+      "10-01": {
+            "tagline": "Tư duy logic chuẩn xác: Đúng hay Sai rạch ròi, không lưng chừng!",
+            "keyPoints": [
+                  "**1. Mệnh đề & Phủ định:** Khẳng định đúng hoặc sai (không vừa đúng vừa sai). Mệnh đề phủ định $\\overline{P}$ có tính đúng sai ngược với $P$.",
+                  "**2. Kéo theo $P \\Rightarrow Q$:** Chỉ **SAI** duy nhất khi $P$ đúng mà $Q$ sai ($P$: điều kiện đủ để có $Q$; $Q$: điều kiện cần để có $P$).",
+                  "**3. Đảo & Tương đương:** Đảo của $P \\Rightarrow Q$ là $Q \\Rightarrow P$. Nếu cả hai cùng đúng thì $P \\Leftrightarrow Q$ ($P$ là ĐK cần và đủ).",
+                  "**4. Lượng từ $\\forall$ và $\\exists$:** Phủ định của $\\forall x \\in X, P(x)$ là $\\exists x \\in X, \\overline{P(x)}$; phủ định của $\\exists x \\in X, P(x)$ là $\\forall x \\in X, \\overline{P(x)}$."
+            ],
+            "mnemonic": "\"Thầy hứa đạt giải ($P$) thì thưởng quà ($Q$): chỉ thất hứa (SAI) khi trò đạt giải ($P$ đúng) mà thầy không thưởng ($Q$ sai)! Phủ định nhớ đổi cặp đôi: $\\forall \\leftrightarrow \\exists$ và tính chất ngược lại!\"",
+            "pitfall": "Phủ định mệnh đề chứa $\\forall, \\exists$ chỉ đổi lượng từ mà quên phủ định $P(x)$, hoặc phủ định nhầm dấu $>$ thành $<$ (đúng phải là $\\le$!)."
+      },
+      "10-02": {
+            "tagline": "Giao lấy chung, Hợp gom hết, Hiệu giữ riêng phần mình!",
+            "keyPoints": [
+                  "**1. Tập con & Bằng nhau:** $A \\subset B \\Leftrightarrow (\\forall x \\in A \\Rightarrow x \\in B)$, quy ước $\\varnothing \\subset A$. Hai tập bằng nhau: $A = B \\Leftrightarrow (A \\subset B \\text{ và } B \\subset A)$.",
+                  "**2. Phép Giao & Hợp:** Giao $A \\cap B = \\{x \\mid x \\in A \\text{ và } x \\in B\\}$; Hợp $A \\cup B = \\{x \\mid x \\in A \\text{ hoặc } x \\in B\\}$.",
+                  "**3. Phép Hiệu & Phần bù:** Hiệu $A \\setminus B = \\{x \\mid x \\in A \\text{ và } x \\notin B\\}$. Khi $A \\subset E$ thì phần bù là $C_E A = E \\setminus A$.",
+                  "**4. Công thức đếm phần tử:** Với hai tập hữu hạn: $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$ (kết hợp biểu đồ Venn giải toán thực tế)."
+            ],
+            "mnemonic": "\"Úp ($\\cap$) là GIAO lấy phần chung – Ngửa ($\\cup$) là HỢP hứng tất cả – Gạch chéo ($\\setminus$) là HIỆU gạch sạch những gì thuộc tập sau!\"",
+            "pitfall": "Gạch trục số tìm $A \\setminus B$ hay sai đầu mút: nếu $B = (2; 5]$ không chứa $2$ thì $\\mathbb{R} \\setminus B = (-\\infty; 2] \\cup (5; +\\infty)$ phải đổi ngoặc tròn $\\leftrightarrow$ ngoặc vuông!"
+      },
+      "10-03": {
+            "tagline": "Một đường bờ chia đôi mặt phẳng — Thử 1 điểm biết ngay miền nghiệm!",
+            "keyPoints": [
+                  "**1. Dạng tổng quát:** BPT bậc nhất hai ẩn có dạng $ax + by < c$ (hoặc $>$, $\\le$, $\\ge$) với $a, b$ không đồng thời bằng $0$ ($a^2 + b^2 > 0$).",
+                  "**2. Bản chất miền nghiệm:** Cặp $(x_0; y_0)$ thỏa mãn BPT là một nghiệm; tập nghiệm biểu diễn trên $Oxy$ là một nửa mặt phẳng bờ $d: ax + by = c$.",
+                  "**3. Quy tắc 3 bước biểu diễn:** Vẽ đường bờ $d: ax + by = c \\to$ Lấy $M_0 \\notin d$ (ưu tiên $O(0;0)$ nếu $c \\ne 0$) $\\to$ Thay vào gạch bỏ nửa sai.",
+                  "**4. Quy ước lấy bờ:** Dấu $\\le$ hoặc $\\ge$ thì miền nghiệm **kể cả bờ** (vẽ nét liền); dấu $<$ hoặc $>$ thì **không kể bờ** (vẽ nét đứt)."
+            ],
+            "mnemonic": "\"Vẽ bờ trước – Thử gốc $O(0;0)$ sau – Thay vào ĐÚNG giữ lại, SAI gạch bỏ – Có dấu bằng lấy bờ, không dấu bằng bỏ bờ!\"",
+            "pitfall": "Đường bờ đi qua gốc tọa độ $O(0;0)$ (khi $c = 0$) mà vẫn chọn $O(0;0)$ làm điểm thử dẫn đến lúng túng (lúc này phải thử $M(1;0)$ hoặc $(0;1)$!)."
+      },
+      "10-04": {
+            "tagline": "Giao các nửa mặt phẳng tạo đa giác — Cực trị luôn nằm ở ĐỈNH!",
+            "keyPoints": [
+                  "**1. Hệ BPT bậc nhất hai ẩn:** Gồm hai hay nhiều BPT bậc nhất hai ẩn; cặp $(x_0; y_0)$ nghiệm đúng đồng thời tất cả các BPT là nghiệm của hệ.",
+                  "**2. Miền nghiệm của hệ:** Vẽ chung trên một mặt phẳng $Oxy$, gạch bỏ miền sai của từng BPT; phần **không bị gạch** là miền nghiệm (thường là đa giác lồi).",
+                  "**3. Mô hình hóa bài toán tối ưu:** Đổi các giới hạn nguyên liệu, giờ công, diện tích thành hệ BPT (nhớ kèm điều kiện thực tế $x \\ge 0, y \\ge 0$).",
+                  "**4. Định lí cực trị tại đỉnh:** Biểu thức bậc nhất $F(x; y) = ax + by$ đạt GTLN và GTNN trên miền đa giác tại một trong các **đỉnh** của đa giác đó."
+            ],
+            "mnemonic": "\"Gạch sạch miền sai chừa đa giác trắng – Giải hệ giao hai bờ tìm tọa độ ĐỈNH – Thay hết đỉnh vào $F(x; y)$ so lớn nhất, nhỏ nhất!\"",
+            "pitfall": "Lập hệ từ bài toán thực tế nhưng quên điều kiện ngầm định $x \\ge 0, y \\ge 0$ (số lượng, khối lượng không âm) khiến miền nghiệm không khép kín!"
+      },
+      "10-05": {
+            "tagline": "Tung độ là Sin, hoành độ là Cos — Sang góc tù chỉ mình Sin dương!",
+            "keyPoints": [
+                  "**1. Trên nửa đường tròn đơn vị:** Điểm $M(x_0; y_0)$ ứng góc $\\alpha \\in [0^\\circ; 180^\\circ]$ có $\\sin\\alpha = y_0$, $\\cos\\alpha = x_0$, $\\tan\\alpha = \\frac{y_0}{x_0}$ ($\\alpha \\ne 90^\\circ$), $\\cot\\alpha = \\frac{x_0}{y_0}$.",
+                  "**2. Dấu theo góc nhọn – tù:** Góc nhọn ($0^\\circ < \\alpha < 90^\\circ$) cả $4$ giá trị đều dương; góc tù ($90^\\circ < \\alpha < 180^\\circ$) chỉ $\\sin\\alpha > 0$, còn $\\cos, \\tan, \\cot < 0$.",
+                  "**3. Hai góc bù nhau ($\\alpha$ và $180^\\circ - \\alpha$):** $\\sin(180^\\circ - \\alpha) = \\sin\\alpha$, còn $\\cos(180^\\circ - \\alpha) = -\\cos\\alpha$, $\\tan(180^\\circ - \\alpha) = -\\tan\\alpha$, $\\cot(180^\\circ - \\alpha) = -\\cot\\alpha$.",
+                  "**4. Hệ thức cơ bản:** $\\sin^2\\alpha + \\cos^2\\alpha = 1$; $\\tan\\alpha \\cdot \\cot\\alpha = 1$; $1 + \\tan^2\\alpha = \\frac{1}{\\cos^2\\alpha}$; $1 + \\cot^2\\alpha = \\frac{1}{\\sin^2\\alpha}$."
+            ],
+            "mnemonic": "\"Tung sin – Hoành cos; SIN BÙ – Phụ chéo!\" (Hai góc bù nhau tổng $180^\\circ$: chỉ duy nhất $\\sin$ giữ nguyên dấu, còn $\\cos, \\tan, \\cot$ đều thêm dấu trừ!).",
+            "pitfall": "Biết $\\sin\\alpha$ tính $\\cos\\alpha = \\pm\\sqrt{1 - \\sin^2\\alpha}$ mà quên xét góc tù: khi $90^\\circ < \\alpha < 180^\\circ$ thì bắt buộc $\\cos\\alpha < 0$!"
+      },
+      "10-06": {
+            "tagline": "Biết cạnh góc xen giữa dùng Côsin — Biết cặp cạnh góc đối dùng Sin!",
+            "keyPoints": [
+                  "**1. Định lí côsin:** $a^2 = b^2 + c^2 - 2bc\\cos A$. Hệ quả tính góc: $\\cos A = \\frac{b^2 + c^2 - a^2}{2bc}$ (góc $A$ tù khi và chỉ khi $b^2 + c^2 < a^2$).",
+                  "**2. Định lí sin:** $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R$ ($R$ là bán kính đường tròn ngoại tiếp $\\triangle ABC$), suy ra $a = 2R\\sin A$.",
+                  "**3. Năm công thức diện tích:** $S = \\frac{1}{2}ah_a = \\frac{1}{2}bc\\sin A = \\frac{abc}{4R} = pr = \\sqrt{p(p-a)(p-b)(p-c)}$ (Hê-rông, nửa chu vi $p = \\frac{a+b+c}{2}$).",
+                  "**4. Cầu nối tính $h_a, R, r$:** Biết $3$ cạnh $\\to$ dùng Hê-rông tính $S$, rồi suy nhanh $h_a = \\frac{2S}{a}$, $R = \\frac{abc}{4S}$ và $r = \\frac{S}{p}$."
+            ],
+            "mnemonic": "\"Hai cạnh kẹp góc xen giữa $\\to$ gọi CÔSIN; Cặp cạnh – góc đối diện $\\to$ gọi SIN hai $R$; Cho đủ $3$ cạnh $\\to$ bấm HÊ-RÔNG tìm $S$ mở khóa tất cả!\"",
+            "pitfall": "Nhầm dấu trừ thành cộng trong định lí côsin ($b^2 + c^2 - 2bc\\cos A$), hoặc quên hệ số $2$ ở định lí sin $\\frac{a}{\\sin A} = 2R$ (viết nhầm bằng $R$)."
+      },
+      "10-07": {
+            "tagline": "Vectơ có gốc, có ngọn, có hướng — Đừng nhầm với đoạn thẳng vô hướng!",
+            "keyPoints": [
+                  "**1. Khái niệm cốt lõi:** Vectơ $\\overrightarrow{AB}$ là đoạn thẳng có hướng (đầu $A$, cuối $B$); đường thẳng $AB$ gọi là **giá**; độ dài $|\\overrightarrow{AB}| = AB$.",
+                  "**2. Cùng phương & Cùng hướng:** Hai vectơ **cùng phương** khi giá song song hoặc trùng nhau. Hai vectơ cùng phương chỉ có thể cùng hướng hoặc ngược hướng.",
+                  "**3. Bằng nhau & Đối nhau:** $\\vec{a} = \\vec{b} \\Leftrightarrow$ cùng hướng và $|\\vec{a}| = |\\vec{b}|$. Đối nhau khi ngược hướng và cùng độ dài ($\\overrightarrow{BA} = -\\overrightarrow{AB}$).",
+                  "**4. Vectơ-không $\\vec{0}$:** Có điểm đầu trùng điểm cuối ($\\overrightarrow{AA} = \\vec{0}$), độ dài $|\\vec{0}| = 0$, quy ước **cùng phương và cùng hướng** với mọi vectơ."
+            ],
+            "mnemonic": "\"Xét CÙNG PHƯƠNG nhìn GIÁ (song song hay trùng) – Xét BẰNG NHAU phải đủ đôi: CÙNG HƯỚNG và CÙNG ĐỘ DÀI!\"",
+            "pitfall": "Trong hình bình hành $ABCD$, viết $\\overrightarrow{AB} = \\overrightarrow{CD}$ là SAI CHÍ MẠNG vì hai vectơ ngược hướng (đúng thứ tự đỉnh phải là $\\overrightarrow{AB} = \\overrightarrow{DC}$!)."
+      },
+      "10-08": {
+            "tagline": "Cộng nối đuôi giữ đầu cuối — Trừ chung gốc lật ngược chiều!",
+            "keyPoints": [
+                  "**1. Quy tắc ba điểm (nối đuôi):** Với $3$ điểm $A, B, C$ bất kì: $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$ (cuối vectơ trước nối liền đầu vectơ sau).",
+                  "**2. Quy tắc hình bình hành:** Nếu $ABCD$ là hình bình hành thì tổng hai vectơ cạnh chung gốc $A$ bằng vectơ đường chéo: $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$.",
+                  "**3. Quy tắc hiệu chung gốc:** Với $3$ điểm $O, A, B$ bất kì: $\\overrightarrow{OA} - \\overrightarrow{OB} = \\overrightarrow{BA}$ (chung gốc $O$, kết quả đi từ ngọn sau về ngọn trước).",
+                  "**4. Độ dài tổng – hiệu:** $|\\vec{a} + \\vec{b}| \\le |\\vec{a}| + |\\vec{b}|$. Muốn tính $|\\vec{u}|$, hãy thu gọn biểu thức $\\vec{u}$ về một vectơ duy nhất $\\overrightarrow{MN}$ để lấy độ dài $MN$."
+            ],
+            "mnemonic": "\"Cộng NỐI ĐUÔI xuôi chiều ($\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$) – Trừ CHUNG GỐC giật lùi ($\\overrightarrow{OA} - \\overrightarrow{OB} = \\overrightarrow{BA}$: sau về trước)!\"",
+            "pitfall": "Trừ ngược chiều $\\overrightarrow{OA} - \\overrightarrow{OB} = \\overrightarrow{AB}$ (sai dấu!), hoặc tính $|\\overrightarrow{AB} + \\overrightarrow{AC}| = AB + AC$ khi hai vectơ không cùng hướng!"
+      },
+      "10-09": {
+            "tagline": "Nhân số dương giữ hướng, số âm đổi chiều — Chìa khóa thẳng hàng!",
+            "keyPoints": [
+                  "**1. Tích vectơ với một số $k\\vec{a}$:** Độ dài $|k\\vec{a}| = |k|\\cdot|\\vec{a}|$; cùng hướng $\\vec{a}$ khi $k > 0$, ngược hướng $\\vec{a}$ khi $k < 0$; bằng $\\vec{0}$ khi $k=0$ hoặc $\\vec{a}=\\vec{0}$.",
+                  "**2. Cùng phương & Thẳng hàng:** $\\vec{b}$ cùng phương $\\vec{a} \\ne \\vec{0} \\Leftrightarrow \\exists! k \\in \\mathbb{R}: \\vec{b} = k\\vec{a}$. Ba điểm $A, B, C$ thẳng hàng $\\Leftrightarrow \\overrightarrow{AB} = k\\overrightarrow{AC}$.",
+                  "**3. Hệ thức trung điểm $I$ của $AB$:** $\\overrightarrow{IA} + \\overrightarrow{IB} = \\vec{0}$ và với điểm $M$ bất kì: $\\overrightarrow{MA} + \\overrightarrow{MB} = 2\\overrightarrow{MI}$.",
+                  "**4. Hệ thức trọng tâm $G$ của $\\triangle ABC$:** $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$ và với điểm $M$ bất kì: $\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} = 3\\overrightarrow{MG}$."
+            ],
+            "mnemonic": "\"Hai vectơ chung gốc gom về $2$ lần TRUNG ĐIỂM – Ba vectơ chung gốc gom về $3$ lần TRỌNG TÂM – Chứng minh thẳng hàng cứ phân tích theo $2$ vectơ cạnh!\"",
+            "pitfall": "Quên dấu trị tuyệt đối khi lấy độ dài $|k\\vec{a}| = k|\\vec{a}|$ lúc $k < 0$ (làm độ dài bị âm!), hoặc suy thẳng hàng từ hai vectơ cùng phương không có điểm chung."
+      },
+      "10-10": {
+            "tagline": "Mọi bài hình phẳng hóa đại số chỉ với khẩu quyết: Sau trừ Trước!",
+            "keyPoints": [
+                  "**1. Tọa độ trên $Oxy$:** $\\vec{u} = x\\vec{i} + y\\vec{j} \\Leftrightarrow \\vec{u} = (x; y)$; điểm $M(x; y) \\Leftrightarrow \\overrightarrow{OM} = (x; y)$. Hai vectơ bằng nhau khi hoành bằng hoành, tung bằng tung.",
+                  "**2. Vectơ $\\overrightarrow{AB}$ & Độ dài:** $\\overrightarrow{AB} = (x_B - x_A; y_B - y_A)$ và khoảng cách $AB = |\\overrightarrow{AB}| = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$.",
+                  "**3. Phép toán & Cùng phương:** $\\vec{u} \\pm \\vec{v} = (x_1 \\pm x_2; y_1 \\pm y_2)$, $k\\vec{u} = (kx_1; ky_1)$. Hai vectơ cùng phương $\\Leftrightarrow x_1 y_2 - x_2 y_1 = 0$.",
+                  "**4. Trung điểm & Trọng tâm:** Trung điểm $I\\left(\\frac{x_A+x_B}{2}; \\frac{y_A+y_B}{2}\\right)$; trọng tâm $G\\left(\\frac{x_A+x_B+x_C}{3}; \\frac{y_A+y_B+y_C}{3}\\right)$."
+            ],
+            "mnemonic": "\"Tìm vectơ lấy SAU trừ TRƯỚC – Trung điểm cộng đôi chia HAI – Trọng tâm cộng ba chia BA – Cùng phương nhân chéo trừ nhau bằng KHÔNG!\"",
+            "pitfall": "Tìm đỉnh $D$ để $ABCD$ là hình bình hành mà giải $\\overrightarrow{AB} = \\overrightarrow{CD}$ (sai hướng! Phải vẽ vòng đỉnh để lập đúng $\\overrightarrow{AB} = \\overrightarrow{DC}$)."
+      },
+      "10-11": {
+            "tagline": "Nhân hai vectơ ra một SỐ — Tích bằng 0 là vuông góc ngay!",
+            "keyPoints": [
+                  "**1. Định nghĩa tích vô hướng:** Kéo hai vectơ về **chung gốc** xác định $(\\vec{a}, \\vec{b}) \\in [0^\\circ; 180^\\circ]$. Khi đó $\\vec{a} \\cdot \\vec{b} = |\\vec{a}|\\cdot|\\vec{b}|\\cos(\\vec{a}, \\vec{b})$ (kết quả là một số).",
+                  "**2. Biểu thức tọa độ:** Với $\\vec{a} = (x_1; y_1), \\vec{b} = (x_2; y_2)$ thì $\\vec{a} \\cdot \\vec{b} = x_1 x_2 + y_1 y_2$. Bình phương vô hướng: $\\vec{a}^2 = |\\vec{a}|^2 = x_1^2 + y_1^2$.",
+                  "**3. Điều kiện vuông góc:** Với $\\vec{a}, \\vec{b} \\ne \\vec{0}$: $\\vec{a} \\perp \\vec{b} \\Leftrightarrow \\vec{a} \\cdot \\vec{b} = 0 \\Leftrightarrow x_1 x_2 + y_1 y_2 = 0$.",
+                  "**4. Côsin góc giữa hai vectơ:** $\\cos(\\vec{a}, \\vec{b}) = \\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{a}|\\cdot|\\vec{b}|} = \\frac{x_1 x_2 + y_1 y_2}{\\sqrt{x_1^2 + y_1^2}\\sqrt{x_2^2 + y_2^2}}$ (dấu âm khi góc tù!)."
+            ],
+            "mnemonic": "\"Hoành nhân hoành CỘNG tung nhân tung – Vuông góc tích bằng KHÔNG – Đọc góc giữa hai vectơ bắt buộc đưa về CHUNG ĐIỂM ĐẦU!\"",
+            "pitfall": "Bẫy kinh điển nhất lớp 10: Trong $\\triangle ABC$, góc $(\\overrightarrow{AB}, \\overrightarrow{BC})$ KHÔNG PHẢI góc $B$, vì chưa chung gốc nên $(\\overrightarrow{AB}, \\overrightarrow{BC}) = 180^\\circ - B$!"
+      },
+      "10-12": {
+            "tagline": "Biết độ chính xác $d$ — Quy tròn lùi sang trái đúng $1$ hàng!",
+            "keyPoints": [
+                  "**1. Sai số tuyệt đối & Độ chính xác:** $\\Delta_a = |\\bar{a} - a|$. Nếu $\\Delta_a \\le d$ thì $d$ là độ chính xác, viết $\\bar{a} = a \\pm d \\Leftrightarrow a - d \\le \\bar{a} \\le a + d$.",
+                  "**2. Sai số tương đối:** $\\delta_a = \\frac{\\Delta_a}{|a|} \\le \\frac{d}{|a|}$ (thường đổi ra $\\%$). Tỉ số $\\frac{d}{|a|}$ càng nhỏ thì phép đo càng chính xác.",
+                  "**3. Quy tròn $a$ theo độ chính xác $d$:** Tìm hàng của chữ số khác $0$ đầu tiên bên trái của $d$, rồi quy tròn $a$ ở **hàng gấp $10$ lần** hàng đó.",
+                  "**4. Thao tác làm tròn:** Nhìn chữ số ngay bên phải hàng quy tròn: $< 5$ giữ nguyên, $\\ge 5$ cộng thêm $1$ (phần nguyên thay các số sau bởi $0$, thập phân bỏ đi)."
+            ],
+            "mnemonic": "\"Chữ số khác $0$ đầu tiên của $d$ ở hàng nào $\\to$ LÙI SANG TRÁI 1 HÀNG để làm tròn $a$!\" (VD: $d = 0{,}02$ hàng phần trăm $\\to$ tròn $a$ đến hàng phần mười).",
+            "pitfall": "Quy tròn $a$ ngay tại hàng của $d$ thay vì hàng gấp $10$ lần (VD: $a = 1782{,}4$ với $d = 50$ hàng chục phải tròn đến hàng trăm được $1800$, không phải $1780$!)."
+      },
+      "10-13": {
+            "tagline": "Mẫu đều dùng Trung bình — Có giá trị đột biến hãy gọi Trung vị!",
+            "keyPoints": [
+                  "**1. Số trung bình $\\bar{x}$:** $\\bar{x} = \\frac{x_1 + x_2 + \\dots + x_n}{n}$ (bảng tần số: $\\bar{x} = \\frac{m_1 x_1 + \\dots + m_k x_k}{n}$); rất nhạy cảm khi mẫu có số đột biến.",
+                  "**2. Trung vị $M_e$:** Sắp mẫu **không giảm** $x_1 \\le x_2 \\le \\dots \\le x_n$. Nếu $n$ lẻ thì $M_e$ là số đứng giữa; nếu $n$ chẵn thì $M_e$ là trung bình cộng $2$ số giữa.",
+                  "**3. Tứ phân vị $Q_1, Q_2, Q_3$:** $Q_2 = M_e$; $Q_1$ là trung vị nửa số liệu bên trái $Q_2$ (không gồm $Q_2$ nếu $n$ lẻ); $Q_3$ là trung vị nửa bên phải $Q_2$.",
+                  "**4. Mốt $M_o$:** Giá trị có tần số xuất hiện **lớn nhất** trong mẫu số liệu (mẫu có thể có nhiều hơn một mốt)."
+            ],
+            "mnemonic": "\"Tìm $M_e, Q_1, Q_2, Q_3$ bước SỐ 1 sống còn: SẮP XẾP TĂNG DẦN! Cỡ mẫu $n$ lẻ nhớ TÁCH RIÊNG số giữa $Q_2$ ra rồi mới chia đôi tìm $Q_1, Q_3$!\"",
+            "pitfall": "Quên sắp xếp mẫu theo thứ tự không giảm trước khi tìm $M_e, Q_1, Q_3$, hoặc nhầm giá trị của Mốt $M_o$ với tần số lớn nhất (Mốt là giá trị $x_i$, không phải tần số $m_i$!)."
+      },
+      "10-14": {
+            "tagline": "Số đo độ ổn định: Phân tán càng nhỏ, phong độ càng đều!",
+            "keyPoints": [
+                  "**1. Khoảng biến thiên & Tứ phân vị:** Khoảng biến thiên $R = x_{\\max} - x_{\\min}$; khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1$ (đo độ phân tán $50\\%$ số liệu giữa).",
+                  "**2. Phương sai $s^2$ & Độ lệch chuẩn $s$:** $s^2 = \\frac{1}{n}[(x_1 - \\bar{x})^2 + \\dots + (x_n - \\bar{x})^2] = \\frac{1}{n}(x_1^2 + \\dots + x_n^2) - \\bar{x}^2$; độ lệch chuẩn $s = \\sqrt{s^2}$.",
+                  "**3. Ý nghĩa đọc số liệu:** $R, \\Delta_Q, s^2, s$ càng **nhỏ** thì các giá trị càng chụm quanh trung tâm (độ đồng đều, độ ổn định càng cao).",
+                  "**4. Giá trị bất thường (ngoại lệ):** Phần tử $x$ của mẫu là giá trị bất thường nếu nằm ngoài đoạn $[Q_1 - 1{,}5\\Delta_Q;\\; Q_3 + 1{,}5\\Delta_Q]$."
+            ],
+            "mnemonic": "\"So độ ỔN ĐỊNH chọn anh có $s$ nhỏ hơn! Bắt NGOẠI LỆ dựng hàng rào $[Q_1 - 1{,}5\\Delta_Q;\\; Q_3 + 1{,}5\\Delta_Q]$ — ai nhảy ra ngoài là bất thường!\"",
+            "pitfall": "Tính xong phương sai $s^2$ quên khai căn ra độ lệch chuẩn $s$, hoặc khi có bảng tần số lại quên nhân tần số $m_i$ vào từng bình phương độ lệch $m_i(x_i - \\bar{x})^2$!"
+      },
+      "10-15": {
+            "tagline": "Mỗi $x$ cho duy nhất một $y$ — Lên đồng biến, xuống nghịch biến!",
+            "keyPoints": [
+                  "**1. Khái niệm & Tập xác định:** Mỗi $x \\in D$ cho tương ứng **duy nhất** một $y \\in \\mathbb{R}$. TXĐ $D$ là tập mọi giá trị $x$ làm biểu thức $f(x)$ có nghĩa.",
+                  "**2. Ba điều kiện xác định quen thuộc:** Có mẫu $\\frac{1}{B(x)} \\Rightarrow B(x) \\ne 0$; căn chẵn $\\sqrt{A(x)} \\Rightarrow A(x) \\ge 0$; căn dưới mẫu $\\frac{1}{\\sqrt{A(x)}} \\Rightarrow A(x) > 0$.",
+                  "**3. Đồ thị & Tập giá trị:** Đồ thị gồm các điểm $M(x; f(x))$ với $x \\in D$; chiếu đồ thị lên $Ox$ được TXĐ, chiếu vuông góc lên $Oy$ được tập giá trị.",
+                  "**4. Đồng biến – Nghịch biến trên $(a; b)$:** Với mọi $x_1 < x_2$: $f(x_1) < f(x_2) \\Leftrightarrow$ đồng biến (đi lên từ trái sang phải); $f(x_1) > f(x_2) \\Leftrightarrow$ nghịch biến (đi xuống)."
+            ],
+            "mnemonic": "\"Mẫu khác $0$ – Căn lớn hơn bằng $0$ – Căn dưới mẫu lớn hẳn hơn $0$! Đọc đồ thị luôn quét mắt từ TRÁI sang PHẢI: lên đồng, xuống nghịch!\"",
+            "pitfall": "Đọc khoảng đồng biến/nghịch biến trên đồ thị lại nhìn nhầm giá trị $y$ trên trục tung thay vì khoảng của $x$ trên trục hoành, hoặc nối hai khoảng đơn điệu bằng dấu $\\cup$!"
+      },
+      "10-16": {
+            "tagline": "Parabol xoay quanh đỉnh $I$ — Bề lõm quay lên khi $a > 0$!",
+            "keyPoints": [
+                  "**1. Đỉnh & Trục đối xứng:** Hàm $y = ax^2 + bx + c$ ($a \\ne 0$) có đồ thị Parabol đỉnh $I\\left(-\\frac{b}{2a}; -\\frac{\\Delta}{4a}\\right)$ (thay $x_I$ vào hàm tìm $y_I$ siêu nhanh), trục đối xứng $x = -\\frac{b}{2a}$.",
+                  "**2. Bề lõm & Sự biến thiên:** Khi $a > 0$: bề lõm quay lên, nghịch biến trên $\\left(-\\infty; -\\frac{b}{2a}\\right)$, đồng biến trên $\\left(-\\frac{b}{2a}; +\\infty\\right)$; khi $a < 0$ thì ngược lại.",
+                  "**3. Cực trị trên $\\mathbb{R}$:** Nếu $a > 0$ hàm đạt GTNN $y_{\\min} = -\\frac{\\Delta}{4a}$ tại $x = -\\frac{b}{2a}$; nếu $a < 0$ hàm đạt GTLN $y_{\\max} = -\\frac{\\Delta}{4a}$ tại $x = -\\frac{b}{2a}$.",
+                  "**4. Đọc nhanh dấu $a, b, c$ từ đồ thị:** Nhánh cuối đi lên $\\Leftrightarrow a > 0$; cắt $Oy$ tại $(0; c)$ cho dấu $c$; vị trí trục đối xứng $x_I = -\\frac{b}{2a}$ so với $0$ cho dấu $b$."
+            ],
+            "mnemonic": "\"$a$ dương mỉm cười ($\\cup$, đáy là Min) – $a$ âm buồn rầu ($\\cap$, đỉnh là Max) – Hoành độ đỉnh $-\\frac{b}{2a}$, thế ngược vào $f(x)$ ra ngay tung độ đỉnh!\"",
+            "pitfall": "Tìm GTLN/GTNN của hàm bậc hai trên đoạn $[m; n]$ mà bê nguyên tung độ đỉnh $y_I$ khi hoành độ đỉnh $x_I \\notin [m; n]$ (bắt buộc lập bảng biến thiên trên $[m; n]$!)."
+      },
+      "10-17": {
+            "tagline": "Vô nghiệm cùng dấu $a$ — Hai nghiệm nhớ: Trong trái, Ngoài cùng!",
+            "keyPoints": [
+                  "**1. Khi $\\Delta \\le 0$ ($\\Delta = b^2 - 4ac$):** Với $f(x) = ax^2 + bx + c$ ($a \\ne 0$): nếu $\\Delta < 0$ thì $f(x)$ cùng dấu $a, \\forall x \\in \\mathbb{R}$; nếu $\\Delta = 0$ thì $f(x)$ cùng dấu $a, \\forall x \\ne -\\frac{b}{2a}$.",
+                  "**2. Khi $\\Delta > 0$ (hai nghiệm $x_1 < x_2$):** Trong khoảng $(x_1; x_2)$ thì $f(x)$ **trái dấu** $a$; ngoài hai khoảng $(-\\infty; x_1)$ và $(x_2; +\\infty)$ thì $f(x)$ **cùng dấu** $a$.",
+                  "**3. Điều kiện luôn dương trên $\\mathbb{R}$:** $f(x) > 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow (a > 0 \\text{ và } \\Delta < 0)$; còn $f(x) \\ge 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow (a > 0 \\text{ và } \\Delta \\le 0)$.",
+                  "**4. Điều kiện luôn âm trên $\\mathbb{R}$:** $f(x) < 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow (a < 0 \\text{ và } \\Delta < 0)$; còn $f(x) \\le 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow (a < 0 \\text{ và } \\Delta \\le 0)$."
+            ],
+            "mnemonic": "\"Hai nghiệm phân biệt hô vang: TRONG TRÁI – NGOÀI CÙNG! Muốn $f(x)$ không đổi dấu trên toàn $\\mathbb{R}$ thì $\\Delta$ PHẢI ÂM (BPT có dấu bằng mới cho $\\Delta \\le 0$)!\"",
+            "pitfall": "Gặp biểu thức $mx^2 + bx + c$ chứa tham số $m$ ở $x^2$ mà xét ngay $\\Delta < 0$ quên tách riêng trường hợp $m = 0$ (khi đó chưa phải tam thức bậc hai) làm sót nghiệm!"
+      },
+      "10-18": {
+            "tagline": "Bình phương hai vế khử căn — Đặt điều kiện hoặc thử lại nghiệm!",
+            "keyPoints": [
+                  "**1. Dạng $\\sqrt{ax^2 + bx + c} = \\sqrt{dx^2 + ex + f}$:** Bình phương hai vế được $ax^2 + bx + c = dx^2 + ex + f \\to$ giải PT bậc hai $\\to$ **thử lại nghiệm** vào PT đầu.",
+                  "**2. Dạng $\\sqrt{ax^2 + bx + c} = dx + e$:** Bình phương hai vế được $ax^2 + bx + c = (dx + e)^2$ kèm điều kiện $dx + e \\ge 0$ (hoặc giải xong thử lại trực tiếp vào PT gốc).",
+                  "**3. Bản chất phép biến đổi hệ quả:** Bình phương hai vế có thể làm xuất hiện **nghiệm ngoại lai**, nên thử lại nghiệm (hoặc kiểm tra $dx + e \\ge 0$) là bước sống còn.",
+                  "**4. Kỹ thuật đặt ẩn phụ:** Nếu PT chứa cả cụm $ax^2 + bx$ và $\\sqrt{ax^2 + bx + c}$, đặt $t = \\sqrt{ax^2 + bx + c}$ ($t \\ge 0$) đưa về PT bậc hai ẩn $t$."
+            ],
+            "mnemonic": "\"Căn bằng Căn: bình phương giải xong THỬ LẠI NGHIỆM – Căn bằng Nhị thức: khóa chặt vế phải KHÔNG ÂM ($dx + e \\ge 0$) rồi mới bình phương!\"",
+            "pitfall": "Giải $\\sqrt{ax^2 + bx + c} = dx + e$ chỉ đặt ĐK trong căn $\\ge 0$ mà quên $dx + e \\ge 0$ và không thử lại, dẫn đến kết luận thừa nghiệm làm vế phải âm!"
+      },
+      "10-19": {
+            "tagline": "Đảo vị trí, đổi một dấu: Đổi siêu tốc giữa VTPT và VTCP!",
+            "keyPoints": [
+                  "**1. Cặp đôi VTPT & VTCP:** VTCP $\\vec{u} \\ne \\vec{0}$ có giá song song/trùng $\\Delta$; VTPT $\\vec{n} \\ne \\vec{0}$ có giá vuông góc $\\Delta$. Đổi nhanh: $\\vec{n} = (a; b) \\leftrightarrow \\vec{u} = (-b; a)$.",
+                  "**2. Phương trình tham số:** Đường thẳng $\\Delta$ đi qua $M_0(x_0; y_0)$ và có VTCP $\\vec{u} = (u_1; u_2)$ có PTTS: $x = x_0 + u_1 t,\\; y = y_0 + u_2 t$ ($t \\in \\mathbb{R}$).",
+                  "**3. Phương trình tổng quát:** Đường thẳng $\\Delta$ đi qua $M_0(x_0; y_0)$ và có VTPT $\\vec{n} = (a; b)$ có PTTQ: $a(x - x_0) + b(y - y_0) = 0 \\Leftrightarrow ax + by + c = 0$.",
+                  "**4. Hệ số góc & Đoạn chắn:** Hệ số góc $k = \\frac{u_2}{u_1}$ ($u_1 \\ne 0$): $y - y_0 = k(x - x_0)$. Qua $A(a;0), B(0;b)$ ($ab \\ne 0$) có PT đoạn chắn $\\frac{x}{a} + \\frac{y}{b} = 1$."
+            ],
+            "mnemonic": "\"THAM SỐ đi với CHỈ PHƯƠNG $\\vec{u}$ – TỔNG QUÁT đi với PHÁP TUYẾN $\\vec{n}$ – Đổi qua lại $\\vec{n} \\leftrightarrow \\vec{u}$ chỉ cần LẬT ĐÔI, ĐỔI DẤU MỘT SỐ!\"",
+            "pitfall": "Tính $\\overrightarrow{AB} = (u_1; u_2)$ là VTCP nhưng lại lắp nhầm thẳng vào PTTQ $u_1(x - x_A) + u_2(y - y_A) = 0$ quên đổi sang VTPT $(-u_2; u_1)$!"
+      },
+      "10-20": {
+            "tagline": "Góc hai đường thẳng luôn nhọn hoặc vuông — Tử số nhớ trị tuyệt đối!",
+            "keyPoints": [
+                  "**1. Vị trí tương đối:** Giải hệ gồm $\\Delta_1: a_1x + b_1y + c_1 = 0$ và $\\Delta_2: a_2x + b_2y + c_2 = 0$: $1$ nghiệm $\\Leftrightarrow$ cắt nhau; vô nghiệm $\\Leftrightarrow$ song song; vô số nghiệm $\\Leftrightarrow$ trùng nhau.",
+                  "**2. Xét tỉ số nhanh ($a_2 b_2 c_2 \\ne 0$):** Cắt $\\Leftrightarrow \\frac{a_1}{a_2} \\ne \\frac{b_1}{b_2}$; Song song $\\Leftrightarrow \\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\ne \\frac{c_1}{c_2}$; Trùng $\\Leftrightarrow \\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$.",
+                  "**3. Góc giữa hai đường thẳng $\\varphi \\in [0^\\circ; 90^\\circ]$:** $\\cos(\\Delta_1, \\Delta_2) = \\frac{|a_1 a_2 + b_1 b_2|}{\\sqrt{a_1^2 + b_1^2}\\sqrt{a_2^2 + b_2^2}}$. Vuông góc $\\Delta_1 \\perp \\Delta_2 \\Leftrightarrow a_1 a_2 + b_1 b_2 = 0$.",
+                  "**4. Khoảng cách từ $M_0(x_0; y_0)$ đến $\\Delta$:** Với $\\Delta: ax + by + c = 0$ thì $d(M_0, \\Delta) = \\frac{|ax_0 + by_0 + c|}{\\sqrt{a^2 + b^2}}$."
+            ],
+            "mnemonic": "\"Góc hai đường thẳng $\\le 90^\\circ$ nên tử số $\\cos$ PHẢI CÓ TRỊ TUYỆT ĐỐI! Tính khoảng cách nhớ chuyển vế đưa $\\Delta$ về dạng $ax + by + c = 0$ trước khi thay điểm!\"",
+            "pitfall": "Quên dấu trị tuyệt đối trên tử công thức $\\cos(\\Delta_1, \\Delta_2)$ ra góc tù, hoặc lập $\\Delta' \\parallel \\Delta: ax + by + m = 0$ mà quên kiểm tra $m \\ne c$ để loại trùng nhau!"
+      },
+      "10-21": {
+            "tagline": "Tìm đúng tâm $I$ và bán kính $R$ là nắm trọn đường tròn!",
+            "keyPoints": [
+                  "**1. Phương trình chính tắc:** Đường tròn $(C)$ tâm $I(a; b)$, bán kính $R > 0$ có phương trình: $(x - a)^2 + (y - b)^2 = R^2$.",
+                  "**2. Dạng khai triển:** $x^2 + y^2 - 2ax - 2by + c = 0$ là PT đường tròn $\\Leftrightarrow a^2 + b^2 - c > 0$; khi đó tâm $I(a; b)$ và bán kính $R = \\sqrt{a^2 + b^2 - c}$.",
+                  "**3. Tiếp tuyến tại điểm $M_0(x_0; y_0) \\in (C)$:** Nhận $\\overrightarrow{IM_0} = (x_0 - a; y_0 - b)$ làm VTPT, có PT: $(x_0 - a)(x - a) + (y_0 - b)(y - b) = R^2$.",
+                  "**4. Điều kiện tiếp xúc tổng quát:** Đường thẳng $\\Delta$ là tiếp tuyến của đường tròn $(C)$ tâm $I$, bán kính $R$ khi và chỉ khi $d(I, \\Delta) = R$."
+            ],
+            "mnemonic": "\"Đọc tâm từ dạng khai triển: lấy hệ số $x, y$ CHIA CHO $-2$ ra $(a; b)$ – Thử ngay $a^2 + b^2 - c > 0$ – Tiếp tuyến chưa biết tiếp điểm cứ giải $d(I, \\Delta) = R$!\"",
+            "pitfall": "Gặp $2x^2 + 2y^2 - 4x + 8y - 2 = 0$ quên chia hai vế cho $2$ để đưa hệ số của $x^2, y^2$ về $1$ trước khi chia hệ số $x, y$ cho $-2$, dẫn đến sai hoàn toàn tâm $I$ và $R$!"
+      },
+      "10-22": {
+            "tagline": "Elip trừ, Hypebol cộng, Parabol nhớ tiêu điểm $F(p/2; 0)$!",
+            "keyPoints": [
+                  "**1. Elip $(E): \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b > 0$):** $MF_1 + MF_2 = 2a$; hệ thức $c^2 = a^2 - b^2$; tiêu điểm $F_1(-c;0), F_2(c;0)$; trục lớn $2a$, trục nhỏ $2b$, tiêu cự $2c$.",
+                  "**2. Hypebol $(H): \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ ($a, b > 0$):** $|MF_1 - MF_2| = 2a$; hệ thức $c^2 = a^2 + b^2$; tiêu điểm $F_1(-c;0), F_2(c;0)$; trục thực $2a$, trục ảo $2b$, tiêu cự $2c$.",
+                  "**3. Parabol $(P): y^2 = 2px$ ($p > 0$):** Tập điểm $M$ cách đều tiêu điểm $F\\left(\\frac{p}{2}; 0\\right)$ và đường chuẩn $\\Delta: x = -\\frac{p}{2}$ ($MF = d(M, \\Delta) = x_M + \\frac{p}{2}$).",
+                  "**4. Chuẩn hóa PT chính tắc:** Vế phải của Elip và Hypebol bắt buộc bằng $1$ (nếu dạng $mx^2 + ny^2 = k$ phải chia hai vế cho $k$ trước khi đọc $a^2, b^2$)."
+            ],
+            "mnemonic": "\"PT dấu CỘNG (Elip) thì $c^2 = a^2 - b^2$ (TRỪ); PT dấu TRỪ (Hypebol) thì $c^2 = a^2 + b^2$ (CỘNG); Parabol $y^2 = 2px$ lấy hệ số của $x$ CHIA $4$ ra ngay $\\frac{p}{2}$!\"",
+            "pitfall": "Đề cho tiêu cự bằng $6$, độ dài trục lớn bằng $10$ lại gán nhầm $c = 6, a = 10$ (đúng phải là $2c = 6 \\Rightarrow c = 3$ và $2a = 10 \\Rightarrow a = 5$!); hoặc ở $y^2 = 8x$ tưởng nhầm $p = 8$."
+      },
+      "10-23": {
+            "tagline": "Xong việc bằng nhiều hướng: CỘNG — Nối tiếp từng bước: NHÂN!",
+            "keyPoints": [
+                  "**1. Quy tắc cộng (Chia phương án):** Công việc hoàn thành bởi một trong các phương án rời nhau $A$ ($m$ cách) **hoặc** $B$ ($n$ cách) thì có $m + n$ cách.",
+                  "**2. Quy tắc nhân (Chia công đoạn):** Công việc phải hoàn thành liên tiếp qua bước $A$ ($m$ cách) **và** bước $B$ ($n$ cách) thì có $m \\cdot n$ cách.",
+                  "**3. Sơ đồ hình cây:** Vẽ nhánh liệt kê trực quan từng bước chọn, cực kỳ hiệu quả khi số cách chọn bước sau phụ thuộc kết quả bước trước.",
+                  "**4. Nguyên tắc đếm phần bù:** Khi đếm trực tiếp vướng quá nhiều trường hợp (như \"có ít nhất một...\"), hãy lấy **Tổng số cách trừ đi số cách không thỏa mãn**."
+            ],
+            "mnemonic": "\"Chọn 1 hướng đã XONG VIỆC (Hoặc) $\\to$ CỘNG; Phải đi ĐỦ CÁC BƯỚC mới xong (Và) $\\to$ NHÂN; Lập số có điều kiện $\\to$ ưu tiên CHỌN VỊ TRÍ KHÓ TRƯỚC!\"",
+            "pitfall": "Lập số tự nhiên chẵn có các chữ số đôi một khác nhau chứa tập có số $0$: nếu không tách riêng $2$ trường hợp (tận cùng bằng $0$ và tận cùng $\\ne 0$) sẽ đếm sai chữ số đầu $a_1 \\ne 0$!"
+      },
+      "10-24": {
+            "tagline": "Chọn tập con dùng Tổ hợp — Chọn rồi xếp chỗ dùng Chỉnh hợp!",
+            "keyPoints": [
+                  "**1. Hoán vị $P_n$:** Xếp thứ tự **tất cả** $n$ phần tử ($n \\ge 1$) vào $n$ vị trí: $P_n = n! = n(n-1)\\dots 2\\cdot 1$ (quy ước $0! = 1$).",
+                  "**2. Chỉnh hợp $A_n^k$:** Lấy $k$ phần tử từ $n$ phần tử ($1 \\le k \\le n$) và **sắp xếp có thứ tự** (phân chức vụ, vị trí): $A_n^k = \\frac{n!}{(n-k)!}$ (bấm máy `nPr`).",
+                  "**3. Tổ hợp $C_n^k$:** Lấy tập con $k$ phần tử từ $n$ phần tử ($0 \\le k \\le n$) **không phân biệt thứ tự**: $C_n^k = \\frac{n!}{k!(n-k)!} = \\frac{A_n^k}{k!}$ (bấm máy `nCr`).",
+                  "**4. Hai tính chất cốt lõi:** Đối xứng $C_n^k = C_n^{n-k}$ và công thức Pascal $C_{n-1}^{k-1} + C_{n-1}^k = C_n^k$."
+            ],
+            "mnemonic": "\"Thử ĐỔI CHỖ hai phần tử vừa chọn: nếu sinh ra KẾT QUẢ MỚI (xếp ghế, trao giải Nhất–Nhì) $\\to$ dùng $A_n^k$; nếu VẪN NHƯ CŨ (cử nhóm trực nhật, chọn đỉnh tam giác) $\\to$ dùng $C_n^k$!\"",
+            "pitfall": "Dùng nhầm $A_n^k$ thay cho $C_n^k$ trong bài toán chọn nhóm đồng vai trò làm kết quả gấp $k!$ lần, hoặc giải PT tổ hợp quên điều kiện $n, k \\in \\mathbb{N}$ và $k \\le n$!"
+      },
+      "10-25": {
+            "tagline": "Mũ $a$ giảm, mũ $b$ tăng — Hệ số lấy thẳng Tam giác Pascal!",
+            "keyPoints": [
+                  "**1. Khai triển bậc 4 chuẩn KNTT:** $(a + b)^4 = C_4^0 a^4 + C_4^1 a^3 b + C_4^2 a^2 b^2 + C_4^3 a b^3 + C_4^4 b^4 = a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4$.",
+                  "**2. Khai triển bậc 5 chuẩn KNTT:** $(a + b)^5 = C_5^0 a^5 + C_5^1 a^4 b + C_5^2 a^3 b^2 + C_5^3 a^2 b^3 + C_5^4 a b^4 + C_5^5 b^5 = a^5 + 5a^4b + 10a^3b^2 + 10a^2b^3 + 5ab^4 + b^5$.",
+                  "**3. Quy luật số mũ & Số hạng tổng quát:** Bậc $n$ có $n + 1$ số hạng; mũ $a$ giảm $n \\to 0$, mũ $b$ tăng $0 \\to n$ (tổng hai mũ luôn bằng $n$); số hạng thứ $k+1$ là $T_{k+1} = C_n^k a^{n-k} b^k$.",
+                  "**4. Tam giác Pascal & Tổng tổ hợp:** Dòng 4: `1 – 4 – 6 – 4 – 1`; Dòng 5: `1 – 5 – 10 – 10 – 5 – 1`. Thay $a = b = 1$ suy ra $C_n^0 + C_n^1 + \\dots + C_n^n = 2^n$."
+            ],
+            "mnemonic": "\"Bậc $4$: Một – Bốn – Sáu – Bốn – Một; Bậc $5$: Một – Năm – Mười – Mười – Năm – Một! Gặp hiệu $(a - b)^n$ thì dấu đan xen $+, -, +, -, \\dots$ từ đầu tới cuối!\"",
+            "pitfall": "Đề hỏi **hệ số** của $x^3$ lại trả lời cả biến (VD ghi $40x^3$ thay vì $40$!), hoặc khai triển $(2x - 3)^5$ quên đóng ngoặc lũy thừa cả phần số $(2x)^{5-k}(-3)^k$."
+      },
+      "10-26": {
+            "tagline": "Kết quả đồng khả năng: Xác suất bằng Thuận lợi chia Không gian mẫu!",
+            "keyPoints": [
+                  "**1. Không gian mẫu $\\Omega$ & Biến cố:** Tập hợp tất cả kết quả có thể của phép thử ngẫu nhiên là $\\Omega$; mỗi biến cố $A$ là một tập con của $\\Omega$ ($A \\subset \\Omega$).",
+                  "**2. Biến cố đặc biệt & Biến cố đối:** Không thể $\\varnothing$ ($P(\\varnothing) = 0$); chắc chắn $\\Omega$ ($P(\\Omega) = 1$); biến cố đối $\\overline{A} = \\Omega \\setminus A$ xảy ra khi và chỉ khi $A$ không xảy ra.",
+                  "**3. Định nghĩa cổ điển của xác suất:** Khi mọi kết quả trong $\\Omega$ **đồng khả năng**, $P(A) = \\frac{n(A)}{n(\\Omega)}$, luôn thỏa mãn $0 \\le P(A) \\le 1$.",
+                  "**4. Quy tắc xác suất biến cố đối:** $P(\\overline{A}) = 1 - P(A) \\Leftrightarrow P(A) = 1 - \\frac{n(\\overline{A})}{n(\\Omega)}$."
+            ],
+            "mnemonic": "\"Chốt $n(\\Omega)$ chuẩn chỉnh trước – Đếm $n(A)$ cùng quy chuẩn với $\\Omega$ (cùng $C$ hoặc cùng $A$) – Tính xong liếc ngay xem có nằm gọn trong $[0; 1]$ không!\"",
+            "pitfall": "Đếm $n(\\Omega)$ theo không thứ tự ($C_n^k$) nhưng đếm $n(A)$ lại theo có thứ tự ($A_n^k$) làm lệch bản chất không gian mẫu, hoặc phủ định sai \"tất cả đều trắng\" thành \"tất cả đều đen\"!"
+      },
+      "10-27": {
+            "tagline": "Ít nhánh vẽ Cây & kẻ Bảng — Gặp 'ít nhất một' gọi ngay Biến cố đối!",
+            "keyPoints": [
+                  "**1. Sơ đồ hình cây:** Dành cho phép thử gồm $2$–$3$ bước liên tiếp ít nhánh (tung đồng xu $3$ lần có $n(\\Omega) = 2^3 = 8$ nhánh) giúp liệt kê trực quan không bỏ sót.",
+                  "**2. Bảng ô vuông $2$ chiều:** Dành cho phép thử gồm $2$ thành phần độc lập (gieo $2$ con xúc xắc cân đối: kẻ bảng $6 \\times 6$ có $n(\\Omega) = 36$ ô đồng khả năng).",
+                  "**3. Tuyệt chiêu Biến cố đối $\\overline{A}$:** Gặp từ khóa **\"ít nhất một\"**, **\"không cùng màu\"** $\\to$ gọi $\\overline{A}$ (\"không có...\", \"cùng màu\") rồi tính $P(A) = 1 - \\frac{n(\\overline{A})}{n(\\Omega)}$.",
+                  "**4. Kết hợp Tổ hợp cho mẫu lớn:** Bài toán rút thẻ, lấy bi, chọn đoàn dùng $C_n^k$ kết hợp quy tắc cộng (chia trường hợp rời nhau) và quy tắc nhân (chọn đủ các loại)."
+            ],
+            "mnemonic": "\"Hai xúc xắc kẻ BẢNG $36$ ô – Tung đồng xu vẽ CÂY rẽ nhánh – Gặp chữ 'ÍT NHẤT MỘT' lập tức lấy $1$ trừ đi 'KHÔNG CÓ ANH NÀO'!\"",
+            "pitfall": "Gieo $2$ con xúc xắc gộp nhầm $(1; 2)$ với $(2; 1)$ thành $1$ kết quả nên chia cho $21$ (SAI! Phải phân biệt xúc xắc 1 và xúc xắc 2 nên $n(\\Omega) = 6 \\cdot 6 = 36$ đồng khả năng!)."
+      },
+      "11-01": {
+            "tagline": "Làm chủ đường tròn lượng giác — Đọc dấu & góc liên kết trong 3 giây!",
+            "keyPoints": [
+                  "**1. Đổi độ & radian:** $\\alpha^\\circ = \\frac{\\pi\\alpha}{180}\\text{ rad}$, $a\\text{ rad} = \\left(\\frac{180a}{\\pi}\\right)^\\circ$; độ dài cung tròn $l = R\\alpha$ ($\\alpha$ tính bằng $\\text{rad}$).",
+                  "**2. Đường tròn lượng giác:** Điểm biểu diễn $M(x_0; y_0)$ ứng với góc $\\alpha$ có $\\cos\\alpha = x_0$, $\\sin\\alpha = y_0$, $\\tan\\alpha = \\frac{\\sin\\alpha}{\\cos\\alpha}$, $\\cot\\alpha = \\frac{\\cos\\alpha}{\\sin\\alpha}$.",
+                  "**3. Hệ thức cơ bản:** $\\sin^2\\alpha + \\cos^2\\alpha = 1$; $1 + \\tan^2\\alpha = \\frac{1}{\\cos^2\\alpha}$; $1 + \\cot^2\\alpha = \\frac{1}{\\sin^2\\alpha}$; $\\tan\\alpha \\cdot \\cot\\alpha = 1$.",
+                  "**4. Góc liên kết:** Đối $(-\\alpha)$ giữ $\\cos$; bù $(\\pi-\\alpha)$ giữ $\\sin$; phụ $\\left(\\frac{\\pi}{2}-\\alpha\\right)$ đổi chéo $\\sin\\leftrightarrow\\cos$; hơn kém $\\pi$ giữ $\\tan, \\cot$."
+            ],
+            "mnemonic": "Dấu 4 góc phần tư: \"Nhất cả – Nhì sin – Tam tan – Tứ cos\" (chỉ các giá trị mang dấu $+$). Góc liên kết: \"Cos đối – Sin bù – Phụ chéo – Khác pi tan (và cot)!\"",
+            "pitfall": "Khi khai căn $\\cos\\alpha = \\pm\\sqrt{1-\\sin^2\\alpha}$ quên xét góc $\\alpha$ thuộc góc phần tư nào để chọn dấu $\\pm$; hoặc bấm Casio quên đổi chế độ Deg (D) sang Rad (R) khi tính $l = R\\alpha$."
+      },
+      "11-02": {
+            "tagline": "Trọn bộ biến đổi lượng giác — Thuộc thơ là thuộc sạch công thức!",
+            "keyPoints": [
+                  "**1. Công thức cộng:** $\\cos(a \\mp b) = \\cos a\\cos b \\pm \\sin a\\sin b$; $\\sin(a \\pm b) = \\sin a\\cos b \\pm \\cos a\\sin b$; $\\tan(a \\pm b) = \\frac{\\tan a \\pm \\tan b}{1 \\mp \\tan a\\tan b}$.",
+                  "**2. Nhân đôi & Hạ bậc:** $\\sin 2a = 2\\sin a\\cos a$; $\\cos 2a = 2\\cos^2 a - 1 = 1 - 2\\sin^2 a$; hạ bậc $\\cos^2 a = \\frac{1+\\cos 2a}{2}$, $\\sin^2 a = \\frac{1-\\cos 2a}{2}$.",
+                  "**3. Tích thành tổng:** $\\cos a\\cos b = \\frac{1}{2}[\\cos(a-b)+\\cos(a+b)]$; $\\sin a\\sin b = \\frac{1}{2}[\\cos(a-b)-\\cos(a+b)]$; $\\sin a\\cos b = \\frac{1}{2}[\\sin(a-b)+\\sin(a+b)]$.",
+                  "**4. Tổng thành tích:** $\\cos u + \\cos v = 2\\cos\\frac{u+v}{2}\\cos\\frac{u-v}{2}$; $\\cos u - \\cos v = -2\\sin\\frac{u+v}{2}\\sin\\frac{u-v}{2}$; $\\sin u \\pm \\sin v = 2\\sin\\frac{u\\pm v}{2}\\cos\\frac{u\\mp v}{2}$."
+            ],
+            "mnemonic": "\"Cos thì cos cos sin sin (dấu trừ) / Sin thì sin cos cos sin (dấu cùng)\". Tổng thành tích: \"Cos cộng cos bằng hai cos cos / Cos trừ cos bằng trừ hai sin sin / Sin cộng sin bằng hai sin cos / Sin trừ sin bằng hai cos sin!\"",
+            "pitfall": "Quên dấu trừ đằng trước ở $\\cos u - \\cos v = -2\\sin\\frac{u+v}{2}\\sin\\frac{u-v}{2}$ và nhầm dấu giữa tử với mẫu trong $\\tan(a+b) = \\frac{\\tan a + \\tan b}{1 - \\tan a\\tan b}$."
+      },
+      "11-03": {
+            "tagline": "Bốn hàm số lượng giác — Nắm chắc tập xác định, tập giá trị & chu kì!",
+            "keyPoints": [
+                  "**1. Hàm $y=\\sin x$ & $y=\\cos x$:** Cùng có TXĐ $D = \\mathbb{R}$, tập giá trị $[-1; 1]$ ($-1 \\le \\sin x, \\cos x \\le 1$) và tuần hoàn chu kì $T = 2\\pi$.",
+                  "**2. Hàm $y=\\tan x$:** TXĐ $D = \\mathbb{R}\\setminus\\left\\{\\frac{\\pi}{2}+k\\pi \\mid k\\in\\mathbb{Z}\\right\\}$, TGT $\\mathbb{R}$, chu kì $T = \\pi$, đồng biến trên mỗi khoảng $\\left(-\\frac{\\pi}{2}+k\\pi; \\frac{\\pi}{2}+k\\pi\\right)$.",
+                  "**3. Hàm $y=\\cot x$:** TXĐ $D = \\mathbb{R}\\setminus\\{k\\pi \\mid k\\in\\mathbb{Z}\\}$, TGT $\\mathbb{R}$, chu kì $T = \\pi$, nghịch biến trên mỗi khoảng $(k\\pi; \\pi+k\\pi)$.",
+                  "**4. Tính chẵn lẻ & Hàm hợp:** Chỉ $y=\\cos x$ chẵn (đối xứng qua $Oy$), còn $\\sin x, \\tan x, \\cot x$ đều lẻ (đối xứng qua $O$). Chu kì của $\\sin(ax+b)$ là $\\frac{2\\pi}{|a|}$, của $\\tan(ax+b)$ là $\\frac{\\pi}{|a|}$."
+            ],
+            "mnemonic": "\"Một mình anh Cos hàm chẵn (đối xứng trục tung $Oy$), ba nàng Sin – Tan – Cot đều lẻ (đối xứng gốc $O$); Sin – Cos quay đủ vòng $T=2\\pi$, Tan – Cot nửa vòng $T=\\pi$ đã lặp!\"",
+            "pitfall": "Kết luận sai \"$y=\\tan x$ đồng biến trên toàn tập xác định $D$\" (chỉ đồng biến trên từng khoảng xác định!) và quên kiểm tra tính đối xứng của TXĐ trước khi xét chẵn lẻ."
+      },
+      "11-04": {
+            "tagline": "Phương trình lượng giác cơ bản — Đúng họ nghiệm, chuẩn đuôi chu kì!",
+            "keyPoints": [
+                  "**1. Phương trình $\\sin x = m$ ($|m|\\le 1$):** $\\sin x = \\sin\\alpha \\Leftrightarrow x = \\alpha + k2\\pi$ hoặc $x = \\pi - \\alpha + k2\\pi$ ($k\\in\\mathbb{Z}$); khi $|m| > 1$ thì vô nghiệm.",
+                  "**2. Phương trình $\\cos x = m$ ($|m|\\le 1$):** $\\cos x = \\cos\\alpha \\Leftrightarrow x = \\pm\\alpha + k2\\pi$ ($k\\in\\mathbb{Z}$); khi $|m| > 1$ thì vô nghiệm.",
+                  "**3. Phương trình $\\tan x = m$ & $\\cot x = m$:** Có nghiệm với mọi $m\\in\\mathbb{R}$: $\\tan x = \\tan\\alpha \\Leftrightarrow x = \\alpha + k\\pi$; $\\cot x = \\cot\\alpha \\Leftrightarrow x = \\alpha + k\\pi$ ($k\\in\\mathbb{Z}$).",
+                  "**4. Trường hợp đặc biệt ($0, \\pm 1$):** $\\sin x = 0 \\Leftrightarrow x = k\\pi$; $\\cos x = 0 \\Leftrightarrow x = \\frac{\\pi}{2}+k\\pi$; $\\sin x = \\pm 1 \\Leftrightarrow x = \\pm\\frac{\\pi}{2}+k2\\pi$; $\\cos x = 1 \\Leftrightarrow x = k2\\pi$; $\\cos x = -1 \\Leftrightarrow x = \\pi+k2\\pi$."
+            ],
+            "mnemonic": "\"Sin bù ($\\alpha$ và $\\pi-\\alpha$) – Cos đối ($\\pm\\alpha$) đuôi $k2\\pi$; Tan – Cot một họ đuôi $k\\pi$; đặc biệt bằng $0$ đuôi $k\\pi$, bằng $\\pm 1$ đuôi $k2\\pi$!\"",
+            "pitfall": "Bẫy kinh điển số 1: Trộn độ với radian trong cùng một nghiệm (viết $x = 30^\\circ + k2\\pi$ mất sạch điểm!). Bẫy số 2: Nhầm $\\sin x = 1 \\Leftrightarrow x = \\frac{\\pi}{2}+k\\pi$ (phải là $+k2\\pi$)."
+      },
+      "11-05": {
+            "tagline": "Dãy số $(u_n)$ — Xét tính đơn điệu và chặn trên, chặn dưới chuẩn xác!",
+            "keyPoints": [
+                  "**1. Ba cách cho dãy số:** Liệt kê các số hạng; công thức số hạng tổng quát $u_n = f(n)$ ($n\\in\\mathbb{N}^*$); hoặc hệ thức truy hồi (cho $u_1$ và quy tắc tính $u_{n+1}$ theo $u_n$).",
+                  "**2. Dãy tăng & Dãy giảm:** $(u_n)$ tăng khi $u_{n+1} > u_n$ ($\\forall n\\in\\mathbb{N}^*$), tức $u_{n+1} - u_n > 0$; $(u_n)$ giảm khi $u_{n+1} < u_n$ ($\\forall n\\in\\mathbb{N}^*$), tức $u_{n+1} - u_n < 0$.",
+                  "**3. Bị chặn trên & Bị chặn dưới:** Bị chặn trên nếu $\\exists M: u_n \\le M$ ($\\forall n\\in\\mathbb{N}^*$); bị chặn dưới nếu $\\exists m: u_n \\ge m$ ($\\forall n\\in\\mathbb{N}^*$).",
+                  "**4. Dãy số bị chặn:** $(u_n)$ bị chặn khi và chỉ khi vừa bị chặn trên vừa bị chặn dưới, tức $\\exists m, M$ sao cho $m \\le u_n \\le M, \\forall n\\in\\mathbb{N}^*$."
+            ],
+            "mnemonic": "\"Xét tăng giảm: Lấy sau trừ trước ($u_{n+1}-u_n$), dương thì tăng – âm thì giảm. Bị chặn đủ đôi đường: Vừa có trần $M$ ở trên, vừa có sàn $m$ ở dưới!\"",
+            "pitfall": "Xét tỉ số $\\frac{u_{n+1}}{u_n} > 1$ kết luận dãy tăng khi chưa chứng minh $u_n > 0$ ($\\forall n\\in\\mathbb{N}^*$); hoặc nhầm dãy chỉ bị chặn dưới (như $u_n = n^2 \\ge 1$) là \"dãy bị chặn\"."
+      },
+      "11-06": {
+            "tagline": "Cấp số cộng — Bước nhảy không đổi $d$ và quy tắc ghép cặp Gauss!",
+            "keyPoints": [
+                  "**1. Định nghĩa:** $(u_n)$ là cấp số cộng (CSC) khi $u_{n+1} = u_n + d$ ($\\forall n\\in\\mathbb{N}^*$), với hằng số $d = u_{n+1} - u_n$ là công sai.",
+                  "**2. Số hạng tổng quát:** $u_n = u_1 + (n - 1)d$ với $n \\ge 2$ (mở rộng: $u_n = u_k + (n - k)d \\Rightarrow d = \\frac{u_n - u_k}{n - k}$).",
+                  "**3. Tính chất trung bình cộng:** Ba số hạng liên tiếp luôn thỏa mãn $u_k = \\frac{u_{k-1} + u_{k+1}}{2}$ hay $2u_k = u_{k-1} + u_{k+1}$ ($\\forall k \\ge 2$).",
+                  "**4. Tổng $n$ số hạng đầu:** $S_n = \\frac{n(u_1 + u_n)}{2} = \\frac{n[2u_1 + (n - 1)d]}{2}$."
+            ],
+            "mnemonic": "\"Từ tầng $1$ lên tầng $n$ bước $(n-1)$ bậc $d$: $u_n = u_1+(n-1)d$. Tính tổng Gauss: Lấy (Số đầu + Số cuối) nhân Số số hạng rồi chia đôi!\"",
+            "pitfall": "Viết nhầm $u_n = u_1 + nd$ (thừa $1$ công sai $d$!) và quên hệ số $2$ trước $u_1$ trong công thức tổng $S_n = \\frac{n[2u_1+(n-1)d]}{2}$."
+      },
+      "11-07": {
+            "tagline": "Cấp số nhân — Sức mạnh nhân bội $q$ và bẫy công bội $q = 1$!",
+            "keyPoints": [
+                  "**1. Định nghĩa:** $(u_n)$ là cấp số nhân (CSN) khi $u_{n+1} = u_n \\cdot q$ ($\\forall n\\in\\mathbb{N}^*$), với hằng số $q$ không đổi gọi là công bội.",
+                  "**2. Số hạng tổng quát:** $u_n = u_1 \\cdot q^{n-1}$ với $n \\ge 2$ (liên hệ hai số hạng bất kì: $u_n = u_k \\cdot q^{n-k}$).",
+                  "**3. Tính chất trung bình nhân:** Bình phương mỗi số hạng (trừ $u_1$) bằng tích hai số hạng kề nó: $u_k^2 = u_{k-1} \\cdot u_{k+1}$ ($\\forall k \\ge 2$).",
+                  "**4. Tổng $n$ số hạng đầu:** Khi $q \\neq 1$ thì $S_n = \\frac{u_1(1 - q^n)}{1 - q}$; đặc biệt khi $q = 1$ thì $S_n = n \\cdot u_1$."
+            ],
+            "mnemonic": "\"Số hạng thứ $n$ mũ giảm một ($q^{n-1}$), còn tổng $n$ số hạng mũ giữ nguyên ($1-q^n$)! Ở giữa bình phương bằng hai bên nhân lại!\"",
+            "pitfall": "Nhầm mũ $q^{n-1}$ vào công thức tổng $S_n$, quên xét riêng $q = 1$ trước khi chia cho $(1-q)$, và khai căn $u_k = \\pm\\sqrt{u_{k-1}u_{k+1}}$ bỏ sót trường hợp dấu âm!"
+      },
+      "11-08": {
+            "tagline": "Mẫu số liệu ghép nhóm — Đọc chuẩn nửa khoảng và hiệu chỉnh rời rạc!",
+            "keyPoints": [
+                  "**1. Nửa khoảng $[a_i; a_{i+1})$:** Gồm các giá trị $x$ thỏa mãn $a_i \\le x < a_{i+1}$ (tính mút trái, không tính mút phải; nhóm cuối có thể đóng $[a_k; a_{k+1}]$).",
+                  "**2. Độ dài nhóm & Cỡ mẫu:** Độ dài nhóm $[a_i; a_{i+1})$ là $d_i = a_{i+1} - a_i$; cỡ mẫu $n = n_1 + n_2 + \\dots + n_k$ là tổng tất cả các tần số.",
+                  "**3. Giá trị đại diện $x_i$:** Là trung điểm của hai đầu mút nhóm: $x_i = \\frac{a_i + a_{i+1}}{2}$, đại diện cho các số liệu trong nhóm khi tính trung bình.",
+                  "**4. Hiệu chỉnh nhóm rời rạc:** Dữ liệu nguyên chia nhóm dạng $k_1 - k_2, (k_2+1) - k_3$ phải hiệu chỉnh thành nửa khoảng liên tục $[k_1 - 0{,}5;\\, k_2 + 0{,}5)$."
+            ],
+            "mnemonic": "\"Đầu đóng – Đuôi mở $[a; b)$, đại diện lấy trung điểm cộng đôi chia hai; gặp số nguyên rời rạc nhớ lùi $0{,}5$ đầu, tiến $0{,}5$ đuôi!\"",
+            "pitfall": "Đếm nhầm số liệu bằng đúng đầu mút $a_{i+1}$ vào nhóm $[a_i; a_{i+1})$ thay vì $[a_{i+1}; a_{i+2})$, hoặc quên hiệu chỉnh $\\mp 0{,}5$ cho dữ liệu nguyên khiến tính sai $M_e, Q_k, M_o$."
+      },
+      "11-09": {
+            "tagline": "Xu thế trung tâm ghép nhóm — Một khung công thức cân trọn $M_e, Q_k$!",
+            "keyPoints": [
+                  "**1. Số trung bình $\\bar{x}$:** Với giá trị đại diện $x_i = \\frac{a_i+a_{i+1}}{2}$ của mỗi nhóm, $\\bar{x} = \\frac{n_1 x_1 + n_2 x_2 + \\dots + n_k x_k}{n}$.",
+                  "**2. Trung vị $M_e$ ($= Q_2$):** Nhóm $[u_m; u_{m+1})$ đầu tiên có tần số tích lũy $\\ge \\frac{n}{2}$ cho $M_e = u_m + \\frac{\\frac{n}{2} - C}{n_m}(u_{m+1} - u_m)$ ($C$: tần số tích lũy trước nhóm $m$).",
+                  "**3. Tứ phân vị $Q_1, Q_2, Q_3$:** Với $k\\in\\{1;2;3\\}$, nhóm $[u_m; u_{m+1})$ đầu tiên có tần số tích lũy $\\ge \\frac{kn}{4}$ cho $Q_k = u_m + \\frac{\\frac{kn}{4} - C}{n_m}(u_{m+1} - u_m)$.",
+                  "**4. Mốt $M_o$:** Tại nhóm $[u_m; u_{m+1})$ có tần số lớn nhất $n_m$: $M_o = u_m + \\frac{n_m - n_{m-1}}{(n_m - n_{m-1}) + (n_m - n_{m+1})}(u_{m+1} - u_m)$ (nếu $m=1$ lấy $n_0=0$)."
+            ],
+            "mnemonic": "Khung vàng $Q_k$: \"Đầu nhóm $u_m$ + (Mốc $\\frac{kn}{4}$ trừ tích lũy trước $C$) chia tần số nhóm $n_m$, nhân độ dài nhóm!\" Mốt: \"Hiệu trước chia tổng hai hiệu kề, nhân độ dài nhóm!\"",
+            "pitfall": "Thay nhầm $C$ bằng tần số tích lũy của chính nhóm chứa $Q_k$ thay vì nhóm liền trước $m - 1$ (nếu nhóm chứa $Q_k$ là nhóm 1 thì phải lấy $C = 0$!)."
+      },
+      "11-10": {
+            "tagline": "Nhập môn Hình không gian — Tìm giao tuyến & giao điểm chuẩn bài bản!",
+            "keyPoints": [
+                  "**1. Ba cách xác định mặt phẳng:** Qua $3$ điểm không thẳng hàng; qua $1$ đường thẳng và $1$ điểm không thuộc nó; qua $2$ đường thẳng cắt nhau.",
+                  "**2. Tìm giao tuyến $(P) \\cap (Q)$:** Tìm $2$ điểm chung phân biệt $A, B$ cùng thuộc hai mặt phẳng (nhờ 2 đường đồng phẳng cắt nhau), suy ra $(P)\\cap(Q) = AB$.",
+                  "**3. Tìm giao điểm $I = d \\cap (P)$:** Chọn mặt phẳng phụ $(Q) \\supset d$, tìm giao tuyến $\\Delta = (P)\\cap(Q)$, rồi cho $I = d \\cap \\Delta$ ngay trong $(Q)$.",
+                  "**4. Hình chóp & Tứ diện:** Hình chóp $S.A_1A_2\\dots A_n$ có đáy là đa giác, mặt bên là các tam giác chung đỉnh $S$; tứ diện có $4$ đỉnh, $6$ cạnh, $4$ mặt tam giác."
+            ],
+            "mnemonic": "\"Giao tuyến hai mặt: Săn 2 điểm chung. Giao điểm đường – mặt: Nhốt đường vào mặt phụ $\\to$ Tìm giao tuyến $\\to$ Cho cắt giao tuyến!\"",
+            "pitfall": "Ngộ nhận hai đường nhìn cắt nhau trên giấy là cắt nhau thật — chỉ được lấy giao điểm hai đường khi đã chỉ rõ chúng đồng phẳng! Nhớ vẽ nét đứt cho cạnh khuất."
+      },
+      "11-11": {
+            "tagline": "Hai đường thẳng song song — Phân biệt rạch ròi với chéo nhau!",
+            "keyPoints": [
+                  "**1. Vị trí tương đối của $a, b$:** Đồng phẳng gồm cắt nhau ($1$ điểm chung), song song ($0$ điểm chung), trùng nhau; Không đồng phẳng là **chéo nhau** ($0$ điểm chung).",
+                  "**2. Tính chất bắc cầu:** Qua $M \\notin a$ có duy nhất $b \\parallel a$; hai đường phân biệt cùng song song với đường thứ ba thì song song nhau ($a \\parallel c, b \\parallel c \\Rightarrow a \\parallel b$).",
+                  "**3. Định lí giao tuyến 3 mặt phẳng:** Ba mặt phẳng đôi một cắt nhau theo ba giao tuyến phân biệt $a, b, c$ thì $a, b, c$ hoặc đồng quy, hoặc đôi một song song.",
+                  "**4. Hệ quả tìm giao tuyến song song:** Nếu $a \\subset (P), b \\subset (Q)$ có $a \\parallel b$ và $(P)\\cap(Q) = \\Delta$ thì giao tuyến $\\Delta \\parallel a \\parallel b$."
+            ],
+            "mnemonic": "\"Không điểm chung chưa chắc song song — ĐỒNG PHẲNG mới song song, lệch mặt phẳng là CHÉO NHAU! Hai mặt chứa hai đường song song thì giao tuyến song song theo!\"",
+            "pitfall": "Thấy $a \\cap b = \\varnothing$ vội kết luận $a \\parallel b$ (quên kiểm tra đồng phẳng!), hoặc tìm giao tuyến của $(SAB)$ và $(SCD)$ (có $AB \\parallel CD$) mà không kẻ qua $S$ song song với $AB$."
+      },
+      "11-12": {
+            "tagline": "Đường thẳng song song mặt phẳng — Bắt cầu qua một đường nằm trong mặt!",
+            "keyPoints": [
+                  "**1. Ba vị trí tương đối của $a$ và $(\\alpha)$:** $a \\subset (\\alpha)$ (vô số điểm chung); $a$ cắt $(\\alpha)$ ($1$ điểm chung); $a \\parallel (\\alpha)$ (không có điểm chung).",
+                  "**2. Dấu hiệu nhận biết vàng:** Nếu $a \\not\\subset (\\alpha)$, $a \\parallel b$ và $b \\subset (\\alpha)$ thì $a \\parallel (\\alpha)$ (thường dựng $b$ bằng đường trung bình hoặc định lí Thalès đảo).",
+                  "**3. Định lí giao tuyến:** Nếu $a \\parallel (\\alpha)$ và mặt phẳng $(\\beta) \\supset a$ cắt $(\\alpha)$ theo giao tuyến $b$ thì $b \\parallel a$.",
+                  "**4. Hai mặt cắt nhau cùng song song $a$:** Nếu $(\\alpha) \\cap (\\beta) = b$ mà cả $(\\alpha)$ và $(\\beta)$ đều song song với $a$ thì giao tuyến $b \\parallel a$."
+            ],
+            "mnemonic": "\"Chứng minh đường ngoài song song mặt: Đủ 3 dòng $a \\not\\subset (\\alpha)$, $a \\parallel b$, $b \\subset (\\alpha) \\Rightarrow a \\parallel (\\alpha)$!\"",
+            "pitfall": "Trình bày tự luận bỏ sót điều kiện $a \\not\\subset (\\alpha)$ và ngộ nhận ngược: \"$a \\parallel (\\alpha), b \\subset (\\alpha) \\Rightarrow a \\parallel b$\" (sai! $a$ và $b$ hoàn toàn có thể chéo nhau)."
+      },
+      "11-13": {
+            "tagline": "Hai mặt phẳng song song — Đủ cặp đường cắt nhau mới khóa được mặt!",
+            "keyPoints": [
+                  "**1. Định nghĩa:** Hai mặt phẳng $(\\alpha)$ và $(\\beta)$ song song, kí hiệu $(\\alpha) \\parallel (\\beta)$, nếu chúng không có điểm chung: $(\\alpha) \\cap (\\beta) = \\varnothing$.",
+                  "**2. Điều kiện nhận biết:** Nếu $(\\alpha)$ chứa **hai đường thẳng cắt nhau** $a, b$ và cả $a, b$ đều song song với $(\\beta)$ thì $(\\alpha) \\parallel (\\beta)$.",
+                  "**3. Giao tuyến & Định lí Thalès:** Mặt phẳng $(\\gamma)$ cắt $(\\alpha) \\parallel (\\beta)$ theo hai giao tuyến $a, b$ thì $a \\parallel b$. Ba mặt phẳng đôi một song song chắn trên hai cát tuyến các đoạn thẳng tương ứng tỉ lệ.",
+                  "**4. Hình lăng trụ & Hình hộp:** Lăng trụ có hai đáy song song bằng nhau, các cạnh bên song song bằng nhau, mặt bên là hình bình hành; hình hộp là lăng trụ có đáy là hình bình hành."
+            ],
+            "mnemonic": "\"Hai đường CẮT NHAU trong mặt này cùng song song mặt kia $\\Rightarrow$ Hai mặt song song! Mặt thứ ba chém qua hai mặt song song luôn tạo cặp giao tuyến song song!\"",
+            "pitfall": "Chứng minh hai đường $a, b \\subset (\\alpha)$ cùng song song $(\\beta)$ nhưng quên kiểm tra $a$ **cắt** $b$ (nếu $a \\parallel b$ thì $(\\alpha)$ vẫn có thể cắt $(\\beta)$!)."
+      },
+      "11-14": {
+            "tagline": "Phép chiếu song song — Cái gì bảo toàn, cái gì đổi dạng khi vẽ hình?",
+            "keyPoints": [
+                  "**1. Định nghĩa:** Cho mặt phẳng chiếu $(\\alpha)$ và phương chiếu $\\Delta$ cắt $(\\alpha)$; đường thẳng qua $M$ song song (hoặc trùng) $\\Delta$ cắt $(\\alpha)$ tại hình chiếu $M'$.",
+                  "**2. Bảo toàn thẳng hàng & thứ tự:** Ba điểm thẳng hàng (không thuộc đường song song $\\Delta$) chiếu thành ba điểm thẳng hàng và giữ nguyên thứ tự điểm nằm giữa.",
+                  "**3. Bảo toàn tính song song:** Hai đường thẳng song song (không song song $\\Delta$) chiếu thành hai đường thẳng song song hoặc trùng nhau.",
+                  "**4. Bảo toàn tỉ số đoạn cùng phương:** Tỉ số hai đoạn thẳng **song song** (hoặc cùng thuộc một đường) không đổi: $\\frac{A'B'}{C'D'} = \\frac{AB}{CD}$ (trung điểm chiếu thành trung điểm!)."
+            ],
+            "mnemonic": "\"Thẳng hàng – Thứ tự – Song song – Trung điểm – Tỉ số cùng phương: GIỮ NGUYÊN! Độ lớn góc vuông, hình vuông, hình thoi, hình chữ nhật: VẼ THÀNH HÌNH BÌNH HÀNH!\"",
+            "pitfall": "Áp dụng nhầm bảo toàn tỉ số cho hai đoạn cắt nhau khác phương, hoặc quên rằng nếu đường thẳng $a \\parallel \\Delta$ (cùng phương chiếu) thì hình chiếu của $a$ suy biến thành $1$ điểm."
+      },
+      "11-15": {
+            "tagline": "Giới hạn dãy số — Rút bậc cao nhất & tính tổng CSN lùi vô hạn!",
+            "keyPoints": [
+                  "**1. Giới hạn cơ bản về $0$:** $\\lim_{n\\to+\\infty}\\frac{1}{n^k} = 0$ ($k\\in\\mathbb{N}^*$); $\\lim_{n\\to+\\infty} q^n = 0$ khi $|q| < 1$; $\\lim_{n\\to+\\infty} c = c$.",
+                  "**2. Phân thức $\\lim\\frac{P(n)}{Q(n)}$:** Chia tử và mẫu cho $n^k$ bậc cao nhất: bậc tử $<$ bậc mẫu $\\to 0$; bậc tử $=$ bậc mẫu $\\to$ tỉ số hệ số đầu; bậc tử $>$ bậc mẫu $\\to \\pm\\infty$.",
+                  "**3. Dạng mũ $a^n$ & Căn thức:** Gặp mũ $a^n$ chia tử và mẫu cho cơ số lớn nhất $a_{\\max}^n$; gặp dạng $\\infty - \\infty$ chứa căn ($\\sqrt{n^2+an} - n$) thì nhân lượng liên hợp.",
+                  "**4. Tổng CSN lùi vô hạn ($|q| < 1$):** $S = u_1 + u_2 + \\dots + u_n + \\dots = \\frac{u_1}{1 - q}$ (ứng dụng đổi số thập phân vô hạn tuần hoàn sang phân số)."
+            ],
+            "mnemonic": "\"Đa thức chia $n$ bậc to nhất, mũ $a^n$ chia cơ số to nhất, căn trừ nhau ($\\infty-\\infty$) nhân liên hợp; tổng CSN lùi vô hạn $|q|<1$: Số đầu chia $(1 - q)$!\"",
+            "pitfall": "Dùng $S = \\frac{u_1}{1-q}$ khi chưa kiểm tra $|q| < 1$, hoặc gặp $\\lim(\\sqrt{n^2+2n} - n)$ rút tắt $n - n = 0$ (sai! nhân liên hợp phải ra kết quả bằng $1$)."
+      },
+      "11-16": {
+            "tagline": "Giới hạn hàm số — Khử gọn $0/0$ & canh bẫy căn khi $x \\to -\\infty$!",
+            "keyPoints": [
+                  "**1. Giới hạn hữu hạn & một bên:** $\\lim_{x\\to x_0} f(x) = L \\Leftrightarrow \\lim_{x\\to x_0^-} f(x) = \\lim_{x\\to x_0^+} f(x) = L$ (trái khác phải thì không tồn tại giới hạn tại $x_0$).",
+                  "**2. Khử dạng vô định $\\frac{0}{0}$ ($x \\to x_0$):** Phân tích đa thức thành nhân tử chứa $(x - x_0)$ hoặc nhân lượng liên hợp để giản ước nhân tử $(x - x_0)$.",
+                  "**3. Giới hạn tại vô cực ($x \\to \\pm\\infty$):** Rút lũy thừa bậc cao nhất của $x$ ở tử và mẫu; gặp dạng $\\infty - \\infty$ chứa căn thì nhân liên hợp trước.",
+                  "**4. Đưa $x$ ra khỏi căn bậc chẵn:** Luôn có $\\sqrt{x^2} = |x|$; khi $x \\to +\\infty$ thì $|x| = x$, nhưng khi $x \\to -\\infty$ bắt buộc $|x| = -x$!"
+            ],
+            "mnemonic": "\"$x \\to x_0$ ra $\\frac{0}{0}$: Tách nhân tử / liên hợp diệt $(x-x_0)$. $x \\to -\\infty$ lôi $x^2$ khỏi căn chẵn: BẮT BUỘC THÊM DẤU TRỪ ($\\sqrt{x^2} = -x$)!\"",
+            "pitfall": "Bẫy mất điểm nhiều nhất lớp 11: Tính $\\lim_{x\\to-\\infty}\\frac{\\sqrt{x^2+1}}{x}$ viết $\\sqrt{x^2+1} = x\\sqrt{1+\\frac{1}{x^2}}$ ra $+1$ thay vì $-x\\sqrt{1+\\frac{1}{x^2}}$ ra $-1$!"
+      },
+      "11-17": {
+            "tagline": "Hàm số liên tục — Nối liền đồ thị & chứng minh phương trình có nghiệm!",
+            "keyPoints": [
+                  "**1. Liên tục tại điểm $x_0$:** Hàm $f(x)$ xác định tại $x_0$ và $\\lim_{x\\to x_0} f(x) = f(x_0) \\Leftrightarrow \\lim_{x\\to x_0^-} f(x) = \\lim_{x\\to x_0^+} f(x) = f(x_0)$.",
+                  "**2. Liên tục trên khoảng & đoạn:** Liên tục trên $(a; b)$ nếu liên tục tại mọi điểm thuộc $(a; b)$; trên đoạn $[a; b]$ cần thêm $\\lim_{x\\to a^+} f(x) = f(a)$ và $\\lim_{x\\to b^-} f(x) = f(b)$.",
+                  "**3. Hàm sơ cấp:** Hàm đa thức, phân thức hữu tỉ, căn thức, lượng giác đều liên tục trên từng khoảng xác định của chúng.",
+                  "**4. Định lí giá trị trung gian:** Nếu $f(x)$ **liên tục trên đoạn $[a; b]$** và $f(a) \\cdot f(b) < 0$ thì phương trình $f(x) = 0$ có ít nhất một nghiệm $c \\in (a; b)$."
+            ],
+            "mnemonic": "\"Liên tục tại $x_0$: Giới hạn Trái = Phải = $f(x_0)$! Chứng minh có nghiệm trên $(a; b)$: Đủ 2 chìa khóa LIÊN TỤC trên $[a; b]$ + Tích hai đầu mút $f(a)f(b) < 0$!\"",
+            "pitfall": "Chứng minh PT có nghiệm chỉ tính $f(a)\\cdot f(b) < 0$ mà quên nêu \"$f(x)$ liên tục trên đoạn $[a; b]$\" (mất nửa điểm tự luận hoặc sập bẫy hàm gián đoạn giữa khoảng!)."
+      },
+      "11-18": {
+            "tagline": "Lũy thừa mũ thực — Đổi căn sang mũ phân số & nhớ điều kiện $a > 0$!",
+            "keyPoints": [
+                  "**1. Mũ nguyên & mũ hữu tỉ:** Với $a \\neq 0, n\\in\\mathbb{N}^*$: $a^0 = 1$, $a^{-n} = \\frac{1}{a^n}$; với $a > 0$: $a^{\\frac{m}{n}} = \\sqrt[n]{a^m}$ ($m\\in\\mathbb{Z}, n\\in\\mathbb{N}, n \\ge 2$).",
+                  "**2. Khử căn bậc $n$:** Khi $n$ lẻ thì $\\sqrt[n]{a^n} = a$ ($\\forall a\\in\\mathbb{R}$); khi $n$ chẵn thì $\\sqrt[n]{a^n} = |a|$ ($\\forall a\\in\\mathbb{R}$, bắt buộc có trị tuyệt đối!).",
+                  "**3. Năm phép toán lũy thừa ($a, b > 0; \\alpha, \\beta \\in \\mathbb{R}$):** $a^\\alpha \\cdot a^\\beta = a^{\\alpha+\\beta}$; $\\frac{a^\\alpha}{a^\\beta} = a^{\\alpha-\\beta}$; $(a^\\alpha)^\\beta = a^{\\alpha\\beta}$; $(ab)^\\alpha = a^\\alpha b^\\alpha$; $\\left(\\frac{a}{b}\\right)^\\alpha = \\frac{a^\\alpha}{b^\\alpha}$.",
+                  "**4. So sánh lũy thừa ($a > 0$):** Cơ số $a > 1$: $a^\\alpha > a^\\beta \\Leftrightarrow \\alpha > \\beta$ (cùng chiều); cơ số $0 < a < 1$: $a^\\alpha > a^\\beta \\Leftrightarrow \\alpha < \\beta$ (ngược chiều)."
+            ],
+            "mnemonic": "\"Mũ âm lật xuống mẫu ($a^{-n}=\\frac{1}{a^n}$); căn sang mũ phân số nhớ Tử trong – Mẫu ngoài ($a^{m/n}=\\sqrt[n]{a^m}$); cơ số $0 < a < 1$ so mũ phải ĐẢO CHIỀU!\"",
+            "pitfall": "Viết $(-8)^{\\frac{1}{3}} = -2$ là SAI định nghĩa SGK (mũ không nguyên bắt buộc cơ số $a > 0$; cơ số âm chỉ dùng ký hiệu căn lẻ $\\sqrt[3]{-8} = -2$), và quên trị tuyệt đối ở $\\sqrt[4]{x^4} = |x|$."
+      },
+      "11-19": {
+            "tagline": "Lôgarit — Biến nhân thành cộng, chia thành trừ & đổi cơ số cực mượt!",
+            "keyPoints": [
+                  "**1. Định nghĩa & ĐKXĐ:** Với $0 < a \\neq 1, b > 0$: $\\log_a b = c \\Leftrightarrow a^c = b$. Hằng đẳng thức gốc: $\\log_a 1 = 0$, $\\log_a a = 1$, $a^{\\log_a b} = b$, $\\log_a(a^\\alpha) = \\alpha$.",
+                  "**2. Tích, thương, lũy thừa ($M, N > 0$):** $\\log_a(MN) = \\log_a M + \\log_a N$; $\\log_a\\left(\\frac{M}{N}\\right) = \\log_a M - \\log_a N$; $\\log_a(M^\\alpha) = \\alpha\\log_a M$.",
+                  "**3. Công thức đổi cơ số ($0 < a, c \\neq 1; b > 0$):** $\\log_a b = \\frac{\\log_c b}{\\log_c a}$; hệ quả vàng: $\\log_a b = \\frac{1}{\\log_b a}$ ($b\\neq 1$) và $\\log_{a^\\alpha} b = \\frac{1}{\\alpha}\\log_a b$ ($\\alpha \\neq 0$).",
+                  "**4. Hai lôgarit đặc biệt:** Lôgarit thập phân cơ số $10$ kí hiệu $\\log b$ (hoặc $\\lg b$); lôgarit tự nhiên cơ số $e \\approx 2{,}71828$ kí hiệu $\\ln b$."
+            ],
+            "mnemonic": "\"Tích tách tổng – Thương tách hiệu; mũ trên đầu rơi nguyên ($\\alpha$), mũ dưới chân rơi nghịch đảo ($\\frac{1}{\\alpha}$); đổi cơ số chèn $c$: Trên tử phần dưới mẫu ($\\frac{\\log_c b}{\\log_c a}$)!\"",
+            "pitfall": "Hạ mũ chẵn $\\log_a(x^2) = 2\\log_a x$ khi chưa biết $x > 0$ (đúng phải là $2\\log_a|x|$ với $x \\neq 0$!), và chế công thức sai $\\log_a(M + N) = \\log_a M + \\log_a N$."
+      },
+      "11-20": {
+            "tagline": "Hàm số mũ & lôgarit — Đối xứng qua $y = x$, nhìn cơ số $a$ đọc chiều!",
+            "keyPoints": [
+                  "**1. Hàm số mũ $y = a^x$ ($0 < a \\neq 1$):** TXĐ $D = \\mathbb{R}$, TGT $(0; +\\infty)$; đồ thị nằm hẳn phía trên $Ox$, đi qua $(0; 1)$ và nhận trục hoành $Ox$ ($y = 0$) làm tiệm cận ngang.",
+                  "**2. Hàm số lôgarit $y = \\log_a x$ ($0 < a \\neq 1$):** TXĐ $D = (0; +\\infty)$, TGT $\\mathbb{R}$; đồ thị nằm hẳn bên phải $Oy$, đi qua $(1; 0)$ và nhận trục tung $Oy$ ($x = 0$) làm tiệm cận đứng.",
+                  "**3. Chiều biến thiên chung:** Cả hai hàm $y = a^x$ và $y = \\log_a x$ đều **đồng biến** khi $a > 1$, và **nghịch biến** khi $0 < a < 1$ trên TXĐ.",
+                  "**4. Đối xứng & Ứng dụng lãi kép:** Hai đồ thị $y = a^x$ và $y = \\log_a x$ đối xứng nhau qua $y = x$. Lãi kép định kì: $A = P(1 + r)^n$; lãi kép liên tục: $A = Pe^{rt}$."
+            ],
+            "mnemonic": "\"Mũ ngang ($Ox$) qua $(0;1)$ luôn dương; Lô đứng ($Oy$) qua $(1;0)$ $x$ dương; cơ số $a > 1$ đi lên (đồng biến), cơ số $0 < a < 1$ đi xuống (nghịch biến)!\"",
+            "pitfall": "Nhầm tiệm cận của hai hàm ($y=a^x$ tiệm cận ngang $Ox$, $y=\\log_a x$ tiệm cận đứng $Oy$), hoặc tìm TXĐ của $y = \\ln(f(x))$ đặt $f(x) \\ge 0$ thay vì $f(x) > 0$ nghiêm ngặt!"
+      },
+      "11-21": {
+            "tagline": "PT & BPT Mũ – Lôgarit — Đặt ĐKXĐ trước, đảo chiều khi $0 < a < 1$!",
+            "keyPoints": [
+                  "**1. Phương trình cơ bản ($0 < a \\neq 1$):** $a^x = b \\Leftrightarrow x = \\log_a b$ khi $b > 0$ (nếu $b \\le 0$ thì vô nghiệm!); $\\log_a x = b \\Leftrightarrow x = a^b > 0$ ($\\forall b \\in \\mathbb{R}$).",
+                  "**2. Đưa về cùng cơ số:** $a^{f(x)} = a^{g(x)} \\Leftrightarrow f(x) = g(x)$; $\\log_a f(x) = \\log_a g(x) \\Leftrightarrow f(x) = g(x) > 0$ (kèm mũ hóa, lôgarit hóa hoặc đặt ẩn phụ $t = a^x > 0$).",
+                  "**3. Bất phương trình mũ $a^{f(x)} > a^{g(x)}$:** Khi $a > 1 \\Leftrightarrow f(x) > g(x)$ (giữ chiều); khi $0 < a < 1 \\Leftrightarrow f(x) < g(x)$ (**đảo chiều**).",
+                  "**4. Bất phương trình lôgarit $\\log_a f(x) > \\log_a g(x)$:** Khi $a > 1 \\Leftrightarrow f(x) > g(x) > 0$; khi $0 < a < 1 \\Leftrightarrow 0 < f(x) < g(x)$ (vừa **đảo chiều** vừa chặn $> 0$!)."
+            ],
+            "mnemonic": "\"Gặp Lôgarit bước 1 đặt ngay ĐKXĐ $> 0$! Giải BPT mũ và lôgarit thấy cơ số $0 < a < 1$: ĐẢO CHIỀU BẤT ĐẲNG THỨC NGAY LẬP TỨC!\"",
+            "pitfall": "Giải $\\log_{\\frac{1}{2}}(x - 1) > -2$ mắc kép 2 bẫy chí mạng: quên đảo chiều thành $x - 1 < \\left(\\frac{1}{2}\\right)^{-2} = 4$ và quên chặn ĐKXĐ $x - 1 > 0$ (nghiệm đúng là $1 < x < 5$)!"
+      },
+      "11-22": {
+            "tagline": "Hai đường vuông góc — Góc tối đa $90^\\circ$, chéo nhau vẫn vuông!",
+            "keyPoints": [
+                  "**1. Góc giữa hai đường thẳng $a, b$:** Từ $O$ kẻ $a' \\parallel a, b' \\parallel b$ thì $(a, b) = (a', b')$, luôn thỏa mãn $0^\\circ \\le (a, b) \\le 90^\\circ$ (không bao giờ tù!).",
+                  "**2. Công thức cosin góc:** Với $\\vec{u}, \\vec{v}$ là hai vectơ chỉ phương của $a, b$: $\\cos(a, b) = |\\cos(\\vec{u}, \\vec{v})| = \\frac{|\\vec{u}\\cdot\\vec{v}|}{|\\vec{u}|\\cdot|\\vec{v}|}$.",
+                  "**3. Hai đường thẳng vuông góc:** $a \\perp b \\Leftrightarrow (a, b) = 90^\\circ$; trong không gian, hai đường vuông góc có thể **cắt nhau** hoặc **chéo nhau**.",
+                  "**4. Ba hướng chứng minh $a \\perp b$:** (1) Bắc cầu song song: $a \\parallel c$ và $c \\perp b \\Rightarrow a \\perp b$; (2) Tích vô hướng $\\vec{AB}\\cdot\\vec{CD} = 0$; (3) Định lí Pythagore đảo / tam giác cân, đều."
+            ],
+            "mnemonic": "\"Góc hai đường thẳng không vượt quá $90^\\circ$ — giải tam giác hay tích vô hướng ra góc tù $\\alpha > 90^\\circ$ phải lấy bù $180^\\circ - \\alpha$ (nhớ trị tuyệt đối $|\\vec{u}\\cdot\\vec{v}|$)!\"",
+            "pitfall": "Quên dấu giá trị tuyệt đối trên tử số công thức $\\cos(a, b) = \\frac{|\\vec{u}\\cdot\\vec{v}|}{|\\vec{u}|\\cdot|\\vec{v}|}$ dẫn đến kết luận góc giữa hai đường thẳng bằng $120^\\circ$!"
+      },
+      "11-23": {
+            "tagline": "Đường vuông góc mặt — Chốt 2 đường cắt nhau là vuông mọi đường!",
+            "keyPoints": [
+                  "**1. Định nghĩa & Hệ quả vàng:** $d \\perp (\\alpha)$ khi $d$ vuông góc với mọi đường thẳng nằm trong $(\\alpha)$; hễ đã có $d \\perp (\\alpha)$ và $a \\subset (\\alpha)$ thì suy ra ngay $d \\perp a$!",
+                  "**2. Dấu hiệu nhận biết cốt lõi:** Nếu $d$ vuông góc với **hai đường thẳng cắt nhau** $a, b$ cùng nằm trong $(\\alpha)$ thì $d \\perp (\\alpha)$.",
+                  "**3. Quan hệ vuông góc & song song:** Hai đường phân biệt cùng $\\perp (\\alpha)$ thì song song; hai mặt phân biệt cùng $\\perp d$ thì song song; $d \\perp (\\alpha)$ và $a \\parallel (\\alpha) \\Rightarrow d \\perp a$.",
+                  "**4. Mặt phẳng trung trực đoạn $AB$:** Đi qua trung điểm $I$ của $AB$ và vuông góc với $AB$, là tập hợp mọi điểm cách đều hai đầu mút $A, B$."
+            ],
+            "mnemonic": "\"Chứng minh $a \\perp b$ chéo nhau: Nhốt $b$ vào mặt $(\\alpha)$ rồi chứng minh $a \\perp (\\alpha)$ nhờ 2 đường CẮT NHAU trong $(\\alpha)$ (thường là 1 cạnh đáy + 1 đường cao $SH$)!\"",
+            "pitfall": "Chỉ ra $d \\perp a, d \\perp b$ trong $(\\alpha)$ nhưng quên kiểm tra $a$ **cắt** $b$ (nếu $a \\parallel b$ thì $d$ chưa chắc vuông góc với $(\\alpha)$!)."
+      },
+      "11-24": {
+            "tagline": "Góc đường và mặt — Thần chú \"Giao – Chân – Nối\" tìm hình chiếu!",
+            "keyPoints": [
+                  "**1. Phép chiếu vuông góc:** Là phép chiếu song song lên $(\\alpha)$ theo phương $\\Delta \\perp (\\alpha)$; chân đường vuông góc $H$ hạ từ $M$ xuống $(\\alpha)$ là hình chiếu vuông góc của $M$.",
+                  "**2. Định nghĩa góc $(d, (\\alpha))$:** Nếu $d \\perp (\\alpha)$ thì góc bằng $90^\\circ$; nếu không, $(d, (\\alpha)) = (d, d')$ với $d'$ là hình chiếu vuông góc của $d$ trên $(\\alpha)$ ($0^\\circ \\le \\varphi \\le 90^\\circ$).",
+                  "**3. Ba bước tìm góc $(AM, (\\alpha))$:** Bước 1: Giao điểm $A = d \\cap (\\alpha)$; Bước 2: Hạ $MH \\perp (\\alpha)$ tại $H$; Bước 3: Góc là $\\widehat{MAH}$ với $\\sin\\widehat{MAH} = \\frac{MH}{AM}$.",
+                  "**4. Định lí ba đường vuông góc:** Cho $a \\subset (\\alpha)$ và đường xiên $b$ có hình chiếu vuông góc $b'$ trên $(\\alpha)$; khi đó $a \\perp b \\Leftrightarrow a \\perp b'$."
+            ],
+            "mnemonic": "\"Tìm góc đường $AM$ với mặt $(\\alpha)$: Đỉnh góc nằm ngay tại GIAO ĐIỂM $A$! Nhẩm nhanh: Giao ($A$) – Chân ($H$) – Nối ($AH$) $\\Rightarrow$ Góc $\\widehat{MAH}$, tính $\\sin = \\frac{MH}{AM}$!\"",
+            "pitfall": "Kẻ $MH$ vuông góc với 1 cạnh trong $(\\alpha)$ đã vội coi $H$ là hình chiếu (phải chứng minh $MH \\perp (\\alpha)$!), hoặc đặt nhầm đỉnh góc ở chân đường cao $H$ thay vì giao điểm $A$."
+      },
+      "11-25": {
+            "tagline": "Góc nhị diện & Hai mặt vuông góc — Kẻ vuông giao tuyến ra đường cao!",
+            "keyPoints": [
+                  "**1. Góc nhị diện $[P, d, Q]$:** Lấy $O \\in d$, kẻ tia $Ox \\subset (P), Oy \\subset (Q)$ cùng $\\perp d$ thì số đo góc nhị diện bằng $\\widehat{xOy} \\in [0^\\circ; 180^\\circ]$ (góc giữa hai mặt phẳng thì thuộc $[0^\\circ; 90^\\circ]$).",
+                  "**2. Dấu hiệu hai mặt vuông góc:** Nếu mặt phẳng $(\\alpha)$ chứa một đường thẳng $d \\perp (\\beta)$ thì $(\\alpha) \\perp (\\beta)$.",
+                  "**3. Hai định lí dựng đường cao $SH$:** (1) $(\\alpha) \\perp (\\beta)$ theo giao tuyến $\\Delta$, kẻ $SH \\subset (\\alpha), SH \\perp \\Delta \\Rightarrow SH \\perp (\\beta)$; (2) $(\\alpha)\\cap(\\beta) = d$ cùng $\\perp (\\gamma) \\Rightarrow d \\perp (\\gamma)$.",
+                  "**4. Hình lăng trụ đứng, đều & Chóp đều:** Lăng trụ đứng có cạnh bên $\\perp$ đáy (lăng trụ đều có thêm đáy là đa giác đều); chóp đều có đáy là đa giác đều và chân đường cao trùng tâm đáy."
+            ],
+            "mnemonic": "\"Mặt bên vuông đáy: Từ đỉnh hạ vuông góc GIAO TUYẾN là vuông đáy! Hai mặt bên cùng vuông đáy: GIAO TUYẾN của chúng chính là đường cao vuông đáy!\"",
+            "pitfall": "Nhầm số đo góc nhị diện $[0^\\circ; 180^\\circ]$ (có thể tù!) với góc giữa hai mặt phẳng $[0^\\circ; 90^\\circ]$, và tưởng nhầm \"chóp tam giác đều\" có cạnh bên bằng cạnh đáy (đó là tứ diện đều!)."
+      },
+      "11-26": {
+            "tagline": "Khoảng cách không gian — Đổi điểm bất kì về chân đường cao cực gọn!",
+            "keyPoints": [
+                  "**1. Định nghĩa cơ bản:** $d(M, \\Delta) = MH$ ($MH \\perp \\Delta$); $d(M, (P)) = MH$ ($MH \\perp (P)$). Nếu $a \\parallel (P)$ thì $d(a, (P)) = d(M, (P))$ ($M \\in a$); nếu $(P) \\parallel (Q)$ thì $d((P),(Q)) = d(M,(Q))$.",
+                  "**2. Bài toán gốc từ chân đường cao $H$ đến mặt bên $(SBC)$:** Kẻ $HK \\perp BC$ tại $K$, rồi kẻ $HE \\perp SK$ tại $E \\Rightarrow d(H, (SBC)) = HE$ với $\\frac{1}{HE^2} = \\frac{1}{SH^2} + \\frac{1}{HK^2}$.",
+                  "**3. Kỹ thuật đổi điểm $A$ về chân đường cao $H$:** Nếu $AH \\parallel (P)$ thì $d(A, (P)) = d(H, (P))$; nếu $AH \\cap (P) = I$ thì $\\frac{d(A, (P))}{d(H, (P))} = \\frac{IA}{IH}$.",
+                  "**4. Hai đường chéo nhau $a, b$:** Tính độ dài đoạn vuông góc chung $MN$, hoặc dựng mặt phẳng $(P) \\supset b$ song song với $a$ để quy về $d(a, b) = d(a, (P)) = d(M, (P))$ ($M \\in a$)."
+            ],
+            "mnemonic": "\"Từ chân đường cao $H$ đến mặt xiên: Kẻ 2 nét vuông góc ($HK \\perp$ cạnh đáy, $HE \\perp SK$)! Điểm khó $A$ quy hết về chân đường cao $H$ qua tỉ số giao điểm $\\frac{IA}{IH}$!\"",
+            "pitfall": "Mới kẻ 1 nét $HK \\perp BC$ đã vội kết luận $d(H, (SBC)) = HK$ (bỏ quên nét thứ hai $HE \\perp SK$!), hoặc áp dụng sai đỉnh tỉ số $\\frac{IA}{IH}$ khi cắt mặt phẳng tại $I$."
+      },
+      "11-27": {
+            "tagline": "Thể tích đa diện — Nhớ $1/3$ khối chóp & công thức chóp cụt đều!",
+            "keyPoints": [
+                  "**1. Thể tích khối chóp:** $V = \\frac{1}{3} S \\cdot h$, với $S$ là diện tích đáy và $h$ là chiều cao hạ từ đỉnh vuông góc xuống đáy.",
+                  "**2. Thể tích khối lăng trụ:** $V = S \\cdot h$ (lăng trụ đứng có $h$ bằng cạnh bên; hộp chữ nhật $V = abc$; lập phương cạnh $a$ có $V = a^3$).",
+                  "**3. Thể tích khối chóp cụt đều:** $V = \\frac{1}{3} h \\left(S + \\sqrt{S \\cdot S'} + S'\\right)$, với $S, S'$ là diện tích hai đáy và $h$ là khoảng cách giữa hai đáy.",
+                  "**4. Tỉ số thể tích chóp tam giác (Simson):** Với $A'\\in SA, B'\\in SB, C'\\in SC$: $\\frac{V_{S.A'B'C'}}{V_{S.ABC}} = \\frac{SA'}{SA} \\cdot \\frac{SB'}{SB} \\cdot \\frac{SC'}{SC}$ (diện tích tam giác đều cạnh $a$: $S = \\frac{a^2\\sqrt{3}}{4}$)."
+            ],
+            "mnemonic": "\"Lăng trụ hai đáy giữ nguyên $S\\cdot h$; Khối chóp nhọn đầu chia ba $\\frac{1}{3}S\\cdot h$; Chóp cụt đều kẹp thêm trung bình nhân $\\sqrt{S\\cdot S'}$ ở giữa!\"",
+            "pitfall": "Quên hệ số $\\frac{1}{3}$ khi tính thể tích chóp, lấy nhầm cạnh bên của lăng trụ xiên làm chiều cao $h$, và dùng công thức tỉ số Simson thẳng cho chóp tứ giác mà không tách đôi đáy!"
+      },
+      "11-28": {
+            "tagline": "Biến cố hợp, giao, độc lập — Đừng bao giờ đánh đồng với xung khắc!",
+            "keyPoints": [
+                  "**1. Biến cố hợp $A \\cup B$:** Xảy ra khi có **ít nhất một** trong hai biến cố $A$ hoặc $B$ xảy ra (từ khóa nhận diện: *\"hoặc\"*, *\"ít nhất một\"*).",
+                  "**2. Biến cố giao $AB$ ($A \\cap B$):** Xảy ra khi **cả hai** biến cố $A$ và $B$ đồng thời xảy ra (từ khóa nhận diện: *\"và\"*, *\"đồng thời\"*, *\"cả hai\"*).",
+                  "**3. Hai biến cố xung khắc:** $A \\cap B = \\varnothing$, tức $A$ và $B$ **không thể đồng thời xảy ra** trong cùng một phép thử.",
+                  "**4. Hai biến cố độc lập:** Việc xảy ra hay không xảy ra của biến cố này **không làm ảnh hưởng** tới xác suất xảy ra của biến cố kia ($A, B$ độc lập $\\Rightarrow A,\\overline{B}$; $\\overline{A},B$; $\\overline{A},\\overline{B}$ cũng độc lập)."
+            ],
+            "mnemonic": "\"Hợp ($\\cup$) là HOẶC – Giao ($\\cap$) là VÀ. Xung khắc là KHÔNG THỂ ĐI CHUNG ($A\\cap B=\\varnothing$); Độc lập là MẠNH AI NẤY LÀM (không đổi xác suất của nhau)!\"",
+            "pitfall": "Sai lầm chí mạng nhất chương Xác suất: Tưởng \"Xung khắc\" là \"Độc lập\"! Với $P(A)>0, P(B)>0$: nếu $A, B$ xung khắc ($P(AB)=0 \\neq P(A)P(B)$) thì chúng KHÔNG độc lập!"
+      },
+      "11-29": {
+            "tagline": "Công thức cộng xác suất — Cộng hai biến cố nhớ trừ phần giao chung!",
+            "keyPoints": [
+                  "**1. Công thức cộng xung khắc:** Nếu $A$ và $B$ xung khắc ($A \\cap B = \\varnothing$) thì $P(A \\cup B) = P(A) + P(B)$.",
+                  "**2. Xác suất biến cố đối $\\overline{A}$:** Vì $A \\cap \\overline{A} = \\varnothing$ và $A \\cup \\overline{A} = \\Omega$ nên luôn có $P(\\overline{A}) = 1 - P(A)$.",
+                  "**3. Công thức cộng tổng quát (bất kì):** $P(A \\cup B) = P(A) + P(B) - P(AB)$ (trừ $P(AB)$ để không đếm trùng phần giao hai lần).",
+                  "**4. Hệ quả đảo & Biểu đồ Venn:** $P(AB) = P(A) + P(B) - P(A \\cup B)$; xác suất cả hai cùng không xảy ra là $P(\\overline{A}\\overline{B}) = 1 - P(A \\cup B)$."
+            ],
+            "mnemonic": "\"Xung khắc mới cộng thẳng $P(A)+P(B)$; còn tổng quát hễ tính xác suất HỢP là phải TRỪ GIAO: $P(A\\cup B) = P(A) + P(B) - P(AB)$!\"",
+            "pitfall": "Áp dụng nhầm $P(A \\cup B) = P(A) + P(B)$ khi $A, B$ có phần chung (ví dụ rút 1 lá bài \"chất Cơ hoặc quân Át\" mà quên trừ xác suất lá Át Cơ $\\frac{1}{52}$!)."
+      },
+      "11-30": {
+            "tagline": "Công thức nhân xác suất — Dùng biến cố đối trị gọn \"ít nhất 1 lần\"!",
+            "keyPoints": [
+                  "**1. Công thức nhân hai biến cố độc lập:** Nếu $A, B$ độc lập thì $P(AB) = P(A) \\cdot P(B)$ (suy ra $P(A\\overline{B}) = P(A)P(\\overline{B})$ và $P(\\overline{A}\\overline{B}) = P(\\overline{A})P(\\overline{B})$).",
+                  "**2. Mở rộng nhiều biến cố độc lập:** Nếu $A_1, A_2, \\dots, A_n$ độc lập thì $P(A_1 A_2 \\dots A_n) = P(A_1)\\cdot P(A_2)\\cdots P(A_n)$.",
+                  "**3. Kiểm tra tính độc lập bằng đẳng thức:** $A$ và $B$ độc lập $\\Leftrightarrow P(AB) = P(A) \\cdot P(B)$; nếu $P(AB) \\neq P(A)P(B)$ thì hai biến cố phụ thuộc.",
+                  "**4. Chiến thuật bài toán bắn bia / động cơ:** Xác suất có **ít nhất một** lần trúng / hoạt động: $P(A \\cup B) = 1 - P(\\overline{A}\\overline{B}) = 1 - P(\\overline{A})\\cdot P(\\overline{B})$."
+            ],
+            "mnemonic": "\"VÀ độc lập thì NHÂN: $P(AB)=P(A)P(B)$. Gặp cụm từ 'ÍT NHẤT MỘT trúng / hoạt động': Lấy ngay $1 - P(\\text{Tất cả cùng trượt})$ nhanh gấp 3 lần chia trường hợp!\"",
+            "pitfall": "Nhân $P(AB) = P(A)P(B)$ cho phép thử lấy liên tiếp KHÔNG hoàn lại (không độc lập!), hoặc tính \"2 xạ thủ bắn độc lập có ít nhất 1 người trúng\" lại cộng $P(A)+P(B)$ quên trừ $P(A)P(B)$!"
+      },
+      "11-31": {
+            "tagline": "Định nghĩa & Ý nghĩa đạo hàm — Hệ số góc tiếp tuyến & vận tốc $s'(t)$!",
+            "keyPoints": [
+                  "**1. Định nghĩa đạo hàm tại $x_0$:** $f'(x_0) = \\lim_{x\\to x_0}\\frac{f(x)-f(x_0)}{x-x_0} = \\lim_{\\Delta x\\to 0}\\frac{f(x_0+\\Delta x)-f(x_0)}{\\Delta x}$ (với $\\Delta x = x - x_0$).",
+                  "**2. Đạo hàm và tính liên tục:** Hàm số có đạo hàm tại $x_0$ thì chắc chắn **liên tục** tại $x_0$ (nhưng liên tục chưa chắc có đạo hàm, điển hình $y = |x|$ tại $x_0 = 0$).",
+                  "**3. Ý nghĩa hình học (Tiếp tuyến):** $f'(x_0)$ là hệ số góc tiếp tuyến của đồ thị $(C)$ tại tiếp điểm $M(x_0; f(x_0))$; phương trình tiếp tuyến: $y = f'(x_0)(x - x_0) + f(x_0)$.",
+                  "**4. Ý nghĩa vật lí:** Quãng đường $s = s(t)$ có vận tốc tức thời $v(t_0) = s'(t_0)$; điện lượng $Q = Q(t)$ có cường độ dòng điện tức thời $I(t_0) = Q'(t_0)$."
+            ],
+            "mnemonic": "\"Tiếp tuyến tại tiếp điểm $(x_0; y_0)$: $y = f'(x_0)(x - x_0) + y_0$. Đạo hàm quãng đường ra vận tốc ($v = s'$); Khả vi suy ra liên tục, nhưng điểm nhọn $|x|$ liên tục không khả vi!\"",
+            "pitfall": "Nhầm \"tiếp tuyến TẠI $M(x_0; y_0)$\" với \"tiếp tuyến ĐI QUA $A$\" ($A$ chưa chắc là tiếp điểm nên cấm thay thẳng $x_A$ vào $f'(x_A)$!), hoặc chép cả biến $x$ của $f'(x)$ vào chỗ hệ số góc $f'(x_0)$."
+      },
+      "11-32": {
+            "tagline": "Quy tắc tính đạo hàm — Thuộc bảng gốc, gặp hàm hợp nhớ nhân $u'$!",
+            "keyPoints": [
+                  "**1. Đạo hàm sơ cấp 1:** $(c)' = 0$, $(x^n)' = nx^{n-1}$, $(\\sqrt{x})' = \\frac{1}{2\\sqrt{x}}$; $(\\sin x)' = \\cos x$, $(\\cos x)' = -\\sin x$, $(\\tan x)' = \\frac{1}{\\cos^2 x}$, $(\\cot x)' = -\\frac{1}{\\sin^2 x}$.",
+                  "**2. Đạo hàm mũ & lôgarit:** $(e^x)' = e^x$, $(a^x)' = a^x \\ln a$; $(\\ln x)' = \\frac{1}{x}$, $(\\log_a x)' = \\frac{1}{x \\ln a}$ ($x > 0, 0 < a \\neq 1$).",
+                  "**3. Tổng, hiệu, tích, thương:** $(u \\pm v)' = u' \\pm v'$; $(ku)' = ku'$; $(uv)' = u'v + uv'$; $\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$ và $\\left(\\frac{1}{v}\\right)' = -\\frac{v'}{v^2}$.",
+                  "**4. Đạo hàm hàm hợp $y = f(u(x))$:** $(f(u))' = f'(u) \\cdot u'$ — mọi công thức khi thay biến $x$ bằng biểu thức $u(x)$ đều phải **nhân thêm $u'$** (như $(\\sqrt{u})' = \\frac{u'}{2\\sqrt{u}}$, $(\\sin u)' = u'\\cos u$)."
+            ],
+            "mnemonic": "\"Họ chữ C ($\\cos, \\cot$) đạo hàm luôn có DẤU TRỪ! Tích: $u'v + uv'$; Thương: $\\frac{u'v - uv'}{v^2}$ (tử phẩy trước trừ mẫu phẩy sau). Gặp hàm hợp $u(x)$: ĐẠO XONG NHỚ NHÂN $u'$!\"",
+            "pitfall": "Đạo hàm hàm hợp quên nhân $u'$ (viết $(\\sin 2x)' = \\cos 2x$ thiếu số $2$, $(e^{3x})' = e^{3x}$ thiếu số $3$), ngược dấu tử số đạo hàm thương thành $uv' - u'v$, hoặc nhầm $(a^x)' = x \\cdot a^{x-1}$!"
+      },
+      "11-33": {
+            "tagline": "Đạo hàm cấp hai — Đạo hai nhịp tìm ngay gia tốc $a(t) = s''(t)$!",
+            "keyPoints": [
+                  "**1. Định nghĩa:** Cho hàm số $y = f(x)$ có đạo hàm $f'(x)$; đạo hàm của hàm $f'(x)$ (nếu có) là đạo hàm cấp hai của $f(x)$, kí hiệu $f''(x) = [f'(x)]'$ hay $y''$.",
+                  "**2. Quy trình 3 bước tính $f''(x_0)$:** Bước 1: Tính và rút gọn hàm $f'(x)$; Bước 2: Đạo hàm tiếp $f'(x)$ theo biến $x$ được $f''(x)$; Bước 3: Thay $x = x_0$ vào $f''(x)$.",
+                  "**3. Ý nghĩa cơ học (Gia tốc tức thời):** Phương trình chuyển động $s = s(t)$ có vận tốc $v(t) = s'(t)$ và **gia tốc tức thời** tại thời điểm $t$ là $a(t) = v'(t) = s''(t)$.",
+                  "**4. Mẫu đạo hàm cấp hai hay gặp:** $(x^n)'' = n(n-1)x^{n-2}$; $(e^{kx})'' = k^2 e^{kx}$; dao động điều hòa $x(t) = A\\cos(\\omega t + \\varphi)$ có gia tốc $a(t) = x''(t) = -\\omega^2 x(t)$."
+            ],
+            "mnemonic": "\"Quãng đường $s(t)$ đạo lần 1 ra Vận tốc $v(t) = s'(t)$, đạo lần 2 ra Gia tốc $a(t) = v'(t) = s''(t)$! Vật dừng lại $\\Leftrightarrow v(t)=0$; gia tốc bằng không $\\Leftrightarrow a(t)=0$!\"",
+            "pitfall": "Thay số $x_0$ vào $f'(x_0)$ ra hằng số sớm rồi đem đạo hàm hằng số đó thành $0$! Và tính $(\\sin 2x)''$ quên nhân $u'=2$ đủ hai lần nên viết $-2\\sin 2x$ thay vì $-4\\sin 2x$."
+      },
+      "12-01": {
+            "tagline": "Đọc dấu đạo hàm — bắt trọn chiều biến thiên và mọi đỉnh cực trị!",
+            "keyPoints": [
+                  "**1. Định lý đơn điệu mở rộng:** Trên khoảng $K$, nếu $f'(x) \\ge 0$ (hoặc $\\le 0$) và chỉ bằng $0$ tại hữu hạn điểm thì $f(x)$ đồng biến (hoặc nghịch biến) trên $K$.",
+                  "**2. Quy tắc đổi dấu tìm cực trị:** Qua điểm $x_0 \\in K$ (hàm liên tục tại $x_0$), nếu $f'(x)$ đổi dấu từ $+ \\to -$ thì $x_0$ là điểm cực đại; đổi từ $- \\to +$ là điểm cực tiểu.",
+                  "**3. Phân biệt 3 thuật ngữ vàng:** Điểm cực trị của hàm số là $x_0$; Giá trị cực trị (cực đại/cực tiểu) là $y_0 = f(x_0)$; Điểm cực trị của đồ thị là $M(x_0; f(x_0))$.",
+                  "**4. Tính chất nghiệm đạo hàm:** Qua nghiệm đơn (hoặc bội lẻ) thì $f'(x)$ đổi dấu (có cực trị); qua nghiệm kép (hoặc bội chẵn) thì $f'(x)$ giữ nguyên dấu (không là cực trị)."
+            ],
+            "mnemonic": "\"Đạo hàm dương đi lên, đạo hàm âm đi xuống; Qua nghiệm lẻ đổi dấu sinh cực trị, qua nghiệm chẵn giữ dấu bước đi luôn!\"",
+            "pitfall": "Tuyệt đối KHÔNG dùng ký hiệu hợp $\\cup$ để nối các khoảng đơn điệu rời nhau (phải ghi chữ \"và\" hoặc dấu chấm phẩy \";\"); đừng ngộ nhận cứ $f'(x_0) = 0$ là có cực trị (ví dụ $y = x^3$ tại $x = 0$ không đổi dấu)."
+      },
+      "12-02": {
+            "tagline": "Đỉnh cao nhất và đáy thấp nhất toàn miền — đừng bỏ quên đầu mút!",
+            "keyPoints": [
+                  "**1. Định nghĩa chuẩn:** $M = \\max_D f(x)$ nếu $f(x) \\le M, \\forall x \\in D$ và tồn tại $x_0 \\in D$ sao cho $f(x_0) = M$ (tương tự với $m = \\min_D f(x)$).",
+                  "**2. Quy tắc 3 bước trên đoạn $[a;b]$:** (B1) Tìm $x_i \\in (a;b)$ làm $f'(x_i) = 0$ hoặc không xác định; (B2) Tính $f(a), f(b), f(x_i)$; (B3) Số lớn nhất là $\\max$, nhỏ nhất là $\\min$.",
+                  "**3. Tìm $\\max/\\min$ trên khoảng, nửa khoảng:** Không được bỏ qua bảng biến thiên! Phải tính thêm các giới hạn tại đầu mút mở $\\lim_{x \\to a^+} f(x), \\lim_{x \\to +\\infty} f(x)$ để kết luận.",
+                  "**4. Hàm đơn điệu trên đoạn $[a;b]$:** Nếu $f(x)$ đồng biến trên $[a;b]$ thì $\\min_{[a;b]} f(x) = f(a)$ và $\\max_{[a;b]} f(x) = f(b)$ (nghịch biến thì đảo ngược lại)."
+            ],
+            "mnemonic": "\"Trên ĐOẠN đọ sức: nghiệm trong cùng hai mút; Trên KHOẢNG vẽ bảng: nhìn giới hạn quyết định ngay!\"",
+            "pitfall": "Quên loại những nghiệm $x_i \\notin (a;b)$ trước khi thay số; hoặc trên khoảng mở $(a;b)$ thấy giới hạn tiến tới $+\\infty$ nhưng vẫn kết luận cực đại địa phương là $\\max$ (hàm số lúc đó KHÔNG tồn tại GTLN!)."
+      },
+      "12-03": {
+            "tagline": "Ba đường chuẩn dẫn nhánh đồ thị ra vô tận: Ngang – Đứng – Xiên!",
+            "keyPoints": [
+                  "**1. Tiệm cận ngang (TCN):** Đường thẳng $y = y_0$ là TCN nếu $\\lim_{x \\to +\\infty} f(x) = y_0$ hoặc $\\lim_{x \\to -\\infty} f(x) = y_0$ (một đồ thị hàm số có tối đa $2$ TCN).",
+                  "**2. Tiệm cận đứng (TCĐ):** Đường thẳng $x = x_0$ là TCĐ nếu ít nhất một trong bốn giới hạn một bên $\\lim_{x \\to x_0^+} f(x)$ hoặc $\\lim_{x \\to x_0^-} f(x)$ bằng $+\\infty$ hoặc $-\\infty$.",
+                  "**3. Tiệm cận xiên (TCX):** Đường thẳng $y = ax + b$ ($a \\neq 0$) là TCX nếu $\\lim_{x \\to +\\infty} [f(x) - (ax + b)] = 0$ hoặc $\\lim_{x \\to -\\infty} [f(x) - (ax + b)] = 0$.",
+                  "**4. Cách tìm nhanh TCX:** Tính $a = \\lim_{x \\to \\pm\\infty} \\frac{f(x)}{x} \\neq 0$, $b = \\lim_{x \\to \\pm\\infty} [f(x) - ax]$; riêng hàm $\\frac{P_2(x)}{Q_1(x)}$ chia đa thức thành $ax + b + \\frac{r}{px+q}$ thì $y = ax + b$ là TCX (khi $r \\neq 0$)."
+            ],
+            "mnemonic": "\"Ích ($x$) ra vô cực sinh TIỆM CẬN NGANG; Y ($y$) ra vô cực dựng TIỆM CẬN ĐỨNG; Bậc tử hơn mẫu 1 bậc chia nhanh ra TIỆM CẬN XIÊN!\"",
+            "pitfall": "Nghiệm của mẫu số bị triệt tiêu hoàn toàn với tử làm $\\lim_{x \\to x_0} f(x)$ hữu hạn thì $x = x_0$ KHÔNG phải TCĐ; quên kiểm tra TXĐ chứa $+\\infty$ hay $-\\infty$ (như hàm chứa căn $\\sqrt{4 - x^2}$ không có TCN và TCX!)."
+      },
+      "12-04": {
+            "tagline": "Nhận diện thần tốc 3 dáng đồ thị cốt lõi chuẩn SGK Toán 12 KNTT!",
+            "keyPoints": [
+                  "**1. Hàm bậc ba $y = ax^3 + bx^2 + cx + d$ ($a \\neq 0$):** Có $2$ cực trị khi $b^2 - 3ac > 0$, không có cực trị khi $b^2 - 3ac \\le 0$; tâm đối xứng là điểm uốn $I\\left(-\\frac{b}{3a}; y_I\\right)$ (nghiệm $y'' = 0$).",
+                  "**2. Hàm nhất biến $y = \\frac{ax+b}{cx+d}$ ($c \\neq 0, ad - bc \\neq 0$):** Có $y' = \\frac{ad-bc}{(cx+d)^2}$ luôn giữ một dấu trên từng khoảng xác định (không có cực trị); tâm đối xứng là giao $2$ tiệm cận $I\\left(-\\frac{d}{c}; \\frac{a}{c}\\right)$.",
+                  "**3. Hàm bậc hai trên bậc nhất $y = \\frac{ax^2+bx+c}{px+q}$:** Khi tử không chia hết cho mẫu, đồ thị có TCĐ $x = -\\frac{q}{p}$, TCX $y = mx + n$ và nhận giao điểm của TCĐ với TCX làm tâm đối xứng.",
+                  "**4. Đọc dấu hệ số từ đồ thị:** Nhánh tận cùng bên phải đi lên $\\Rightarrow$ hệ số bậc cao nhất $a > 0$ (đi xuống $\\Rightarrow a < 0$); giao điểm với trục tung $Oy$ cho ngay dấu hệ số tự do tại $x = 0$."
+            ],
+            "mnemonic": "\"Nhìn nhánh PHẢI biết dấu $a$, cắt trục TUNG biết số tự do, nhìn ĐỈNH/TIỆM CẬN khóa chặt toàn bộ hệ số!\"",
+            "pitfall": "Khẳng định hàm $y = \\frac{ax+b}{cx+d}$ đồng biến trên $\\mathbb{R} \\setminus \\{-\\frac{d}{c}\\}$ là SAI (phải nói đồng biến trên từng khoảng xác định); hoặc quên điều kiện $ad - bc \\neq 0$ (nếu $ad - bc = 0$ hàm suy biến thành hằng số!)."
+      },
+      "12-05": {
+            "tagline": "Đưa bài toán thực tế về hàm một biến — đạo hàm chốt phương án tối ưu!",
+            "keyPoints": [
+                  "**1. Quy trình 4 bước giải toán tối ưu:** (1) Chọn ẩn $x$ và đặt điều kiện thực tế; (2) Biểu diễn đại lượng cần tối ưu thành hàm $f(x)$; (3) Tìm $\\max/\\min$ của $f(x)$; (4) Đối chiếu và kết luận.",
+                  "**2. Tốc độ biến thiên tức thời:** Đại lượng $y = f(t)$ có tốc độ thay đổi tức thời tại $t_0$ là $f'(t_0)$; vật lý: vận tốc $v(t) = s'(t)$, gia tốc $a(t) = v'(t)$, cường độ dòng điện $I(t) = q'(t)$.",
+                  "**3. Bài toán tối ưu kinh tế:** Sản xuất $x$ đơn vị hàng có chi phí $C(x)$, hàm cầu (giá bán) $p(x)$, doanh thu $R(x) = x \\cdot p(x)$ và lợi nhuận $P(x) = R(x) - C(x)$.",
+                  "**4. Các mô hình hình học hay thi:** Hộp không nắp cắt góc vuông cạnh $x$ có $V(x) = x(a - 2x)(b - 2x)$; lon trụ thể tích $V$ tốn ít vật liệu toàn phần nhất khi chiều cao bằng đường kính đáy ($h = 2R$)."
+            ],
+            "mnemonic": "\"Đặt ẩn kèm điều kiện – Quy hết về một biến – Đạo hàm lập bảng liền – Đổi đơn vị ăn điểm!\"",
+            "pitfall": "Quên điều kiện nguyên dương $x \\in \\mathbb{N}^*$ khi $x$ là số căn hộ, số xe, số sản phẩm (nếu nghiệm $x_0$ lẻ phải thử $2$ số nguyên kề bên!); hoặc không đồng nhất đơn vị (nghìn đồng với triệu đồng, $\\text{cm}$ với $\\text{m}$)."
+      },
+      "12-06": {
+            "tagline": "Chinh phục vectơ 3D với Quy tắc Hình hộp và Trọng tâm tứ diện!",
+            "keyPoints": [
+                  "**1. Quy tắc 3 điểm & Hình bình hành:** Với mọi $A, B, C$: $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$ và $\\overrightarrow{AB} - \\overrightarrow{AC} = \\overrightarrow{CB}$; hình bình hành $ABCD$: $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$.",
+                  "**2. Quy tắc hình hộp (đặc sản 3D):** Trong hình hộp $ABCD.A'B'C'D'$, tổng $3$ vectơ cạnh xuất phát từ $1$ đỉnh bằng vectơ đường chéo chính: $\\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA'} = \\overrightarrow{AC'}$.",
+                  "**3. Trọng tâm $G$ của tứ diện $ABCD$:** $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\vec{0}$, và với mọi điểm $O$: $\\overrightarrow{OG} = \\frac{1}{4}(\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD})$.",
+                  "**4. Tích vô hướng trong không gian:** $\\vec{a} \\cdot \\vec{b} = |\\vec{a}| \\cdot |\\vec{b}| \\cdot \\cos(\\vec{a}, \\vec{b})$ với $0^\\circ \\le (\\vec{a}, \\vec{b}) \\le 180^\\circ$; đặc biệt $\\vec{a} \\perp \\vec{b} \\Leftrightarrow \\vec{a} \\cdot \\vec{b} = 0$ (với $\\vec{a}, \\vec{b} \\neq \\vec{0}$)."
+            ],
+            "mnemonic": "\"Cộng nối đuôi (3 điểm) – Trừ chung gốc lật ngược – Ba cạnh chung đỉnh hộp gộp thành đường chéo chính!\"",
+            "pitfall": "Xác định sai góc giữa hai vectơ chưa chung điểm đầu: trong $\\triangle ABC$ đều, góc $(\\overrightarrow{AB}, \\overrightarrow{BC}) = 120^\\circ$ (bù với $\\widehat{B} = 60^\\circ$), lấy $60^\\circ$ là sai dấu tích vô hướng ngay lập tức!"
+      },
+      "12-07": {
+            "tagline": "Định vị mọi điểm và vectơ trong không gian $Oxyz$ chỉ trong 3 giây!",
+            "keyPoints": [
+                  "**1. Hệ trục tọa độ $Oxyz$:** Gồm $3$ trục $Ox, Oy, Oz$ đôi một vuông góc với các vectơ đơn vị $\\vec{i} = (1;0;0)$, $\\vec{j} = (0;1;0)$, $\\vec{k} = (0;0;1)$ thỏa mãn $|\\vec{i}| = |\\vec{j}| = |\\vec{k}| = 1$.",
+                  "**2. Tọa độ điểm & vectơ:** $\\vec{u} = (x;y;z) \\Leftrightarrow \\vec{u} = x\\vec{i} + y\\vec{j} + z\\vec{k}$; điểm $M(x;y;z) \\Leftrightarrow \\overrightarrow{OM} = x\\vec{i} + y\\vec{j} + z\\vec{k}$ (tọa độ vectơ gốc $O$ trùng khít tọa độ điểm $M$).",
+                  "**3. Hình chiếu vuông góc của $M(x;y;z)$:** Lên trục $Ox, Oy, Oz$ lần lượt là $(x;0;0), (0;y;0), (0;0;z)$; lên mặt phẳng $(Oxy), (Oyz), (Oxz)$ lần lượt là $(x;y;0), (0;y;z), (x;0;z)$.",
+                  "**4. Điểm đối xứng của $M(x;y;z)$:** Qua trục/mặt tọa độ nào thì giữ nguyên tọa độ có tên trong trục/mặt đó và đổi dấu các tọa độ còn lại (ví dụ đối xứng qua $(Oxz)$ là $(x;-y;z)$)."
+            ],
+            "mnemonic": "\"Chiếu vuông góc: CÓ TÊN giữ nguyên, VẮNG TÊN bằng $0$! Lấy đối xứng: CÓ TÊN giữ nguyên, VẮNG TÊN đổi dấu!\"",
+            "pitfall": "Đọc sai tọa độ khi biểu thức khuyết vectơ đơn vị: ví dụ $\\vec{u} = 2\\vec{i} - 5\\vec{k}$ phải là $(2; 0; -5)$ chứ không phải $(2; -5; 0)$; hoặc nhầm lẫn giữa \"hình chiếu\" (cho bằng $0$) với \"điểm đối xứng\" (đổi dấu)."
+      },
+      "12-08": {
+            "tagline": "Biến hình học không gian hóc búa thành phép tính tọa độ cực gọn!",
+            "keyPoints": [
+                  "**1. Phép toán tuyến tính & cùng phương:** $\\vec{a} \\pm \\vec{b} = (a_1 \\pm b_1; a_2 \\pm b_2; a_3 \\pm b_3)$, $k\\vec{a} = (ka_1; ka_2; ka_3)$; hai vectơ cùng phương $\\Leftrightarrow \\vec{a} = k\\vec{b}$ (tỉ lệ từng cặp tọa độ).",
+                  "**2. Vectơ $\\overrightarrow{AB}$ & độ dài đoạn thẳng:** $\\overrightarrow{AB} = (x_B - x_A; y_B - y_A; z_B - z_A)$ và khoảng cách $AB = |\\overrightarrow{AB}| = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2 + (z_B - z_A)^2}$.",
+                  "**3. Trung điểm & Trọng tâm:** Trung điểm $I$ của $AB$ là $\\left(\\frac{x_A+x_B}{2}; \\frac{y_A+y_B}{2}; \\frac{z_A+z_B}{2}\\right)$; trọng tâm $G$ của $\\triangle ABC$ cộng $3$ đỉnh chia $3$, của tứ diện $ABCD$ cộng $4$ đỉnh chia $4$.",
+                  "**4. Biểu thức tọa độ tích vô hướng & góc:** $\\vec{a} \\cdot \\vec{b} = a_1b_1 + a_2b_2 + a_3b_3$; độ dài $|\\vec{a}| = \\sqrt{a_1^2 + a_2^2 + a_3^2}$ và $\\cos(\\vec{a}, \\vec{b}) = \\frac{a_1b_1 + a_2b_2 + a_3b_3}{|\\vec{a}| \\cdot |\\vec{b}|}$."
+            ],
+            "mnemonic": "\"Vectơ $\\overrightarrow{AB}$ lấy SAU trừ TRƯỚC – Trung điểm chia ĐÔI – Tam giác chia BA – Tứ diện chia BỐN – Vô hướng nhân ngang cộng dồn!\"",
+            "pitfall": "Tính $\\overrightarrow{AB}$ nhưng lấy nhầm tọa độ $A$ trừ $B$; hoặc trong hình bình hành $ABCD$ quên thứ tự vòng đỉnh dẫn đến lập sai phương trình $\\overrightarrow{AB} = \\overrightarrow{CD}$ (đúng phải là $\\overrightarrow{AB} = \\overrightarrow{DC}$, suy ra $D = A + C - B$)."
+      },
+      "12-09": {
+            "tagline": "Đo độ phân tán mẫu ghép nhóm cực chuẩn bằng $R$ và $\\Delta_Q$!",
+            "keyPoints": [
+                  "**1. Khoảng biến thiên $R$ (mẫu ghép nhóm):** Với các nhóm $[u_1; u_2), \\dots, [u_k; u_{k+1})$ (nhóm đầu và nhóm cuối có tần số $> 0$), ta có $R = u_{k+1} - u_1$.",
+                  "**2. Công thức tứ phân vị $Q_k$ ($k \\in \\{1; 2; 3\\}$):** Xác định nhóm $[u_m; u_{m+1})$ đầu tiên có tần số tích lũy $\\ge \\frac{kn}{4}$, khi đó $Q_k = u_m + \\frac{\\frac{kn}{4} - C}{n_m}(u_{m+1} - u_m)$.",
+                  "**3. Giải nghĩa các ký hiệu sống còn:** $n$ là cỡ mẫu; $n_m$ là tần số của riêng nhóm chứa $Q_k$; $C$ là tần số tích lũy của nhóm **ngay trước** nhóm chứa $Q_k$ (nếu rơi vào nhóm $1$ thì $C = 0$).",
+                  "**4. Khoảng tứ phân vị $\\Delta_Q$:** $\\Delta_Q = Q_3 - Q_1$ đo mức độ phân tán của $50\\%$ số liệu nằm chính giữa mẫu và **không bị ảnh hưởng** bởi các giá trị bất thường (ngoại lệ) ở hai đầu."
+            ],
+            "mnemonic": "\"Tìm vị trí $\\frac{kn}{4}$ rơi vào nhóm nào — lấy ĐẦU MÚT TRÁI cộng phần thiếu chia tần số nhóm nhân độ dài nhóm!\"",
+            "pitfall": "Thay nhầm $C$ là tần số tích lũy của chính nhóm chứa $Q_k$ (làm tử số $\\frac{kn}{4} - C$ bị âm!); hoặc gặp nhóm có tần số bằng $0$ ở bìa bảng mà vẫn lấy đầu mút của nhóm rỗng đó để tính $R = u_{k+1} - u_1$."
+      },
+      "12-10": {
+            "tagline": "Thước đo vàng đánh giá độ đồng đều và ổn định của mẫu ghép nhóm!",
+            "keyPoints": [
+                  "**1. Giá trị đại diện & Số trung bình:** Nhóm $[u_i; u_{i+1})$ có giá trị đại diện $c_i = \\frac{u_i + u_{i+1}}{2}$; số trung bình mẫu ghép nhóm cỡ $n$ là $\\bar{x} = \\frac{1}{n}(n_1c_1 + n_2c_2 + \\dots + n_kc_k)$.",
+                  "**2. Công thức phương sai $s^2$:** $s^2 = \\frac{1}{n}\\sum_{i=1}^k n_i(c_i - \\bar{x})^2$, hoặc tính siêu nhanh bằng công thức thu gọn: $s^2 = \\frac{1}{n}(n_1c_1^2 + \\dots + n_kc_k^2) - \\bar{x}^2$.",
+                  "**3. Độ lệch chuẩn $s$:** $s = \\sqrt{s^2}$ có **cùng đơn vị đo** với dữ liệu gốc (trong khi phương sai $s^2$ mang đơn vị bình phương nên khó đối chiếu trực tiếp với $\\bar{x}$).",
+                  "**4. Ý nghĩa so sánh thực tiễn:** Phương sai $s^2$ và độ lệch chuẩn $s$ càng nhỏ thì các số liệu càng tập trung sát quanh $\\bar{x}$ (chất lượng đồng đều hơn, ít rủi ro biến động hơn)."
+            ],
+            "mnemonic": "\"Cưa đôi hai mút ra ĐẠI DIỆN $c_i$ — Phương sai chia đúng cỡ mẫu $n$: Trung bình của bình phương trừ bình phương của trung bình!\"",
+            "pitfall": "Bấm máy tính Casio đọc nhầm dòng $s_x$ (chia cho $n - 1$) thay vì dòng $\\sigma_x$ (chia cho $n$ chuẩn SGK Toán 12 KNTT!); hoặc làm tròn $\\bar{x}$ quá sớm trước khi thay vào tính $s^2$ khiến sai lệch chữ số thập phân cuối."
+      },
+      "12-11": {
+            "tagline": "Đi ngược chiều đạo hàm — đừng bao giờ quên $+ C$ và dấu $|x|$!",
+            "keyPoints": [
+                  "**1. Định nghĩa & Tuyến tính:** $\\int f(x)\\,\\mathrm{d}x = F(x) + C \\Leftrightarrow F'(x) = f(x)$; $\\int kf(x)\\,\\mathrm{d}x = k\\int f(x)\\,\\mathrm{d}x$ ($k \\neq 0$) và $\\int [f(x) \\pm g(x)]\\,\\mathrm{d}x = \\int f(x)\\,\\mathrm{d}x \\pm \\int g(x)\\,\\mathrm{d}x$.",
+                  "**2. Nguyên hàm lũy thừa & phân thức:** $\\int x^\\alpha\\,\\mathrm{d}x = \\frac{x^{\\alpha+1}}{\\alpha+1} + C$ ($\\alpha \\neq -1$); đặc biệt $\\int \\frac{1}{x}\\,\\mathrm{d}x = \\ln|x| + C$ và $\\int \\frac{1}{\\sqrt{x}}\\,\\mathrm{d}x = 2\\sqrt{x} + C$.",
+                  "**3. Nguyên hàm hàm số mũ:** $\\int e^x\\,\\mathrm{d}x = e^x + C$ và $\\int a^x\\,\\mathrm{d}x = \\frac{a^x}{\\ln a} + C$ ($0 < a \\neq 1$); mở rộng bậc nhất: $\\int e^{kx+b}\\,\\mathrm{d}x = \\frac{1}{k}e^{kx+b} + C$ ($k \\neq 0$).",
+                  "**4. Nguyên hàm lượng giác cốt lõi:** $\\int \\cos x\\,\\mathrm{d}x = \\sin x + C$; $\\int \\sin x\\,\\mathrm{d}x = -\\cos x + C$; $\\int \\frac{1}{\\cos^2 x}\\,\\mathrm{d}x = \\tan x + C$; $\\int \\frac{1}{\\sin^2 x}\\,\\mathrm{d}x = -\\cot x + C$."
+            ],
+            "mnemonic": "\"Nguyên hàm SIN ra TRỪ COS, nguyên hàm COS ra CỘNG SIN; Một phần ích ($\\frac{1}{x}$) nhớ đóng khung TRỊ TUYỆT ĐỐI trong $\\ln|x| + C$!\"",
+            "pitfall": "Ngộ nhận nguyên hàm của tích bằng tích các nguyên hàm ($\\int f(x)g(x)\\,\\mathrm{d}x \\neq \\int f\\,\\mathrm{d}x \\cdot \\int g\\,\\mathrm{d}x$ — bắt buộc phải nhân bung thành tổng/hiệu!); hoặc quên tách riêng hằng số $C_1, C_2$ trên hai khoảng xác định rời nhau."
+      },
+      "12-12": {
+            "tagline": "Công thức Newton–Leibniz kết nối nguyên hàm với tích lũy thực tế!",
+            "keyPoints": [
+                  "**1. Công thức Newton–Leibniz:** Với $f(x)$ liên tục trên $[a;b]$ và $F(x)$ là một nguyên hàm của $f(x)$, ta có $\\int_a^b f(x)\\,\\mathrm{d}x = F(x)\\Big|_a^b = F(b) - F(a)$ (không phụ thuộc ký hiệu biến).",
+                  "**2. Quy tắc cận tích phân:** $\\int_a^a f(x)\\,\\mathrm{d}x = 0$; đổi chỗ hai cận thì đổi dấu tích phân: $\\int_b^a f(x)\\,\\mathrm{d}x = -\\int_a^b f(x)\\,\\mathrm{d}x$.",
+                  "**3. Tính chất tách cận nối đuôi:** $\\int_a^c f(x)\\,\\mathrm{d}x + \\int_c^b f(x)\\,\\mathrm{d}x = \\int_a^b f(x)\\,\\mathrm{d}x$ — vũ khí chủ lực để khử trị tuyệt đối $\\int_a^b |f(x)|\\,\\mathrm{d}x$ và tính hàm nhiều nhánh.",
+                  "**4. Ý nghĩa vật lý (chuyển động thẳng):** Với vận tốc $v(t)$, **độ dịch chuyển** từ $t_1$ đến $t_2$ là $s = \\int_{t_1}^{t_2} v(t)\\,\\mathrm{d}t$, còn **tổng quãng đường đi được** là $S = \\int_{t_1}^{t_2} |v(t)|\\,\\mathrm{d}t$."
+            ],
+            "mnemonic": "\"Cận TRÊN thay trước trừ cận DƯỚI thay sau; Đổi cận đổi dấu, nối đuôi cộng liền; Quãng đường phải đóng TRỊ TUYỆT ĐỐI vận tốc!\"",
+            "pitfall": "Nhầm lẫn giữa \"độ dịch chuyển\" $\\int_{t_1}^{t_2} v(t)\\,\\mathrm{d}t$ và \"quãng đường đi được\" $\\int_{t_1}^{t_2} |v(t)|\\,\\mathrm{d}t$ khi vật đổi chiều chuyển động ($v(t)$ âm); hoặc để máy tính ở chế độ Độ ($\\text{D}$) thay vì Radian ($\\text{R}$) khi tính tích phân lượng giác!"
+      },
+      "12-13": {
+            "tagline": "Cắt lát vô cùng bé để tính diện tích phẳng và thể tích tròn xoay!",
+            "keyPoints": [
+                  "**1. Diện tích hình phẳng giới hạn bởi 2 đồ thị:** Hình phẳng giới hạn bởi $y = f(x), y = g(x)$ và $x = a, x = b$ ($a < b$) có diện tích $S = \\int_a^b |f(x) - g(x)|\\,\\mathrm{d}x$ (với trục $Ox$ thì $g(x) = 0$).",
+                  "**2. Khi đề bài chưa cho sẵn hai cận $a, b$:** Giải phương trình hoành độ giao điểm $f(x) = g(x)$, sắp xếp nghiệm từ nhỏ nhất $x_1$ đến lớn nhất $x_n$, khi đó $S = \\int_{x_1}^{x_n} |f(x) - g(x)|\\,\\mathrm{d}x$.",
+                  "**3. Thể tích vật thể theo mặt cắt $S(x)$:** Cắt vật thể bởi mặt phẳng vuông góc trục $Ox$ tại $x \\in [a;b]$ được thiết diện có diện tích $S(x)$ liên tục thì $V = \\int_a^b S(x)\\,\\mathrm{d}x$ (**không** có $\\pi$!).",
+                  "**4. Thể tích khối tròn xoay quanh trục $Ox$:** Quay hình phẳng giới hạn bởi $y = f(x), y = 0, x = a, x = b$ quanh trục $Ox$ tạo khối tròn xoay có thể tích $V = \\pi \\int_a^b [f(x)]^2\\,\\mathrm{d}x$."
+            ],
+            "mnemonic": "\"Diện tích đóng TRỊ TUYỆT ĐỐI; Thiết diện tích phân TRẦN $S(x)$; Tròn xoay quanh $Ox$ nhớ NHÂN $\\pi$ và BÌNH PHƯƠNG hàm!\"",
+            "pitfall": "Bẫy mất điểm kinh điển nhất đề thi THPT: quên chữ $\\pi$ ở công thức tròn xoay hoặc ngược lại thừa chữ $\\pi$ ở bài toán thiết diện vuông/tam giác đều; và viết sai $V = \\pi \\int_a^b [f(x) - g(x)]^2\\,\\mathrm{d}x$ (đúng khi cùng phía $Ox$ là $\\pi \\int_a^b |f^2(x) - g^2(x)|\\,\\mathrm{d}x$!)."
+      },
+      "12-14": {
+            "tagline": "Lập phương trình mặt phẳng: chỉ cần 1 điểm đi qua và 1 VTPT!",
+            "keyPoints": [
+                  "**1. Vectơ pháp tuyến (VTPT) & Tích có hướng:** $\\vec{n} = (A;B;C) \\neq \\vec{0}$ có giá vuông góc với $(\\alpha)$; nếu biết cặp VTCP không cùng phương $\\vec{u}, \\vec{v}$ thì $\\vec{n} = [\\vec{u}, \\vec{v}] = (u_2v_3 - u_3v_2; u_3v_1 - u_1v_3; u_1v_2 - u_2v_1)$.",
+                  "**2. Phương trình tổng quát của mặt phẳng:** Qua $M_0(x_0;y_0;z_0)$ có VTPT $\\vec{n} = (A;B;C)$ là $A(x - x_0) + B(y - y_0) + C(z - z_0) = 0 \\Leftrightarrow Ax + By + Cz + D = 0$ ($A^2+B^2+C^2 > 0$).",
+                  "**3. Phương trình mặt phẳng theo đoạn chắn:** Cắt $3$ trục tại $A(a;0;0), B(0;b;0), C(0;0;c)$ với $abc \\neq 0$ có dạng cực gọn: $\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1$.",
+                  "**4. Khoảng cách từ điểm đến mặt phẳng:** $d(M_0, (\\alpha)) = \\frac{|Ax_0 + By_0 + Cz_0 + D|}{\\sqrt{A^2 + B^2 + C^2}}$; khoảng cách giữa $2$ mặt phẳng song song bằng khoảng cách từ $1$ điểm trên mặt này tới mặt kia."
+            ],
+            "mnemonic": "\"Tích có hướng CHE CỘT $2 - 3 - 1$ (nhân chéo huyền trừ sắc); Phương trình đoạn chắn chia lần lượt $a, b, c$ cộng lại bằng $1$!\"",
+            "pitfall": "Xét hai mặt phẳng song song chỉ cho tỉ lệ $\\frac{A_1}{A_2} = \\frac{B_1}{B_2} = \\frac{C_1}{C_2}$ mà quên điều kiện $\\neq \\frac{D_1}{D_2}$ khiến dính nghiệm hai mặt phẳng trùng nhau; hoặc viết nhầm vế phải phương trình đoạn chắn bằng $0$ thay vì bằng $1$!"
+      },
+      "12-15": {
+            "tagline": "Nắm 1 điểm và 1 vectơ chỉ phương — làm chủ mọi đường thẳng $Oxyz$!",
+            "keyPoints": [
+                  "**1. Vectơ chỉ phương (VTCP) & PT tham số:** Đường thẳng $\\Delta$ qua $M_0(x_0;y_0;z_0)$ có VTCP $\\vec{u} = (a;b;c) \\neq \\vec{0}$ có PT tham số: $x = x_0 + at,\\; y = y_0 + bt,\\; z = z_0 + ct$ ($t \\in \\mathbb{R}$).",
+                  "**2. Phương trình chính tắc:** Khi cả ba thành phần $abc \\neq 0$, khử tham số $t$ được PT chính tắc: $\\frac{x - x_0}{a} = \\frac{y - y_0}{b} = \\frac{z - z_0}{c}$.",
+                  "**3. Vị trí tương đối khi $\\vec{u}_1, \\vec{u}_2$ cùng phương:** Lấy $M_1 \\in \\Delta_1$ thay vào $\\Delta_2$: nếu $M_1 \\notin \\Delta_2$ thì $\\Delta_1 \\parallel \\Delta_2$; nếu $M_1 \\in \\Delta_2$ thì $\\Delta_1 \\equiv \\Delta_2$.",
+                  "**4. Vị trí tương đối khi $\\vec{u}_1, \\vec{u}_2$ không cùng phương:** Xét tích hỗn tạp $[\\vec{u}_1, \\vec{u}_2] \\cdot \\overrightarrow{M_1M_2}$: bằng $0$ thì $\\Delta_1$ cắt $\\Delta_2$ (đồng phẳng); khác $0$ thì $\\Delta_1$ và $\\Delta_2$ chéo nhau."
+            ],
+            "mnemonic": "\"Mặt phẳng cần PHÁP TUYẾN $\\vec{n}$, Đường thẳng cần CHỈ PHƯƠNG $\\vec{u}$; Vuông mặt $\\Rightarrow \\vec{u}_\\Delta = \\vec{n}_P$, Giao hai mặt $\\Rightarrow \\vec{u}_\\Delta = [\\vec{n}_P, \\vec{n}_Q]$!\"",
+            "pitfall": "Bẫy đổi dấu trên PT chính tắc: gặp $\\frac{3 - x}{2} = \\frac{y + 1}{4} = \\frac{z}{5}$ phải đổi thành $\\frac{x - 3}{-2}$ nên VTCP là $(-2; 4; 5)$ chứ không phải $(2; 4; 5)$! Khi giải hệ tìm giao điểm hai đường tham số, bắt buộc đổi tham số đường thứ hai thành $t'$!"
+      },
+      "12-16": {
+            "tagline": "Bộ ba công thức góc trong $Oxyz$ — nhớ 1 khẩu quyết dùng trọn đời!",
+            "keyPoints": [
+                  "**1. Góc giữa hai đường thẳng ($0^\\circ \\le \\varphi \\le 90^\\circ$):** Với VTCP $\\vec{u}_1, \\vec{u}_2$: $\\cos(\\Delta_1, \\Delta_2) = |\\cos(\\vec{u}_1, \\vec{u}_2)| = \\frac{|\\vec{u}_1 \\cdot \\vec{u}_2|}{|\\vec{u}_1| \\cdot |\\vec{u}_2|}$.",
+                  "**2. Góc giữa hai mặt phẳng ($0^\\circ \\le \\varphi \\le 90^\\circ$):** Với VTPT $\\vec{n}_1, \\vec{n}_2$: $\\cos((\\alpha), (\\beta)) = |\\cos(\\vec{n}_1, \\vec{n}_2)| = \\frac{|\\vec{n}_1 \\cdot \\vec{n}_2|}{|\\vec{n}_1| \\cdot |\\vec{n}_2|}$.",
+                  "**3. Góc giữa đường thẳng và mặt phẳng ($0^\\circ \\le \\varphi \\le 90^\\circ$):** Với VTCP $\\vec{u}$ của $\\Delta$ và VTPT $\\vec{n}$ của $(\\alpha)$, dùng **SIN**: $\\sin(\\Delta, (\\alpha)) = |\\cos(\\vec{u}, \\vec{n})| = \\frac{|\\vec{u} \\cdot \\vec{n}|}{|\\vec{u}| \\cdot |\\vec{n}|}$.",
+                  "**4. Phân biệt với góc nhị diện:** Góc giữa đường – đường, mặt – mặt, đường – mặt luôn không tù ($\\le 90^\\circ$); riêng số đo góc nhị diện $[P, d, Q]$ có thể nhận giá trị từ $0^\\circ$ đến $180^\\circ$."
+            ],
+            "mnemonic": "\"Cùng loại (Đường–Đường, Mặt–Mặt) dùng COS — Khác loại (Đường–Mặt) dùng SIN — Tử số luôn khóa chặt TRỊ TUYỆT ĐỐI!\"",
+            "pitfall": "Theo quán tính dùng nhầm $\\cos$ thay vì $\\sin$ khi tính góc giữa đường thẳng và mặt phẳng (dẫn đến chọn nhầm góc phụ $90^\\circ - \\varphi$ mà đáp án nhiễu luôn chờ sẵn!); hoặc quên trị tuyệt đối làm $\\cos$ âm."
+      },
+      "12-17": {
+            "tagline": "Tâm $I$ và bán kính $R$ — chìa khóa mở mọi bài toán mặt cầu $Oxyz$!",
+            "keyPoints": [
+                  "**1. Phương trình mặt cầu dạng chính tắc:** Mặt cầu $(S)$ tâm $I(a;b;c)$, bán kính $R > 0$ có phương trình $(x - a)^2 + (y - b)^2 + (z - c)^2 = R^2$.",
+                  "**2. Dạng khai triển & Điều kiện tồn tại:** $x^2 + y^2 + z^2 - 2ax - 2by - 2cz + d = 0$ là PT mặt cầu khi và chỉ khi $a^2 + b^2 + c^2 - d > 0$; khi đó tâm $I(a;b;c)$ và $R = \\sqrt{a^2 + b^2 + c^2 - d}$.",
+                  "**3. Vị trí điểm $M$ đối với mặt cầu $(S)$:** Tính $IM$: nếu $IM < R$ thì $M$ nằm trong $(S)$; $IM = R$ thì $M \\in (S)$; $IM > R$ thì $M$ nằm ngoài $(S)$.",
+                  "**4. Mặt phẳng tiếp xúc & cắt mặt cầu:** Mặt phẳng $(\\alpha)$ tiếp xúc $(S) \\Leftrightarrow d(I, (\\alpha)) = R$; cắt $(S)$ theo đường tròn bán kính $r$ khi $d = d(I, (\\alpha)) < R$ với hệ thức Pytago $R^2 = d^2 + r^2$."
+            ],
+            "mnemonic": "\"Đưa hệ số $x^2, y^2, z^2$ về đúng số $1$ — lấy hệ số trước $x, y, z$ CHIA CHO $-2$ bật ra ngay tọa độ tâm $I(a;b;c)$!\"",
+            "pitfall": "Quên chia hai vế cho hệ số đứng trước $x^2 + y^2 + z^2$ (ví dụ $2x^2 + 2y^2 + 2z^2 - 4x + \\dots = 0$) trước khi chia $-2$ tìm tâm; hoặc đọc phương trình $(x-1)^2 + y^2 + z^2 = 9$ kết luận vội $R = 9$ thay vì $R = 3$!"
+      },
+      "12-18": {
+            "tagline": "Thu hẹp không gian mẫu bằng điều kiện — vẽ cây nhân dọc cực dễ!",
+            "keyPoints": [
+                  "**1. Công thức xác suất có điều kiện:** Xác suất của $A$ biết $B$ đã xảy ra (với $P(B) > 0$) là $P(A|B) = \\frac{P(AB)}{P(B)}$; nếu không gian mẫu đồng khả năng thì tính nhanh $P(A|B) = \\frac{n(AB)}{n(B)}$.",
+                  "**2. Công thức nhân xác suất tổng quát:** Với hai biến cố $A, B$ bất kỳ: $P(AB) = P(B) \\cdot P(A|B) = P(A) \\cdot P(B|A)$.",
+                  "**3. Liên hệ biến cố độc lập & biến cố đối:** $A, B$ độc lập $\\Leftrightarrow P(A|B) = P(A) = P(A|\\overline{B})$; trên **cùng một điều kiện** $B$, ta luôn có $P(\\overline{A}|B) = 1 - P(A|B)$.",
+                  "**4. Phương pháp sơ đồ hình cây:** Tầng $1$ tách $B$ và $\\overline{B}$; tầng $2$ tách $A$ và $\\overline{A}$ kèm xác suất điều kiện tương ứng; nhân các xác suất dọc theo $1$ nhánh sẽ cho xác suất biến cố giao."
+            ],
+            "mnemonic": "\"Sau chữ BIẾT RẰNG / NẾU / TRONG SỐ là điều kiện nằm DƯỚI MẪU; Tử số là phần GIAO đồng thời cả hai!\"",
+            "pitfall": "Bẫy chí mạng ở câu Đúng/Sai: $P(\\overline{A}|B) = 1 - P(A|B)$ là ĐÚNG, nhưng $P(A|\\overline{B}) = 1 - P(A|B)$ là SAI HOÀN TOÀN (không được lấy phần bù dưới phần điều kiện!); và đừng nhầm $P(AB)$ với $P(A|B)$ trong đề văn xuôi."
+      },
+      "12-19": {
+            "tagline": "Đi xuôi dùng Xác suất Toàn phần — truy ngược nguồn dùng Bayes!",
+            "keyPoints": [
+                  "**1. Công thức xác suất toàn phần:** Với biến cố $B$ chia không gian mẫu thành $2$ nhánh $B$ và $\\overline{B}$, xác suất của kết quả $A$ là $P(A) = P(B)P(A|B) + P(\\overline{B})P(A|\\overline{B})$.",
+                  "**2. Công thức Bayes (truy tìm nguyên nhân):** Khi kết quả $A$ đã xảy ra ($P(A) > 0$), xác suất để nguyên nhân $B$ xảy ra là $P(B|A) = \\frac{P(B)P(A|B)}{P(A)}$ (thay mẫu $P(A)$ bằng công thức toàn phần).",
+                  "**3. Mở rộng cho $n$ nguyên nhân xung khắc $B_1, \\dots, B_n$:** Nếu $B_1 \\cup \\dots \\cup B_n = \\Omega$ đôi một xung khắc thì $P(A) = \\sum_{i=1}^n P(B_i)P(A|B_i)$ và $P(B_k|A) = \\frac{P(B_k)P(A|B_k)}{P(A)}$.",
+                  "**4. Bài toán thực tế trọng tâm:** Kiểm định phế phẩm từ nhiều nhà máy/lô hàng, chẩn đoán y khoa (phân biệt độ nhạy $P(\\text{Dương}|\\text{Bệnh})$ với tỉ lệ dương tính giả $P(\\text{Dương}|\\text{Khỏe})$)."
+            ],
+            "mnemonic": "\"Vẽ sơ đồ cây 2 tầng: TOÀN PHẦN = Cộng hết các nhánh trúng đích $A$; BAYES = Lấy đúng 1 nhánh cần hỏi chia Tổng các nhánh trúng đích!\"",
+            "pitfall": "Nhầm lẫn giữa $P(\\text{Dương}|\\text{Bệnh})$ (đề bài cho sẵn, thường như $99\\%$) với xác suất cần tính $P(\\text{Bệnh}|\\text{Dương})$ (phải dùng Bayes!); hoặc đổi sai phần trăm nhỏ sang số thập phân (ví dụ $0{,}2\\% = 0{,}002$ chứ không phải $0{,}2$!)."
+      }
+};
+
+    const KNOWLEDGE_CARD_THEMES = {
+      royal: {
+        id: "royal",
+        label: "🌌 Hoàng Gia",
+        outerBg: "linear-gradient(160deg, #eef2ff 0%, #f5f3ff 55%, #ede9fe 100%)",
+        outerBorder: "#c7d2fe",
+        headerBg: "linear-gradient(135deg, #312e81 0%, #4338ca 52%, #6d28d9 100%)",
+        headerSub: "#e0e7ff",
+        pillBg: "rgba(255,255,255,0.18)",
+        cardBg: "#ffffff",
+        cardBorder: "#e0e7ff",
+        textMain: "#0f172a",
+        textMuted: "#475569",
+        numBg: "#4338ca",
+        numText: "#ffffff",
+        sectionTitle: "#3730a3",
+        mnemonicBg: "#fffbeb",
+        mnemonicBorder: "#f59e0b",
+        mnemonicTitle: "#b45309",
+        mnemonicText: "#78350f",
+        pitfallBg: "#fff1f2",
+        pitfallBorder: "#f43f5e",
+        pitfallTitle: "#be123c",
+        pitfallText: "#881337",
+        footerText: "#4338ca"
+      },
+      emerald: {
+        id: "emerald",
+        label: "🌿 Ngọc Lục",
+        outerBg: "linear-gradient(160deg, #ecfdf5 0%, #f0fdfa 55%, #ccfbf1 100%)",
+        outerBorder: "#a7f3d0",
+        headerBg: "linear-gradient(135deg, #064e3b 0%, #059669 52%, #0d9488 100%)",
+        headerSub: "#d1fae5",
+        pillBg: "rgba(255,255,255,0.2)",
+        cardBg: "#ffffff",
+        cardBorder: "#d1fae5",
+        textMain: "#0f172a",
+        textMuted: "#475569",
+        numBg: "#059669",
+        numText: "#ffffff",
+        sectionTitle: "#065f46",
+        mnemonicBg: "#fefce8",
+        mnemonicBorder: "#eab308",
+        mnemonicTitle: "#a16207",
+        mnemonicText: "#713f12",
+        pitfallBg: "#fff1f2",
+        pitfallBorder: "#f43f5e",
+        pitfallTitle: "#be123c",
+        pitfallText: "#881337",
+        footerText: "#065f46"
+      },
+      sunset: {
+        id: "sunset",
+        label: "🌅 Hổ Phách",
+        outerBg: "linear-gradient(160deg, #fff7ed 0%, #fffbeb 55%, #ffe4e6 100%)",
+        outerBorder: "#fed7aa",
+        headerBg: "linear-gradient(135deg, #9a3412 0%, #ea580c 52%, #e11d48 100%)",
+        headerSub: "#ffedd5",
+        pillBg: "rgba(255,255,255,0.2)",
+        cardBg: "#ffffff",
+        cardBorder: "#ffedd5",
+        textMain: "#0f172a",
+        textMuted: "#475569",
+        numBg: "#ea580c",
+        numText: "#ffffff",
+        sectionTitle: "#9a3412",
+        mnemonicBg: "#eef2ff",
+        mnemonicBorder: "#6366f1",
+        mnemonicTitle: "#3730a3",
+        mnemonicText: "#1e1b4b",
+        pitfallBg: "#fef2f2",
+        pitfallBorder: "#ef4444",
+        pitfallTitle: "#b91c1c",
+        pitfallText: "#7f1d1d",
+        footerText: "#9a3412"
+      },
+      midnight: {
+        id: "midnight",
+        label: "🌙 Đêm Sao",
+        outerBg: "linear-gradient(160deg, #090d16 0%, #0f172a 55%, #1e1b4b 100%)",
+        outerBorder: "#334155",
+        headerBg: "linear-gradient(135deg, #312e81 0%, #4f46e5 55%, #0284c7 100%)",
+        headerSub: "#e0f2fe",
+        pillBg: "rgba(255,255,255,0.16)",
+        cardBg: "#1e293b",
+        cardBorder: "#334155",
+        textMain: "#f8fafc",
+        textMuted: "#cbd5e1",
+        numBg: "#38bdf8",
+        numText: "#0f172a",
+        sectionTitle: "#7dd3fc",
+        mnemonicBg: "rgba(245, 158, 11, 0.14)",
+        mnemonicBorder: "#f59e0b",
+        mnemonicTitle: "#fbbf24",
+        mnemonicText: "#fef3c7",
+        pitfallBg: "rgba(244, 63, 94, 0.15)",
+        pitfallBorder: "#fb7185",
+        pitfallTitle: "#fda4af",
+        pitfallText: "#ffe4e6",
+        footerText: "#93c5fd"
+      }
+    };
+
+    function getKnowledgeCardForLesson(lessonId) {
+      const normId = normalizeLessonId(lessonId);
+      if (state.customKnowledgeCards && state.customKnowledgeCards[normId]) {
+        return state.customKnowledgeCards[normId];
+      }
+      return KNOWLEDGE_CARDS[normId] || null;
+    }
+
+    function saveKnowledgeCardPrefs() {
+      try {
+        localStorage.setItem(
+          "kntt_knowledge_card_prefs_v1",
+          JSON.stringify({
+            theme: state.cardStudio.theme,
+            signature: state.cardStudio.signature,
+            customCards: state.customKnowledgeCards || {}
+          })
+        );
+      } catch (e) {}
+    }
+
+    function loadKnowledgeCardPrefs() {
+      try {
+        const raw = localStorage.getItem("kntt_knowledge_card_prefs_v1");
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === "object") {
+          if (parsed.theme && KNOWLEDGE_CARD_THEMES[parsed.theme]) state.cardStudio.theme = parsed.theme;
+          if (typeof parsed.signature === "string") state.cardStudio.signature = parsed.signature;
+          if (parsed.customCards && typeof parsed.customCards === "object") {
+            state.customKnowledgeCards = parsed.customCards;
+          }
+        }
+      } catch (e) {}
+    }
+
+    function getAdjacentLessonIds(lessonId) {
+      const allIds = [];
+      for (const g of ["10", "11", "12"]) {
+        CURRICULUM[g].chapters.forEach((ch) => {
+          ch.lessons.forEach((l) => allIds.push(l.id));
+        });
+      }
+      const idx = allIds.indexOf(normalizeLessonId(lessonId));
+      return {
+        prevId: idx > 0 ? allIds[idx - 1] : null,
+        nextId: idx >= 0 && idx < allIds.length - 1 ? allIds[idx + 1] : null,
+        posText: idx >= 0 ? `${idx + 1}/${allIds.length}` : ""
+      };
+    }
+
+    function buildCardPngFilename(meta) {
+      const slug = stripVietnameseTones(`Toan-${meta.grade}-Bai-${String(meta.lesson.num).padStart(2, "0")}-${meta.lesson.title}`)
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "")
+        .slice(0, 68);
+      return (slug || `Toan-${meta.lesson.id}`) + ".png";
+    }
+
+    async function captureKnowledgeCardBlob() {
+      const node = document.getElementById("knowledgePosterExportNode");
+      if (!node) throw new Error("Không tìm thấy khung thẻ kiến thức!");
+      if (document.fonts && document.fonts.ready) {
+        try { await document.fonts.ready; } catch (e) {}
+      }
+      if (!window.modernScreenshot || typeof window.modernScreenshot.domToBlob !== "function") {
+        throw new Error("Thư viện xuất ảnh đang tải, vui lòng thử lại sau 2 giây!");
+      }
+      const blob = await window.modernScreenshot.domToBlob(node, {
+        scale: 3,
+        type: "image/png",
+        quality: 1,
+        fetch: {
+          requestInit: { mode: "cors" },
+          bypassingCache: false
+        }
+      });
+      if (!blob) throw new Error("Không thể kết xuất ảnh PNG!");
+      return blob;
+    }
+
+    function renderKnowledgeCardTabContent(meta) {
+      const card = getKnowledgeCardForLesson(meta.lesson.id) || {
+        tagline: "Nắm chắc bản chất — Giải nhanh chính xác!",
+        keyPoints: ["Đang cập nhật nội dung trọng tâm..."],
+        mnemonic: "Đọc kỹ định nghĩa và điều kiện xác định trước khi biến đổi.",
+        pitfall: "Tránh nhầm dấu và bỏ sót điều kiện."
+      };
+      const th = KNOWLEDGE_CARD_THEMES[state.cardStudio.theme] || KNOWLEDGE_CARD_THEMES.royal;
+      const adj = getAdjacentLessonIds(meta.lesson.id);
+      const gradeTotalLessons = CURRICULUM[meta.grade].chapters.reduce((s, c) => s + c.lessons.length, 0);
+
+      const editPanelHtml = state.cardStudio.editing
+        ? `
+          <div class="p-3.5 rounded-2xl bg-white dark:bg-slate-800 border border-indigo-300 dark:border-indigo-700 space-y-2.5 text-xs shadow-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-extrabold text-indigo-700 dark:text-indigo-300">✏️ Tùy chỉnh nội dung Thẻ Kiến Thức bài này</span>
+              <button type="button" id="btnResetCardDefault" class="text-[11px] font-bold text-rose-600 hover:underline">Khôi phục gốc</button>
+            </div>
+            <div>
+              <label class="block font-bold mb-1 text-slate-600 dark:text-slate-300">Câu khẩu hiệu ngắn (Tagline):</label>
+              <input id="inpCardTagline" type="text" value="${escapeHtml(card.tagline || "")}"
+                class="w-full px-2.5 py-1.5 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700">
+            </div>
+            <div>
+              <label class="block font-bold mb-1 text-slate-600 dark:text-slate-300">Các ý trọng tâm (mỗi dòng 1 mục, hỗ trợ <code>$LaTeX$</code>):</label>
+              <textarea id="inpCardPoints" rows="5"
+                class="w-full p-2.5 rounded-lg font-mono text-[11px] bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700">${escapeHtml((card.keyPoints || []).join("\n"))}</textarea>
+            </div>
+            <div>
+              <label class="block font-bold mb-1 text-slate-600 dark:text-slate-300">🧠 Mẹo nhớ nhanh / Khẩu quyết:</label>
+              <textarea id="inpCardMnemonic" rows="2"
+                class="w-full p-2 rounded-lg text-[11.5px] bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700">${escapeHtml(card.mnemonic || "")}</textarea>
+            </div>
+            <div>
+              <label class="block font-bold mb-1 text-slate-600 dark:text-slate-300">⚠️ Cảnh báo bẫy hay sai:</label>
+              <textarea id="inpCardPitfall" rows="2"
+                class="w-full p-2 rounded-lg text-[11.5px] bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700">${escapeHtml(card.pitfall || "")}</textarea>
+            </div>
+            <button type="button" id="btnSaveCustomCard"
+              class="w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-xs">
+              💾 Lưu cập nhật vào Thẻ Ảnh
+            </button>
+          </div>
+        `
+        : "";
+
+      return `
+        <!-- Control Bar: Theme + Signature + Export PNG -->
+        <div class="p-3 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 space-y-2.5 text-xs shadow-sm">
+          <div class="flex items-center justify-between gap-1.5 flex-wrap">
+            <span class="font-extrabold text-slate-700 dark:text-slate-200">🎨 Giao diện thẻ ảnh:</span>
+            <div class="flex items-center gap-1 flex-wrap">
+              ${Object.values(KNOWLEDGE_CARD_THEMES).map((tItem) => `
+                <button type="button" data-card-theme="${tItem.id}"
+                  class="px-2.5 py-1 rounded-lg text-[11px] font-bold border transition ${
+                    state.cardStudio.theme === tItem.id
+                      ? "bg-indigo-600 text-white border-indigo-600 shadow-sm"
+                      : "bg-slate-50 dark:bg-slate-900 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
+                  }">
+                  ${escapeHtml(tItem.label)}
+                </button>
+              `).join("")}
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <input id="inpCardSignature" type="text" value="${escapeHtml(state.cardStudio.signature)}"
+              placeholder="Chữ ký chân ảnh (VD: Thầy Vũ Tiến Lực • Toán THPT)"
+              class="flex-1 px-2.5 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-[11.5px] font-medium outline-none focus:ring-2 focus:ring-indigo-500">
+            <button type="button" id="btnToggleEditCard"
+              class="px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 font-bold text-[11px] shrink-0 active:scale-95">
+              ${state.cardStudio.editing ? "Đóng sửa" : "✏️ Sửa chữ"}
+            </button>
+          </div>
+
+          <!-- Primary Export / Share Buttons -->
+          <div class="grid grid-cols-12 gap-1.5 pt-0.5">
+            <button type="button" id="btnDownloadCardPng"
+              class="col-span-6 py-2.5 px-2.5 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 text-white font-extrabold text-xs shadow-md active:scale-95 transition flex items-center justify-center gap-1.5">
+              <i class="fa-solid fa-download"></i>
+              <span>Tải Ảnh (.PNG)</span>
+            </button>
+            <button type="button" id="btnShareCardPng"
+              class="col-span-3 py-2.5 px-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-[11px] shadow-sm active:scale-95 transition flex items-center justify-center gap-1">
+              <i class="fa-solid fa-share-nodes"></i>
+              <span>Gửi HS</span>
+            </button>
+            <button type="button" id="btnCopyCardPng"
+              class="col-span-3 py-2.5 px-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-[11px] shadow-sm active:scale-95 transition flex items-center justify-center gap-1">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copy Ảnh</span>
+            </button>
+          </div>
+        </div>
+
+        ${editPanelHtml}
+
+        <!-- MOBILE FRAMED POSTER CARD (TARGET FOR 3X RETINA PNG EXPORT) -->
+        <div class="flex justify-center py-1">
+          <div id="knowledgePosterExportNode" style="width:100%; max-width:392px; background:${th.outerBg}; border:2px solid ${th.outerBorder}; border-radius:22px; padding:13px; box-sizing:border-box; font-family:'Be Vietnam Pro', system-ui, -apple-system, sans-serif; color:${th.textMain}; box-shadow:0 12px 30px rgba(15,23,42,0.12);">
+            
+            <!-- Poster Header Banner -->
+            <div style="background:${th.headerBg}; color:#ffffff; border-radius:16px; padding:13px 14px; margin-bottom:11px; position:relative; overflow:hidden;">
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:6px; margin-bottom:6px;">
+                <span style="display:inline-block; background:${th.pillBg}; padding:2.5px 9px; border-radius:999px; font-size:9.5px; font-weight:800; letter-spacing:0.04em; text-transform:uppercase;">
+                  📘 ${escapeHtml(meta.gradeName)} • KẾT NỐI TRI THỨC
+                </span>
+                <span style="font-size:10px; font-weight:800; color:${th.headerSub};">
+                  ${escapeHtml(meta.chapter.code)}
+                </span>
+              </div>
+              <div style="font-size:15.5px; font-weight:900; line-height:1.3; letter-spacing:-0.01em;">
+                Bài ${meta.lesson.num}: ${escapeHtml(meta.lesson.title)}
+              </div>
+              <div style="margin-top:5px; font-size:11px; font-weight:600; color:${th.headerSub}; line-height:1.35; font-style:italic;">
+                ✨ ${formatRichText(card.tagline || "")}
+              </div>
+            </div>
+
+            <!-- Key Knowledge Points Frame -->
+            <div style="background:${th.cardBg}; border:1.5px solid ${th.cardBorder}; border-radius:15px; padding:11px 12px; margin-bottom:10px;">
+              <div style="font-size:10.5px; font-weight:900; text-transform:uppercase; letter-spacing:0.04em; color:${th.sectionTitle}; margin-bottom:8px; display:flex; align-items:center; gap:5px;">
+                <span>🎯 KIẾN THỨC & CÔNG THỨC TRỌNG TÂM</span>
+              </div>
+              <div style="display:flex; flex-direction:column; gap:7.5px;">
+                ${(card.keyPoints || []).map((pt, idx) => {
+                  const cleanedPt = String(pt).replace(/^\*\*\s*\d+\.\s*/, "**");
+                  return `
+                    <div style="display:flex; align-items:flex-start; gap:8px; font-size:12px; line-height:1.5; color:${th.textMain};">
+                      <span style="width:19px; height:19px; border-radius:6px; background:${th.numBg}; color:${th.numText}; font-size:10.5px; font-weight:900; display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; margin-top:2px;">
+                        ${idx + 1}
+                      </span>
+                      <div style="flex:1; min-width:0; overflow-wrap:break-word; word-break:break-word;">
+                        ${formatRichText(cleanedPt)}
+                      </div>
+                    </div>
+                  `;
+                }).join("")}
+              </div>
+            </div>
+
+            <!-- Super Mnemonic Frame -->
+            <div style="background:${th.mnemonicBg}; border:1.5px solid ${th.mnemonicBorder}; border-radius:14px; padding:10px 12px; margin-bottom:9px;">
+              <div style="font-size:10.5px; font-weight:900; text-transform:uppercase; letter-spacing:0.03em; color:${th.mnemonicTitle}; margin-bottom:4px;">
+                🧠 MẸO NHỚ SIÊU TỐC & KHẨU QUYẾT
+              </div>
+              <div style="font-size:11.8px; line-height:1.5; font-weight:600; color:${th.mnemonicText}; overflow-wrap:break-word;">
+                ${formatRichText(card.mnemonic || "")}
+              </div>
+            </div>
+
+            <!-- Exam Trap / Pitfall Frame -->
+            <div style="background:${th.pitfallBg}; border:1.5px dashed ${th.pitfallBorder}; border-radius:14px; padding:9px 12px; margin-bottom:9px;">
+              <div style="font-size:10px; font-weight:900; text-transform:uppercase; letter-spacing:0.03em; color:${th.pitfallTitle}; margin-bottom:3px;">
+                ⚠️ BẪY DỄ MẤT ĐIỂM CẦN TRÁNH
+              </div>
+              <div style="font-size:11.3px; line-height:1.45; color:${th.pitfallText}; overflow-wrap:break-word;">
+                ${formatRichText(card.pitfall || "")}
+              </div>
+            </div>
+
+            <!-- Footer Signature Bar -->
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; padding:2px 4px 0 4px; font-size:9.8px; font-weight:800; color:${th.footerText};">
+              <span style="truncate;">${escapeHtml(state.cardStudio.signature || "📘 Sổ Tay Toán THPT — Kết Nối Tri Thức")}</span>
+              <span style="opacity:0.85; flex-shrink:0;">Bài ${meta.lesson.num}/${gradeTotalLessons} • K${meta.grade}</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Prev / Next Lesson Flipper for Fast Chapter Card Exporting -->
+        <div class="flex items-center justify-between gap-2 pt-1">
+          <button type="button" ${adj.prevId ? `data-jump-card-lesson="${adj.prevId}"` : "disabled"}
+            class="flex-1 py-2.5 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-bold disabled:opacity-40 active:scale-95 transition">
+            ◀ Bài trước
+          </button>
+          <span class="text-[11px] font-bold text-slate-400">${adj.posText}</span>
+          <button type="button" ${adj.nextId ? `data-jump-card-lesson="${adj.nextId}"` : "disabled"}
+            class="flex-1 py-2.5 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-bold disabled:opacity-40 active:scale-95 transition">
+            Bài tiếp ▶
+          </button>
+        </div>
+      `;
+    }
+
+
     const ACTIVE_METHODS = [
           {
                 "id": "M01",
@@ -10040,10 +11296,17 @@
       ecoGradeFilter: "all",      // "all" | "10" | "11" | "12" | "github"
       searchQuery: "",
       currentLessonId: null,
+      lessonModalTab: "hooks",    // "hooks" | "card"
       activeStyleFilter: "all",   // "all" | "practice" | "story" | "trap" | "tech"
       teleprompter: false,
       tpFontSize: "1.32rem",
       customScripts: {},
+      customKnowledgeCards: {},
+      cardStudio: {
+        theme: "royal",
+        signature: "📘 Sổ Tay Toán THPT — Kết Nối Tri Thức",
+        editing: false
+      },
       bookmarks: new Set(),
       tools: {
         timerTotal: 180,
@@ -10353,6 +11616,11 @@
       );
       if (haystackBasic.includes(queryNorm)) return true;
 
+      const kCard = getKnowledgeCardForLesson(lesson.id);
+      if (kCard) {
+        const cardHay = stripVietnameseTones(`${kCard.tagline || ""} ${(kCard.keyPoints || []).join(" ")} ${kCard.mnemonic || ""} ${kCard.pitfall || ""}`);
+        if (cardHay.includes(queryNorm)) return true;
+      }
       const hooks = getHooksForLesson(lesson.id);
       for (const h of hooks) {
         const hookText = stripVietnameseTones(`${h.title} ${h.script} ${h.props || ""} ${h.tip || ""}`);
@@ -10385,21 +11653,28 @@
               <span class="mt-1.5 inline-flex flex-wrap items-center gap-1.5">
                 ${
                   hasHooks
-                    ? `<span class="inline-flex items-center gap-1 text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300">
-                        <i class="fa-solid fa-bolt text-[10px]"></i> ${hooks.length} cách dẫn dắt${isCustom ? " • AI" : ""}
+                    ? `<span class="inline-flex items-center gap-1 text-[10.5px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300">
+                        <i class="fa-solid fa-bolt text-[9px]"></i> ${hooks.length} mở đầu
                       </span>`
-                    : `<span class="inline-flex items-center gap-1 text-[11px] font-medium px-2 py-0.5 rounded-full bg-slate-200/80 dark:bg-slate-700/70 text-slate-600 dark:text-slate-300">
-                        <i class="fa-solid fa-wand-magic-sparkles text-[10px] text-violet-500"></i> Tạo nhanh bằng AI
-                      </span>`
+                    : ""
                 }
+                <span class="inline-flex items-center gap-1 text-[10.5px] font-bold px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-800 dark:bg-indigo-950/80 dark:text-indigo-300">
+                  <i class="fa-solid fa-camera text-[9px]"></i> Thẻ nhớ & Mẹo
+                </span>
               </span>
             </span>
           </button>
 
-          <button type="button" data-toggle-bookmark="${lesson.id}" aria-label="Đánh dấu bài học"
-            class="shrink-0 w-9 h-9 rounded-xl flex items-center justify-center hover:bg-amber-100/70 dark:hover:bg-slate-700 transition active:scale-90">
-            <i class="${isSaved ? "fa-solid text-amber-400" : "fa-regular text-slate-400 dark:text-slate-500"} fa-star text-base"></i>
-          </button>
+          <div class="shrink-0 flex items-center gap-1">
+            <button type="button" data-open-lesson-card="${lesson.id}" title="Mở Thẻ Kiến Thức & Tải Ảnh gửi học sinh" aria-label="Mở thẻ kiến thức tải ảnh"
+              class="w-9 h-9 rounded-xl bg-violet-100/80 dark:bg-violet-950/70 text-violet-700 dark:text-violet-300 hover:bg-violet-200 dark:hover:bg-violet-900 flex items-center justify-center transition active:scale-90">
+              <i class="fa-solid fa-image text-sm"></i>
+            </button>
+            <button type="button" data-toggle-bookmark="${lesson.id}" aria-label="Đánh dấu bài học"
+              class="w-8 h-9 rounded-xl flex items-center justify-center hover:bg-amber-100/70 dark:hover:bg-slate-700 transition active:scale-90">
+              <i class="${isSaved ? "fa-solid text-amber-400" : "fa-regular text-slate-400 dark:text-slate-500"} fa-star text-base"></i>
+            </button>
+          </div>
         </div>
       `;
     }
@@ -12242,12 +13517,29 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
       renderMath(titleEl);
 
       syncModalBookmarkButton();
-      syncTeleprompterUI();
 
-      const hooks = getHooksForLesson(meta.lesson.id);
+      document.querySelectorAll(".lesson-modal-tab-btn").forEach((btn) => {
+        const active = btn.dataset.lessonModalTab === state.lessonModalTab;
+        btn.className = active
+          ? "lesson-modal-tab-btn py-1.5 px-2 rounded-lg bg-white dark:bg-indigo-600 text-indigo-700 dark:text-white shadow-sm transition flex items-center justify-center gap-1.5"
+          : "lesson-modal-tab-btn py-1.5 px-2 rounded-lg text-slate-600 dark:text-slate-300 hover:text-slate-900 transition flex items-center justify-center gap-1.5";
+      });
+
       const toolbarEl = document.getElementById("modalToolbar");
       const filterEl = document.getElementById("modalStyleFilters");
       const bodyEl = document.getElementById("modalBody");
+
+      if (state.lessonModalTab === "card") {
+        document.getElementById("lessonSheetContainer").classList.remove("teleprompter-active");
+        toolbarEl.classList.add("hidden");
+        filterEl.innerHTML = "";
+        bodyEl.innerHTML = renderKnowledgeCardTabContent(meta);
+        renderMath(bodyEl);
+        return;
+      }
+
+      syncTeleprompterUI();
+      const hooks = getHooksForLesson(meta.lesson.id);
 
       if (hooks.length === 0) {
         toolbarEl.classList.add("hidden");
@@ -12456,8 +13748,10 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
       renderMath(bodyEl);
     }
 
-    function openLessonModal(lessonId) {
+    function openLessonModal(lessonId, initialTab = "hooks") {
       state.currentLessonId = normalizeLessonId(lessonId);
+      state.lessonModalTab = initialTab === "card" ? "card" : "hooks";
+      state.cardStudio.editing = false;
       state.activeStyleFilter = "all";
       renderLessonModalContent();
       const dialog = document.getElementById("lessonModal");
@@ -12658,6 +13952,7 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
     // =========================================================================
     document.addEventListener("DOMContentLoaded", () => {
       loadPersistedData();
+      loadKnowledgeCardPrefs();
       syncThemeUI();
       setupDialogLightDismissFallback();
       renderMainList();
@@ -12964,7 +14259,151 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
         }
       });
 
-      document.getElementById("modalBody").addEventListener("click", (e) => {
+      document.querySelectorAll(".lesson-modal-tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.lessonModalTab = btn.dataset.lessonModalTab;
+          state.cardStudio.editing = false;
+          renderLessonModalContent();
+          document.getElementById("modalBody").scrollTop = 0;
+        });
+      });
+
+      document.getElementById("modalBody").addEventListener("input", (e) => {
+        if (e.target.id === "inpCardSignature") {
+          state.cardStudio.signature = e.target.value;
+          saveKnowledgeCardPrefs();
+          const footerSpan = document.querySelector("#knowledgePosterExportNode > div:last-child > span:first-child");
+          if (footerSpan) {
+            footerSpan.textContent = state.cardStudio.signature || "📘 Sổ Tay Toán THPT — Kết Nối Tri Thức";
+          }
+        }
+      });
+
+      document.getElementById("modalBody").addEventListener("click", async (e) => {
+        const themeBtn = e.target.closest("[data-card-theme]");
+        if (themeBtn) {
+          state.cardStudio.theme = themeBtn.dataset.cardTheme;
+          saveKnowledgeCardPrefs();
+          renderLessonModalContent();
+          return;
+        }
+
+        const jumpLessonBtn = e.target.closest("[data-jump-card-lesson]");
+        if (jumpLessonBtn && jumpLessonBtn.dataset.jumpCardLesson) {
+          state.currentLessonId = jumpLessonBtn.dataset.jumpCardLesson;
+          state.cardStudio.editing = false;
+          renderLessonModalContent();
+          document.getElementById("modalBody").scrollTop = 0;
+          return;
+        }
+
+        if (e.target.closest("#btnToggleEditCard")) {
+          state.cardStudio.editing = !state.cardStudio.editing;
+          renderLessonModalContent();
+          return;
+        }
+
+        if (e.target.closest("#btnSaveCustomCard") && state.currentLessonId) {
+          const tagline = (document.getElementById("inpCardTagline")?.value || "").trim();
+          const ptsRaw = (document.getElementById("inpCardPoints")?.value || "").split("\n").map((s) => s.trim()).filter(Boolean);
+          const mnemonic = (document.getElementById("inpCardMnemonic")?.value || "").trim();
+          const pitfall = (document.getElementById("inpCardPitfall")?.value || "").trim();
+          state.customKnowledgeCards[state.currentLessonId] = {
+            tagline,
+            keyPoints: ptsRaw.length ? ptsRaw : ["Nội dung trọng tâm..."],
+            mnemonic,
+            pitfall
+          };
+          state.cardStudio.editing = false;
+          saveKnowledgeCardPrefs();
+          renderLessonModalContent();
+          showToast("💾 Đã cập nhật Thẻ Kiến Thức bài học!");
+          return;
+        }
+
+        if (e.target.closest("#btnResetCardDefault") && state.currentLessonId) {
+          delete state.customKnowledgeCards[state.currentLessonId];
+          state.cardStudio.editing = false;
+          saveKnowledgeCardPrefs();
+          renderLessonModalContent();
+          showToast("↺ Đã khôi phục Thẻ Kiến Thức mặc định!");
+          return;
+        }
+
+        if (e.target.closest("#btnDownloadCardPng") && state.currentLessonId) {
+          const btn = e.target.closest("#btnDownloadCardPng");
+          const origHtml = btn.innerHTML;
+          try {
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i><span>Đang xuất PNG...</span>';
+            const meta = findLessonMeta(state.currentLessonId);
+            const blob = await captureKnowledgeCardBlob();
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = buildCardPngFilename(meta);
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            setTimeout(() => URL.revokeObjectURL(url), 5000);
+            showToast("📸 Đã tải ảnh Thẻ Kiến Thức nét cao (.PNG)!");
+          } catch (err) {
+            showToast(err.message || "Lỗi khi tạo ảnh PNG!", true);
+          } finally {
+            if (document.body.contains(btn)) btn.innerHTML = origHtml;
+          }
+          return;
+        }
+
+        if (e.target.closest("#btnShareCardPng") && state.currentLessonId) {
+          const btn = e.target.closest("#btnShareCardPng");
+          const origHtml = btn.innerHTML;
+          try {
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i>';
+            const meta = findLessonMeta(state.currentLessonId);
+            const blob = await captureKnowledgeCardBlob();
+            const filename = buildCardPngFilename(meta);
+            const file = new File([blob], filename, { type: "image/png" });
+            if (navigator.canShare && navigator.canShare({ files: [file] })) {
+              await navigator.share({
+                title: `Bài ${meta.lesson.num}: ${meta.lesson.title} (${meta.gradeName})`,
+                text: `📘 Tóm tắt kiến thức trọng tâm & mẹo nhớ nhanh Bài ${meta.lesson.num}: ${meta.lesson.title}`,
+                files: [file]
+              });
+            } else {
+              const url = URL.createObjectURL(blob);
+              const a = document.createElement("a");
+              a.href = url;
+              a.download = filename;
+              document.body.appendChild(a);
+              a.click();
+              a.remove();
+              setTimeout(() => URL.revokeObjectURL(url), 5000);
+              showToast("📥 Đã tải ảnh PNG về máy để thầy/cô gửi qua Zalo/Messenger!");
+            }
+          } catch (err) {
+            if (err && err.name !== "AbortError") {
+              showToast(err.message || "Không thể chia sẻ ảnh!", true);
+            }
+          } finally {
+            if (document.body.contains(btn)) btn.innerHTML = origHtml;
+          }
+          return;
+        }
+
+        if (e.target.closest("#btnCopyCardPng") && state.currentLessonId) {
+          try {
+            const blob = await captureKnowledgeCardBlob();
+            if (navigator.clipboard && window.ClipboardItem) {
+              await navigator.clipboard.write([new ClipboardItem({ "image/png": blob })]);
+              showToast("📋 Đã copy Ảnh vào Clipboard! Bấm Ctrl+V / Dán vào Zalo ngay!");
+            } else {
+              showToast("Trình duyệt này chưa hỗ trợ copy ảnh trực tiếp, hãy bấm Tải Ảnh (.PNG)!", true);
+            }
+          } catch (err) {
+            showToast("Không thể copy ảnh trực tiếp, hãy bấm Tải Ảnh (.PNG)!", true);
+          }
+          return;
+        }
         const mBtn = e.target.closest("[data-open-method]");
         if (mBtn) {
           openPedagogyDetailModal("method", mBtn.dataset.openMethod);
@@ -13332,9 +14771,14 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           return;
         }
 
+        const openCardBtn = e.target.closest("[data-open-lesson-card]");
+        if (openCardBtn) {
+          openLessonModal(openCardBtn.dataset.openLessonCard, "card");
+          return;
+        }
         const openBtn = e.target.closest("[data-open-lesson]");
         if (openBtn) {
-          openLessonModal(openBtn.dataset.openLesson);
+          openLessonModal(openBtn.dataset.openLesson, "hooks");
         }
       });
 
