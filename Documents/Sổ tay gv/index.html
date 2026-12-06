@@ -162,6 +162,7 @@
       }
     }
     dialog.projector-stage-modal {
+      position: fixed !important;
       margin: 0 !important;
       width: 100vw !important;
       max-width: 100vw !important;
@@ -169,19 +170,16 @@
       max-height: 100dvh !important;
       inset: 0 !important;
     }
-    dialog:modal {
-      overscroll-behavior: contain;
-    }
-    dialog::backdrop {
-      overflow: hidden;
-      overscroll-behavior: contain;
-    }
     dialog.projector-stage-modal > div {
       width: 100vw !important;
+      max-width: 100vw !important;
       height: 100dvh !important;
       max-height: 100dvh !important;
       border-radius: 0 !important;
       border: none !important;
+    }
+    dialog.projector-stage-modal .drag-handle-bar {
+      display: none !important;
     }
     @keyframes sheetSlideUp {
       from {
@@ -298,7 +296,12 @@
         </div>
 
         <!-- Top Action Buttons -->
-        <div class="flex items-center gap-1.5 shrink-0">
+        <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+          <button id="btnGlobalFullscreen" type="button" title="Bật / Tắt Chế độ Full Màn Hình (Phím tắt F)" aria-label="Bật hoặc tắt chế độ Full màn hình"
+            class="px-2.5 h-9 rounded-xl bg-amber-400/25 hover:bg-amber-400/40 ring-1 ring-amber-300/60 active:scale-95 transition flex items-center justify-center gap-1 text-amber-200 font-extrabold text-[11px]">
+            <i id="globalFsIcon" class="fa-solid fa-expand text-xs"></i>
+            <span id="globalFsLabel">Full</span>
+          </button>
           <button id="btnOpenSpace11Top" type="button" title="Sân khấu 12 Mô hình Hình học Không gian 11 (Chiếu 3D Full màn hình)" aria-label="Chiếu mô hình Hình học không gian 11 Full màn hình"
             class="px-2.5 h-9 rounded-xl bg-cyan-400/20 hover:bg-cyan-400/35 ring-1 ring-cyan-300/50 active:scale-95 transition flex items-center justify-center gap-1 text-cyan-200 font-extrabold text-[11px]">
             <i class="fa-solid fa-cube text-sm"></i>
@@ -426,7 +429,7 @@
   <dialog id="lessonModal" closedby="any" aria-labelledby="modalLessonTitle" class="bottom-sheet">
     <div id="lessonSheetContainer" class="w-full h-[92dvh] bg-slate-50 dark:bg-slate-900 text-slate-800 dark:text-slate-100 rounded-t-3xl shadow-2xl flex flex-col overflow-hidden border-t border-slate-200 dark:border-slate-700">
       <!-- Drag Handle -->
-      <div class="pt-2.5 pb-1 flex justify-center bg-white dark:bg-slate-900 shrink-0">
+      <div class="drag-handle-bar pt-2.5 pb-1 flex justify-center bg-white dark:bg-slate-900 shrink-0">
         <div class="w-11 h-1.5 rounded-full bg-slate-300 dark:bg-slate-700"></div>
       </div>
 
@@ -438,6 +441,11 @@
             <h1 id="modalLessonTitle" class="text-[17px] font-extrabold text-slate-900 dark:text-white leading-snug mt-0.5"></h1>
           </div>
           <div class="flex items-center gap-1.5 shrink-0">
+            <button type="button" data-toggle-modal-fs="lessonModal" title="Phóng Full màn hình / Thu nhỏ" aria-label="Phóng Full màn hình"
+              class="modal-fs-toggle-btn px-2.5 h-9 rounded-xl bg-indigo-50 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 hover:bg-indigo-100 flex items-center justify-center gap-1 text-[11px] font-extrabold transition active:scale-95">
+              <i class="fa-solid fa-expand text-xs"></i>
+              <span>Full</span>
+            </button>
             <button id="btnModalBookmark" type="button" aria-label="Lưu bài học yêu thích"
               class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-amber-50 dark:hover:bg-slate-700 flex items-center justify-center transition active:scale-95">
               <i class="fa-regular fa-star text-base text-slate-500"></i>
@@ -531,12 +539,19 @@
           <div id="pedagogyModalBadge" class="text-[11px] font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400"></div>
           <h1 id="pedagogyModalTitle" class="text-[17px] font-extrabold text-slate-900 dark:text-white leading-snug mt-0.5"></h1>
         </div>
-        <form method="dialog">
-          <button type="submit" aria-label="Đóng cửa sổ chi tiết"
-            class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 flex items-center justify-center transition active:scale-95">
-            <i class="fa-solid fa-xmark text-base"></i>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button type="button" data-toggle-modal-fs="pedagogyModal" title="Phóng Full màn hình / Thu nhỏ" aria-label="Phóng Full màn hình"
+            class="modal-fs-toggle-btn px-2.5 h-9 rounded-xl bg-indigo-50 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 hover:bg-indigo-100 flex items-center justify-center gap-1 text-[11px] font-extrabold transition active:scale-95">
+            <i class="fa-solid fa-expand text-xs"></i>
+            <span>Full</span>
           </button>
-        </form>
+          <form method="dialog">
+            <button type="submit" aria-label="Đóng cửa sổ chi tiết"
+              class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 flex items-center justify-center transition active:scale-95">
+              <i class="fa-solid fa-xmark text-base"></i>
+            </button>
+          </form>
+        </div>
       </div>
       <div id="pedagogyModalBody" class="flex-1 overflow-y-auto px-4 py-4 space-y-4"></div>
       <!-- Mobile Persistent Quick-Switch Bottom Menu (Always visible while scrolling modal content) -->
@@ -680,12 +695,19 @@
               Thiết kế Prompt & Bản in Trò chơi Toán học
             </h1>
           </div>
-          <form method="dialog">
-            <button type="submit" aria-label="Đóng xưởng tạo PDF"
-              class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 flex items-center justify-center active:scale-95 transition">
-              <i class="fa-solid fa-xmark"></i>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button type="button" data-toggle-modal-fs="gameStudioModal" title="Phóng Full màn hình / Thu nhỏ" aria-label="Phóng Full màn hình"
+              class="modal-fs-toggle-btn px-2.5 h-9 rounded-xl bg-violet-50 dark:bg-violet-950/80 text-violet-700 dark:text-violet-300 border border-violet-200 dark:border-violet-800 hover:bg-violet-100 flex items-center justify-center gap-1 text-[11px] font-extrabold transition active:scale-95">
+              <i class="fa-solid fa-expand text-xs"></i>
+              <span>Full</span>
             </button>
-          </form>
+            <form method="dialog">
+              <button type="submit" aria-label="Đóng xưởng tạo PDF"
+                class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 flex items-center justify-center active:scale-95 transition">
+                <i class="fa-solid fa-xmark"></i>
+              </button>
+            </form>
+          </div>
         </div>
 
         <!-- Responsive Game Selector + 3-Step Segmented Wizard -->
@@ -754,12 +776,19 @@
             Thiết kế Giáo án 45 Phút & Xuất File Word (.doc) / PDF A4
           </h1>
         </div>
-        <form method="dialog">
-          <button type="submit" aria-label="Đóng trình soạn giáo án"
-            class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 flex items-center justify-center active:scale-95">
-            <i class="fa-solid fa-xmark"></i>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button type="button" data-toggle-modal-fs="lessonPlan5512Modal" title="Phóng Full màn hình / Thu nhỏ" aria-label="Phóng Full màn hình"
+            class="modal-fs-toggle-btn px-2.5 h-9 rounded-xl bg-indigo-50 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 hover:bg-indigo-100 flex items-center justify-center gap-1 text-[11px] font-extrabold transition active:scale-95">
+            <i class="fa-solid fa-expand text-xs"></i>
+            <span>Full</span>
           </button>
-        </form>
+          <form method="dialog">
+            <button type="submit" aria-label="Đóng trình soạn giáo án"
+              class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 flex items-center justify-center active:scale-95">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </form>
+        </div>
       </div>
       <div id="plan5512ModalBody" class="flex-1 overflow-y-auto px-4 py-4"></div>
       <!-- Mobile Persistent Quick-Switch Bottom Menu (Always visible while scrolling modal content) -->
@@ -7652,7 +7681,7 @@
       const mIdx = SPACE11_MODELS.findIndex((x) => x.id === m.id);
       const prevModel = SPACE11_MODELS[(mIdx - 1 + SPACE11_MODELS.length) % SPACE11_MODELS.length];
       const nextModel = SPACE11_MODELS[(mIdx + 1) % SPACE11_MODELS.length];
-      const isBrowserFs = Boolean(document.fullscreenElement);
+      const isBrowserFs = isNativeFullscreenActive();
 
       return `
         <div data-math-lab-root="1" class="w-full h-dvh flex flex-col overflow-hidden bg-slate-950 text-white select-none">
@@ -7726,9 +7755,10 @@
                 ${labState.zenCanvas ? "📐 Hiện Thanh ĐK" : "🎯 Cực Đại 100%"}
               </button>
 
-              <button type="button" id="btnLabBrowserFullscreen" title="Phóng tràn viền toàn màn hình F11"
-                class="px-2.5 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-extrabold transition active:scale-95">
-                <i class="fa-solid ${isBrowserFs ? "fa-compress" : "fa-expand"} mr-1"></i>${isBrowserFs ? "Thu phóng" : "Tràn viền"}
+              <button type="button" id="btnLabBrowserFullscreen" title="Bật / Tắt Chế độ Full Màn Hình Toàn Hệ Thống"
+                class="px-3 py-1.5 rounded-xl ${isBrowserFs ? "bg-emerald-500 text-slate-950 font-black" : "bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold"} text-xs shadow-sm transition active:scale-95 inline-flex items-center gap-1.5">
+                <i class="fa-solid ${isBrowserFs ? "fa-compress" : "fa-expand"}"></i>
+                <span>${isBrowserFs ? "Thoát Full" : "Full màn hình"}</span>
               </button>
 
               <button type="button" id="btnCloseFullscreenLab" aria-label="Đóng sân khấu trình chiếu"
@@ -10114,7 +10144,7 @@
             ? "text-sm xl:text-base"
             : "text-base xl:text-[17.5px]";
 
-        const isFs = Boolean(document.fullscreenElement);
+        const isFs = isNativeFullscreenActive();
 
         bodyEl.innerHTML = `
           <!-- TOP FULL-WIDTH PROJECTOR COMMAND & COUNTDOWN BAR -->
@@ -10189,10 +10219,10 @@
                   ${allRevealed ? "🙈 Ẩn tất cả đáp án" : "👁️ Mở cả 3 đáp án"}
                 </button>
 
-                <button type="button" id="btnExitProjBrowserFs" title="Phóng tràn viền toàn màn hình (F11)"
-                  class="px-3 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-extrabold transition active:scale-95 inline-flex items-center gap-1.5">
+                <button type="button" id="btnExitProjBrowserFs" title="Bật / Tắt Full màn hình toàn hệ thống"
+                  class="px-3.5 py-2 rounded-xl ${isFs ? "bg-emerald-400 text-slate-950 font-black" : "bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold"} text-xs shadow-sm transition active:scale-95 inline-flex items-center gap-1.5">
                   <i class="fa-solid ${isFs ? "fa-compress" : "fa-expand"}"></i>
-                  <span class="hidden sm:inline">${isFs ? "Thu nhỏ" : "Tràn viền"}</span>
+                  <span>${isFs ? "Thoát Full" : "Full màn hình"}</span>
                 </button>
 
                 <button type="button" id="btnExitProjClose" title="Đóng trình chiếu (ESC)"
@@ -17582,6 +17612,165 @@
       };
     }
 
+    function isNativeFullscreenActive() {
+      return Boolean(
+        document.fullscreenElement ||
+        document.webkitFullscreenElement ||
+        document.msFullscreenElement
+      );
+    }
+
+    function repromoteOpenDialogToTopLayer(dlg) {
+      if (!dlg || !dlg.open) return;
+      const scroller = dlg.querySelector("#modalBody, #pedagogyModalBody, #gameStudioBody, #plan5512ModalBody, #interactiveLabModalBody, #classManagerModalBody");
+      const savedScroll = scroller ? scroller.scrollTop : 0;
+      const prevAnim = dlg.style.animation;
+      dlg.style.animation = "none";
+      try {
+        dlg.close();
+        dlg.showModal();
+      } catch (e) {}
+      if (scroller) scroller.scrollTop = savedScroll;
+      requestAnimationFrame(() => {
+        dlg.style.animation = prevAnim;
+        drawAllVisibleMathLabCanvases();
+      });
+    }
+
+    function syncFullscreenButtonsUI() {
+      const active = isNativeFullscreenActive() || Boolean(state.uiFullscreen);
+      const gBtn = document.getElementById("btnGlobalFullscreen");
+      const gIcon = document.getElementById("globalFsIcon");
+      const gLbl = document.getElementById("globalFsLabel");
+      if (gBtn && gIcon && gLbl) {
+        gIcon.className = active ? "fa-solid fa-compress text-xs" : "fa-solid fa-expand text-xs";
+        gLbl.textContent = active ? "Thoát Full" : "Full";
+        gBtn.className = active
+          ? "px-2.5 h-9 rounded-xl bg-emerald-400 text-slate-950 ring-2 ring-emerald-200 active:scale-95 transition flex items-center justify-center gap-1 font-black text-[11px] shadow-sm"
+          : "px-2.5 h-9 rounded-xl bg-amber-400/25 hover:bg-amber-400/40 ring-1 ring-amber-300/60 active:scale-95 transition flex items-center justify-center gap-1 text-amber-200 font-extrabold text-[11px]";
+      }
+
+      document.querySelectorAll(".modal-fs-toggle-btn").forEach((btn) => {
+        const dlgId = btn.dataset.toggleModalFs;
+        const dlg = document.getElementById(dlgId);
+        const isStage = dlg && dlg.classList.contains("projector-stage-modal");
+        const icon = btn.querySelector("i");
+        const span = btn.querySelector("span");
+        if (icon) icon.className = isStage ? "fa-solid fa-compress text-xs" : "fa-solid fa-expand text-xs";
+        if (span) span.textContent = isStage ? "Thu nhỏ" : "Full";
+      });
+    }
+
+    async function requestDocumentNativeFullscreen(openDlg = null) {
+      const docEl = document.documentElement;
+      const reqFn = docEl.requestFullscreen || docEl.webkitRequestFullscreen || docEl.msRequestFullscreen;
+      if (!reqFn) return false;
+      try {
+        const res = reqFn.call(docEl);
+        if (res && typeof res.then === "function") {
+          await res;
+        }
+        if (openDlg && openDlg.open) {
+          repromoteOpenDialogToTopLayer(openDlg);
+        }
+        return true;
+      } catch (err) {
+        return false;
+      }
+    }
+
+    async function exitDocumentNativeFullscreen() {
+      const exitFn = document.exitFullscreen || document.webkitExitFullscreen || document.msExitFullscreen;
+      if (!exitFn || !isNativeFullscreenActive()) return false;
+      try {
+        const res = exitFn.call(document);
+        if (res && typeof res.then === "function") {
+          await res;
+        }
+        return true;
+      } catch (err) {
+        return false;
+      }
+    }
+
+    async function toggleUniversalFullscreen(targetDialog = null) {
+      // Case A: Toggle inside interactiveLabModal (3D Projector or 180s Exit Ticket)
+      if (targetDialog && targetDialog.id === "interactiveLabModal") {
+        if (!isNativeFullscreenActive()) {
+          const ok = await requestDocumentNativeFullscreen(targetDialog);
+          if (!ok) {
+            // Fallback for iOS Safari / restricted WebViews where OS Fullscreen API is unavailable
+            state.mathLab.zenCanvas = !state.mathLab.zenCanvas;
+            showToast(state.mathLab.zenCanvas ? "🖥️ Đã phóng Cực Đại 100% khung hình!" : "📐 Đã hiện lại thanh điều khiển!");
+          } else {
+            showToast("🖥️ Đã bật Full Màn Hình toàn hệ thống (Nhấn Esc để thoát)!");
+          }
+        } else {
+          await exitDocumentNativeFullscreen();
+          showToast("Đã thoát chế độ Full màn hình");
+        }
+        if (targetDialog._rerenderExitProj) {
+          targetDialog._rerenderExitProj();
+        } else {
+          bodyElRefreshForLab();
+        }
+        syncFullscreenButtonsUI();
+        return;
+      }
+
+      // Case B: Toggle Fullscreen on a content Modal (#lessonModal, #pedagogyModal, #gameStudioModal, #lessonPlan5512Modal)
+      if (targetDialog) {
+        const willExpand = !targetDialog.classList.contains("projector-stage-modal");
+        if (willExpand) {
+          targetDialog.classList.add("projector-stage-modal");
+          state.uiFullscreen = true;
+          await requestDocumentNativeFullscreen(targetDialog);
+          showToast("🖥️ Đã mở rộng cửa sổ Full Màn Hình!");
+        } else {
+          targetDialog.classList.remove("projector-stage-modal");
+          state.uiFullscreen = false;
+          await exitDocumentNativeFullscreen();
+          showToast("📱 Đã thu về kích thước cửa sổ chuẩn");
+        }
+        syncFullscreenButtonsUI();
+        requestAnimationFrame(() => drawAllVisibleMathLabCanvases());
+        return;
+      }
+
+      // Case C: Global Header Fullscreen Button (#btnGlobalFullscreen)
+      const currentlyFull = isNativeFullscreenActive() || Boolean(state.uiFullscreen);
+      if (!currentlyFull) {
+        state.uiFullscreen = true;
+        syncBottomNavAndHeaders();
+        renderMainList();
+        const openDlg = Array.from(document.querySelectorAll("dialog[open]")).pop() || null;
+        if (openDlg) openDlg.classList.add("projector-stage-modal");
+        await requestDocumentNativeFullscreen(openDlg);
+        syncFullscreenButtonsUI();
+        showToast("🖥️ Đã bật Chế độ Full Màn Hình Tối Đa!");
+      } else {
+        state.uiFullscreen = false;
+        document.querySelectorAll("dialog.projector-stage-modal").forEach((d) => {
+          if (d.id !== "interactiveLabModal") d.classList.remove("projector-stage-modal");
+        });
+        await exitDocumentNativeFullscreen();
+        syncBottomNavAndHeaders();
+        renderMainList();
+        syncFullscreenButtonsUI();
+        showToast("📱 Đã quay về khung hiển thị mặc định");
+      }
+    }
+
+    function bodyElRefreshForLab() {
+      const dlg = document.getElementById("interactiveLabModal");
+      if (dlg && dlg.open && !dlg._rerenderExitProj) {
+        const bodyEl = document.getElementById("interactiveLabModalBody");
+        bodyEl.innerHTML = renderFullscreenProjectorLabHtml(state.mathLab);
+        renderMath(bodyEl);
+        requestAnimationFrame(() => drawAllVisibleMathLabCanvases());
+      }
+    }
+
     function syncBottomNavAndHeaders() {
       document.querySelectorAll(".bottom-nav-btn").forEach((btn) => {
         const active = btn.dataset.nav === state.navSection;
@@ -17600,8 +17789,8 @@
       const sectionHeader = document.getElementById("sectionSubHeader");
       const searchInput = document.getElementById("searchInput");
 
-      if (state.navSection === "lessons") {
-        // Chế độ Điện thoại (Mobile Frame) cho phần Sổ tay Mở đầu Bài giảng
+      if (state.navSection === "lessons" && !state.uiFullscreen) {
+        // Chế độ Điện thoại (Mobile Frame) mặc định cho phần Sổ tay Mở đầu Bài giảng
         appShell.className = "max-w-md mx-auto min-h-dvh bg-slate-50 dark:bg-slate-900 shadow-2xl relative flex flex-col overflow-x-clip border-x border-slate-200/70 dark:border-slate-800 transition-all duration-200";
         appHeader.className = "sticky top-0 z-30 bg-gradient-to-br from-indigo-700 via-indigo-600 to-violet-700 text-white shadow-lg px-4 pt-4 pb-3.5";
         appHeaderInner.className = "w-full";
@@ -17609,10 +17798,25 @@
           bottomNav.className = "fixed-bottom-dock fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-x border-slate-200/90 dark:border-slate-800 px-2 pt-1.5 shadow-[0_-6px_24px_rgba(15,23,42,0.10)]";
         }
         bottomNavInner.className = "w-full grid grid-cols-5 gap-0.5";
+        lessonsHeader.className = "sticky sticky-below-header z-20 bg-slate-50/95 dark:bg-slate-900/95 backdrop-blur-md px-3.5 pt-3 pb-2 border-b border-slate-200/80 dark:border-slate-800";
         mainEl.className = "flex-1 px-3.5 py-3.5 space-y-3 pb-12";
         lessonsHeader.classList.remove("hidden");
         sectionHeader.classList.add("hidden");
         searchInput.placeholder = "Tìm nhanh bài học, chương, từ khóa (VD: Bayes, Đạo hàm)...";
+      } else if (state.navSection === "lessons" && state.uiFullscreen) {
+        // Khi người dùng bật nút Full Màn Hình ở mục Bài giảng -> mở rộng 100% toàn màn hình!
+        appShell.className = "w-full max-w-none min-h-dvh bg-slate-100 dark:bg-slate-950 relative flex flex-col overflow-x-clip transition-all duration-200";
+        appHeader.className = "sticky top-0 z-30 bg-gradient-to-br from-indigo-700 via-indigo-600 to-violet-700 text-white shadow-lg px-4 md:px-8 pt-4 pb-3.5";
+        appHeaderInner.className = "w-full max-w-[1600px] mx-auto";
+        if (bottomNav) {
+          bottomNav.className = "fixed-bottom-dock fixed bottom-0 inset-x-0 w-full z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-2 pt-1.5 shadow-[0_-6px_24px_rgba(15,23,42,0.10)]";
+        }
+        bottomNavInner.className = "w-full max-w-3xl mx-auto grid grid-cols-5 gap-1 md:gap-2";
+        lessonsHeader.className = "sticky sticky-below-header z-20 bg-slate-50/95 dark:bg-slate-900/95 backdrop-blur-md px-4 md:px-8 pt-3 pb-2 border-b border-slate-200/80 dark:border-slate-800";
+        mainEl.className = "flex-1 w-full max-w-[1600px] mx-auto px-4 md:px-8 py-5 space-y-3.5 pb-14";
+        lessonsHeader.classList.remove("hidden");
+        sectionHeader.classList.add("hidden");
+        searchInput.placeholder = "Tìm nhanh bài học, chương, từ khóa (Đang ở chế độ Full Màn Hình)...";
       } else {
         // Chế độ Full Màn Hình Máy Tính cho các menu Phương pháp, Trò chơi & Công cụ Lớp
         appShell.className = "w-full max-w-none min-h-dvh bg-slate-100 dark:bg-slate-950 relative flex flex-col overflow-x-clip transition-all duration-200";
@@ -20866,6 +21070,36 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
       // =====================================================================
       // SỰ KIỆN MỚI: MÔ PHỎNG 2D/3D, VÉ RA CỬA 3 PHÚT, GIÁO ÁN 5512 & ĐA LỚP
       // =====================================================================
+      document.getElementById("btnGlobalFullscreen").addEventListener("click", () => {
+        toggleUniversalFullscreen(null);
+      });
+
+      const onNativeFsChange = () => {
+        if (!isNativeFullscreenActive()) {
+          // Sync buttons & redraw canvases cleanly when user presses Esc to exit OS fullscreen
+          const labDlg = document.getElementById("interactiveLabModal");
+          if (labDlg && labDlg.open) {
+            if (labDlg._rerenderExitProj) labDlg._rerenderExitProj();
+            else bodyElRefreshForLab();
+          }
+        }
+        syncFullscreenButtonsUI();
+        requestAnimationFrame(() => drawAllVisibleMathLabCanvases());
+      };
+      document.addEventListener("fullscreenchange", onNativeFsChange);
+      document.addEventListener("webkitfullscreenchange", onNativeFsChange);
+
+      // Phím tắt F để bật/tắt nhanh Full màn hình khi đứng lớp (trừ khi đang gõ chữ vào ô input/textarea)
+      document.addEventListener("keydown", (e) => {
+        if (e.key && e.key.toLowerCase() === "f" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+          const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : "";
+          if (tag === "input" || tag === "textarea" || tag === "select" || e.target?.isContentEditable) return;
+          e.preventDefault();
+          const openDlg = Array.from(document.querySelectorAll("dialog[open]")).pop() || null;
+          toggleUniversalFullscreen(openDlg);
+        }
+      });
+
       document.getElementById("btnOpenSpace11Top").addEventListener("click", () => {
         const curMatch = state.currentLessonId ? getSpace11ModelForLesson(state.currentLessonId) : null;
         openFullscreenMathLabModal("lab_space3d", curMatch || state.mathLab.space11Model || "m11_10");
@@ -21015,28 +21249,28 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           return;
         }
 
+        const modalFsBtn = e.target.closest("[data-toggle-modal-fs]");
+        if (modalFsBtn) {
+          const targetDlg = document.getElementById(modalFsBtn.dataset.toggleModalFs);
+          if (targetDlg) toggleUniversalFullscreen(targetDlg);
+          return;
+        }
+
         if (e.target.closest("#btnCloseFullscreenLab")) {
           state.mathLab.autoRotate3d = false;
           state.mathLab.unfoldPlaying = false;
           cancelAnimationFrame(space3dAutoAnimFrame);
           cancelAnimationFrame(unfoldAutoAnimFrame);
-          if (document.fullscreenElement) {
-            document.exitFullscreen().catch(() => {});
-          }
+          exitDocumentNativeFullscreen();
           const dlg = document.getElementById("interactiveLabModal");
           if (dlg && dlg.open) dlg.close();
+          syncFullscreenButtonsUI();
           return;
         }
 
         if (e.target.closest("#btnLabBrowserFullscreen")) {
           const dlg = document.getElementById("interactiveLabModal");
-          if (!document.fullscreenElement) {
-            (dlg.requestFullscreen ? dlg.requestFullscreen() : document.documentElement.requestFullscreen?.())
-              ?.then(() => syncMathLabControlsUI(dlg))
-              .catch(() => {});
-          } else {
-            document.exitFullscreen?.().then(() => syncMathLabControlsUI(dlg)).catch(() => {});
-          }
+          toggleUniversalFullscreen(dlg);
           return;
         }
 
@@ -21222,23 +21456,16 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
 
         if (e.target.closest("#btnExitProjClose")) {
           clearInterval(exitTicketProjectorTimer);
-          if (document.fullscreenElement) {
-            document.exitFullscreen().catch(() => {});
-          }
+          exitDocumentNativeFullscreen();
           const dlg = document.getElementById("interactiveLabModal");
           if (dlg && dlg.open) dlg.close();
+          syncFullscreenButtonsUI();
           return;
         }
 
         if (e.target.closest("#btnExitProjBrowserFs")) {
           const dlg = document.getElementById("interactiveLabModal");
-          if (!document.fullscreenElement) {
-            (dlg.requestFullscreen ? dlg.requestFullscreen() : document.documentElement.requestFullscreen?.())
-              ?.then(() => rerenderProjIfOpen())
-              .catch(() => {});
-          } else {
-            document.exitFullscreen?.().then(() => rerenderProjIfOpen()).catch(() => {});
-          }
+          toggleUniversalFullscreen(dlg);
           return;
         }
 

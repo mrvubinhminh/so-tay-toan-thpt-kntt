@@ -1,4 +1,4 @@
-const CACHE_NAME = "kntt-math-handbook-pwa-v6";
+const CACHE_NAME = "kntt-math-handbook-pwa-v7";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -49,7 +49,7 @@ self.addEventListener("fetch", (event) => {
   // while falling back seamlessly to offline cache when Wi-Fi/4G is off!
   if (req.mode === "navigate" || url.pathname.endsWith("/") || url.pathname.endsWith("/index.html")) {
     event.respondWith(
-      fetch(req)
+      fetch(req, { cache: "no-cache" })
         .then((res) => {
           if (res && res.ok) {
             const clone = res.clone();
