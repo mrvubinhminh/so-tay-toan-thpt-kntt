@@ -1,4 +1,4 @@
-const CACHE_NAME = "kntt-math-handbook-pwa-v7";
+const CACHE_NAME = "kntt-math-handbook-pwa-v8";
 const CORE_ASSETS = [
   "./",
   "./index.html",
