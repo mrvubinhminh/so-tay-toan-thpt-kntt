@@ -26359,6 +26359,8 @@
       lessonId: "11-10",
       theoryIdx: 0,
       theoryFont: "lg",       // "md" | "lg" (Chữ lớn mặc định) | "xl" (Chữ cực lớn máy chiếu)
+      theoryFullExpanded: false,    // Mở rộng xem Full màn hình Lý thuyết!
+      theoryFullAllSections: false, // false = Slide từng phần chữ đại | true = Xem toàn bộ các mục của bài
       exId: "b10_1",
       partId: "a",
       activeGt: "all",
@@ -26370,6 +26372,8 @@
       yaw: -0.46,
       pitch: 0.34,
       zoom: 1.08,
+      panX: 0,
+      panY: 0,
       autoRotate: false
     };
     let sgkAutoRotFrame = null;
@@ -26537,6 +26541,7 @@
       const strokeCount = getCurrentSceneStrokes(sceneKey).length;
       const tools = [
         { id: "rotate", icon: "fa-arrows-rotate", lbl: "Xoay" },
+        { id: "pan", icon: "fa-up-down-left-right", lbl: "Kéo hình" },
         { id: "solid", icon: "fa-minus", lbl: "Nét liền" },
         { id: "dashed", icon: "fa-ellipsis", lbl: "Nét đứt" },
         { id: "infline", icon: "fa-arrows-left-right", lbl: "Đường thẳng" },
@@ -26639,6 +26644,8 @@
       sgkSolverState.yaw = th.defaultYaw ?? th.scene3d?.defaultYaw ?? -0.46;
       sgkSolverState.pitch = th.defaultPitch ?? th.scene3d?.defaultPitch ?? 0.34;
       sgkSolverState.zoom = 1.08;
+      sgkSolverState.panX = 0;
+      sgkSolverState.panY = 0;
     }
 
     function selectSgkExercise(exId, partId = null) {
@@ -26651,9 +26658,12 @@
       sgkSolverState.activeGt = "all";
       sgkSolverState.buildStep = 1;
       sgkSolverState.showAnswer = false;
+      sgkSolverState.theoryFullExpanded = false;
       sgkSolverState.yaw = chosenPart.scene3d?.defaultYaw ?? ex.defaultYaw ?? -0.46;
       sgkSolverState.pitch = chosenPart.scene3d?.defaultPitch ?? ex.defaultPitch ?? 0.33;
       sgkSolverState.zoom = 1.08;
+      sgkSolverState.panX = 0;
+      sgkSolverState.panY = 0;
     }
 
     function selectSgkLesson(lessonId, targetMode = "theory", targetIdxOrExId = null) {
@@ -26900,8 +26910,272 @@
       const { pack, ex, part, theory, theoryIdx } = getActiveSgkExerciseObj();
       const collapsed = Boolean(sgkSolverState.leftCollapsed);
       const sceneKey = getSgkSceneDrawKey();
-      const cursorCls = geomDrawState.tool === "rotate" ? "cursor-grab active:cursor-grabbing" : "cursor-crosshair";
+      const cursorCls = geomDrawState.tool === "pan"
+        ? "cursor-move"
+        : geomDrawState.tool === "rotate"
+          ? "cursor-grab active:cursor-grabbing"
+          : "cursor-crosshair";
       const isTheory = sgkSolverState.viewMode === "theory";
+      const isFullTheory = isTheory && Boolean(sgkSolverState.theoryFullExpanded);
+
+      // =====================================================================
+      // CHẾ ĐỘ MỞ RỘNG XEM FULL MÀN HÌNH LÝ THUYẾT (SLIDE CHỮ ĐẠI & TOÀN BÀI)
+      // =====================================================================
+      if (isFullTheory) {
+        const fSizeFull = sgkSolverState.theoryFont || "lg";
+        const fullTitleCls = fSizeFull === "xl" ? "text-[26px] sm:text-[34px]" : fSizeFull === "lg" ? "text-[22px] sm:text-[28px]" : "text-[19px] sm:text-[23px]";
+        const fullFormulaCls = fSizeFull === "xl" ? "text-[21px] sm:text-[26px]" : fSizeFull === "lg" ? "text-[18px] sm:text-[22px]" : "text-[15.5px] sm:text-[18.5px]";
+        const fullBulletCls = fSizeFull === "xl" ? "text-[20px] sm:text-[24px] leading-relaxed" : fSizeFull === "lg" ? "text-[17.5px] sm:text-[20.5px] leading-relaxed" : "text-[15.5px] sm:text-[17.5px] leading-relaxed";
+        const showAllSecs = Boolean(sgkSolverState.theoryFullAllSections);
+
+        const curLessonOrderIdxF = SGK_GEOM11_ORDER.indexOf(pack.lessonId);
+        const prevLessonIdF = curLessonOrderIdxF > 0 ? SGK_GEOM11_ORDER[curLessonOrderIdxF - 1] : null;
+        const nextLessonIdF = curLessonOrderIdxF >= 0 && curLessonOrderIdxF < SGK_GEOM11_ORDER.length - 1 ? SGK_GEOM11_ORDER[curLessonOrderIdxF + 1] : null;
+
+        root.innerHTML = `
+          <div class="flex-1 min-h-0 w-full flex flex-col bg-slate-100 dark:bg-slate-950 overflow-hidden">
+            <!-- Thanh điều khiển trên cùng của Full Màn Hình Lý Thuyết -->
+            <header class="shrink-0 px-3.5 sm:px-6 py-2.5 bg-gradient-to-r from-indigo-900 via-indigo-800 to-teal-800 text-white shadow-md flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2 min-w-0">
+                <button type="button" id="btnBackToSgkToc"
+                  class="shrink-0 px-3 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-black active:scale-95 transition inline-flex items-center gap-1.5">
+                  <i class="fa-solid fa-list-ul"></i>
+                  <span>Mục lục</span>
+                </button>
+                <select id="selSgkLessonSwitch" aria-label="Chọn bài học Hình 11"
+                  class="max-w-[240px] sm:max-w-xs px-2.5 py-1.5 rounded-xl bg-white/15 hover:bg-white/20 text-white text-xs sm:text-sm font-extrabold outline-none border border-white/20 truncate">
+                  <optgroup label="Tập 1 • Chương IV: Quan hệ song song" class="text-slate-900">
+                    ${["11-10","11-11","11-12","11-13","11-14"].map((id) => `
+                      <option value="${id}" ${id === pack.lessonId ? "selected" : ""} class="text-slate-900">${escapeHtml(SGK_GEOM11_LESSONS[id].lessonTitle)}</option>
+                    `).join("")}
+                  </optgroup>
+                  <optgroup label="Tập 2 • Chương VII: Vuông góc, KC & Thể tích" class="text-slate-900">
+                    ${["11-22","11-23","11-24","11-25","11-26","11-27"].map((id) => `
+                      <option value="${id}" ${id === pack.lessonId ? "selected" : ""} class="text-slate-900">${escapeHtml(SGK_GEOM11_LESSONS[id].lessonTitle)}</option>
+                    `).join("")}
+                  </optgroup>
+                </select>
+              </div>
+
+              <!-- Cụm chuyển 3 chế độ hiển thị: Full Lý thuyết | Chia đôi (LT + Hình 3D) | Full Hình vẽ -->
+              <div class="inline-flex items-center p-1 rounded-xl bg-black/30 border border-white/15 text-xs font-extrabold">
+                <button type="button" data-sgk-layout="full-theory"
+                  class="px-3 py-1 rounded-lg bg-amber-400 text-slate-950 font-black shadow-sm inline-flex items-center gap-1.5">
+                  <i class="fa-solid fa-book-open"></i>
+                  <span>Full Lý thuyết</span>
+                </button>
+                <button type="button" data-sgk-layout="split"
+                  class="px-3 py-1 rounded-lg text-white/90 hover:bg-white/10 transition inline-flex items-center gap-1.5">
+                  <i class="fa-solid fa-table-columns"></i>
+                  <span>Kèm Hình 3D</span>
+                </button>
+                <button type="button" data-sgk-layout="full-figure"
+                  class="px-3 py-1 rounded-lg text-white/90 hover:bg-white/10 transition inline-flex items-center gap-1.5">
+                  <i class="fa-solid fa-cube"></i>
+                  <span>Full Hình 3D</span>
+                </button>
+              </div>
+
+              <!-- Chế độ xem Từng phần / Toàn bài + Cỡ chữ + Full F11 + Đóng -->
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <div class="inline-flex items-center p-0.5 rounded-xl bg-white/15 text-xs font-extrabold">
+                  <button type="button" data-sgk-fulltheory-mode="slide"
+                    class="px-2.5 py-1 rounded-lg transition ${!showAllSecs ? "bg-white text-indigo-950 font-black" : "text-white/90 hover:bg-white/10"}">
+                    Từng phần
+                  </button>
+                  <button type="button" data-sgk-fulltheory-mode="all"
+                    class="px-2.5 py-1 rounded-lg transition ${showAllSecs ? "bg-white text-indigo-950 font-black" : "text-white/90 hover:bg-white/10"}">
+                    Toàn bài (${pack.theorySections.length})
+                  </button>
+                </div>
+
+                <div class="inline-flex items-center p-0.5 rounded-xl bg-white/15 text-xs font-extrabold">
+                  ${[
+                    { id: "md", lbl: "A" },
+                    { id: "lg", lbl: "A+" },
+                    { id: "xl", lbl: "A++" }
+                  ].map((fs) => `
+                    <button type="button" data-sgk-font="${fs.id}"
+                      class="px-2 py-1 rounded-lg transition ${fSizeFull === fs.id ? "bg-amber-400 text-slate-950 font-black" : "text-white/90 hover:bg-white/10"}">
+                      ${fs.lbl}
+                    </button>
+                  `).join("")}
+                </div>
+
+                <button type="button" id="btnSgkFullscreen"
+                  class="px-3 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs transition active:scale-95 inline-flex items-center gap-1">
+                  <i class="fa-solid ${isFs ? "fa-compress" : "fa-expand"}"></i>
+                  <span>${isFs ? "Thoát Full" : "Full"}</span>
+                </button>
+
+                <button type="button" id="btnCloseSgkModal"
+                  class="px-3 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-black text-xs transition active:scale-95 inline-flex items-center gap-1">
+                  <i class="fa-solid fa-xmark"></i>
+                  <span>Đóng</span>
+                </button>
+              </div>
+            </header>
+
+            <!-- Vùng nội dung Full Màn Hình Lý Thuyết rộng thoáng -->
+            <div id="sgkFullTheoryScrollBody" class="flex-1 overflow-y-auto px-4 sm:px-8 py-5 sm:py-7">
+              <div class="max-w-6xl mx-auto space-y-6">
+                <!-- Tiêu đề bài học lớn -->
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b-2 border-indigo-200 dark:border-slate-800">
+                  <div>
+                    <div class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-indigo-600 dark:text-amber-400">
+                      ${escapeHtml(pack.chapterBadge || "Hình học 11")} • Tác giả: Thầy Vũ Tiến Lực
+                    </div>
+                    <h1 class="text-xl sm:text-3xl font-black text-slate-900 dark:text-white mt-0.5">
+                      ${escapeHtml(pack.lessonTitle)}
+                    </h1>
+                  </div>
+                  <button type="button" data-sgk-tab="exercise"
+                    class="self-start sm:self-auto shrink-0 px-4 py-2.5 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-black shadow-md active:scale-95 transition inline-flex items-center gap-2">
+                    <i class="fa-solid fa-compass-drafting"></i>
+                    <span>Sang Phần B: Bài tập (${pack.exercises.length} bài) →</span>
+                  </button>
+                </div>
+
+                ${!showAllSecs ? `
+                  <!-- CHẾ ĐỘ 1: SLIDE TRÌNH CHIẾU TỪNG PHẦN CHỮ ĐẠI -->
+                  <div class="flex flex-wrap items-center gap-2">
+                    ${pack.theorySections.map((tSec, idx) => `
+                      <button type="button" data-sgk-theory-idx="${idx}"
+                        class="px-4 py-2 rounded-2xl text-xs sm:text-sm font-black transition ${
+                          idx === theoryIdx
+                            ? "bg-indigo-600 text-white shadow-md ring-2 ring-indigo-300 dark:ring-amber-400"
+                            : "bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:bg-slate-50"
+                        }">
+                        Phần ${idx + 1}: ${escapeHtml(tSec.title)}
+                      </button>
+                    `).join("")}
+                  </div>
+
+                  <article class="rounded-3xl border-2 border-indigo-300 dark:border-indigo-800 bg-white dark:bg-slate-900 p-6 sm:p-9 shadow-lg space-y-6">
+                    <div class="flex flex-wrap items-start justify-between gap-3">
+                      <div class="space-y-2">
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300 text-xs sm:text-sm font-black uppercase tracking-wider">
+                          <i class="fa-solid fa-star"></i>
+                          <span>Phần ${theoryIdx + 1} / ${pack.theorySections.length} • Kiến thức trọng tâm</span>
+                        </span>
+                        <h2 class="${fullTitleCls} font-black text-slate-900 dark:text-white leading-tight">
+                          ${escapeHtml(theory.title)}
+                        </h2>
+                      </div>
+
+                      <button type="button" data-sgk-layout="split"
+                        class="shrink-0 px-4 py-2.5 rounded-2xl bg-indigo-50 hover:bg-indigo-100 dark:bg-indigo-950/70 dark:hover:bg-indigo-900 border border-indigo-300 dark:border-indigo-700 text-indigo-800 dark:text-amber-300 text-xs sm:text-sm font-black transition active:scale-95 inline-flex items-center gap-2">
+                        <i class="fa-solid fa-cube"></i>
+                        <span>Mở Hình 3D minh hoạ phần này</span>
+                      </button>
+                    </div>
+
+                    ${theory.keyFormula ? `
+                      <div class="p-5 sm:p-6 rounded-2xl bg-gradient-to-r from-indigo-50 via-blue-50/70 to-amber-50/50 dark:from-indigo-950/60 dark:via-slate-800/80 dark:to-slate-800 border-l-8 border-indigo-600 dark:border-amber-400 overflow-x-auto">
+                        <div class="${fullFormulaCls} font-extrabold text-indigo-950 dark:text-amber-200 leading-relaxed">
+                          ${theory.keyFormula}
+                        </div>
+                      </div>
+                    ` : ""}
+
+                    <ul class="space-y-4 ${fullBulletCls} font-medium text-slate-800 dark:text-slate-100">
+                      ${(theory.bullets || []).map((b) => `
+                        <li class="flex items-start gap-3.5">
+                          <span class="mt-2.5 w-3 h-3 rounded-full bg-indigo-600 dark:bg-amber-400 shrink-0"></span>
+                          <span class="flex-1">${formatTheoryRichText(b)}</span>
+                        </li>
+                      `).join("")}
+                    </ul>
+                  </article>
+
+                  <!-- Thanh chuyển Slide trước / tiếp theo -->
+                  <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+                    <button type="button" data-sgk-theory-idx="${Math.max(0, theoryIdx - 1)}" ${theoryIdx <= 0 ? "disabled" : ""}
+                      class="px-5 py-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 text-sm font-black disabled:opacity-35 active:scale-95 transition">
+                      ◀ Phần trước
+                    </button>
+
+                    <div class="flex items-center gap-2">
+                      ${theoryIdx < pack.theorySections.length - 1 ? `
+                        <button type="button" data-sgk-theory-idx="${theoryIdx + 1}"
+                          class="px-6 py-3 rounded-2xl bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-black shadow-md active:scale-95 transition">
+                          Phần tiếp theo (${theoryIdx + 2}/${pack.theorySections.length}) ▶
+                        </button>
+                      ` : `
+                        <button type="button" data-sgk-tab="exercise"
+                          class="px-6 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-black shadow-md active:scale-95 transition inline-flex items-center gap-2">
+                          <i class="fa-solid fa-compass-drafting"></i>
+                          <span>Hoàn tất Lý thuyết • Vào Giải Bài Tập →</span>
+                        </button>
+                      `}
+                    </div>
+                  </div>
+                ` : `
+                  <!-- CHẾ ĐỘ 2: XEM TOÀN BỘ CÁC MỤC LÝ THUYẾT CỦA BÀI TRÊN 1 MÀN HÌNH LỚN -->
+                  <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+                    ${pack.theorySections.map((tSec, idx) => `
+                      <article class="rounded-3xl border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-7 shadow-sm flex flex-col justify-between space-y-4">
+                        <div class="space-y-4">
+                          <div class="flex items-start justify-between gap-2">
+                            <div>
+                              <span class="inline-block px-2.5 py-0.5 rounded-full bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-amber-300 text-xs font-black uppercase">
+                                Phần ${idx + 1} / ${pack.theorySections.length}
+                              </span>
+                              <h2 class="text-lg sm:text-2xl font-black text-slate-900 dark:text-white mt-1 leading-snug">
+                                ${escapeHtml(tSec.title)}
+                              </h2>
+                            </div>
+                            <button type="button" data-sgk-open-sec-3d="${idx}"
+                              class="shrink-0 px-3 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-amber-300 border border-indigo-200 dark:border-indigo-800 text-xs font-extrabold transition active:scale-95 inline-flex items-center gap-1.5">
+                              <i class="fa-solid fa-cube"></i>
+                              <span>Hình 3D</span>
+                            </button>
+                          </div>
+
+                          ${tSec.keyFormula ? `
+                            <div class="p-3.5 sm:p-4 rounded-2xl bg-indigo-50/80 dark:bg-slate-800/90 border-l-4 border-indigo-600 dark:border-amber-400 overflow-x-auto">
+                              <div class="text-base sm:text-lg font-extrabold text-indigo-950 dark:text-amber-200 leading-relaxed">
+                                ${tSec.keyFormula}
+                              </div>
+                            </div>
+                          ` : ""}
+
+                          <ul class="space-y-2.5 ${fullBulletCls} font-medium text-slate-800 dark:text-slate-100">
+                            ${(tSec.bullets || []).map((b) => `
+                              <li class="flex items-start gap-2.5">
+                                <span class="mt-2.5 w-2.5 h-2.5 rounded-full bg-indigo-600 dark:bg-amber-400 shrink-0"></span>
+                                <span class="flex-1">${formatTheoryRichText(b)}</span>
+                              </li>
+                            `).join("")}
+                          </ul>
+                        </div>
+                      </article>
+                    `).join("")}
+                  </div>
+                `}
+
+                <!-- Điều hướng Bài trước / Bài sau ở cuối trang Full Lý thuyết -->
+                <div class="pt-4 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between gap-2 text-xs sm:text-sm font-extrabold">
+                  ${prevLessonIdF ? `
+                    <button type="button" data-sgk-goto-lesson="${prevLessonIdF}" data-sgk-goto-mode="theory" data-sgk-goto-idx="0"
+                      class="px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-50">
+                      ◀ ${escapeHtml(SGK_GEOM11_LESSONS[prevLessonIdF].lessonTitle)}
+                    </button>
+                  ` : `<span></span>`}
+                  ${nextLessonIdF ? `
+                    <button type="button" data-sgk-goto-lesson="${nextLessonIdF}" data-sgk-goto-mode="theory" data-sgk-goto-idx="0"
+                      class="px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-50">
+                      ${escapeHtml(SGK_GEOM11_LESSONS[nextLessonIdF].lessonTitle)} ▶
+                    </button>
+                  ` : `<span></span>`}
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+        renderMath(document.getElementById("sgkFullTheoryScrollBody"));
+        return;
+      }
 
       // Font size classes for Theory mode ("Chữ lớn" mặc định theo yêu cầu!)
       const fSize = sgkSolverState.theoryFont || "lg";
@@ -27003,17 +27277,24 @@
                     `).join("")}
                   </div>
 
-                  <div class="inline-flex items-center p-0.5 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-[11px] font-extrabold">
-                    ${[
-                      { id: "md", lbl: "A" },
-                      { id: "lg", lbl: "A+" },
-                      { id: "xl", lbl: "A++" }
-                    ].map((fs) => `
-                      <button type="button" data-sgk-font="${fs.id}" title="Cỡ chữ lý thuyết"
-                        class="px-2 py-1 rounded-lg transition ${fSize === fs.id ? "bg-indigo-600 text-white font-black" : "text-slate-600 dark:text-slate-300"}">
-                        ${fs.lbl}
-                      </button>
-                    `).join("")}
+                  <div class="flex items-center gap-1.5">
+                    <button type="button" data-sgk-layout="full-theory" title="Mở rộng xem Full màn hình Lý thuyết chữ cực lớn"
+                      class="px-2.5 py-1.5 rounded-xl bg-amber-100 hover:bg-amber-200 dark:bg-amber-950/80 dark:hover:bg-amber-900 text-amber-900 dark:text-amber-300 border border-amber-300 dark:border-amber-700 text-[11px] font-black transition active:scale-95 inline-flex items-center gap-1">
+                      <i class="fa-solid fa-up-right-and-down-left-from-center text-[10px]"></i>
+                      <span>Full Lý thuyết</span>
+                    </button>
+                    <div class="inline-flex items-center p-0.5 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-[11px] font-extrabold">
+                      ${[
+                        { id: "md", lbl: "A" },
+                        { id: "lg", lbl: "A+" },
+                        { id: "xl", lbl: "A++" }
+                      ].map((fs) => `
+                        <button type="button" data-sgk-font="${fs.id}" title="Cỡ chữ lý thuyết"
+                          class="px-2 py-1 rounded-lg transition ${fSize === fs.id ? "bg-indigo-600 text-white font-black" : "text-slate-600 dark:text-slate-300"}">
+                          ${fs.lbl}
+                        </button>
+                      `).join("")}
+                    </div>
                   </div>
                 </div>
 
@@ -27238,10 +27519,17 @@
           <section class="${rightSpanCls} min-h-[58dvh] lg:h-full flex flex-col relative overflow-hidden bg-slate-950">
             <div class="shrink-0 px-2.5 py-1.5 bg-slate-900 text-white border-b border-slate-800 flex flex-wrap items-center justify-between gap-1.5 z-10">
               <div class="flex items-center gap-1.5 flex-wrap">
+                ${isTheory ? `
+                  <button type="button" data-sgk-layout="full-theory" title="Mở rộng Full màn hình Lý thuyết"
+                    class="px-2.5 py-1.5 rounded-xl bg-amber-500/20 hover:bg-amber-500/35 text-amber-300 border border-amber-400/40 text-[11px] font-extrabold transition active:scale-95 inline-flex items-center gap-1">
+                    <i class="fa-solid fa-book-open text-[10px]"></i>
+                    <span>Full Lý thuyết</span>
+                  </button>
+                ` : ""}
                 <button type="button" id="btnToggleSgkLeftBar"
                   class="px-2.5 py-1.5 rounded-xl ${collapsed ? "bg-indigo-600 hover:bg-indigo-500 text-white" : "bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700"} text-[11px] font-extrabold transition active:scale-95 inline-flex items-center gap-1">
                   <i class="fa-solid ${collapsed ? "fa-angles-right" : "fa-expand"} text-[10px]"></i>
-                  <span>${collapsed ? (isTheory ? "Mở Lý thuyết" : "Mở GT/KL") : "Full hình vẽ"}</span>
+                  <span>${collapsed ? (isTheory ? "Chia đôi LT+Hình" : "Mở GT/KL") : "Full hình vẽ"}</span>
                 </button>
 
                 ${collapsed ? `
@@ -27307,20 +27595,35 @@
                 </div>
               ` : ""}
 
-              <!-- Nút Zoom / Reset / Auto-Rotate gọn bên góc phải -->
-              <div class="absolute top-3 right-3 flex flex-col gap-1.5">
-                <button type="button" data-sgk-zoom="0.14" title="Phóng to"
-                  class="w-8 h-8 rounded-xl bg-slate-900/80 hover:bg-slate-800 text-white border border-slate-700 text-xs font-black">+</button>
-                <button type="button" data-sgk-zoom="-0.14" title="Thu nhỏ"
-                  class="w-8 h-8 rounded-xl bg-slate-900/80 hover:bg-slate-800 text-white border border-slate-700 text-xs font-black">−</button>
-                <button type="button" data-sgk-cam="reset" title="Góc chuẩn"
-                  class="w-8 h-8 rounded-xl bg-slate-900/80 hover:bg-slate-800 text-amber-300 border border-slate-700 text-[11px] font-black">
-                  <i class="fa-solid fa-crosshairs"></i>
-                </button>
-                <button type="button" id="btnSgkAutoRotate" title="Tự xoay 3D"
-                  class="w-8 h-8 rounded-xl ${sgkSolverState.autoRotate ? "bg-emerald-500 text-slate-950" : "bg-slate-900/80 text-white"} border border-slate-700 text-[11px] font-black">
-                  <i class="fa-solid fa-Sync fa-rotate"></i>
-                </button>
+              <!-- Nút Zoom + Cụm Kéo Dịch Hình Lên/Xuống/Trái/Phải + Reset + Auto-Rotate bên góc phải -->
+              <div class="absolute top-3 right-3 flex flex-col items-end gap-1.5">
+                <div class="flex flex-col gap-1">
+                  <button type="button" data-sgk-zoom="0.14" title="Phóng to"
+                    class="w-8 h-8 rounded-xl bg-slate-900/85 hover:bg-slate-800 text-white border border-slate-700 text-xs font-black shadow-md">+</button>
+                  <button type="button" data-sgk-zoom="-0.14" title="Thu nhỏ"
+                    class="w-8 h-8 rounded-xl bg-slate-900/85 hover:bg-slate-800 text-white border border-slate-700 text-xs font-black shadow-md">−</button>
+                  <button type="button" data-sgk-cam="reset" title="Đặt lại góc chuẩn & căn giữa hình"
+                    class="w-8 h-8 rounded-xl bg-slate-900/85 hover:bg-slate-800 text-amber-300 border border-slate-700 text-[11px] font-black shadow-md">
+                    <i class="fa-solid fa-crosshairs"></i>
+                  </button>
+                  <button type="button" id="btnSgkAutoRotate" title="Tự xoay 3D"
+                    class="w-8 h-8 rounded-xl ${sgkSolverState.autoRotate ? "bg-emerald-500 text-slate-950" : "bg-slate-900/85 text-white"} border border-slate-700 text-[11px] font-black shadow-md">
+                    <i class="fa-solid fa-rotate"></i>
+                  </button>
+                </div>
+
+                <!-- Cụm phím điều hướng kéo hình Lên / Xuống / Trái / Phải trực quan -->
+                <div class="p-1 rounded-2xl bg-slate-900/85 backdrop-blur-md border border-slate-700 shadow-lg grid grid-cols-3 gap-0.5 text-[10px] text-white font-black" title="Dịch chuyển hình Lên / Xuống / Trái / Phải">
+                  <span></span>
+                  <button type="button" data-sgk-pan="up" title="Kéo hình lên trên" class="w-6 h-6 rounded-lg hover:bg-slate-700 active:bg-amber-400 active:text-slate-950 flex items-center justify-center">▲</button>
+                  <span></span>
+                  <button type="button" data-sgk-pan="left" title="Kéo hình sang trái" class="w-6 h-6 rounded-lg hover:bg-slate-700 active:bg-amber-400 active:text-slate-950 flex items-center justify-center">◀</button>
+                  <button type="button" data-sgk-pan="center" title="Căn hình về chính giữa" class="w-6 h-6 rounded-lg hover:bg-slate-700 text-amber-300 flex items-center justify-center">⦿</button>
+                  <button type="button" data-sgk-pan="right" title="Kéo hình sang phải" class="w-6 h-6 rounded-lg hover:bg-slate-700 active:bg-amber-400 active:text-slate-950 flex items-center justify-center">▶</button>
+                  <span></span>
+                  <button type="button" data-sgk-pan="down" title="Kéo hình xuống dưới" class="w-6 h-6 rounded-lg hover:bg-slate-700 active:bg-amber-400 active:text-slate-950 flex items-center justify-center">▼</button>
+                  <span></span>
+                </div>
               </div>
 
               <!-- KHI THU GỌN MỤC TRÁI: CHỈ HIỆN THANH TIẾN TRÌNH DUY NHẤT BÊN DƯỚI -->
@@ -27443,9 +27746,10 @@
       const uHat = [-sy * sp, cy * sp, cp];
       const cHat = [sy * cp, -cy * cp, sp];
 
+      if (sgkSolverState.viewMode === "theory" && sgkSolverState.theoryFullExpanded) return;
       const scale = Math.min(W * 0.88, H * 0.84) * 0.255 * (sgkSolverState.zoom || 1);
-      const cx = W * 0.5;
-      const cyScreen = H * (sgkSolverState.leftCollapsed ? 0.53 : 0.56);
+      const cx = W * 0.5 + (sgkSolverState.panX || 0);
+      const cyScreen = H * (sgkSolverState.leftCollapsed ? 0.53 : 0.56) + (sgkSolverState.panY || 0);
 
       const snapVertices = [];
       const snapEdges = [];
@@ -28269,6 +28573,7 @@
         zoom3d: 1.08,
         panX: 0,
         panY: 0,
+        spaceDragMode: "rotate", // "rotate" | "pan"
         autoRotate3d: false,
         showShadedFaces: true,
         projTheme: "neon", // "neon" | "daylight" | "chalk"
@@ -28624,6 +28929,23 @@
                     ${labState.showShadedFaces ? "✨ Đang tô mặt" : "✏️ Chỉ nét khung SGK"}
                   </button>
                 ` : ""}
+                <div class="inline-flex items-center p-0.5 rounded-xl bg-slate-900/85 backdrop-blur-md border border-white/15 shadow-lg text-[11px] font-extrabold text-white">
+                  <button type="button" data-space-dragmode="rotate"
+                    class="px-2.5 py-1 rounded-lg transition ${(labState.spaceDragMode || "rotate") === "rotate" ? "bg-amber-400 text-slate-950 font-black" : "text-slate-200 hover:bg-white/10"}">
+                    🔄 Xoay
+                  </button>
+                  <button type="button" data-space-dragmode="pan"
+                    class="px-2.5 py-1 rounded-lg transition ${labState.spaceDragMode === "pan" ? "bg-amber-400 text-slate-950 font-black" : "text-slate-200 hover:bg-white/10"}">
+                    ✥ Kéo hình
+                  </button>
+                </div>
+                <div class="inline-flex items-center rounded-xl bg-slate-900/80 backdrop-blur-md border border-white/15 shadow-lg overflow-hidden text-xs font-black text-white">
+                  <button type="button" data-space-pan="left" class="px-2 py-1.5 hover:bg-white/10 active:scale-90" title="Kéo sang trái">◀</button>
+                  <button type="button" data-space-pan="up" class="px-2 py-1.5 hover:bg-white/10 active:scale-90" title="Kéo lên trên">▲</button>
+                  <button type="button" data-space-pan="down" class="px-2 py-1.5 hover:bg-white/10 active:scale-90" title="Kéo xuống dưới">▼</button>
+                  <button type="button" data-space-pan="right" class="px-2 py-1.5 hover:bg-white/10 active:scale-90" title="Kéo sang phải">▶</button>
+                  <button type="button" data-space-pan="center" class="px-2 py-1.5 text-amber-300 hover:bg-white/10 active:scale-90" title="Căn giữa">⦿</button>
+                </div>
                 <div class="inline-flex items-center rounded-xl bg-slate-900/80 backdrop-blur-md border border-white/15 shadow-lg overflow-hidden text-xs font-black text-white">
                   <button type="button" data-space-zoom="-0.15" class="px-2.5 py-1.5 hover:bg-white/10 active:scale-90" title="Thu nhỏ">－</button>
                   <button type="button" data-space-zoom="reset" class="px-2 py-1.5 text-[10.5px] font-mono text-cyan-300 hover:bg-white/10" title="Đặt lại tỉ lệ">${Math.round(labState.zoom3d * 100)}%</button>
@@ -41932,10 +42254,20 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
         openSgkGeomExerciseModal("toc");
       });
 
-      // SGK 3D Canvas Rotate + Auxiliary 3D Line/Dashed/Ray/Point/Pen Drawing!
+      // SGK 3D Canvas Rotate + Pan (Up/Down/Left/Right) + 2-Finger Touch Pan/Pinch + Auxiliary 3D Drawing!
       let sgkDragActive = false;
+      let sgkPanActive = false;
       let sgkDrawingActive = false;
       let sgkLastX = 0, sgkLastY = 0;
+      const sgkActivePointers = new Map();
+      let sgkPrevPinchDist = 0;
+      let sgkPrevMidX = 0, sgkPrevMidY = 0;
+
+      document.addEventListener("contextmenu", (e) => {
+        if (e.target && (e.target.id === "sgkExercise3DCanvas" || (e.target.matches && e.target.matches('canvas[data-math-lab-canvas="1"]')))) {
+          e.preventDefault();
+        }
+      });
 
       const getCanvasRelCoords = (canvas, ev) => {
         const r = canvas.getBoundingClientRect();
@@ -41948,6 +42280,30 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           if (canvas.setPointerCapture) {
             try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
           }
+          sgkActivePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+          // 2-finger gesture on touchscreens: simultaneous Pan (Up/Down/Left/Right) + Pinch Zoom!
+          if (sgkActivePointers.size === 2) {
+            sgkDragActive = false;
+            sgkPanActive = false;
+            sgkDrawingActive = false;
+            geomDrawState.activeDraft = null;
+            const pts = Array.from(sgkActivePointers.values());
+            sgkPrevMidX = (pts[0].x + pts[1].x) * 0.5;
+            sgkPrevMidY = (pts[0].y + pts[1].y) * 0.5;
+            sgkPrevPinchDist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y) || 1;
+            return;
+          }
+
+          // Pan mode: "pan" tool OR Shift+Drag OR Right-click (button 2) OR Middle-click (button 1)
+          if (geomDrawState.tool === "pan" || e.shiftKey || e.button === 1 || e.button === 2) {
+            sgkPanActive = true;
+            sgkDragActive = false;
+            sgkLastX = e.clientX;
+            sgkLastY = e.clientY;
+            return;
+          }
+
           if (geomDrawState.tool === "rotate") {
             sgkDragActive = true;
             sgkLastX = e.clientX;
@@ -41995,18 +42351,56 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
 
       document.addEventListener("pointermove", (e) => {
         const canvas = document.getElementById("sgkExercise3DCanvas");
+        if (sgkActivePointers.has(e.pointerId)) {
+          sgkActivePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+        }
+
+        if (sgkActivePointers.size === 2) {
+          const pts = Array.from(sgkActivePointers.values());
+          const midX = (pts[0].x + pts[1].x) * 0.5;
+          const midY = (pts[0].y + pts[1].y) * 0.5;
+          const dist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y) || 1;
+          sgkSolverState.panX = (sgkSolverState.panX || 0) + (midX - sgkPrevMidX);
+          sgkSolverState.panY = (sgkSolverState.panY || 0) + (midY - sgkPrevMidY);
+          if (sgkPrevPinchDist > 10) {
+            const ratio = dist / sgkPrevPinchDist;
+            sgkSolverState.zoom = Math.max(0.45, Math.min(2.8, (sgkSolverState.zoom || 1) * ratio));
+          }
+          sgkPrevMidX = midX;
+          sgkPrevMidY = midY;
+          sgkPrevPinchDist = dist;
+          drawSgkExercise3DCanvas();
+          return;
+        }
+
+        if (sgkPanActive) {
+          const dx = e.clientX - sgkLastX;
+          const dy = e.clientY - sgkLastY;
+          sgkLastX = e.clientX;
+          sgkLastY = e.clientY;
+          sgkSolverState.panX = (sgkSolverState.panX || 0) + dx;
+          sgkSolverState.panY = (sgkSolverState.panY || 0) + dy;
+          drawSgkExercise3DCanvas();
+          return;
+        }
+
         if (sgkDragActive) {
           const dx = e.clientX - sgkLastX;
           const dy = e.clientY - sgkLastY;
           sgkLastX = e.clientX;
           sgkLastY = e.clientY;
-          sgkSolverState.yaw -= dx * 0.011;
-          sgkSolverState.pitch = Math.max(-1.3, Math.min(1.3, sgkSolverState.pitch + dy * 0.01));
+          if (e.shiftKey) {
+            sgkSolverState.panX = (sgkSolverState.panX || 0) + dx;
+            sgkSolverState.panY = (sgkSolverState.panY || 0) + dy;
+          } else {
+            sgkSolverState.yaw -= dx * 0.011;
+            sgkSolverState.pitch = Math.max(-1.52, Math.min(1.52, sgkSolverState.pitch + dy * 0.011));
+          }
           drawSgkExercise3DCanvas();
           return;
         }
 
-        if (canvas && e.target === canvas && geomDrawState.tool !== "rotate") {
+        if (canvas && e.target === canvas && geomDrawState.tool !== "rotate" && geomDrawState.tool !== "pan") {
           const { x, y } = getCanvasRelCoords(canvas, e);
           const snap = resolvePointer3DSnap(x, y);
           geomDrawState.hoverSnap = snap;
@@ -42027,8 +42421,11 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
         }
       });
 
-      document.addEventListener("pointerup", () => {
+      const finishSgkPointer = (e) => {
+        if (e && e.pointerId !== undefined) sgkActivePointers.delete(e.pointerId);
+        if (sgkActivePointers.size < 2) sgkPrevPinchDist = 0;
         sgkDragActive = false;
+        sgkPanActive = false;
         if (sgkDrawingActive && geomDrawState.activeDraft) {
           const draft = geomDrawState.activeDraft;
           const sceneKey = getSgkSceneDrawKey();
@@ -42043,7 +42440,9 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           renderSgkExerciseModalUI();
           requestAnimationFrame(() => drawSgkExercise3DCanvas());
         }
-      });
+      };
+      document.addEventListener("pointerup", finishSgkPointer);
+      document.addEventListener("pointercancel", finishSgkPointer);
 
       document.addEventListener("wheel", (e) => {
         if (e.target && e.target.id === "sgkExercise3DCanvas") {
@@ -42097,6 +42496,7 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           sgkSolverState.autoRotate = false;
           cancelAnimationFrame(sgkAutoRotFrame);
           sgkSolverState.leftCollapsed = false;
+          sgkSolverState.theoryFullExpanded = false;
           sgkSolverState.viewMode = "toc";
           renderSgkExerciseModalUI();
           return;
@@ -42130,6 +42530,7 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           if (nextMode === "theory") {
             selectSgkTheorySection(sgkSolverState.theoryIdx || 0);
           } else {
+            sgkSolverState.theoryFullExpanded = false;
             selectSgkExercise(sgkSolverState.exId);
           }
           renderSgkExerciseModalUI();
@@ -42154,7 +42555,58 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           return;
         }
 
+        const layoutBtn = e.target.closest("[data-sgk-layout]");
+        if (layoutBtn) {
+          const mode = layoutBtn.dataset.sgkLayout;
+          if (mode === "full-theory") {
+            sgkSolverState.viewMode = "theory";
+            sgkSolverState.theoryFullExpanded = true;
+            sgkSolverState.leftCollapsed = false;
+          } else if (mode === "full-figure") {
+            sgkSolverState.theoryFullExpanded = false;
+            sgkSolverState.leftCollapsed = true;
+          } else {
+            sgkSolverState.theoryFullExpanded = false;
+            sgkSolverState.leftCollapsed = false;
+          }
+          renderSgkExerciseModalUI();
+          requestAnimationFrame(() => drawSgkExercise3DCanvas());
+          return;
+        }
+
+        const fullThModeBtn = e.target.closest("[data-sgk-fulltheory-mode]");
+        if (fullThModeBtn) {
+          sgkSolverState.theoryFullAllSections = fullThModeBtn.dataset.sgkFulltheoryMode === "all";
+          renderSgkExerciseModalUI();
+          return;
+        }
+
+        const openSec3dBtn = e.target.closest("[data-sgk-open-sec-3d]");
+        if (openSec3dBtn) {
+          sgkSolverState.viewMode = "theory";
+          sgkSolverState.theoryFullExpanded = false;
+          sgkSolverState.leftCollapsed = false;
+          selectSgkTheorySection(Number(openSec3dBtn.dataset.sgkOpenSec3d || 0));
+          renderSgkExerciseModalUI();
+          requestAnimationFrame(() => drawSgkExercise3DCanvas());
+          return;
+        }
+
+        const panStepBtn = e.target.closest("[data-sgk-pan]");
+        if (panStepBtn) {
+          const dir = panStepBtn.dataset.sgkPan;
+          const stepPx = 46;
+          if (dir === "up") sgkSolverState.panY = (sgkSolverState.panY || 0) - stepPx;
+          else if (dir === "down") sgkSolverState.panY = (sgkSolverState.panY || 0) + stepPx;
+          else if (dir === "left") sgkSolverState.panX = (sgkSolverState.panX || 0) - stepPx;
+          else if (dir === "right") sgkSolverState.panX = (sgkSolverState.panX || 0) + stepPx;
+          else if (dir === "center") { sgkSolverState.panX = 0; sgkSolverState.panY = 0; }
+          drawSgkExercise3DCanvas();
+          return;
+        }
+
         if (e.target.closest("#btnCollapseSgkLeft") || e.target.closest("#btnToggleSgkLeftBar")) {
+          sgkSolverState.theoryFullExpanded = false;
           sgkSolverState.leftCollapsed = !sgkSolverState.leftCollapsed;
           renderSgkExerciseModalUI();
           requestAnimationFrame(() => drawSgkExercise3DCanvas());
@@ -42173,7 +42625,7 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
         const colBtn = e.target.closest("[data-geom-color]");
         if (colBtn) {
           geomDrawState.color = colBtn.dataset.geomColor;
-          if (geomDrawState.tool === "rotate") geomDrawState.tool = "solid";
+          if (geomDrawState.tool === "rotate" || geomDrawState.tool === "pan") geomDrawState.tool = "solid";
           renderSgkExerciseModalUI();
           requestAnimationFrame(() => drawSgkExercise3DCanvas());
           return;
@@ -42297,6 +42749,8 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
             sgkSolverState.pitch = part.scene3d?.defaultPitch ?? ex.defaultPitch ?? 0.33;
           }
           sgkSolverState.zoom = 1.08;
+          sgkSolverState.panX = 0;
+          sgkSolverState.panY = 0;
           renderSgkExerciseModalUI();
           requestAnimationFrame(() => drawSgkExercise3DCanvas());
           return;
@@ -42433,30 +42887,77 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
         }
       });
 
-      // 3D Pointer Drag & Wheel Zoom on Math Lab Canvas
+      // 3D Pointer Rotate + Pan (Up/Down/Left/Right) + 2-Finger Touch Pan/Pinch on Math Lab Canvas
       let dragCanvasActive = false;
+      let dragCanvasPan = false;
       let lastDragX = 0;
       let lastDragY = 0;
+      const labActivePointers = new Map();
+      let labPrevPinchDist = 0;
+      let labPrevMidX = 0, labPrevMidY = 0;
+
       document.addEventListener("pointerdown", (e) => {
         if (e.target.matches && e.target.matches('canvas[data-math-lab-canvas="1"]')) {
+          if (e.target.setPointerCapture) {
+            try { e.target.setPointerCapture(e.pointerId); } catch (err) {}
+          }
+          labActivePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+          if (labActivePointers.size === 2) {
+            dragCanvasActive = false;
+            const pts = Array.from(labActivePointers.values());
+            labPrevMidX = (pts[0].x + pts[1].x) * 0.5;
+            labPrevMidY = (pts[0].y + pts[1].y) * 0.5;
+            labPrevPinchDist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y) || 1;
+            return;
+          }
           dragCanvasActive = true;
+          dragCanvasPan = (state.mathLab.spaceDragMode === "pan" || e.shiftKey || e.button === 1 || e.button === 2);
           lastDragX = e.clientX;
           lastDragY = e.clientY;
         }
       });
       document.addEventListener("pointermove", (e) => {
+        if (labActivePointers.has(e.pointerId)) {
+          labActivePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+        }
+        if (labActivePointers.size === 2 && (state.mathLab.activeLab === "lab_space3d" || state.mathLab.activeLab === "lab_oxyz3d")) {
+          const pts = Array.from(labActivePointers.values());
+          const midX = (pts[0].x + pts[1].x) * 0.5;
+          const midY = (pts[0].y + pts[1].y) * 0.5;
+          const dist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y) || 1;
+          state.mathLab.panX = (state.mathLab.panX || 0) + (midX - labPrevMidX);
+          state.mathLab.panY = (state.mathLab.panY || 0) + (midY - labPrevMidY);
+          if (labPrevPinchDist > 10) {
+            state.mathLab.zoom3d = Math.max(0.5, Math.min(2.8, (state.mathLab.zoom3d || 1) * (dist / labPrevPinchDist)));
+          }
+          labPrevMidX = midX; labPrevMidY = midY; labPrevPinchDist = dist;
+          drawAllVisibleMathLabCanvases();
+          return;
+        }
         if (!dragCanvasActive) return;
         const dx = e.clientX - lastDragX;
         const dy = e.clientY - lastDragY;
         lastDragX = e.clientX;
         lastDragY = e.clientY;
         if (state.mathLab.activeLab === "lab_space3d" || state.mathLab.activeLab === "lab_oxyz3d") {
-          state.mathLab.yaw -= dx * 0.011;
-          state.mathLab.pitch = Math.max(-1.35, Math.min(1.35, state.mathLab.pitch + dy * 0.01));
+          if (dragCanvasPan || e.shiftKey) {
+            state.mathLab.panX = (state.mathLab.panX || 0) + dx;
+            state.mathLab.panY = (state.mathLab.panY || 0) + dy;
+          } else {
+            state.mathLab.yaw -= dx * 0.011;
+            state.mathLab.pitch = Math.max(-1.52, Math.min(1.52, state.mathLab.pitch + dy * 0.011));
+          }
           drawAllVisibleMathLabCanvases();
         }
       });
-      document.addEventListener("pointerup", () => { dragCanvasActive = false; });
+      const finishLabPointer = (e) => {
+        if (e && e.pointerId !== undefined) labActivePointers.delete(e.pointerId);
+        if (labActivePointers.size < 2) labPrevPinchDist = 0;
+        dragCanvasActive = false;
+        dragCanvasPan = false;
+      };
+      document.addEventListener("pointerup", finishLabPointer);
+      document.addEventListener("pointercancel", finishLabPointer);
 
       document.addEventListener("wheel", (e) => {
         if (e.target.matches && e.target.matches('canvas[data-math-lab-canvas="1"]')) {
@@ -42557,10 +43058,30 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           return;
         }
 
+        const dragModeBtn = e.target.closest("[data-space-dragmode]");
+        if (dragModeBtn) {
+          state.mathLab.spaceDragMode = dragModeBtn.dataset.spaceDragmode || "rotate";
+          syncMathLabControlsUI(dragModeBtn);
+          return;
+        }
+
+        const spacePanBtn = e.target.closest("[data-space-pan]");
+        if (spacePanBtn) {
+          const dir = spacePanBtn.dataset.spacePan;
+          const stepPx = 48;
+          if (dir === "up") state.mathLab.panY = (state.mathLab.panY || 0) - stepPx;
+          else if (dir === "down") state.mathLab.panY = (state.mathLab.panY || 0) + stepPx;
+          else if (dir === "left") state.mathLab.panX = (state.mathLab.panX || 0) - stepPx;
+          else if (dir === "right") state.mathLab.panX = (state.mathLab.panX || 0) + stepPx;
+          else if (dir === "center") { state.mathLab.panX = 0; state.mathLab.panY = 0; }
+          drawAllVisibleMathLabCanvases();
+          return;
+        }
+
         const zoomBtn = e.target.closest("[data-space-zoom]");
         if (zoomBtn) {
           const zVal = zoomBtn.dataset.spaceZoom;
-          if (zVal === "reset") state.mathLab.zoom3d = 1.08;
+          if (zVal === "reset") { state.mathLab.zoom3d = 1.08; state.mathLab.panX = 0; state.mathLab.panY = 0; }
           else state.mathLab.zoom3d = Math.max(0.55, Math.min(2.6, (state.mathLab.zoom3d || 1) + Number(zVal)));
           syncMathLabControlsUI(zoomBtn);
           return;
