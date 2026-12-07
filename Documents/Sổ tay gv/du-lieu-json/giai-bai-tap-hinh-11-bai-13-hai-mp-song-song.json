@@ -1,13 +1,13 @@
 {
   "lessonId": "11-13",
   "lessonTitle": "Bài 13: Hai mặt phẳng song song",
-  "bookRef": "SGK Toán 11 Tập 1 — Kết nối tri thức (Trang 90 – 94)",
+  "bookRef": "SGK Toán 11 KNTT • Thầy Vũ Tiến Lực",
   "exercises": [
     {
       "id": "b4_21",
       "code": "Bài 4.21",
       "page": "Tr. 93",
-      "shortTitle": "Xét tính Đúng/Sai của 4 mệnh đề về 3 mặt phẳng (P), (Q), (R)",
+      "shortTitle": "Ba mặt phẳng phân biệt (P), (Q), (R)",
       "defaultYaw": -0.45,
       "defaultPitch": 0.34,
       "parts": [
@@ -19,31 +19,31 @@
               "id": "gt1",
               "colorIdx": 0,
               "label": "GT 1",
-              "text": "Hai mặt phẳng phân biệt $(P)$ và $(Q)$ trong không gian"
+              "text": "$(P), (Q)$ phân biệt"
             },
             {
               "id": "gt2",
               "colorIdx": 1,
               "label": "GT 2",
-              "text": "Mặt phẳng $(P)$ chứa một đường thẳng $a \\parallel (Q)$"
+              "text": "$a \\subset (P),\\; a \\parallel (Q)$"
             }
           ],
-          "kl": "Mệnh đề: “Nếu $(P)$ chứa một đường thẳng song song với $(Q)$ thì $(P) \\parallel (Q)$” đúng hay sai?",
+          "kl": "$(P) \\parallel (Q)$ đúng hay sai?",
           "steps": [
             {
               "step": 1,
-              "title": "Hình theo GT: Mặt phẳng (Q) và đường thẳng a // (Q)"
+              "title": "Dựng (Q) và a // (Q)"
             },
             {
               "step": 2,
-              "title": "Dựng mặt phẳng (P) chứa a nhưng cắt (Q) theo giao tuyến Δ // a"
+              "title": "Dựng (P) chứa a cắt (Q)"
             },
             {
               "step": 3,
-              "title": "Đối chiếu phản ví dụ: a // Δ ⊂ (Q) nên a // (Q), nhưng (P) cắt (Q)!"
+              "title": "Giao tuyến Δ = (P) ∩ (Q)"
             }
           ],
-          "answer": "Đáp số câu a: SAI (Phản ví dụ: $(P)$ cắt $(Q)$ theo giao tuyến $\\Delta \\parallel a$)."
+          "answer": "Sai"
         },
         {
           "partId": "b",
@@ -53,37 +53,37 @@
               "id": "gt1",
               "colorIdx": 0,
               "label": "GT 1",
-              "text": "Hai mặt phẳng phân biệt $(P)$ và $(Q)$"
+              "text": "$(P), (Q)$ phân biệt"
             },
             {
               "id": "gt2",
               "colorIdx": 1,
               "label": "GT 2",
-              "text": "Đường thẳng $a \\subset (P)$ và $a \\parallel (Q)$"
+              "text": "$a \\subset (P),\\; a \\parallel (Q)$"
             },
             {
               "id": "gt3",
               "colorIdx": 3,
               "label": "GT 3",
-              "text": "Đường thẳng thứ hai $b \\subset (P)$ và $b \\parallel (Q)$ (với $a \\parallel b$)"
+              "text": "$b \\subset (P),\\; b \\parallel (Q)\\; (a \\parallel b)$"
             }
           ],
-          "kl": "Mệnh đề: “Nếu $(P)$ chứa hai đường thẳng song song với $(Q)$ thì $(P) \\parallel (Q)$” đúng hay sai?",
+          "kl": "$(P) \\parallel (Q)$ đúng hay sai?",
           "steps": [
             {
               "step": 1,
-              "title": "Hình theo GT: Dựng mặt phẳng (Q) nằm ngang"
+              "title": "Dựng mặt phẳng (Q)"
             },
             {
               "step": 2,
-              "title": "Dựng (P) cắt (Q) theo giao tuyến Δ"
+              "title": "Dựng (P) cắt (Q) theo Δ"
             },
             {
               "step": 3,
-              "title": "Trên (P) kẻ 2 đường thẳng phân biệt a // b // Δ ⇒ Cả hai đều // (Q) nhưng (P) vẫn cắt (Q)!"
+              "title": "Kẻ a // b // Δ trên (P)"
             }
           ],
-          "answer": "Đáp số câu b: SAI (Thiếu điều kiện hai đường thẳng $a, b$ phải CẮT NHAU)."
+          "answer": "Sai"
         },
         {
           "partId": "c",
@@ -93,37 +93,37 @@
               "id": "gt1",
               "colorIdx": 1,
               "label": "GT 1",
-              "text": "Ba mặt phẳng phân biệt $(P), (Q), (R)$ (lấy $(R)$ làm chuẩn)"
+              "text": "$(P), (Q), (R)$ phân biệt"
             },
             {
               "id": "gt2",
               "colorIdx": 0,
               "label": "GT 2",
-              "text": "Mặt phẳng $(P) \\parallel (R)$"
+              "text": "$(P) \\parallel (R)$"
             },
             {
               "id": "gt3",
               "colorIdx": 2,
               "label": "GT 3",
-              "text": "Mặt phẳng $(Q) \\parallel (R)$"
+              "text": "$(Q) \\parallel (R)$"
             }
           ],
-          "kl": "Mệnh đề: “Nếu $(P)$ và $(Q)$ cùng song song với $(R)$ thì $(P) \\parallel (Q)$” đúng hay sai?",
+          "kl": "$(P) \\parallel (Q)$ đúng hay sai?",
           "steps": [
             {
               "step": 1,
-              "title": "Hình theo GT: Dựng mặt phẳng chuẩn (R)"
+              "title": "Dựng mặt phẳng (R)"
             },
             {
               "step": 2,
-              "title": "Dựng mặt phẳng (P) song song với (R)"
+              "title": "Dựng (P) // (R)"
             },
             {
               "step": 3,
-              "title": "Dựng mặt phẳng (Q) phân biệt cùng song song với (R) ⇒ (P) // (Q)!"
+              "title": "Dựng (Q) // (R)"
             }
           ],
-          "answer": "Đáp số câu c: ĐÚNG (Hai mặt phẳng phân biệt cùng song song với mặt phẳng thứ ba thì song song nhau)."
+          "answer": "Đúng"
         },
         {
           "partId": "d",
@@ -133,37 +133,37 @@
               "id": "gt1",
               "colorIdx": 1,
               "label": "GT 1",
-              "text": "Mặt phẳng chuẩn $(R)$"
+              "text": "Mặt phẳng $(R)$"
             },
             {
               "id": "gt2",
               "colorIdx": 0,
               "label": "GT 2",
-              "text": "Mặt phẳng $(P)$ cắt $(R)$ theo giao tuyến $a$"
+              "text": "$(P)$ cắt $(R)$ theo $a$"
             },
             {
               "id": "gt3",
               "colorIdx": 3,
               "label": "GT 3",
-              "text": "Mặt phẳng $(Q)$ cắt $(R)$ theo giao tuyến $b$"
+              "text": "$(Q)$ cắt $(R)$ theo $b$"
             }
           ],
-          "kl": "Mệnh đề: “Nếu $(P)$ và $(Q)$ cắt $(R)$ thì $(P) \\parallel (Q)$” đúng hay sai?",
+          "kl": "$(P) \\parallel (Q)$ đúng hay sai?",
           "steps": [
             {
               "step": 1,
-              "title": "Hình theo GT: Dựng mặt phẳng ngang (R)"
+              "title": "Dựng mặt phẳng (R)"
             },
             {
               "step": 2,
-              "title": "Dựng mặt phẳng (P) cắt (R) theo giao tuyến a"
+              "title": "Dựng (P) cắt (R)"
             },
             {
               "step": 3,
-              "title": "Dựng mặt phẳng (Q) cắt (R) theo giao tuyến b cắt a ⇒ (P) và (Q) cắt nhau!"
+              "title": "Dựng (Q) cắt (R) và cắt (P)"
             }
           ],
-          "answer": "Đáp số câu d: SAI (Hai mặt phẳng cùng cắt $(R)$ vẫn có thể cắt nhau). Chốt Bài 4.21: Chỉ có câu c) ĐÚNG."
+          "answer": "Sai (Chỉ có câu c đúng)"
         }
       ]
     },
@@ -171,55 +171,55 @@
       "id": "b4_22",
       "code": "Bài 4.22",
       "page": "Tr. 94",
-      "shortTitle": "Lăng trụ tam giác ABC.A'B'C' & mặt phẳng trung điểm (MNP)",
+      "shortTitle": "Lăng trụ tam giác ABC.A'B'C'",
       "defaultYaw": -0.48,
       "defaultPitch": 0.32,
       "parts": [
         {
           "partId": "full",
-          "partLabel": "Toàn bài",
+          "partLabel": "Bài 4.22",
           "gts": [
             {
               "id": "gt1",
               "colorIdx": 0,
               "label": "GT 1",
-              "text": "Hình lăng trụ tam giác $ABC.A'B'C'$ (các mặt bên là hình bình hành)"
+              "text": "Lăng trụ $ABC.A'B'C'$"
             },
             {
               "id": "gt2",
               "colorIdx": 1,
               "label": "GT 2",
-              "text": "$M$ là trung điểm của cạnh bên $AA'$ ($MA = MA'$)"
+              "text": "$M$ trung điểm $AA'$"
             },
             {
               "id": "gt3",
               "colorIdx": 3,
               "label": "GT 3",
-              "text": "$N$ là trung điểm của cạnh bên $BB'$ ($NB = NB'$)"
+              "text": "$N$ trung điểm $BB'$"
             },
             {
               "id": "gt4",
               "colorIdx": 4,
               "label": "GT 4",
-              "text": "$P$ là trung điểm của cạnh bên $CC'$ ($PC = PC'$)"
+              "text": "$P$ trung điểm $CC'$"
             }
           ],
-          "kl": "Chứng minh rằng mặt phẳng $(MNP) \\parallel (ABC)$.",
+          "kl": "$(MNP) \\parallel (ABC)$",
           "steps": [
             {
               "step": 1,
-              "title": "Bước 1 (Hình theo GT): Dựng lăng trụ ABC.A'B'C' và 3 trung điểm M, N, P"
+              "title": "Dựng lăng trụ và M, N, P"
             },
             {
               "step": 2,
-              "title": "Bước 2: Nối đường trung bình MN // AB (trong ABB'A') và NP // BC (trong BCC'B')"
+              "title": "Nối MN // AB, NP // BC"
             },
             {
               "step": 3,
-              "title": "Bước 3: Tô mặt phẳng (MNP) chứa hai đường cắt nhau MN, NP cùng // (ABC)"
+              "title": "Dựng mặt phẳng (MNP)"
             }
           ],
-          "answer": "Đáp số: $(MNP) \\parallel (ABC)$ (đpcm — do $MN \\parallel AB, NP \\parallel BC$ và $MN \\cap NP = N$)."
+          "answer": "$(MNP) \\parallel (ABC)$"
         }
       ]
     },
@@ -227,49 +227,49 @@
       "id": "b4_23",
       "code": "Bài 4.23",
       "page": "Tr. 94",
-      "shortTitle": "Hình thang ABCD (AB // CD) & hai đường thẳng m // n ngoài đáy",
+      "shortTitle": "Hình thang ABCD và hai đường m // n",
       "defaultYaw": -0.44,
       "defaultPitch": 0.34,
       "parts": [
         {
           "partId": "full",
-          "partLabel": "Toàn bài",
+          "partLabel": "Bài 4.23",
           "gts": [
             {
               "id": "gt1",
               "colorIdx": 0,
               "label": "GT 1",
-              "text": "Hình thang $ABCD$ có hai đáy $AB \\parallel CD$"
+              "text": "Hình thang $ABCD\\; (AB \\parallel CD)$"
             },
             {
               "id": "gt2",
               "colorIdx": 1,
               "label": "GT 2",
-              "text": "Qua $A$ vẽ đường thẳng $m \\not\\subset (ABCD)$"
+              "text": "$m$ qua $A,\\; m \\not\\subset (ABCD)$"
             },
             {
               "id": "gt3",
               "colorIdx": 4,
               "label": "GT 3",
-              "text": "Qua $D$ vẽ đường thẳng $n \\not\\subset (ABCD)$ sao cho $m \\parallel n$"
+              "text": "$n$ qua $D,\\; m \\parallel n$"
             }
           ],
-          "kl": "Chứng minh rằng $\\text{mp}(B, m) \\parallel \\text{mp}(C, n)$.",
+          "kl": "$\\text{mp}(B, m) \\parallel \\text{mp}(C, n)$",
           "steps": [
             {
               "step": 1,
-              "title": "Bước 1 (Hình theo GT): Vẽ hình thang ABCD (AB // CD) và hai đường m // n qua A, D"
+              "title": "Dựng ABCD và m // n"
             },
             {
               "step": 2,
-              "title": "Bước 2: Xác định cặp đường cắt nhau (AB, m) tại A và (CD, n) tại D"
+              "title": "Xác định cặp đường cắt nhau"
             },
             {
               "step": 3,
-              "title": "Bước 3: Dựng và tô nổi hai mặt phẳng song song mp(B, m) // mp(C, n)"
+              "title": "Dựng mp(B, m) và mp(C, n)"
             }
           ],
-          "answer": "Đáp số: $\\text{mp}(B, m) \\parallel \\text{mp}(C, n)$ (đpcm — vì $AB \\parallel CD$ và $m \\parallel n$)."
+          "answer": "$\\text{mp}(B, m) \\parallel \\text{mp}(C, n)$"
         }
       ]
     },
@@ -277,55 +277,55 @@
       "id": "b4_24",
       "code": "Bài 4.24",
       "page": "Tr. 94",
-      "shortTitle": "Tứ diện SABC & Định lí Thalès 3 mặt phẳng song song",
+      "shortTitle": "Tứ diện SABC & Định lí Thalès",
       "defaultYaw": -0.46,
       "defaultPitch": 0.31,
       "parts": [
         {
           "partId": "full",
-          "partLabel": "Toàn bài",
+          "partLabel": "Bài 4.24",
           "gts": [
             {
               "id": "gt1",
               "colorIdx": 0,
               "label": "GT 1",
-              "text": "Hình tứ diện $SABC$"
+              "text": "Tứ diện $SABC$"
             },
             {
               "id": "gt2",
               "colorIdx": 1,
               "label": "GT 2",
-              "text": "Điểm $A_1, A_2 \\in SA$ sao cho $AA_1 = A_1A_2 = A_2S$"
+              "text": "$AA_1 = A_1A_2 = A_2S$ trên $SA$"
             },
             {
               "id": "gt3",
               "colorIdx": 2,
               "label": "GT 3",
-              "text": "Mặt phẳng $(P)$ qua $A_1$, $(P) \\parallel (ABC)$ cắt $SB, SC$ tại $B_1, C_1$"
+              "text": "$(P) \\ni A_1,\\; (P) \\parallel (ABC)$ cắt $SB, SC$ tại $B_1, C_1$"
             },
             {
               "id": "gt4",
               "colorIdx": 3,
               "label": "GT 4",
-              "text": "Mặt phẳng $(Q)$ qua $A_2$, $(Q) \\parallel (ABC)$ cắt $SB, SC$ tại $B_2, C_2$"
+              "text": "$(Q) \\ni A_2,\\; (Q) \\parallel (ABC)$ cắt $SB, SC$ tại $B_2, C_2$"
             }
           ],
-          "kl": "Chứng minh $BB_1 = B_1B_2 = B_2S$ và $CC_1 = C_1C_2 = C_2S$.",
+          "kl": "$BB_1 = B_1B_2 = B_2S$ và $CC_1 = C_1C_2 = C_2S$",
           "steps": [
             {
               "step": 1,
-              "title": "Bước 1 (Hình theo GT): Vẽ tứ diện SABC và chia 3 cạnh SA tại A₁, A₂"
+              "title": "Dựng SABC và A₁, A₂"
             },
             {
               "step": 2,
-              "title": "Bước 2: Qua A₁ dựng thiết diện (P) ≡ (A₁B₁C₁) // (ABC)"
+              "title": "Dựng thiết diện (A₁B₁C₁)"
             },
             {
               "step": 3,
-              "title": "Bước 3: Qua A₂ dựng thiết diện (Q) ≡ (A₂B₂C₂) // (ABC) chắn các đoạn bằng nhau trên SB, SC"
+              "title": "Dựng thiết diện (A₂B₂C₂)"
             }
           ],
-          "answer": "Đáp số: $BB_1 = B_1B_2 = B_2S = \\frac{1}{3}SB$ và $CC_1 = C_1C_2 = C_2S = \\frac{1}{3}SC$ (đpcm — Định lí Thalès không gian)."
+          "answer": "$BB_1 = B_1B_2 = B_2S$; $CC_1 = C_1C_2 = C_2S$"
         }
       ]
     },
@@ -333,43 +333,43 @@
       "id": "b4_25",
       "code": "Bài 4.25",
       "page": "Tr. 94",
-      "shortTitle": "Cắt lăng trụ tứ giác ABCD.A'B'C'D' bởi mặt phẳng // (A'B'C'D')",
+      "shortTitle": "Cắt lăng trụ tứ giác ABCD.A'B'C'D'",
       "defaultYaw": -0.48,
       "defaultPitch": 0.33,
       "parts": [
         {
           "partId": "full",
-          "partLabel": "Toàn bài",
+          "partLabel": "Bài 4.25",
           "gts": [
             {
               "id": "gt1",
               "colorIdx": 0,
               "label": "GT 1",
-              "text": "Hình lăng trụ tứ giác $ABCD.A'B'C'D'$ có $(ABCD) \\parallel (A'B'C'D')$"
+              "text": "Lăng trụ tứ giác $ABCD.A'B'C'D'$"
             },
             {
               "id": "gt2",
               "colorIdx": 1,
               "label": "GT 2",
-              "text": "Mặt phẳng $(\\alpha) \\parallel (A'B'C'D')$ cắt $AA', BB', CC', DD'$ tại $A'', B'', C'', D''$"
+              "text": "$(\\alpha) \\parallel (A'B'C'D')$ cắt cạnh bên tại $A'', B'', C'', D''$"
             }
           ],
-          "kl": "Hỏi hình tạo bởi các điểm $A, B, C, D, A'', B'', C'', D''$ là hình gì?",
+          "kl": "Khối $ABCD.A''B''C''D''$ là hình gì?",
           "steps": [
             {
               "step": 1,
-              "title": "Bước 1 (Hình theo GT): Dựng hình lăng trụ tứ giác ABCD.A'B'C'D'"
+              "title": "Dựng lăng trụ ABCD.A'B'C'D'"
             },
             {
               "step": 2,
-              "title": "Bước 2: Kẻ các giao tuyến song song dựng thiết diện (A''B''C''D'') // (A'B'C'D')"
+              "title": "Dựng mặt cắt (A''B''C''D'')"
             },
             {
               "step": 3,
-              "title": "Bước 3: Tô nổi khối đa diện ABCD.A''B''C''D'' ở nửa dưới"
+              "title": "Tô khối ABCD.A''B''C''D''"
             }
           ],
-          "answer": "Đáp số: Hình lăng trụ tứ giác $ABCD.A''B''C''D''$."
+          "answer": "Hình lăng trụ tứ giác $ABCD.A''B''C''D''$"
         }
       ]
     },
@@ -377,7 +377,7 @@
       "id": "b4_26",
       "code": "Bài 4.26",
       "page": "Tr. 94",
-      "shortTitle": "Lăng trụ tam giác ABC.A'B'C' & hai trọng tâm G, G' (Câu a, b)",
+      "shortTitle": "Lăng trụ ABC.A'B'C' & trọng tâm G, G'",
       "defaultYaw": -0.46,
       "defaultPitch": 0.32,
       "parts": [
@@ -389,37 +389,37 @@
               "id": "gt1",
               "colorIdx": 0,
               "label": "GT 1",
-              "text": "Hình lăng trụ tam giác $ABC.A'B'C'$"
+              "text": "Lăng trụ $ABC.A'B'C'$"
             },
             {
               "id": "gt2",
               "colorIdx": 1,
               "label": "GT 2",
-              "text": "$G$ là trọng tâm đáy $\\triangle ABC$ ($\\frac{AG}{AM} = \\frac{2}{3}$, $M$ trung điểm $BC$)"
+              "text": "$G$ trọng tâm $\\triangle ABC$"
             },
             {
               "id": "gt3",
               "colorIdx": 3,
               "label": "GT 3",
-              "text": "$G'$ là trọng tâm đáy $\\triangle A'B'C'$ ($\\frac{A'G'}{A'N} = \\frac{2}{3}$, $N$ trung điểm $B'C'$)"
+              "text": "$G'$ trọng tâm $\\triangle A'B'C'$"
             }
           ],
-          "kl": "Câu a: Chứng minh rằng tứ giác $AGG'A'$ là hình bình hành.",
+          "kl": "Chứng minh $AGG'A'$ là hình bình hành",
           "steps": [
             {
               "step": 1,
-              "title": "Bước 1 (Hình theo GT): Vẽ lăng trụ ABC.A'B'C' và hai trọng tâm G, G'"
+              "title": "Dựng lăng trụ và G, G'"
             },
             {
               "step": 2,
-              "title": "Bước 2: Kẻ hai trung tuyến AM, A'N và đoạn nối trung điểm MN // AA'"
+              "title": "Kẻ trung tuyến AM, A'N và MN"
             },
             {
               "step": 3,
-              "title": "Bước 3: Nối GG' ⇒ Tô sáng hình bình hành AGG'A' (AG // A'G' và AG = A'G')"
+              "title": "Nối GG' tạo AGG'A'"
             }
           ],
-          "answer": "Đáp số câu a: Tứ giác $AGG'A'$ là hình bình hành (đpcm)."
+          "answer": "$AGG'A'$ là hình bình hành"
         },
         {
           "partId": "b",
@@ -429,31 +429,31 @@
               "id": "gt1",
               "colorIdx": 0,
               "label": "GT 1",
-              "text": "Hình lăng trụ $ABC.A'B'C'$ có $(ABC) \\parallel (A'B'C')$"
+              "text": "Lăng trụ $ABC.A'B'C'$"
             },
             {
               "id": "gt2",
               "colorIdx": 2,
               "label": "GT 2",
-              "text": "Tứ giác $AGG'A'$ và $CGG'C'$ là hình bình hành ($AA' \\parallel GG' \\parallel CC'$)"
+              "text": "$AA' \\parallel GG' \\parallel CC'$"
             }
           ],
-          "kl": "Câu b: Chứng minh rằng $AGC.A'G'C'$ là hình lăng trụ.",
+          "kl": "Chứng minh $AGC.A'G'C'$ là hình lăng trụ",
           "steps": [
             {
               "step": 1,
-              "title": "Bước 1: Giữ hình bình hành AGG'A' suy ra GG' // AA' // CC'"
+              "title": "Giữ cạnh bên GG' // AA' // CC'"
             },
             {
               "step": 2,
-              "title": "Bước 2: Nối GC và G'C' tạo hai mặt đáy tam giác (AGC) // (A'G'C')"
+              "title": "Nối GC, G'C'"
             },
             {
               "step": 3,
-              "title": "Bước 3: Tô nổi toàn bộ khối lăng trụ tam giác AGC.A'G'C'"
+              "title": "Tô khối lăng trụ AGC.A'G'C'"
             }
           ],
-          "answer": "Đáp số câu b: $AGC.A'G'C'$ là hình lăng trụ tam giác (đpcm)."
+          "answer": "$AGC.A'G'C'$ là hình lăng trụ tam giác"
         }
       ]
     },
@@ -461,49 +461,49 @@
       "id": "b4_27",
       "code": "Bài 4.27",
       "page": "Tr. 94",
-      "shortTitle": "Cắt Hình hộp ABCD.A'B'C'D' bởi mặt phẳng // mặt bên (ABB'A')",
+      "shortTitle": "Cắt Hình hộp ABCD.A'B'C'D' // (ABB'A')",
       "defaultYaw": -0.5,
       "defaultPitch": 0.34,
       "parts": [
         {
           "partId": "full",
-          "partLabel": "Toàn bài",
+          "partLabel": "Bài 4.27",
           "gts": [
             {
               "id": "gt1",
               "colorIdx": 0,
               "label": "GT 1",
-              "text": "Hình hộp $ABCD.A'B'C'D'$ (6 mặt đều là hình bình hành)"
+              "text": "Hình hộp $ABCD.A'B'C'D'$"
             },
             {
               "id": "gt2",
               "colorIdx": 3,
               "label": "GT 2",
-              "text": "Mặt bên chuẩn $(ABB'A')$"
+              "text": "Mặt bên $(ABB'A')$"
             },
             {
               "id": "gt3",
               "colorIdx": 2,
               "label": "GT 3",
-              "text": "Mặt phẳng $(\\alpha) \\parallel (ABB'A')$ cắt $AD, BC, A'D', B'C'$ tại $M, N, M', N'$"
+              "text": "$(\\alpha) \\parallel (ABB'A')$ cắt tại $M, N, M', N'$"
             }
           ],
-          "kl": "Chứng minh rằng $ABNM.A'B'N'M'$ là hình hộp.",
+          "kl": "Chứng minh $ABNM.A'B'N'M'$ là hình hộp",
           "steps": [
             {
               "step": 1,
-              "title": "Bước 1 (Hình theo GT): Vẽ hình hộp ABCD.A'B'C'D' và mặt bên (ABB'A')"
+              "title": "Dựng hình hộp và (ABB'A')"
             },
             {
               "step": 2,
-              "title": "Bước 2: Kẻ MN // AB, M'N' // A'B', MM' // AA', NN' // BB' dựng mặt cắt (MNN'M')"
+              "title": "Dựng thiết diện (MNN'M')"
             },
             {
               "step": 3,
-              "title": "Bước 3: Tô nổi khối 6 mặt hình bình hành ABNM.A'B'N'M'"
+              "title": "Tô khối hộp ABNM.A'B'N'M'"
             }
           ],
-          "answer": "Đáp số: Khối đa diện $ABNM.A'B'N'M'$ là hình hộp (đpcm)."
+          "answer": "$ABNM.A'B'N'M'$ là hình hộp"
         }
       ]
     },
@@ -511,57 +511,57 @@
       "id": "b4_28",
       "code": "Bài 4.28",
       "page": "Tr. 94",
-      "shortTitle": "Toán thực tế (Hình 4.55): Cầu thang xương cá & các mép bậc trên tường",
+      "shortTitle": "Cầu thang xương cá & các mép trên tường",
       "defaultYaw": -0.54,
       "defaultPitch": 0.3,
       "parts": [
         {
           "partId": "full",
-          "partLabel": "Toàn bài",
+          "partLabel": "Bài 4.28",
           "gts": [
             {
               "id": "gt1",
               "colorIdx": 1,
               "label": "GT 1",
-              "text": "Các mặt bậc cầu thang $(\\alpha_1), (\\alpha_2), (\\alpha_3), (\\alpha_4)$ nằm ngang cùng song song mặt sàn"
+              "text": "Các bậc thang $(\\alpha_1) \\parallel (\\alpha_2) \\parallel (\\alpha_3) \\parallel (\\alpha_4)$"
             },
             {
               "id": "gt2",
               "colorIdx": 0,
               "label": "GT 2",
-              "text": "Mặt phẳng bức tường thẳng đứng $(W)$ cắt các mặt bậc cầu thang"
+              "text": "Mặt tường đứng $(W)$ cắt các bậc"
             },
             {
               "id": "gt3",
               "colorIdx": 2,
               "label": "GT 3",
-              "text": "Mép các bậc thang gắn trên tường là các giao tuyến $d_1, d_2, d_3, d_4$"
+              "text": "Giao tuyến mép bậc $d_1, d_2, d_3, d_4$"
             }
           ],
-          "kl": "Giải thích tại sao phần mép của mỗi bậc thang nằm trên tường lại song song với nhau.",
+          "kl": "Vì sao $d_1, d_2, d_3, d_4$ song song?",
           "steps": [
             {
               "step": 1,
-              "title": "Bước 1 (Hình theo GT): Dựng bức tường (W), mặt sàn và dầm xương cá"
+              "title": "Dựng tường (W) và trục thang"
             },
             {
               "step": 2,
-              "title": "Bước 2: Dựng 4 mặt bậc thang nằm ngang đôi một song song (α₁)//(α₂)//(α₃)//(α₄)"
+              "title": "Dựng 4 mặt bậc song song"
             },
             {
               "step": 3,
-              "title": "Bước 3: Tô sáng 4 giao tuyến trên tường d₁ // d₂ // d₃ // d₄"
+              "title": "Tô giao tuyến d₁ // d₂ // d₃ // d₄"
             }
           ],
-          "answer": "Đáp số: Các mép bậc trên tường song song với nhau ($d_1 \\parallel d_2 \\parallel d_3 \\parallel d_4$) vì là giao tuyến của mặt tường $(W)$ với các mặt phẳng bậc thang đôi một song song."
+          "answer": "$d_1 \\parallel d_2 \\parallel d_3 \\parallel d_4$"
         }
       ]
     },
     {
       "id": "vd_lt3",
-      "code": "VD3 & LT3",
+      "code": "VD & LT3",
       "page": "Tr. 90–91",
-      "shortTitle": "Chóp S.ABCD đáy hình bình hành: (MNPQ)//(ABCD) & giao tuyến (EMQ)∩(ABCD)",
+      "shortTitle": "Chóp S.ABCD đáy hình bình hành",
       "defaultYaw": -0.44,
       "defaultPitch": 0.33,
       "parts": [
@@ -573,31 +573,31 @@
               "id": "gt1",
               "colorIdx": 0,
               "label": "GT 1",
-              "text": "Hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành"
+              "text": "Chóp $S.ABCD$, đáy hình bình hành"
             },
             {
               "id": "gt2",
               "colorIdx": 1,
               "label": "GT 2",
-              "text": "$M, N, P, Q$ lần lượt là trung điểm của $SA, SB, SC, SD$"
+              "text": "$M, N, P, Q$ trung điểm $SA, SB, SC, SD$"
             }
           ],
-          "kl": "Chứng minh rằng $(MNPQ) \\parallel (ABCD)$.",
+          "kl": "$(MNPQ) \\parallel (ABCD)$",
           "steps": [
             {
               "step": 1,
-              "title": "Bước 1 (Hình theo GT): Vẽ chóp S.ABCD và 4 trung điểm M, N, P, Q"
+              "title": "Dựng chóp và M, N, P, Q"
             },
             {
               "step": 2,
-              "title": "Bước 2: Nối đường trung bình MN // AB và MQ // AD"
+              "title": "Nối MN // AB, MQ // AD"
             },
             {
               "step": 3,
-              "title": "Bước 3: Tô nổi thiết diện trung bình (MNPQ) // (ABCD)"
+              "title": "Dựng thiết diện (MNPQ)"
             }
           ],
-          "answer": "Đáp số Ví dụ 2: $(MNPQ) \\parallel (ABCD)$ (đpcm)."
+          "answer": "$(MNPQ) \\parallel (ABCD)$"
         },
         {
           "partId": "b",
@@ -607,31 +607,31 @@
               "id": "gt1",
               "colorIdx": 0,
               "label": "GT 1",
-              "text": "Hai mặt phẳng song song $(MNPQ) \\parallel (ABCD)$ ($MQ \\parallel AD$)"
+              "text": "$(MNPQ) \\parallel (ABCD)$"
             },
             {
               "id": "gt2",
               "colorIdx": 3,
               "label": "GT 2",
-              "text": "Điểm $E$ thuộc cạnh $AB$, xét mặt phẳng $(EMQ)$"
+              "text": "$E \\in AB$, mặt phẳng $(EMQ)$"
             }
           ],
-          "kl": "Luyện tập 3 (Tr. 91): Xác định giao tuyến của mặt phẳng $(EMQ)$ và $(ABCD)$.",
+          "kl": "Tìm $(EMQ) \\cap (ABCD)$",
           "steps": [
             {
               "step": 1,
-              "title": "Bước 1 (Hình theo GT): Vẽ (MNPQ) // (ABCD) và điểm E trên cạnh AB"
+              "title": "Dựng (MNPQ) và E ∈ AB"
             },
             {
               "step": 2,
-              "title": "Bước 2: Xét mặt phẳng (EMQ) cắt (MNPQ) theo giao tuyến MQ"
+              "title": "Nối mặt phẳng (EMQ)"
             },
             {
               "step": 3,
-              "title": "Bước 3: Trong (ABCD) qua E kẻ EH // MQ // AD (H ∈ CD) ⇒ EH là giao tuyến!"
+              "title": "Kẻ EH // MQ // AD (H ∈ CD)"
             }
           ],
-          "answer": "Đáp số Luyện tập 3: Giao tuyến $(EMQ) \\cap (ABCD) = EH$, với $EH \\parallel MQ \\parallel AD$ ($H \\in CD$)."
+          "answer": "$EH \\parallel AD\\; (H \\in CD)$"
         }
       ]
     }

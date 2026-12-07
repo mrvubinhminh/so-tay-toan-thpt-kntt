@@ -280,63 +280,67 @@
   <!-- Adaptive App Shell: Mobile Frame for Lessons, Full-Screen Desktop for Methods / Games / Tools -->
   <div id="appShell" class="max-w-md mx-auto min-h-dvh bg-slate-50 dark:bg-slate-900 shadow-2xl relative flex flex-col overflow-x-clip border-x border-slate-200/70 dark:border-slate-800 transition-all duration-200">
 
-    <!-- Sticky Gradient Header -->
-    <header id="appHeader" class="sticky top-0 z-30 bg-gradient-to-br from-indigo-700 via-indigo-600 to-violet-700 text-white shadow-lg px-4 pt-4 pb-3.5">
-      <div id="appHeaderInner" class="w-full">
-      <div class="flex items-start justify-between gap-2 mb-3">
-        <div class="min-w-0">
-          <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/15 backdrop-blur-sm text-[11px] font-semibold tracking-wide uppercase mb-1">
-            <i class="fa-solid fa-graduation-cap text-amber-300"></i>
-            <span>GDPT 2018 • Kết Nối Tri Thức</span>
-          </div>
-          <h1 class="text-[18px] font-extrabold leading-tight tracking-tight">
-            Sổ Tay Mở Đầu Bài Giảng
+    <!-- Sticky Gradient Header (Clean, Minimal & Never Squeezed) -->
+    <header id="appHeader" class="sticky top-0 z-30 bg-gradient-to-br from-indigo-700 via-indigo-600 to-violet-700 text-white shadow-lg px-3.5 pt-3 pb-3">
+      <div id="appHeaderInner" class="w-full space-y-2">
+      <!-- Row 1: Clean Title + Author & 3 Compact System Icons -->
+      <div class="flex items-center justify-between gap-2">
+        <div class="min-w-0 flex-1">
+          <h1 class="text-[17px] sm:text-[18px] font-extrabold leading-tight tracking-tight truncate">
+            Sổ Tay Toán THPT
           </h1>
-          <p class="text-xs text-indigo-100/90 mt-0.5">Toán 10 • 11 • 12 — Mở đầu • Phương pháp • Trò chơi • Kho Công Cụ Thế Giới & GitHub</p>
+          <p class="text-[11.5px] font-semibold text-amber-200/95 truncate mt-0.5">
+            Tác giả: Thầy Vũ Tiến Lực
+          </p>
         </div>
 
-        <!-- Top Action Buttons -->
-        <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
-          <button id="btnGlobalFullscreen" type="button" title="Bật / Tắt Chế độ Full Màn Hình (Phím tắt F)" aria-label="Bật hoặc tắt chế độ Full màn hình"
-            class="px-2.5 h-9 rounded-xl bg-amber-400/25 hover:bg-amber-400/40 ring-1 ring-amber-300/60 active:scale-95 transition flex items-center justify-center gap-1 text-amber-200 font-extrabold text-[11px]">
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button id="btnGlobalFullscreen" type="button" title="Full màn hình" aria-label="Bật hoặc tắt chế độ Full màn hình"
+            class="px-2.5 h-8 rounded-xl bg-amber-400/25 hover:bg-amber-400/40 ring-1 ring-amber-300/60 active:scale-95 transition flex items-center justify-center gap-1 text-amber-200 font-extrabold text-[11px] whitespace-nowrap">
             <i id="globalFsIcon" class="fa-solid fa-expand text-xs"></i>
             <span id="globalFsLabel">Full</span>
           </button>
-          <button id="btnOpenSgkGeom11Top" type="button" title="Giải Bài Tập Hình Học SGK Toán 11 KNTT (Bảng 1/3 GT-KL & 2/3 Hình 3D Đa Sắc)" aria-label="Mở bảng giải bài tập hình học SGK 11"
-            class="px-2.5 h-9 rounded-xl bg-emerald-400/25 hover:bg-emerald-400/40 ring-1 ring-emerald-300/60 active:scale-95 transition flex items-center justify-center gap-1 text-emerald-200 font-extrabold text-[11px]">
-            <i class="fa-solid fa-compass-drafting text-xs"></i>
-            <span class="hidden sm:inline">BT Hình 11</span>
+          <button id="btnOpenDataModal" type="button" title="Dữ liệu JSON" aria-label="Nhập hoặc xuất dữ liệu JSON"
+            class="w-8 h-8 rounded-xl bg-white/15 hover:bg-white/25 active:scale-95 transition flex items-center justify-center text-white">
+            <i class="fa-solid fa-database text-xs"></i>
           </button>
-          <button id="btnOpenSpace11Top" type="button" title="Sân khấu 12 Mô hình Hình học Không gian 11 (Chiếu 3D Full màn hình)" aria-label="Chiếu mô hình Hình học không gian 11 Full màn hình"
-            class="px-2.5 h-9 rounded-xl bg-cyan-400/20 hover:bg-cyan-400/35 ring-1 ring-cyan-300/50 active:scale-95 transition flex items-center justify-center gap-1 text-cyan-200 font-extrabold text-[11px]">
-            <i class="fa-solid fa-cube text-sm"></i>
-            <span class="hidden sm:inline">3D Hình 11</span>
-          </button>
-          <button id="btnOpen5512Top" type="button" title="Trình ghép Kế hoạch bài dạy Công văn 5512 (Xuất Word .doc)" aria-label="Soạn giáo án 5512"
-            class="w-9 h-9 rounded-xl bg-white/15 hover:bg-white/25 active:scale-95 transition flex items-center justify-center text-amber-300">
-            <i class="fa-solid fa-file-word text-sm"></i>
-          </button>
-          <button id="btnOpenClassMgrTop" type="button" title="Quản lý Đa lớp dạy & Cài đặt App Offline" aria-label="Quản lý đa lớp và cài App"
-            class="w-9 h-9 rounded-xl bg-white/15 hover:bg-white/25 active:scale-95 transition flex items-center justify-center text-emerald-300">
-            <i class="fa-solid fa-users-rectangle text-sm"></i>
-          </button>
-          <button id="btnOpenDataModal" type="button" title="Nhập / Xuất kịch bản JSON" aria-label="Nhập hoặc xuất dữ liệu JSON"
-            class="w-9 h-9 rounded-xl bg-white/15 hover:bg-white/25 active:scale-95 transition flex items-center justify-center text-white">
-            <i class="fa-solid fa-database text-sm"></i>
-          </button>
-          <button id="btnThemeToggle" type="button" title="Chuyển chế độ Sáng / Tối" aria-label="Chuyển chế độ Sáng hoặc Tối"
-            class="w-9 h-9 rounded-xl bg-white/15 hover:bg-white/25 active:scale-95 transition flex items-center justify-center text-white">
-            <i id="themeIcon" class="fa-solid fa-moon text-sm"></i>
+          <button id="btnThemeToggle" type="button" title="Sáng / Tối" aria-label="Chuyển chế độ Sáng hoặc Tối"
+            class="w-8 h-8 rounded-xl bg-white/15 hover:bg-white/25 active:scale-95 transition flex items-center justify-center text-white">
+            <i id="themeIcon" class="fa-solid fa-moon text-xs"></i>
           </button>
         </div>
       </div>
 
-      <!-- Search Input -->
+      <!-- Row 2: Clean 4-Button Quick Launch Bar -->
+      <div class="grid grid-cols-4 gap-1.5">
+        <button id="btnOpenSgkGeom11Top" type="button"
+          class="py-1.5 px-1.5 rounded-xl bg-emerald-400/25 hover:bg-emerald-400/35 ring-1 ring-emerald-300/50 active:scale-95 transition flex items-center justify-center gap-1 text-emerald-100 font-extrabold text-[11px] whitespace-nowrap truncate">
+          <i class="fa-solid fa-compass-drafting text-[11px] shrink-0"></i>
+          <span class="truncate">BT Hình</span>
+        </button>
+        <button id="btnOpenSpace11Top" type="button"
+          class="py-1.5 px-1.5 rounded-xl bg-cyan-400/20 hover:bg-cyan-400/30 ring-1 ring-cyan-300/45 active:scale-95 transition flex items-center justify-center gap-1 text-cyan-100 font-extrabold text-[11px] whitespace-nowrap truncate">
+          <i class="fa-solid fa-cube text-[11px] shrink-0"></i>
+          <span class="truncate">Mô hình 3D</span>
+        </button>
+        <button id="btnOpen5512Top" type="button"
+          class="py-1.5 px-1.5 rounded-xl bg-white/15 hover:bg-white/25 active:scale-95 transition flex items-center justify-center gap-1 text-amber-200 font-bold text-[11px] whitespace-nowrap truncate">
+          <i class="fa-solid fa-file-word text-[11px] shrink-0"></i>
+          <span class="truncate">Giáo án</span>
+        </button>
+        <button id="btnOpenClassMgrTop" type="button"
+          class="py-1.5 px-1.5 rounded-xl bg-white/15 hover:bg-white/25 active:scale-95 transition flex items-center justify-center gap-1 text-white font-bold text-[11px] whitespace-nowrap truncate">
+          <i class="fa-solid fa-users-rectangle text-[11px] shrink-0"></i>
+          <span class="truncate">Lớp dạy</span>
+        </button>
+      </div>
+
+      <!-- Row 3: Simple Clean Search Input -->
       <div class="relative">
-        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-indigo-200 text-sm pointer-events-none"></i>
+        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-indigo-200 text-xs pointer-events-none"></i>
         <input id="searchInput" type="search" autocomplete="off"
-          placeholder="Tìm nhanh bài học, chương, từ khóa (VD: Bayes, Đạo hàm)..."
-          class="w-full pl-9 pr-9 py-2.5 rounded-xl bg-white/15 focus:bg-white dark:focus:bg-slate-800 text-white focus:text-slate-900 dark:focus:text-slate-100 placeholder-indigo-100/80 focus:placeholder-slate-400 text-sm font-medium outline-none ring-1 ring-white/25 focus:ring-2 focus:ring-amber-300 transition">
+          placeholder="Tìm bài học, chủ đề..."
+          class="w-full pl-9 pr-9 py-2 rounded-xl bg-white/15 focus:bg-white dark:focus:bg-slate-800 text-white focus:text-slate-900 dark:focus:text-slate-100 placeholder-indigo-100/80 focus:placeholder-slate-400 text-xs sm:text-sm font-medium outline-none ring-1 ring-white/25 focus:ring-2 focus:ring-amber-300 transition">
         <button id="btnClearSearch" type="button" aria-label="Xóa từ khóa tìm kiếm"
           class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-slate-200/30 hover:bg-slate-300/40 text-xs flex items-center justify-center">
           <i class="fa-solid fa-xmark"></i>
@@ -400,7 +404,7 @@
           <span>📤 Sao lưu JSON</span>
         </button>
       </div>
-      <p>79 Bài giảng & 79 Thẻ Ảnh KNTT • 18 Phương pháp • 28 Trò chơi PDF • 42 Công cụ Thế giới & GitHub 3D</p>
+      <p class="font-semibold text-slate-600 dark:text-slate-300">Sổ Tay Toán THPT • Tác giả: Thầy Vũ Tiến Lực</p>
     </footer>
 
     <!-- Fixed Bottom Navigation Bar (Always visible when scrolling up/down on mobile & desktop) -->
@@ -7384,24 +7388,24 @@
     // Áp dụng đầu tiên: Bài 13 - Hai mặt phẳng song song (Trang 90 - 94 SGK Toán 11 Tập 1)
     // =========================================================================
     const SGK_GT_PALETTE = [
-      { key: "blue", hex: "#2563eb", neon: "#38bdf8", chalk: "#7dd3fc", fillLight: "rgba(37,99,235,0.16)", fillDark: "rgba(56,189,248,0.22)", badgeBg: "bg-blue-600 text-white" },
-      { key: "orange", hex: "#ea580c", neon: "#fb923c", chalk: "#fdba74", fillLight: "rgba(234,88,12,0.18)", fillDark: "rgba(251,146,60,0.24)", badgeBg: "bg-orange-600 text-white" },
-      { key: "emerald", hex: "#059669", neon: "#34d399", chalk: "#6ee7b7", fillLight: "rgba(5,150,105,0.18)", fillDark: "rgba(52,211,153,0.24)", badgeBg: "bg-emerald-600 text-white" },
-      { key: "rose", hex: "#e11d48", neon: "#fb7185", chalk: "#fda4af", fillLight: "rgba(225,29,72,0.18)", fillDark: "rgba(251,113,133,0.24)", badgeBg: "bg-rose-600 text-white" },
-      { key: "violet", hex: "#7c3aed", neon: "#c084fc", chalk: "#d8b4fe", fillLight: "rgba(124,58,237,0.18)", fillDark: "rgba(192,132,252,0.24)", badgeBg: "bg-violet-600 text-white" }
+      { key: "blue", hex: "#2563eb", neon: "#38bdf8", chalk: "#7dd3fc", fillLight: "rgba(37,99,235,0.16)", fillDark: "rgba(56,189,248,0.22)" },
+      { key: "orange", hex: "#ea580c", neon: "#fb923c", chalk: "#fdba74", fillLight: "rgba(234,88,12,0.18)", fillDark: "rgba(251,146,60,0.24)" },
+      { key: "emerald", hex: "#059669", neon: "#34d399", chalk: "#6ee7b7", fillLight: "rgba(5,150,105,0.18)", fillDark: "rgba(52,211,153,0.24)" },
+      { key: "rose", hex: "#e11d48", neon: "#fb7185", chalk: "#fda4af", fillLight: "rgba(225,29,72,0.18)", fillDark: "rgba(251,113,133,0.24)" },
+      { key: "violet", hex: "#7c3aed", neon: "#c084fc", chalk: "#d8b4fe", fillLight: "rgba(124,58,237,0.18)", fillDark: "rgba(192,132,252,0.24)" }
     ];
 
     const SGK_GEOM11_LESSONS = {
       "11-13": {
             "lessonId": "11-13",
             "lessonTitle": "Bài 13: Hai mặt phẳng song song",
-            "bookRef": "SGK Toán 11 Tập 1 — Kết nối tri thức (Trang 90 – 94)",
+            "bookRef": "SGK Toán 11 KNTT • Thầy Vũ Tiến Lực",
             "exercises": [
                   {
                         "id": "b4_21",
                         "code": "Bài 4.21",
                         "page": "Tr. 93",
-                        "shortTitle": "Xét tính Đúng/Sai của 4 mệnh đề về 3 mặt phẳng (P), (Q), (R)",
+                        "shortTitle": "Ba mặt phẳng phân biệt (P), (Q), (R)",
                         "defaultYaw": -0.45,
                         "defaultPitch": 0.34,
                         "parts": [
@@ -7413,31 +7417,31 @@
                                                 "id": "gt1",
                                                 "colorIdx": 0,
                                                 "label": "GT 1",
-                                                "text": "Hai mặt phẳng phân biệt $(P)$ và $(Q)$ trong không gian"
+                                                "text": "$(P), (Q)$ phân biệt"
                                           },
                                           {
                                                 "id": "gt2",
                                                 "colorIdx": 1,
                                                 "label": "GT 2",
-                                                "text": "Mặt phẳng $(P)$ chứa một đường thẳng $a \\parallel (Q)$"
+                                                "text": "$a \\subset (P),\\; a \\parallel (Q)$"
                                           }
                                     ],
-                                    "kl": "Mệnh đề: “Nếu $(P)$ chứa một đường thẳng song song với $(Q)$ thì $(P) \\parallel (Q)$” đúng hay sai?",
+                                    "kl": "$(P) \\parallel (Q)$ đúng hay sai?",
                                     "steps": [
                                           {
                                                 "step": 1,
-                                                "title": "Hình theo GT: Mặt phẳng (Q) và đường thẳng a // (Q)"
+                                                "title": "Dựng (Q) và a // (Q)"
                                           },
                                           {
                                                 "step": 2,
-                                                "title": "Dựng mặt phẳng (P) chứa a nhưng cắt (Q) theo giao tuyến Δ // a"
+                                                "title": "Dựng (P) chứa a cắt (Q)"
                                           },
                                           {
                                                 "step": 3,
-                                                "title": "Đối chiếu phản ví dụ: a // Δ ⊂ (Q) nên a // (Q), nhưng (P) cắt (Q)!"
+                                                "title": "Giao tuyến Δ = (P) ∩ (Q)"
                                           }
                                     ],
-                                    "answer": "Đáp số câu a: SAI (Phản ví dụ: $(P)$ cắt $(Q)$ theo giao tuyến $\\Delta \\parallel a$)."
+                                    "answer": "Sai"
                               },
                               {
                                     "partId": "b",
@@ -7447,37 +7451,37 @@
                                                 "id": "gt1",
                                                 "colorIdx": 0,
                                                 "label": "GT 1",
-                                                "text": "Hai mặt phẳng phân biệt $(P)$ và $(Q)$"
+                                                "text": "$(P), (Q)$ phân biệt"
                                           },
                                           {
                                                 "id": "gt2",
                                                 "colorIdx": 1,
                                                 "label": "GT 2",
-                                                "text": "Đường thẳng $a \\subset (P)$ và $a \\parallel (Q)$"
+                                                "text": "$a \\subset (P),\\; a \\parallel (Q)$"
                                           },
                                           {
                                                 "id": "gt3",
                                                 "colorIdx": 3,
                                                 "label": "GT 3",
-                                                "text": "Đường thẳng thứ hai $b \\subset (P)$ và $b \\parallel (Q)$ (với $a \\parallel b$)"
+                                                "text": "$b \\subset (P),\\; b \\parallel (Q)\\; (a \\parallel b)$"
                                           }
                                     ],
-                                    "kl": "Mệnh đề: “Nếu $(P)$ chứa hai đường thẳng song song với $(Q)$ thì $(P) \\parallel (Q)$” đúng hay sai?",
+                                    "kl": "$(P) \\parallel (Q)$ đúng hay sai?",
                                     "steps": [
                                           {
                                                 "step": 1,
-                                                "title": "Hình theo GT: Dựng mặt phẳng (Q) nằm ngang"
+                                                "title": "Dựng mặt phẳng (Q)"
                                           },
                                           {
                                                 "step": 2,
-                                                "title": "Dựng (P) cắt (Q) theo giao tuyến Δ"
+                                                "title": "Dựng (P) cắt (Q) theo Δ"
                                           },
                                           {
                                                 "step": 3,
-                                                "title": "Trên (P) kẻ 2 đường thẳng phân biệt a // b // Δ ⇒ Cả hai đều // (Q) nhưng (P) vẫn cắt (Q)!"
+                                                "title": "Kẻ a // b // Δ trên (P)"
                                           }
                                     ],
-                                    "answer": "Đáp số câu b: SAI (Thiếu điều kiện hai đường thẳng $a, b$ phải CẮT NHAU)."
+                                    "answer": "Sai"
                               },
                               {
                                     "partId": "c",
@@ -7487,37 +7491,37 @@
                                                 "id": "gt1",
                                                 "colorIdx": 1,
                                                 "label": "GT 1",
-                                                "text": "Ba mặt phẳng phân biệt $(P), (Q), (R)$ (lấy $(R)$ làm chuẩn)"
+                                                "text": "$(P), (Q), (R)$ phân biệt"
                                           },
                                           {
                                                 "id": "gt2",
                                                 "colorIdx": 0,
                                                 "label": "GT 2",
-                                                "text": "Mặt phẳng $(P) \\parallel (R)$"
+                                                "text": "$(P) \\parallel (R)$"
                                           },
                                           {
                                                 "id": "gt3",
                                                 "colorIdx": 2,
                                                 "label": "GT 3",
-                                                "text": "Mặt phẳng $(Q) \\parallel (R)$"
+                                                "text": "$(Q) \\parallel (R)$"
                                           }
                                     ],
-                                    "kl": "Mệnh đề: “Nếu $(P)$ và $(Q)$ cùng song song với $(R)$ thì $(P) \\parallel (Q)$” đúng hay sai?",
+                                    "kl": "$(P) \\parallel (Q)$ đúng hay sai?",
                                     "steps": [
                                           {
                                                 "step": 1,
-                                                "title": "Hình theo GT: Dựng mặt phẳng chuẩn (R)"
+                                                "title": "Dựng mặt phẳng (R)"
                                           },
                                           {
                                                 "step": 2,
-                                                "title": "Dựng mặt phẳng (P) song song với (R)"
+                                                "title": "Dựng (P) // (R)"
                                           },
                                           {
                                                 "step": 3,
-                                                "title": "Dựng mặt phẳng (Q) phân biệt cùng song song với (R) ⇒ (P) // (Q)!"
+                                                "title": "Dựng (Q) // (R)"
                                           }
                                     ],
-                                    "answer": "Đáp số câu c: ĐÚNG (Hai mặt phẳng phân biệt cùng song song với mặt phẳng thứ ba thì song song nhau)."
+                                    "answer": "Đúng"
                               },
                               {
                                     "partId": "d",
@@ -7527,37 +7531,37 @@
                                                 "id": "gt1",
                                                 "colorIdx": 1,
                                                 "label": "GT 1",
-                                                "text": "Mặt phẳng chuẩn $(R)$"
+                                                "text": "Mặt phẳng $(R)$"
                                           },
                                           {
                                                 "id": "gt2",
                                                 "colorIdx": 0,
                                                 "label": "GT 2",
-                                                "text": "Mặt phẳng $(P)$ cắt $(R)$ theo giao tuyến $a$"
+                                                "text": "$(P)$ cắt $(R)$ theo $a$"
                                           },
                                           {
                                                 "id": "gt3",
                                                 "colorIdx": 3,
                                                 "label": "GT 3",
-                                                "text": "Mặt phẳng $(Q)$ cắt $(R)$ theo giao tuyến $b$"
+                                                "text": "$(Q)$ cắt $(R)$ theo $b$"
                                           }
                                     ],
-                                    "kl": "Mệnh đề: “Nếu $(P)$ và $(Q)$ cắt $(R)$ thì $(P) \\parallel (Q)$” đúng hay sai?",
+                                    "kl": "$(P) \\parallel (Q)$ đúng hay sai?",
                                     "steps": [
                                           {
                                                 "step": 1,
-                                                "title": "Hình theo GT: Dựng mặt phẳng ngang (R)"
+                                                "title": "Dựng mặt phẳng (R)"
                                           },
                                           {
                                                 "step": 2,
-                                                "title": "Dựng mặt phẳng (P) cắt (R) theo giao tuyến a"
+                                                "title": "Dựng (P) cắt (R)"
                                           },
                                           {
                                                 "step": 3,
-                                                "title": "Dựng mặt phẳng (Q) cắt (R) theo giao tuyến b cắt a ⇒ (P) và (Q) cắt nhau!"
+                                                "title": "Dựng (Q) cắt (R) và cắt (P)"
                                           }
                                     ],
-                                    "answer": "Đáp số câu d: SAI (Hai mặt phẳng cùng cắt $(R)$ vẫn có thể cắt nhau). Chốt Bài 4.21: Chỉ có câu c) ĐÚNG."
+                                    "answer": "Sai (Chỉ có câu c đúng)"
                               }
                         ]
                   },
@@ -7565,55 +7569,55 @@
                         "id": "b4_22",
                         "code": "Bài 4.22",
                         "page": "Tr. 94",
-                        "shortTitle": "Lăng trụ tam giác ABC.A'B'C' & mặt phẳng trung điểm (MNP)",
+                        "shortTitle": "Lăng trụ tam giác ABC.A'B'C'",
                         "defaultYaw": -0.48,
                         "defaultPitch": 0.32,
                         "parts": [
                               {
                                     "partId": "full",
-                                    "partLabel": "Toàn bài",
+                                    "partLabel": "Bài 4.22",
                                     "gts": [
                                           {
                                                 "id": "gt1",
                                                 "colorIdx": 0,
                                                 "label": "GT 1",
-                                                "text": "Hình lăng trụ tam giác $ABC.A'B'C'$ (các mặt bên là hình bình hành)"
+                                                "text": "Lăng trụ $ABC.A'B'C'$"
                                           },
                                           {
                                                 "id": "gt2",
                                                 "colorIdx": 1,
                                                 "label": "GT 2",
-                                                "text": "$M$ là trung điểm của cạnh bên $AA'$ ($MA = MA'$)"
+                                                "text": "$M$ trung điểm $AA'$"
                                           },
                                           {
                                                 "id": "gt3",
                                                 "colorIdx": 3,
                                                 "label": "GT 3",
-                                                "text": "$N$ là trung điểm của cạnh bên $BB'$ ($NB = NB'$)"
+                                                "text": "$N$ trung điểm $BB'$"
                                           },
                                           {
                                                 "id": "gt4",
                                                 "colorIdx": 4,
                                                 "label": "GT 4",
-                                                "text": "$P$ là trung điểm của cạnh bên $CC'$ ($PC = PC'$)"
+                                                "text": "$P$ trung điểm $CC'$"
                                           }
                                     ],
-                                    "kl": "Chứng minh rằng mặt phẳng $(MNP) \\parallel (ABC)$.",
+                                    "kl": "$(MNP) \\parallel (ABC)$",
                                     "steps": [
                                           {
                                                 "step": 1,
-                                                "title": "Bước 1 (Hình theo GT): Dựng lăng trụ ABC.A'B'C' và 3 trung điểm M, N, P"
+                                                "title": "Dựng lăng trụ và M, N, P"
                                           },
                                           {
                                                 "step": 2,
-                                                "title": "Bước 2: Nối đường trung bình MN // AB (trong ABB'A') và NP // BC (trong BCC'B')"
+                                                "title": "Nối MN // AB, NP // BC"
                                           },
                                           {
                                                 "step": 3,
-                                                "title": "Bước 3: Tô mặt phẳng (MNP) chứa hai đường cắt nhau MN, NP cùng // (ABC)"
+                                                "title": "Dựng mặt phẳng (MNP)"
                                           }
                                     ],
-                                    "answer": "Đáp số: $(MNP) \\parallel (ABC)$ (đpcm — do $MN \\parallel AB, NP \\parallel BC$ và $MN \\cap NP = N$)."
+                                    "answer": "$(MNP) \\parallel (ABC)$"
                               }
                         ]
                   },
@@ -7621,49 +7625,49 @@
                         "id": "b4_23",
                         "code": "Bài 4.23",
                         "page": "Tr. 94",
-                        "shortTitle": "Hình thang ABCD (AB // CD) & hai đường thẳng m // n ngoài đáy",
+                        "shortTitle": "Hình thang ABCD và hai đường m // n",
                         "defaultYaw": -0.44,
                         "defaultPitch": 0.34,
                         "parts": [
                               {
                                     "partId": "full",
-                                    "partLabel": "Toàn bài",
+                                    "partLabel": "Bài 4.23",
                                     "gts": [
                                           {
                                                 "id": "gt1",
                                                 "colorIdx": 0,
                                                 "label": "GT 1",
-                                                "text": "Hình thang $ABCD$ có hai đáy $AB \\parallel CD$"
+                                                "text": "Hình thang $ABCD\\; (AB \\parallel CD)$"
                                           },
                                           {
                                                 "id": "gt2",
                                                 "colorIdx": 1,
                                                 "label": "GT 2",
-                                                "text": "Qua $A$ vẽ đường thẳng $m \\not\\subset (ABCD)$"
+                                                "text": "$m$ qua $A,\\; m \\not\\subset (ABCD)$"
                                           },
                                           {
                                                 "id": "gt3",
                                                 "colorIdx": 4,
                                                 "label": "GT 3",
-                                                "text": "Qua $D$ vẽ đường thẳng $n \\not\\subset (ABCD)$ sao cho $m \\parallel n$"
+                                                "text": "$n$ qua $D,\\; m \\parallel n$"
                                           }
                                     ],
-                                    "kl": "Chứng minh rằng $\\text{mp}(B, m) \\parallel \\text{mp}(C, n)$.",
+                                    "kl": "$\\text{mp}(B, m) \\parallel \\text{mp}(C, n)$",
                                     "steps": [
                                           {
                                                 "step": 1,
-                                                "title": "Bước 1 (Hình theo GT): Vẽ hình thang ABCD (AB // CD) và hai đường m // n qua A, D"
+                                                "title": "Dựng ABCD và m // n"
                                           },
                                           {
                                                 "step": 2,
-                                                "title": "Bước 2: Xác định cặp đường cắt nhau (AB, m) tại A và (CD, n) tại D"
+                                                "title": "Xác định cặp đường cắt nhau"
                                           },
                                           {
                                                 "step": 3,
-                                                "title": "Bước 3: Dựng và tô nổi hai mặt phẳng song song mp(B, m) // mp(C, n)"
+                                                "title": "Dựng mp(B, m) và mp(C, n)"
                                           }
                                     ],
-                                    "answer": "Đáp số: $\\text{mp}(B, m) \\parallel \\text{mp}(C, n)$ (đpcm — vì $AB \\parallel CD$ và $m \\parallel n$)."
+                                    "answer": "$\\text{mp}(B, m) \\parallel \\text{mp}(C, n)$"
                               }
                         ]
                   },
@@ -7671,55 +7675,55 @@
                         "id": "b4_24",
                         "code": "Bài 4.24",
                         "page": "Tr. 94",
-                        "shortTitle": "Tứ diện SABC & Định lí Thalès 3 mặt phẳng song song",
+                        "shortTitle": "Tứ diện SABC & Định lí Thalès",
                         "defaultYaw": -0.46,
                         "defaultPitch": 0.31,
                         "parts": [
                               {
                                     "partId": "full",
-                                    "partLabel": "Toàn bài",
+                                    "partLabel": "Bài 4.24",
                                     "gts": [
                                           {
                                                 "id": "gt1",
                                                 "colorIdx": 0,
                                                 "label": "GT 1",
-                                                "text": "Hình tứ diện $SABC$"
+                                                "text": "Tứ diện $SABC$"
                                           },
                                           {
                                                 "id": "gt2",
                                                 "colorIdx": 1,
                                                 "label": "GT 2",
-                                                "text": "Điểm $A_1, A_2 \\in SA$ sao cho $AA_1 = A_1A_2 = A_2S$"
+                                                "text": "$AA_1 = A_1A_2 = A_2S$ trên $SA$"
                                           },
                                           {
                                                 "id": "gt3",
                                                 "colorIdx": 2,
                                                 "label": "GT 3",
-                                                "text": "Mặt phẳng $(P)$ qua $A_1$, $(P) \\parallel (ABC)$ cắt $SB, SC$ tại $B_1, C_1$"
+                                                "text": "$(P) \\ni A_1,\\; (P) \\parallel (ABC)$ cắt $SB, SC$ tại $B_1, C_1$"
                                           },
                                           {
                                                 "id": "gt4",
                                                 "colorIdx": 3,
                                                 "label": "GT 4",
-                                                "text": "Mặt phẳng $(Q)$ qua $A_2$, $(Q) \\parallel (ABC)$ cắt $SB, SC$ tại $B_2, C_2$"
+                                                "text": "$(Q) \\ni A_2,\\; (Q) \\parallel (ABC)$ cắt $SB, SC$ tại $B_2, C_2$"
                                           }
                                     ],
-                                    "kl": "Chứng minh $BB_1 = B_1B_2 = B_2S$ và $CC_1 = C_1C_2 = C_2S$.",
+                                    "kl": "$BB_1 = B_1B_2 = B_2S$ và $CC_1 = C_1C_2 = C_2S$",
                                     "steps": [
                                           {
                                                 "step": 1,
-                                                "title": "Bước 1 (Hình theo GT): Vẽ tứ diện SABC và chia 3 cạnh SA tại A₁, A₂"
+                                                "title": "Dựng SABC và A₁, A₂"
                                           },
                                           {
                                                 "step": 2,
-                                                "title": "Bước 2: Qua A₁ dựng thiết diện (P) ≡ (A₁B₁C₁) // (ABC)"
+                                                "title": "Dựng thiết diện (A₁B₁C₁)"
                                           },
                                           {
                                                 "step": 3,
-                                                "title": "Bước 3: Qua A₂ dựng thiết diện (Q) ≡ (A₂B₂C₂) // (ABC) chắn các đoạn bằng nhau trên SB, SC"
+                                                "title": "Dựng thiết diện (A₂B₂C₂)"
                                           }
                                     ],
-                                    "answer": "Đáp số: $BB_1 = B_1B_2 = B_2S = \\frac{1}{3}SB$ và $CC_1 = C_1C_2 = C_2S = \\frac{1}{3}SC$ (đpcm — Định lí Thalès không gian)."
+                                    "answer": "$BB_1 = B_1B_2 = B_2S$; $CC_1 = C_1C_2 = C_2S$"
                               }
                         ]
                   },
@@ -7727,43 +7731,43 @@
                         "id": "b4_25",
                         "code": "Bài 4.25",
                         "page": "Tr. 94",
-                        "shortTitle": "Cắt lăng trụ tứ giác ABCD.A'B'C'D' bởi mặt phẳng // (A'B'C'D')",
+                        "shortTitle": "Cắt lăng trụ tứ giác ABCD.A'B'C'D'",
                         "defaultYaw": -0.48,
                         "defaultPitch": 0.33,
                         "parts": [
                               {
                                     "partId": "full",
-                                    "partLabel": "Toàn bài",
+                                    "partLabel": "Bài 4.25",
                                     "gts": [
                                           {
                                                 "id": "gt1",
                                                 "colorIdx": 0,
                                                 "label": "GT 1",
-                                                "text": "Hình lăng trụ tứ giác $ABCD.A'B'C'D'$ có $(ABCD) \\parallel (A'B'C'D')$"
+                                                "text": "Lăng trụ tứ giác $ABCD.A'B'C'D'$"
                                           },
                                           {
                                                 "id": "gt2",
                                                 "colorIdx": 1,
                                                 "label": "GT 2",
-                                                "text": "Mặt phẳng $(\\alpha) \\parallel (A'B'C'D')$ cắt $AA', BB', CC', DD'$ tại $A'', B'', C'', D''$"
+                                                "text": "$(\\alpha) \\parallel (A'B'C'D')$ cắt cạnh bên tại $A'', B'', C'', D''$"
                                           }
                                     ],
-                                    "kl": "Hỏi hình tạo bởi các điểm $A, B, C, D, A'', B'', C'', D''$ là hình gì?",
+                                    "kl": "Khối $ABCD.A''B''C''D''$ là hình gì?",
                                     "steps": [
                                           {
                                                 "step": 1,
-                                                "title": "Bước 1 (Hình theo GT): Dựng hình lăng trụ tứ giác ABCD.A'B'C'D'"
+                                                "title": "Dựng lăng trụ ABCD.A'B'C'D'"
                                           },
                                           {
                                                 "step": 2,
-                                                "title": "Bước 2: Kẻ các giao tuyến song song dựng thiết diện (A''B''C''D'') // (A'B'C'D')"
+                                                "title": "Dựng mặt cắt (A''B''C''D'')"
                                           },
                                           {
                                                 "step": 3,
-                                                "title": "Bước 3: Tô nổi khối đa diện ABCD.A''B''C''D'' ở nửa dưới"
+                                                "title": "Tô khối ABCD.A''B''C''D''"
                                           }
                                     ],
-                                    "answer": "Đáp số: Hình lăng trụ tứ giác $ABCD.A''B''C''D''$."
+                                    "answer": "Hình lăng trụ tứ giác $ABCD.A''B''C''D''$"
                               }
                         ]
                   },
@@ -7771,7 +7775,7 @@
                         "id": "b4_26",
                         "code": "Bài 4.26",
                         "page": "Tr. 94",
-                        "shortTitle": "Lăng trụ tam giác ABC.A'B'C' & hai trọng tâm G, G' (Câu a, b)",
+                        "shortTitle": "Lăng trụ ABC.A'B'C' & trọng tâm G, G'",
                         "defaultYaw": -0.46,
                         "defaultPitch": 0.32,
                         "parts": [
@@ -7783,37 +7787,37 @@
                                                 "id": "gt1",
                                                 "colorIdx": 0,
                                                 "label": "GT 1",
-                                                "text": "Hình lăng trụ tam giác $ABC.A'B'C'$"
+                                                "text": "Lăng trụ $ABC.A'B'C'$"
                                           },
                                           {
                                                 "id": "gt2",
                                                 "colorIdx": 1,
                                                 "label": "GT 2",
-                                                "text": "$G$ là trọng tâm đáy $\\triangle ABC$ ($\\frac{AG}{AM} = \\frac{2}{3}$, $M$ trung điểm $BC$)"
+                                                "text": "$G$ trọng tâm $\\triangle ABC$"
                                           },
                                           {
                                                 "id": "gt3",
                                                 "colorIdx": 3,
                                                 "label": "GT 3",
-                                                "text": "$G'$ là trọng tâm đáy $\\triangle A'B'C'$ ($\\frac{A'G'}{A'N} = \\frac{2}{3}$, $N$ trung điểm $B'C'$)"
+                                                "text": "$G'$ trọng tâm $\\triangle A'B'C'$"
                                           }
                                     ],
-                                    "kl": "Câu a: Chứng minh rằng tứ giác $AGG'A'$ là hình bình hành.",
+                                    "kl": "Chứng minh $AGG'A'$ là hình bình hành",
                                     "steps": [
                                           {
                                                 "step": 1,
-                                                "title": "Bước 1 (Hình theo GT): Vẽ lăng trụ ABC.A'B'C' và hai trọng tâm G, G'"
+                                                "title": "Dựng lăng trụ và G, G'"
                                           },
                                           {
                                                 "step": 2,
-                                                "title": "Bước 2: Kẻ hai trung tuyến AM, A'N và đoạn nối trung điểm MN // AA'"
+                                                "title": "Kẻ trung tuyến AM, A'N và MN"
                                           },
                                           {
                                                 "step": 3,
-                                                "title": "Bước 3: Nối GG' ⇒ Tô sáng hình bình hành AGG'A' (AG // A'G' và AG = A'G')"
+                                                "title": "Nối GG' tạo AGG'A'"
                                           }
                                     ],
-                                    "answer": "Đáp số câu a: Tứ giác $AGG'A'$ là hình bình hành (đpcm)."
+                                    "answer": "$AGG'A'$ là hình bình hành"
                               },
                               {
                                     "partId": "b",
@@ -7823,31 +7827,31 @@
                                                 "id": "gt1",
                                                 "colorIdx": 0,
                                                 "label": "GT 1",
-                                                "text": "Hình lăng trụ $ABC.A'B'C'$ có $(ABC) \\parallel (A'B'C')$"
+                                                "text": "Lăng trụ $ABC.A'B'C'$"
                                           },
                                           {
                                                 "id": "gt2",
                                                 "colorIdx": 2,
                                                 "label": "GT 2",
-                                                "text": "Tứ giác $AGG'A'$ và $CGG'C'$ là hình bình hành ($AA' \\parallel GG' \\parallel CC'$)"
+                                                "text": "$AA' \\parallel GG' \\parallel CC'$"
                                           }
                                     ],
-                                    "kl": "Câu b: Chứng minh rằng $AGC.A'G'C'$ là hình lăng trụ.",
+                                    "kl": "Chứng minh $AGC.A'G'C'$ là hình lăng trụ",
                                     "steps": [
                                           {
                                                 "step": 1,
-                                                "title": "Bước 1: Giữ hình bình hành AGG'A' suy ra GG' // AA' // CC'"
+                                                "title": "Giữ cạnh bên GG' // AA' // CC'"
                                           },
                                           {
                                                 "step": 2,
-                                                "title": "Bước 2: Nối GC và G'C' tạo hai mặt đáy tam giác (AGC) // (A'G'C')"
+                                                "title": "Nối GC, G'C'"
                                           },
                                           {
                                                 "step": 3,
-                                                "title": "Bước 3: Tô nổi toàn bộ khối lăng trụ tam giác AGC.A'G'C'"
+                                                "title": "Tô khối lăng trụ AGC.A'G'C'"
                                           }
                                     ],
-                                    "answer": "Đáp số câu b: $AGC.A'G'C'$ là hình lăng trụ tam giác (đpcm)."
+                                    "answer": "$AGC.A'G'C'$ là hình lăng trụ tam giác"
                               }
                         ]
                   },
@@ -7855,49 +7859,49 @@
                         "id": "b4_27",
                         "code": "Bài 4.27",
                         "page": "Tr. 94",
-                        "shortTitle": "Cắt Hình hộp ABCD.A'B'C'D' bởi mặt phẳng // mặt bên (ABB'A')",
+                        "shortTitle": "Cắt Hình hộp ABCD.A'B'C'D' // (ABB'A')",
                         "defaultYaw": -0.5,
                         "defaultPitch": 0.34,
                         "parts": [
                               {
                                     "partId": "full",
-                                    "partLabel": "Toàn bài",
+                                    "partLabel": "Bài 4.27",
                                     "gts": [
                                           {
                                                 "id": "gt1",
                                                 "colorIdx": 0,
                                                 "label": "GT 1",
-                                                "text": "Hình hộp $ABCD.A'B'C'D'$ (6 mặt đều là hình bình hành)"
+                                                "text": "Hình hộp $ABCD.A'B'C'D'$"
                                           },
                                           {
                                                 "id": "gt2",
                                                 "colorIdx": 3,
                                                 "label": "GT 2",
-                                                "text": "Mặt bên chuẩn $(ABB'A')$"
+                                                "text": "Mặt bên $(ABB'A')$"
                                           },
                                           {
                                                 "id": "gt3",
                                                 "colorIdx": 2,
                                                 "label": "GT 3",
-                                                "text": "Mặt phẳng $(\\alpha) \\parallel (ABB'A')$ cắt $AD, BC, A'D', B'C'$ tại $M, N, M', N'$"
+                                                "text": "$(\\alpha) \\parallel (ABB'A')$ cắt tại $M, N, M', N'$"
                                           }
                                     ],
-                                    "kl": "Chứng minh rằng $ABNM.A'B'N'M'$ là hình hộp.",
+                                    "kl": "Chứng minh $ABNM.A'B'N'M'$ là hình hộp",
                                     "steps": [
                                           {
                                                 "step": 1,
-                                                "title": "Bước 1 (Hình theo GT): Vẽ hình hộp ABCD.A'B'C'D' và mặt bên (ABB'A')"
+                                                "title": "Dựng hình hộp và (ABB'A')"
                                           },
                                           {
                                                 "step": 2,
-                                                "title": "Bước 2: Kẻ MN // AB, M'N' // A'B', MM' // AA', NN' // BB' dựng mặt cắt (MNN'M')"
+                                                "title": "Dựng thiết diện (MNN'M')"
                                           },
                                           {
                                                 "step": 3,
-                                                "title": "Bước 3: Tô nổi khối 6 mặt hình bình hành ABNM.A'B'N'M'"
+                                                "title": "Tô khối hộp ABNM.A'B'N'M'"
                                           }
                                     ],
-                                    "answer": "Đáp số: Khối đa diện $ABNM.A'B'N'M'$ là hình hộp (đpcm)."
+                                    "answer": "$ABNM.A'B'N'M'$ là hình hộp"
                               }
                         ]
                   },
@@ -7905,57 +7909,57 @@
                         "id": "b4_28",
                         "code": "Bài 4.28",
                         "page": "Tr. 94",
-                        "shortTitle": "Toán thực tế (Hình 4.55): Cầu thang xương cá & các mép bậc trên tường",
+                        "shortTitle": "Cầu thang xương cá & các mép trên tường",
                         "defaultYaw": -0.54,
                         "defaultPitch": 0.3,
                         "parts": [
                               {
                                     "partId": "full",
-                                    "partLabel": "Toàn bài",
+                                    "partLabel": "Bài 4.28",
                                     "gts": [
                                           {
                                                 "id": "gt1",
                                                 "colorIdx": 1,
                                                 "label": "GT 1",
-                                                "text": "Các mặt bậc cầu thang $(\\alpha_1), (\\alpha_2), (\\alpha_3), (\\alpha_4)$ nằm ngang cùng song song mặt sàn"
+                                                "text": "Các bậc thang $(\\alpha_1) \\parallel (\\alpha_2) \\parallel (\\alpha_3) \\parallel (\\alpha_4)$"
                                           },
                                           {
                                                 "id": "gt2",
                                                 "colorIdx": 0,
                                                 "label": "GT 2",
-                                                "text": "Mặt phẳng bức tường thẳng đứng $(W)$ cắt các mặt bậc cầu thang"
+                                                "text": "Mặt tường đứng $(W)$ cắt các bậc"
                                           },
                                           {
                                                 "id": "gt3",
                                                 "colorIdx": 2,
                                                 "label": "GT 3",
-                                                "text": "Mép các bậc thang gắn trên tường là các giao tuyến $d_1, d_2, d_3, d_4$"
+                                                "text": "Giao tuyến mép bậc $d_1, d_2, d_3, d_4$"
                                           }
                                     ],
-                                    "kl": "Giải thích tại sao phần mép của mỗi bậc thang nằm trên tường lại song song với nhau.",
+                                    "kl": "Vì sao $d_1, d_2, d_3, d_4$ song song?",
                                     "steps": [
                                           {
                                                 "step": 1,
-                                                "title": "Bước 1 (Hình theo GT): Dựng bức tường (W), mặt sàn và dầm xương cá"
+                                                "title": "Dựng tường (W) và trục thang"
                                           },
                                           {
                                                 "step": 2,
-                                                "title": "Bước 2: Dựng 4 mặt bậc thang nằm ngang đôi một song song (α₁)//(α₂)//(α₃)//(α₄)"
+                                                "title": "Dựng 4 mặt bậc song song"
                                           },
                                           {
                                                 "step": 3,
-                                                "title": "Bước 3: Tô sáng 4 giao tuyến trên tường d₁ // d₂ // d₃ // d₄"
+                                                "title": "Tô giao tuyến d₁ // d₂ // d₃ // d₄"
                                           }
                                     ],
-                                    "answer": "Đáp số: Các mép bậc trên tường song song với nhau ($d_1 \\parallel d_2 \\parallel d_3 \\parallel d_4$) vì là giao tuyến của mặt tường $(W)$ với các mặt phẳng bậc thang đôi một song song."
+                                    "answer": "$d_1 \\parallel d_2 \\parallel d_3 \\parallel d_4$"
                               }
                         ]
                   },
                   {
                         "id": "vd_lt3",
-                        "code": "VD3 & LT3",
+                        "code": "VD & LT3",
                         "page": "Tr. 90–91",
-                        "shortTitle": "Chóp S.ABCD đáy hình bình hành: (MNPQ)//(ABCD) & giao tuyến (EMQ)∩(ABCD)",
+                        "shortTitle": "Chóp S.ABCD đáy hình bình hành",
                         "defaultYaw": -0.44,
                         "defaultPitch": 0.33,
                         "parts": [
@@ -7967,31 +7971,31 @@
                                                 "id": "gt1",
                                                 "colorIdx": 0,
                                                 "label": "GT 1",
-                                                "text": "Hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành"
+                                                "text": "Chóp $S.ABCD$, đáy hình bình hành"
                                           },
                                           {
                                                 "id": "gt2",
                                                 "colorIdx": 1,
                                                 "label": "GT 2",
-                                                "text": "$M, N, P, Q$ lần lượt là trung điểm của $SA, SB, SC, SD$"
+                                                "text": "$M, N, P, Q$ trung điểm $SA, SB, SC, SD$"
                                           }
                                     ],
-                                    "kl": "Chứng minh rằng $(MNPQ) \\parallel (ABCD)$.",
+                                    "kl": "$(MNPQ) \\parallel (ABCD)$",
                                     "steps": [
                                           {
                                                 "step": 1,
-                                                "title": "Bước 1 (Hình theo GT): Vẽ chóp S.ABCD và 4 trung điểm M, N, P, Q"
+                                                "title": "Dựng chóp và M, N, P, Q"
                                           },
                                           {
                                                 "step": 2,
-                                                "title": "Bước 2: Nối đường trung bình MN // AB và MQ // AD"
+                                                "title": "Nối MN // AB, MQ // AD"
                                           },
                                           {
                                                 "step": 3,
-                                                "title": "Bước 3: Tô nổi thiết diện trung bình (MNPQ) // (ABCD)"
+                                                "title": "Dựng thiết diện (MNPQ)"
                                           }
                                     ],
-                                    "answer": "Đáp số Ví dụ 2: $(MNPQ) \\parallel (ABCD)$ (đpcm)."
+                                    "answer": "$(MNPQ) \\parallel (ABCD)$"
                               },
                               {
                                     "partId": "b",
@@ -8001,31 +8005,31 @@
                                                 "id": "gt1",
                                                 "colorIdx": 0,
                                                 "label": "GT 1",
-                                                "text": "Hai mặt phẳng song song $(MNPQ) \\parallel (ABCD)$ ($MQ \\parallel AD$)"
+                                                "text": "$(MNPQ) \\parallel (ABCD)$"
                                           },
                                           {
                                                 "id": "gt2",
                                                 "colorIdx": 3,
                                                 "label": "GT 2",
-                                                "text": "Điểm $E$ thuộc cạnh $AB$, xét mặt phẳng $(EMQ)$"
+                                                "text": "$E \\in AB$, mặt phẳng $(EMQ)$"
                                           }
                                     ],
-                                    "kl": "Luyện tập 3 (Tr. 91): Xác định giao tuyến của mặt phẳng $(EMQ)$ và $(ABCD)$.",
+                                    "kl": "Tìm $(EMQ) \\cap (ABCD)$",
                                     "steps": [
                                           {
                                                 "step": 1,
-                                                "title": "Bước 1 (Hình theo GT): Vẽ (MNPQ) // (ABCD) và điểm E trên cạnh AB"
+                                                "title": "Dựng (MNPQ) và E ∈ AB"
                                           },
                                           {
                                                 "step": 2,
-                                                "title": "Bước 2: Xét mặt phẳng (EMQ) cắt (MNPQ) theo giao tuyến MQ"
+                                                "title": "Nối mặt phẳng (EMQ)"
                                           },
                                           {
                                                 "step": 3,
-                                                "title": "Bước 3: Trong (ABCD) qua E kẻ EH // MQ // AD (H ∈ CD) ⇒ EH là giao tuyến!"
+                                                "title": "Kẻ EH // MQ // AD (H ∈ CD)"
                                           }
                                     ],
-                                    "answer": "Đáp số Luyện tập 3: Giao tuyến $(EMQ) \\cap (ABCD) = EH$, với $EH \\parallel MQ \\parallel AD$ ($H \\in CD$)."
+                                    "answer": "$EH \\parallel AD\\; (H \\in CD)$"
                               }
                         ]
                   }
@@ -8037,18 +8041,249 @@
       return Boolean(SGK_GEOM11_LESSONS[normalizeLessonId(lessonId)]);
     }
 
+    // =========================================================================
+    // BỘ CÔNG CỤ VẼ HÌNH KHÔNG GIAN BỔ TRỢ (NÉT LIỀN, NÉT ĐỨT, ĐƯỜNG THẲNG, TIA, ĐIỂM, BÚT)
+    // Tự bắt dính từ tính (Magnetic 3D Snap) vào đỉnh & cạnh 3D của hình!
+    // =========================================================================
+    const GEOM_DRAW_COLORS = [
+      { id: "#ef4444", label: "Đỏ" },
+      { id: "#2563eb", label: "Xanh" },
+      { id: "#059669", label: "Lục" },
+      { id: "#d97706", label: "Cam" },
+      { id: "#7c3aed", label: "Tím" }
+    ];
+    const AUTO_POINT_NAMES = ["I", "K", "H", "E", "F", "O", "J", "L", "R", "T", "U", "V"];
+
+    const geomDrawState = {
+      tool: "rotate",       // "rotate" | "solid" | "dashed" | "infline" | "ray" | "point" | "pen"
+      color: "#ef4444",
+      strokesByScene: {},   // key -> Array of 3D strokes/points
+      activeDraft: null,    // live rubber-band stroke while dragging
+      hoverSnap: null,      // { pt3d, sx, sy, label }
+      last3DProj: null      // { cx, cy, scale, rHat, uHat, cHat, vertices: [], edges: [], isLight }
+    };
+
+    function getSgkSceneDrawKey() {
+      return "sgk:" + sgkSolverState.lessonId + ":" + sgkSolverState.exId + ":" + sgkSolverState.partId;
+    }
+
+    function getCurrentSceneStrokes(sceneKey) {
+      if (!geomDrawState.strokesByScene[sceneKey]) {
+        geomDrawState.strokesByScene[sceneKey] = [];
+      }
+      return geomDrawState.strokesByScene[sceneKey];
+    }
+
+    function resolvePointer3DSnap(px, py) {
+      const ctx3 = geomDrawState.last3DProj;
+      if (!ctx3) return { pt3d: [0, 0, 0], sx: px, sy: py, label: "" };
+      const { cx, cy, scale, rHat, uHat, vertices, edges } = ctx3;
+
+      // 1. Snap to 3D Vertex (within 20px)
+      let bestV = null;
+      let bestDist = 20;
+      for (const v of vertices) {
+        const d = Math.hypot(px - v.sx, py - v.sy);
+        if (d < bestDist) {
+          bestDist = d;
+          bestV = v;
+        }
+      }
+      if (bestV) {
+        return { pt3d: [...bestV.pt3d], sx: bestV.sx, sy: bestV.sy, label: bestV.label };
+      }
+
+      // 2. Snap to 3D Edge Midpoint or Edge Segment (within 13px)
+      const proj2 = (pt) => ({
+        sx: cx + vecDot3(pt, rHat) * scale,
+        sy: cy - vecDot3(pt, uHat) * scale
+      });
+      for (const [A, B] of edges) {
+        const mid = vecLerp3(A, B, 0.5);
+        const pMid = proj2(mid);
+        if (Math.hypot(px - pMid.sx, py - pMid.sy) < 14) {
+          return { pt3d: mid, sx: pMid.sx, sy: pMid.sy, label: "Trung điểm" };
+        }
+      }
+      for (const [A, B] of edges) {
+        const pA = proj2(A), pB = proj2(B);
+        const vx = pB.sx - pA.sx, vy = pB.sy - pA.sy;
+        const len2 = vx * vx + vy * vy;
+        if (len2 < 25) continue;
+        const t = ((px - pA.sx) * vx + (py - pA.sy) * vy) / len2;
+        if (t > 0.06 && t < 0.94) {
+          const projX = pA.sx + t * vx, projY = pA.sy + t * vy;
+          if (Math.hypot(px - projX, py - projY) < 11) {
+            return { pt3d: vecLerp3(A, B, t), sx: projX, sy: projY, label: "" };
+          }
+        }
+      }
+
+      // 3. Free space -> unproject onto 3D camera plane through origin
+      const ux = (px - cx) / (scale || 1);
+      const uy = (cy - py) / (scale || 1);
+      const pt3d = vecAdd3(vecScale3(rHat, ux), vecScale3(uHat, uy));
+      return { pt3d, sx: px, sy: py, label: "" };
+    }
+
+    function renderCustom3DDrawingsOverlay(ctx, W, H, p3, strokeMult, isLight, sceneKey) {
+      const list = getCurrentSceneStrokes(sceneKey);
+      const allItems = geomDrawState.activeDraft ? [...list, geomDrawState.activeDraft] : list;
+
+      allItems.forEach((item) => {
+        ctx.save();
+        ctx.strokeStyle = item.color || "#ef4444";
+        ctx.fillStyle = item.color || "#ef4444";
+        ctx.lineCap = "round";
+        ctx.lineJoin = "round";
+
+        if (item.type === "solid" || item.type === "dashed" || item.type === "infline" || item.type === "ray") {
+          const s1 = p3(item.p1);
+          const s2 = p3(item.p2);
+          if (item.type === "dashed") {
+            ctx.setLineDash([8 * strokeMult, 6 * strokeMult]);
+          }
+          ctx.lineWidth = 3.2 * strokeMult;
+
+          let x1 = s1.sx, y1 = s1.sy, x2 = s2.sx, y2 = s2.sy;
+          const dx = x2 - x1, dy = y2 - y1;
+          const len = Math.hypot(dx, dy);
+
+          if (item.type === "infline" && len > 2) {
+            const ux = dx / len, uy = dy / len;
+            const diag = Math.hypot(W, H);
+            x1 = s1.sx - ux * diag; y1 = s1.sy - uy * diag;
+            x2 = s1.sx + ux * diag; y2 = s1.sy + uy * diag;
+          } else if (item.type === "ray" && len > 2) {
+            const ux = dx / len, uy = dy / len;
+            x2 = s1.sx + ux * Math.max(len, 180);
+            y2 = s1.sy + uy * Math.max(len, 180);
+          }
+
+          ctx.beginPath();
+          ctx.moveTo(x1, y1);
+          ctx.lineTo(x2, y2);
+          ctx.stroke();
+
+          // Endpoint dots for segments
+          if (item.type !== "infline") {
+            ctx.setLineDash([]);
+            ctx.beginPath(); ctx.arc(s1.sx, s1.sy, 3.6 * strokeMult, 0, Math.PI * 2); ctx.fill();
+            if (item.type === "ray" && len > 4) {
+              const ux = dx / len, uy = dy / len;
+              const nx = -uy, ny = ux;
+              const ah = 10 * strokeMult;
+              ctx.beginPath();
+              ctx.moveTo(x2, y2);
+              ctx.lineTo(x2 - ux * ah + nx * ah * 0.52, y2 - uy * ah + ny * ah * 0.52);
+              ctx.lineTo(x2 - ux * ah - nx * ah * 0.52, y2 - uy * ah - ny * ah * 0.52);
+              ctx.closePath();
+              ctx.fill();
+            } else {
+              ctx.beginPath(); ctx.arc(s2.sx, s2.sy, 3.6 * strokeMult, 0, Math.PI * 2); ctx.fill();
+            }
+          }
+        } else if (item.type === "point") {
+          const sp = p3(item.p1);
+          ctx.beginPath();
+          ctx.arc(sp.sx, sp.sy, 5.2 * strokeMult, 0, Math.PI * 2);
+          ctx.fill();
+          if (item.name) {
+            const fPx = Math.round(15 * strokeMult);
+            ctx.font = `900 ${fPx}px system-ui, sans-serif`;
+            const tw = ctx.measureText(item.name).width;
+            ctx.fillStyle = isLight ? "rgba(255,255,255,0.92)" : "rgba(15,23,42,0.90)";
+            ctx.fillRect(sp.sx + 7, sp.sy - fPx - 4, tw + 8, fPx + 4);
+            ctx.fillStyle = item.color || "#ef4444";
+            ctx.fillText(item.name, sp.sx + 11, sp.sy - 5);
+          }
+        } else if (item.type === "pen" && Array.isArray(item.pts) && item.pts.length > 1) {
+          ctx.lineWidth = 2.8 * strokeMult;
+          ctx.beginPath();
+          item.pts.forEach((pt3, idx) => {
+            const sp = p3(pt3);
+            if (idx === 0) ctx.moveTo(sp.sx, sp.sy);
+            else ctx.lineTo(sp.sx, sp.sy);
+          });
+          ctx.stroke();
+        }
+        ctx.restore();
+      });
+
+      // Magnetic Snap Halo Indicator when hovering near a 3D vertex/midpoint
+      if (geomDrawState.tool !== "rotate" && geomDrawState.hoverSnap && geomDrawState.hoverSnap.label) {
+        const hs = geomDrawState.hoverSnap;
+        ctx.save();
+        ctx.strokeStyle = "#f59e0b";
+        ctx.lineWidth = 2.4;
+        ctx.beginPath();
+        ctx.arc(hs.sx, hs.sy, 10, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.restore();
+      }
+    }
+
+    function renderGeomDrawingToolbarHtml(sceneKey) {
+      const curTool = geomDrawState.tool;
+      const strokeCount = getCurrentSceneStrokes(sceneKey).length;
+      const tools = [
+        { id: "rotate", icon: "fa-arrows-rotate", lbl: "Xoay" },
+        { id: "solid", icon: "fa-minus", lbl: "Nét liền" },
+        { id: "dashed", icon: "fa-ellipsis", lbl: "Nét đứt" },
+        { id: "infline", icon: "fa-arrows-left-right", lbl: "Đường thẳng" },
+        { id: "ray", icon: "fa-arrow-right-long", lbl: "Tia" },
+        { id: "point", icon: "fa-location-dot", lbl: "Điểm" },
+        { id: "pen", icon: "fa-pen", lbl: "Bút" }
+      ];
+      return `
+        <div class="inline-flex flex-wrap items-center gap-1 p-1 rounded-xl bg-slate-800/95 border border-slate-700 text-[11px] font-bold">
+          ${tools.map((tl) => `
+            <button type="button" data-geom-tool="${tl.id}"
+              class="px-2 py-1 rounded-lg transition inline-flex items-center gap-1 ${
+                curTool === tl.id
+                  ? "bg-amber-400 text-slate-950 font-black shadow-sm"
+                  : "text-slate-200 hover:bg-slate-700"
+              }">
+              <i class="fa-solid ${tl.icon} text-[10px]"></i>
+              <span>${tl.lbl}</span>
+            </button>
+          `).join("")}
+
+          <span class="w-px h-4 bg-slate-700 mx-0.5"></span>
+
+          ${GEOM_DRAW_COLORS.map((c) => `
+            <button type="button" data-geom-color="${c.id}" title="${c.label}"
+              style="background:${c.id};"
+              class="w-4 h-4 rounded-full transition ${geomDrawState.color === c.id ? "ring-2 ring-white scale-110" : "opacity-75 hover:opacity-100"}"></button>
+          `).join("")}
+
+          ${strokeCount > 0 ? `
+            <button type="button" data-geom-act="undo" title="Hoàn tác nét vừa vẽ"
+              class="ml-0.5 px-2 py-1 rounded-lg bg-slate-700 hover:bg-slate-600 text-slate-100 text-[10.5px]">
+              <i class="fa-solid fa-rotate-left"></i>
+            </button>
+            <button type="button" data-geom-act="clear" title="Xóa hết nét vẽ thêm"
+              class="px-2 py-1 rounded-lg bg-rose-600/80 hover:bg-rose-500 text-white text-[10.5px]">
+              <i class="fa-solid fa-trash-can"></i>
+            </button>
+          ` : ""}
+        </div>
+      `;
+    }
+
     const sgkSolverState = {
       lessonId: "11-13",
       exId: "b4_22",
       partId: "full",
-      activeGt: "all", // "all" | "gt1" | "gt2" | ...
-      buildStep: 1,    // Starts at Step 1 ("Hình theo giả thiết cho") so teacher can click GT or step forward!
-      showAnswer: true,
-      boardTheme: "daylight", // "daylight" (Bảng Trắng Đa Sắc) | "neon" (Bảng Đen Neon) | "chalk" (Bảng Phấn Xanh)
-      strokeLevel: "lg", // "md" | "lg" | "xl"
+      activeGt: "all",
+      buildStep: 1,
+      showAnswer: false,
+      leftCollapsed: false, // Thu gọn mục trái để màn hình full hình vẽ!
+      boardTheme: "daylight",
+      strokeLevel: "lg",
       yaw: -0.48,
       pitch: 0.32,
-      zoom: 1.05,
+      zoom: 1.08,
       autoRotate: false
     };
     let sgkAutoRotFrame = null;
@@ -8060,6 +8295,49 @@
       return { pack, ex, part };
     }
 
+    // Tạo danh sách các chặng tiến trình tuần tự: [GT 1, GT 2, ..., Bước 1, Bước 2, Bước 3, Đáp số]
+    function buildUnifiedSgkTimeline(part) {
+      const stages = [];
+      part.gts.forEach((gt) => {
+        stages.push({ kind: "gt", gtId: gt.id, label: gt.label, colorIdx: gt.colorIdx });
+      });
+      part.steps.forEach((st) => {
+        stages.push({ kind: "step", step: st.step, label: "Bước " + st.step });
+      });
+      stages.push({ kind: "ans", label: "Đáp số" });
+      return stages;
+    }
+
+    function getCurrentUnifiedStageIndex(part) {
+      const stages = buildUnifiedSgkTimeline(part);
+      if (sgkSolverState.showAnswer) return stages.length - 1;
+      if (sgkSolverState.activeGt !== "all") {
+        const idx = stages.findIndex((s) => s.kind === "gt" && s.gtId === sgkSolverState.activeGt);
+        if (idx !== -1) return idx;
+      }
+      const stIdx = stages.findIndex((s) => s.kind === "step" && s.step === sgkSolverState.buildStep);
+      return stIdx !== -1 ? stIdx : 0;
+    }
+
+    function applyUnifiedStageByIndex(part, targetIdx) {
+      const stages = buildUnifiedSgkTimeline(part);
+      const clamped = Math.max(0, Math.min(stages.length - 1, targetIdx));
+      const item = stages[clamped];
+      if (item.kind === "gt") {
+        sgkSolverState.activeGt = item.gtId;
+        sgkSolverState.buildStep = 1;
+        sgkSolverState.showAnswer = false;
+      } else if (item.kind === "step") {
+        sgkSolverState.activeGt = "all";
+        sgkSolverState.buildStep = item.step;
+        sgkSolverState.showAnswer = false;
+      } else if (item.kind === "ans") {
+        sgkSolverState.activeGt = "all";
+        sgkSolverState.buildStep = part.steps.length;
+        sgkSolverState.showAnswer = true;
+      }
+    }
+
     function selectSgkExercise(exId, partId = null) {
       const pack = SGK_GEOM11_LESSONS[sgkSolverState.lessonId] || SGK_GEOM11_LESSONS["11-13"];
       const ex = pack.exercises.find((x) => x.id === exId) || pack.exercises[0];
@@ -8068,9 +8346,10 @@
       sgkSolverState.partId = (targetPart || ex.parts[0]).partId;
       sgkSolverState.activeGt = "all";
       sgkSolverState.buildStep = 1;
+      sgkSolverState.showAnswer = false;
       sgkSolverState.yaw = ex.defaultYaw ?? -0.46;
       sgkSolverState.pitch = ex.defaultPitch ?? 0.33;
-      sgkSolverState.zoom = 1.05;
+      sgkSolverState.zoom = 1.08;
     }
 
     function openSgkGeomExerciseModal(lessonId = "11-13", initialExId = null) {
@@ -8093,106 +8372,87 @@
       const root = document.getElementById("sgkExerciseModalRoot");
       if (!root) return;
       const { pack, ex, part } = getActiveSgkExerciseObj();
-      const exIdx = pack.exercises.findIndex((x) => x.id === ex.id);
-      const prevEx = pack.exercises[(exIdx - 1 + pack.exercises.length) % pack.exercises.length];
-      const nextEx = pack.exercises[(exIdx + 1) % pack.exercises.length];
       const isFs = isNativeFullscreenActive();
       const maxStep = part.steps.length;
+      const collapsed = Boolean(sgkSolverState.leftCollapsed);
+      const sceneKey = getSgkSceneDrawKey();
+      const cursorCls = geomDrawState.tool === "rotate" ? "cursor-grab active:cursor-grabbing" : "cursor-crosshair";
 
-      const activeGtObj = part.gts.find((g) => g.id === sgkSolverState.activeGt) || null;
+      const timeline = buildUnifiedSgkTimeline(part);
+      const curStageIdx = getCurrentUnifiedStageIndex(part);
 
       root.innerHTML = `
-        <!-- MAIN 1/3 LEFT & 2/3 RIGHT CLASSROOM CHALKBOARD SPLIT -->
         <div class="flex-1 min-h-0 w-full grid grid-cols-1 lg:grid-cols-12 overflow-y-auto lg:overflow-hidden">
 
           <!-- =============================================================== -->
-          <!-- CỘT TRÁI (1/3 BẢNG = 4/12 CỘT): GIẢ THIẾT - KẾT LUẬN - BƯỚC DỰNG - ĐÁP SỐ -->
+          <!-- MỤC TRÁI (1/3 BẢNG — ẨN HOÀN TOÀN KHI BẤM THU GỌN ĐỂ FULL HÌNH VẼ) -->
           <!-- =============================================================== -->
+          ${!collapsed ? `
           <aside class="lg:col-span-4 h-auto lg:h-full flex flex-col bg-white dark:bg-slate-900 border-b lg:border-b-0 lg:border-r border-slate-200 dark:border-slate-800 overflow-hidden">
-            <!-- Header chọn Bài tập SGK -->
-            <div class="shrink-0 px-3.5 py-2.5 bg-gradient-to-r from-indigo-700 via-indigo-600 to-teal-700 text-white space-y-2">
+            <!-- Header gọn sạch có tên tác giả & nút Thu gọn -->
+            <div class="shrink-0 px-3.5 py-2.5 bg-gradient-to-r from-indigo-700 to-teal-700 text-white space-y-2">
               <div class="flex items-center justify-between gap-2">
                 <div class="min-w-0">
-                  <div class="text-[10px] font-extrabold uppercase tracking-wider text-amber-300 truncate">
-                    📐 ${escapeHtml(pack.bookRef)}
-                  </div>
+                  <div class="text-[10.5px] font-semibold text-amber-200 truncate">${escapeHtml(pack.bookRef)}</div>
                   <h1 class="text-sm font-black truncate">${escapeHtml(pack.lessonTitle)}</h1>
                 </div>
-                <div class="flex items-center gap-1 shrink-0">
-                  <button type="button" data-sgk-prev-next="${prevEx.id}" title="Bài trước"
-                    class="w-7 h-7 rounded-lg bg-white/15 hover:bg-white/25 flex items-center justify-center text-xs active:scale-90">
-                    <i class="fa-solid fa-chevron-left"></i>
-                  </button>
-                  <button type="button" data-sgk-prev-next="${nextEx.id}" title="Bài kế tiếp"
-                    class="w-7 h-7 rounded-lg bg-white/15 hover:bg-white/25 flex items-center justify-center text-xs active:scale-90">
-                    <i class="fa-solid fa-chevron-right"></i>
-                  </button>
-                </div>
+                <button type="button" id="btnCollapseSgkLeft" title="Thu gọn mục trái để màn hình full hình vẽ"
+                  class="shrink-0 px-2.5 py-1 rounded-lg bg-white/20 hover:bg-white/30 text-white text-[11px] font-extrabold active:scale-95 transition inline-flex items-center gap-1">
+                  <i class="fa-solid fa-angles-left text-[10px]"></i>
+                  <span>Thu gọn</span>
+                </button>
               </div>
 
-              <!-- Danh sách nút chọn Bài 4.21 -> 4.28 & LT3 -->
+              <!-- Chọn bài 4.21 -> 4.28 -->
               <div class="flex items-center gap-1 overflow-x-auto pb-0.5 no-scrollbar">
-                ${pack.exercises.map((item) => {
-                  const active = item.id === ex.id;
-                  return `
-                    <button type="button" data-sgk-ex="${item.id}"
-                      class="shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-extrabold transition ${
-                        active
-                          ? "bg-amber-400 text-slate-950 shadow-sm font-black"
-                          : "bg-white/15 hover:bg-white/25 text-white"
-                      }">
-                      ${escapeHtml(item.code)}
-                    </button>
-                  `;
-                }).join("")}
+                ${pack.exercises.map((item) => `
+                  <button type="button" data-sgk-ex="${item.id}"
+                    class="shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-extrabold transition ${
+                      item.id === ex.id
+                        ? "bg-amber-400 text-slate-950 shadow-sm font-black"
+                        : "bg-white/15 hover:bg-white/25 text-white"
+                    }">
+                    ${escapeHtml(item.code)}
+                  </button>
+                `).join("")}
               </div>
             </div>
 
-            <!-- Nội dung Tóm tắt GT / KL / Bước dựng / Đáp số (Cuộn độc lập gọn gàng) -->
+            <!-- Nội dung Tóm tắt GT / KL / Các bước / Đáp số sạch gọn -->
             <div id="sgkLeftScrollBody" class="flex-1 overflow-y-auto p-3.5 space-y-3 text-xs">
-              <!-- Tên bài & Tabs từng câu a, b, c, d -->
-              <div class="space-y-2">
-                <div class="flex items-center justify-between gap-2">
-                  <span class="px-2 py-0.5 rounded-md bg-indigo-100 dark:bg-indigo-950 text-indigo-800 dark:text-indigo-300 font-black text-[11px]">
-                    ${escapeHtml(ex.code)} (${escapeHtml(ex.page)} SGK)
-                  </span>
-                  <span class="text-[11px] font-semibold text-slate-500 dark:text-slate-400">Click từng GT để soi hình!</span>
-                </div>
+              <div class="flex items-center justify-between gap-2">
                 <h2 class="text-[13.5px] font-extrabold text-slate-900 dark:text-white leading-snug">
-                  ${escapeHtml(ex.shortTitle)}
+                  ${escapeHtml(ex.code)}: ${escapeHtml(ex.shortTitle)}
                 </h2>
-
-                ${ex.parts.length > 1 ? `
-                  <div class="grid grid-cols-${Math.min(4, ex.parts.length)} gap-1 p-1 rounded-xl bg-slate-100 dark:bg-slate-800">
-                    ${ex.parts.map((pt) => `
-                      <button type="button" data-sgk-part="${pt.partId}"
-                        class="py-1.5 px-2 rounded-lg text-[11px] font-extrabold transition ${
-                          pt.partId === part.partId
-                            ? "bg-indigo-600 text-white shadow-sm"
-                            : "text-slate-600 dark:text-slate-300 hover:text-slate-900"
-                        }">
-                        ${escapeHtml(pt.partLabel)}
-                      </button>
-                    `).join("")}
-                  </div>
-                ` : ""}
               </div>
 
-              <!-- KHUNG TÓM TẮT GIẢ THIẾT (GT) & KẾT LUẬN (KL) CHUẨN BẢNG PHẤN VIỆT NAM -->
-              <div class="rounded-2xl border-2 border-slate-300 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-900/90 overflow-hidden shadow-sm">
-                <!-- Phần GIẢ THIẾT (Click vào từng dòng GT!) -->
-                <div class="p-3 space-y-2">
-                  <div class="flex items-center justify-between gap-2">
-                    <span class="font-black text-[11.5px] uppercase tracking-wider text-indigo-700 dark:text-indigo-300">
-                      📌 GIẢ THIẾT (Click từng dòng)
-                    </span>
-                    <button type="button" data-sgk-gt="all"
-                      class="px-2 py-0.5 rounded-full text-[10.5px] font-extrabold transition ${
-                        sgkSolverState.activeGt === "all"
-                          ? "bg-slate-900 text-white dark:bg-amber-400 dark:text-slate-950"
-                          : "bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:opacity-90"
+              ${ex.parts.length > 1 ? `
+                <div class="grid grid-cols-${Math.min(4, ex.parts.length)} gap-1 p-1 rounded-xl bg-slate-100 dark:bg-slate-800">
+                  ${ex.parts.map((pt) => `
+                    <button type="button" data-sgk-part="${pt.partId}"
+                      class="py-1.5 px-2 rounded-lg text-[11px] font-extrabold transition ${
+                        pt.partId === part.partId
+                          ? "bg-indigo-600 text-white shadow-sm"
+                          : "text-slate-600 dark:text-slate-300 hover:text-slate-900"
                       }">
-                      🌈 Tất cả GT
+                      ${escapeHtml(pt.partLabel)}
+                    </button>
+                  `).join("")}
+                </div>
+              ` : ""}
+
+              <!-- KHUNG GT / KL ĐƠN GIẢN SẠCH ĐẸP -->
+              <div class="rounded-2xl border-2 border-slate-300 dark:border-slate-700 bg-slate-50/70 dark:bg-slate-900 overflow-hidden">
+                <div class="p-3 space-y-2">
+                  <div class="flex items-center justify-between">
+                    <span class="font-black text-[11px] uppercase tracking-wider text-indigo-700 dark:text-indigo-300">Giả thiết</span>
+                    <button type="button" data-sgk-gt="all"
+                      class="px-2 py-0.5 rounded-md text-[10.5px] font-extrabold transition ${
+                        sgkSolverState.activeGt === "all"
+                          ? "bg-indigo-600 text-white"
+                          : "bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300"
+                      }">
+                      Tất cả GT
                     </button>
                   </div>
 
@@ -8204,180 +8464,229 @@
                       return `
                         <button type="button" data-sgk-gt="${gt.id}"
                           style="border-color: ${isSelected ? swatchHex : "transparent"};"
-                          class="w-full text-left p-2.5 rounded-xl border-2 transition flex items-start gap-2.5 ${
+                          class="w-full text-left p-2 rounded-xl border-2 transition flex items-center gap-2 ${
                             isSelected
-                              ? "bg-white dark:bg-slate-800 shadow-md scale-[1.01]"
-                              : "bg-white/80 dark:bg-slate-800/60 hover:bg-white dark:hover:bg-slate-800 border-slate-200/80 dark:border-slate-700/70"
+                              ? "bg-white dark:bg-slate-800 shadow-sm"
+                              : "bg-white/80 dark:bg-slate-800/60 hover:bg-white dark:hover:bg-slate-800"
                           }">
-                          <span style="background:${swatchHex};" class="shrink-0 mt-0.5 px-2 py-0.5 rounded-md text-white text-[10px] font-black shadow-sm">
+                          <span style="background:${swatchHex};" class="shrink-0 px-2 py-0.5 rounded text-white text-[10px] font-black">
                             ${escapeHtml(gt.label)}
                           </span>
                           <span class="flex-1 text-[12.5px] font-semibold text-slate-800 dark:text-slate-100 leading-snug">
                             ${gt.text}
                           </span>
-                          <i class="fa-solid ${isSelected ? "fa-eye text-amber-500" : "fa-hand-pointer text-slate-400 opacity-60"} text-xs mt-1 shrink-0"></i>
                         </button>
                       `;
                     }).join("")}
                   </div>
                 </div>
 
-                <!-- Gạch ngang phân cách GT / KL kinh điển -->
-                <div class="border-t-2 border-slate-300 dark:border-slate-700 bg-indigo-50/60 dark:bg-indigo-950/30 p-3 space-y-1">
-                  <div class="font-black text-[11.5px] uppercase tracking-wider text-rose-700 dark:text-rose-400">
-                    🎯 KẾT LUẬN (${escapeHtml(part.partLabel)})
-                  </div>
-                  <div class="text-[12.5px] font-bold text-slate-900 dark:text-white leading-relaxed">
-                    ${part.kl}
-                  </div>
+                <div class="border-t-2 border-slate-300 dark:border-slate-700 bg-indigo-50/50 dark:bg-indigo-950/30 p-3 space-y-1">
+                  <div class="font-black text-[11px] uppercase tracking-wider text-rose-700 dark:text-rose-400">Kết luận</div>
+                  <div class="text-[12.5px] font-bold text-slate-900 dark:text-white leading-snug">${part.kl}</div>
                 </div>
               </div>
 
-              <!-- CÁC BƯỚC DỰNG HÌNH THEO TỪNG CÂU -->
-              <div class="p-3 rounded-2xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 space-y-2 shadow-sm">
-                <div class="flex items-center justify-between gap-2">
-                  <span class="font-black text-[11.5px] uppercase tracking-wider text-teal-700 dark:text-teal-300">
-                    🛠️ CÁC BƯỚC DỰNG HÌNH (${sgkSolverState.buildStep}/${maxStep})
+              <!-- TIẾN TRÌNH DỰNG HÌNH -->
+              <div class="p-3 rounded-2xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 space-y-2">
+                <div class="flex items-center justify-between">
+                  <span class="font-black text-[11px] uppercase tracking-wider text-teal-700 dark:text-teal-300">
+                    Các bước dựng hình (${sgkSolverState.buildStep}/${maxStep})
                   </span>
                   <div class="inline-flex items-center gap-1">
                     <button type="button" data-sgk-step-delta="-1" ${sgkSolverState.buildStep <= 1 ? "disabled" : ""}
-                      class="px-2 py-0.5 rounded-lg bg-slate-100 dark:bg-slate-700 disabled:opacity-35 font-extrabold text-[11px] active:scale-95">◀ Lùi</button>
+                      class="px-2 py-0.5 rounded-lg bg-slate-100 dark:bg-slate-700 disabled:opacity-35 font-extrabold text-[11px]">◀</button>
                     <button type="button" data-sgk-step-delta="1" ${sgkSolverState.buildStep >= maxStep ? "disabled" : ""}
-                      class="px-2 py-0.5 rounded-lg bg-teal-600 text-white disabled:opacity-35 font-extrabold text-[11px] active:scale-95">Tiếp ▶</button>
+                      class="px-2 py-0.5 rounded-lg bg-teal-600 text-white disabled:opacity-35 font-extrabold text-[11px]">▶</button>
                   </div>
                 </div>
-
                 <div class="space-y-1.5">
                   ${part.steps.map((st) => {
-                    const active = st.step === sgkSolverState.buildStep;
-                    const done = st.step < sgkSolverState.buildStep;
+                    const active = st.step === sgkSolverState.buildStep && sgkSolverState.activeGt === "all";
                     return `
                       <button type="button" data-sgk-step="${st.step}"
                         class="w-full text-left px-2.5 py-2 rounded-xl border text-xs font-bold transition flex items-center gap-2 ${
                           active
-                            ? "bg-teal-600 text-white border-teal-600 shadow-sm"
-                            : done
-                            ? "bg-teal-50/80 dark:bg-teal-950/40 text-teal-900 dark:text-teal-200 border-teal-200 dark:border-teal-800"
-                            : "bg-slate-50 dark:bg-slate-900/60 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700"
+                            ? "bg-teal-600 text-white border-teal-600"
+                            : "bg-slate-50 dark:bg-slate-900/60 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700"
                         }">
-                        <span class="w-5 h-5 rounded-full ${active ? "bg-white text-teal-700" : done ? "bg-teal-600 text-white" : "bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-300"} text-[10.5px] font-black flex items-center justify-center shrink-0">
-                          ${done ? "✓" : st.step}
-                        </span>
-                        <span class="leading-snug">${escapeHtml(st.title)}</span>
+                        <span class="w-5 h-5 rounded-full ${active ? "bg-white text-teal-700" : "bg-slate-200 dark:bg-slate-700"} text-[10.5px] font-black flex items-center justify-center shrink-0">${st.step}</span>
+                        <span>${escapeHtml(st.title)}</span>
                       </button>
                     `;
                   }).join("")}
                 </div>
               </div>
 
-              <!-- ĐÁP SỐ THEO TỪNG CÂU (CHỈ HIỆN ĐÁP SỐ CÔ ĐỌNG, KHÔNG DÀI DÒNG!) -->
-              <div class="p-3 rounded-2xl bg-gradient-to-br from-emerald-50 to-teal-50 dark:from-emerald-950/50 dark:to-slate-900 border-2 border-emerald-400/80 dark:border-emerald-700 space-y-1.5 shadow-sm">
-                <div class="flex items-center justify-between gap-2">
-                  <span class="font-black text-[11.5px] uppercase tracking-wider text-emerald-800 dark:text-emerald-300">
-                    ✅ ĐÁP SỐ (${escapeHtml(part.partLabel)})
-                  </span>
+              <!-- ĐÁP SỐ THEO TỪNG CÂU (CHỈ ĐÁP SỐ GỌN SẠCH) -->
+              <div class="p-3 rounded-2xl bg-emerald-50/90 dark:bg-emerald-950/40 border border-emerald-400 dark:border-emerald-700 space-y-1.5">
+                <div class="flex items-center justify-between">
+                  <span class="font-black text-[11px] uppercase tracking-wider text-emerald-800 dark:text-emerald-300">Đáp số</span>
                   <button type="button" id="btnToggleSgkAnswer"
-                    class="px-2 py-0.5 rounded-lg bg-white/80 dark:bg-slate-800 border border-emerald-300 dark:border-emerald-700 text-[10.5px] font-extrabold text-emerald-800 dark:text-emerald-300 active:scale-95">
-                    ${sgkSolverState.showAnswer ? "🙈 Ẩn đáp số" : "👁️ Hiện đáp số"}
+                    class="px-2.5 py-0.5 rounded-lg bg-emerald-600 text-white text-[10.5px] font-extrabold active:scale-95">
+                    ${sgkSolverState.showAnswer ? "Ẩn" : "Hiện đáp số"}
                   </button>
                 </div>
-                ${
-                  sgkSolverState.showAnswer
-                    ? `<div class="text-[13px] font-extrabold text-emerald-950 dark:text-emerald-100 leading-relaxed">${part.answer}</div>`
-                    : `<div class="text-xs italic text-slate-500 dark:text-slate-400 py-1">Đang ẩn đáp số để học sinh suy nghĩ... Bấm "Hiện đáp số" để mở!</div>`
-                }
+                ${sgkSolverState.showAnswer ? `<div id="sgkAnsMathLeft" class="text-[13.5px] font-black text-emerald-950 dark:text-emerald-100 pt-0.5">${part.answer}</div>` : ""}
               </div>
             </div>
           </aside>
+          ` : ""}
 
           <!-- =============================================================== -->
-          <!-- CỘT PHẢI (2/3 BẢNG = 8/12 CỘT): HÌNH VẼ 3D ĐẬM NÉT NHIỀU MÀU SẮC -->
+          <!-- MỤC PHẢI (2/3 BẢNG HOẶC 100% FULL HÌNH KHI THU GỌN MỤC TRÁI)    -->
           <!-- =============================================================== -->
-          <section class="lg:col-span-8 min-h-[56dvh] lg:h-full flex flex-col relative overflow-hidden bg-slate-950">
-            <!-- Thanh điều khiển trên bảng vẽ 2/3 -->
-            <div class="shrink-0 px-3 py-2 bg-slate-900 text-white border-b border-slate-800 flex flex-wrap items-center justify-between gap-2 z-10">
-              <div class="flex items-center gap-1.5 flex-wrap min-w-0">
-                ${
-                  activeGtObj
-                    ? `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-amber-400 text-slate-950 text-xs font-black shadow-sm">
-                        <i class="fa-solid fa-bullseye"></i>
-                        <span>Đang chiếu ${escapeHtml(activeGtObj.label)}</span>
-                        <button type="button" data-sgk-gt="all" class="ml-1 px-1.5 py-0.2 rounded bg-slate-900/20 hover:bg-slate-900/30 text-[10px]">✕ Toàn hình</button>
-                      </span>`
-                    : `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-extrabold">
-                        <i class="fa-solid fa-cubes"></i>
-                        <span>Hình theo Giả thiết • Bước ${sgkSolverState.buildStep}/${maxStep}</span>
-                      </span>`
-                }
+          <section class="${collapsed ? "lg:col-span-12" : "lg:col-span-8"} min-h-[60dvh] lg:h-full flex flex-col relative overflow-hidden bg-slate-950">
+            <!-- Thanh công cụ trên cùng: Thu gọn/Mở đề + Công cụ vẽ đường thẳng/nét liền/nét đứt + Nền + Full -->
+            <div class="shrink-0 px-2.5 py-1.5 bg-slate-900 text-white border-b border-slate-800 flex flex-wrap items-center justify-between gap-1.5 z-10">
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <button type="button" id="btnToggleSgkLeftBar"
+                  class="px-2.5 py-1.5 rounded-xl ${collapsed ? "bg-indigo-600 hover:bg-indigo-500 text-white" : "bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700"} text-[11px] font-extrabold transition active:scale-95 inline-flex items-center gap-1">
+                  <i class="fa-solid ${collapsed ? "fa-angles-right" : "fa-expand"} text-[10px]"></i>
+                  <span>${collapsed ? "Mở GT/KL" : "Full hình vẽ"}</span>
+                </button>
+
+                ${collapsed ? `
+                  <select id="selCollapsedEx" aria-label="Chọn bài tập"
+                    class="px-2 py-1.5 rounded-xl bg-slate-800 text-amber-300 border border-slate-700 text-[11px] font-extrabold outline-none">
+                    ${pack.exercises.map((item) => `<option value="${item.id}" ${item.id === ex.id ? "selected" : ""}>${escapeHtml(item.code)}</option>`).join("")}
+                  </select>
+                  ${ex.parts.length > 1 ? `
+                    <div class="inline-flex items-center p-0.5 rounded-xl bg-slate-800 border border-slate-700 text-[11px] font-bold">
+                      ${ex.parts.map((pt) => `
+                        <button type="button" data-sgk-part="${pt.partId}"
+                          class="px-2 py-0.5 rounded-lg ${pt.partId === part.partId ? "bg-indigo-600 text-white" : "text-slate-300"}">${escapeHtml(pt.partLabel)}</button>
+                      `).join("")}
+                    </div>
+                  ` : ""}
+                ` : ""}
+
+                <!-- BỘ CÔNG CỤ VẼ HÌNH KHÔNG GIAN (XOAY, NÉT LIỀN, NÉT ĐỨT, ĐƯỜNG THẲNG, TIA, ĐIỂM, BÚT) -->
+                ${renderGeomDrawingToolbarHtml(sceneKey)}
               </div>
 
               <div class="flex items-center gap-1.5 flex-wrap">
                 <div class="inline-flex items-center p-0.5 rounded-xl bg-slate-800 border border-slate-700 text-[11px] font-extrabold">
                   ${[
-                    { id: "daylight", lbl: "☀️ Trắng Đa Sắc" },
-                    { id: "neon", lbl: "🌑 Đen Neon" },
-                    { id: "chalk", lbl: "🟩 Bảng Phấn" }
+                    { id: "daylight", lbl: "Trắng" },
+                    { id: "neon", lbl: "Đen" },
+                    { id: "chalk", lbl: "Phấn" }
                   ].map((th) => `
                     <button type="button" data-sgk-theme="${th.id}"
-                      class="px-2 py-1 rounded-lg transition ${sgkSolverState.boardTheme === th.id ? "bg-indigo-500 text-white shadow-sm" : "text-slate-300 hover:text-white"}">${th.lbl}</button>
-                  `).join("")}
-                </div>
-
-                <div class="hidden sm:inline-flex items-center p-0.5 rounded-xl bg-slate-800 border border-slate-700 text-[11px] font-extrabold">
-                  ${[
-                    { id: "md", lbl: "Nét Vừa" },
-                    { id: "lg", lbl: "Nét Đậm" },
-                    { id: "xl", lbl: "Siêu Đậm" }
-                  ].map((sc) => `
-                    <button type="button" data-sgk-stroke="${sc.id}"
-                      class="px-2 py-1 rounded-lg transition ${sgkSolverState.strokeLevel === sc.id ? "bg-amber-400 text-slate-950 font-black" : "text-slate-300 hover:text-white"}">${sc.lbl}</button>
+                      class="px-2 py-1 rounded-lg transition ${sgkSolverState.boardTheme === th.id ? "bg-indigo-500 text-white" : "text-slate-300 hover:text-white"}">${th.lbl}</button>
                   `).join("")}
                 </div>
 
                 <button type="button" id="btnSgkFullscreen"
-                  class="px-2.5 py-1.5 rounded-xl ${isFs ? "bg-emerald-400 text-slate-950 font-black" : "bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold"} text-xs transition active:scale-95 inline-flex items-center gap-1">
+                  class="px-2.5 py-1.5 rounded-xl ${isFs ? "bg-emerald-400 text-slate-950 font-black" : "bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold"} text-[11px] transition active:scale-95 inline-flex items-center gap-1">
                   <i class="fa-solid ${isFs ? "fa-compress" : "fa-expand"}"></i>
-                  <span>${isFs ? "Thoát Full" : "Full màn hình"}</span>
+                  <span>${isFs ? "Thoát" : "Full"}</span>
                 </button>
 
-                <button type="button" id="btnCloseSgkModal" aria-label="Đóng bảng giải bài tập"
+                <button type="button" id="btnCloseSgkModal" aria-label="Đóng"
                   class="w-8 h-8 rounded-xl bg-rose-600 hover:bg-rose-500 text-white flex items-center justify-center text-sm font-black active:scale-95 transition">
                   <i class="fa-solid fa-xmark"></i>
                 </button>
               </div>
             </div>
 
-            <!-- Khung Canvas 3D Đa Sắc Chiếm Trọn 2/3 Bảng Phải -->
+            <!-- SÂN KHẤU HÌNH VẼ 3D -->
             <div class="flex-1 min-h-0 w-full relative overflow-hidden">
-              <canvas id="sgkExercise3DCanvas" class="w-full h-full block touch-none cursor-grab active:cursor-grabbing"></canvas>
+              <canvas id="sgkExercise3DCanvas" class="w-full h-full block touch-none ${cursorCls}"></canvas>
 
-              <!-- Nút Góc nhìn & Phóng to nổi gọn góc trên trái của bảng vẽ -->
-              <div class="absolute top-3 left-3 flex flex-wrap items-center gap-1.5 pointer-events-auto">
+              <!-- Nút góc nhìn gọn góc trái trên -->
+              <div class="absolute top-2.5 left-2.5 flex items-center gap-1 pointer-events-auto">
                 <button type="button" data-sgk-cam="reset"
-                  class="px-2.5 py-1.5 rounded-xl bg-slate-900/80 hover:bg-slate-900 text-amber-300 border border-white/15 backdrop-blur-md text-[11px] font-extrabold shadow-md active:scale-95">
-                  📐 Góc chuẩn SGK
+                  class="px-2.5 py-1 rounded-xl bg-slate-900/80 hover:bg-slate-900 text-amber-300 border border-white/15 backdrop-blur-md text-[11px] font-bold shadow">
+                  Góc SGK
                 </button>
                 <button type="button" id="btnSgkAutoRotate"
-                  class="px-2.5 py-1.5 rounded-xl ${sgkSolverState.autoRotate ? "bg-emerald-500 text-slate-950" : "bg-slate-900/80 text-cyan-300 border border-white/15"} backdrop-blur-md text-[11px] font-extrabold shadow-md active:scale-95">
-                  🔄 ${sgkSolverState.autoRotate ? "Đang xoay" : "Tự xoay 360°"}
+                  class="px-2.5 py-1 rounded-xl ${sgkSolverState.autoRotate ? "bg-emerald-500 text-slate-950" : "bg-slate-900/80 text-cyan-300 border border-white/15"} backdrop-blur-md text-[11px] font-bold shadow">
+                  ${sgkSolverState.autoRotate ? "Dừng xoay" : "Tự xoay"}
                 </button>
-                <div class="inline-flex items-center rounded-xl bg-slate-900/80 text-white border border-white/15 backdrop-blur-md shadow-md overflow-hidden text-xs font-black">
-                  <button type="button" data-sgk-zoom="-0.15" class="px-2.5 py-1.5 hover:bg-white/10">－</button>
-                  <button type="button" data-sgk-zoom="reset" class="px-2 py-1.5 text-[10.5px] font-mono text-cyan-300">${Math.round(sgkSolverState.zoom * 100)}%</button>
-                  <button type="button" data-sgk-zoom="0.15" class="px-2.5 py-1.5 hover:bg-white/10">＋</button>
+                <div class="inline-flex items-center rounded-xl bg-slate-900/80 text-white border border-white/15 backdrop-blur-md shadow overflow-hidden text-xs font-black">
+                  <button type="button" data-sgk-zoom="-0.15" class="px-2 py-1 hover:bg-white/10">－</button>
+                  <button type="button" data-sgk-zoom="0.15" class="px-2 py-1 hover:bg-white/10">＋</button>
                 </div>
               </div>
+
+              <!-- Huy hiệu tác giả tinh tế góc phải trên -->
+              <div class="hidden sm:block absolute top-2.5 right-3 pointer-events-none px-2.5 py-1 rounded-lg bg-slate-900/65 text-slate-200 text-[10.5px] font-semibold backdrop-blur-sm">
+                Thầy Vũ Tiến Lực
+              </div>
+
+              <!-- KHI THU GỌN MỤC TRÁI (FULL HÌNH VẼ): CHỈ HIỆN THANH NÚT TIẾN TRÌNH THEO GIẢ THIẾT & BÀI LÀM -->
+              ${collapsed ? `
+                <div class="absolute bottom-3 left-1/2 -translate-x-1/2 max-w-[96vw] flex flex-col items-center gap-1.5 pointer-events-auto">
+                  ${sgkSolverState.showAnswer ? `
+                    <div id="sgkCollapsedAnsPill" class="px-4 py-1.5 rounded-full bg-emerald-600 text-white text-xs sm:text-sm font-black shadow-lg border border-emerald-300">
+                      Đáp số: ${part.answer}
+                    </div>
+                  ` : ""}
+                  <div class="flex items-center gap-1 px-2 py-1.5 rounded-2xl bg-slate-900/90 backdrop-blur-md border border-white/15 shadow-2xl overflow-x-auto max-w-[96vw] no-scrollbar">
+                    <button type="button" data-sgk-timeline-delta="-1" ${curStageIdx <= 0 ? "disabled" : ""}
+                      class="w-7 h-7 rounded-xl bg-white/10 hover:bg-white/20 disabled:opacity-30 text-white text-xs font-black flex items-center justify-center shrink-0">
+                      <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    ${timeline.map((stg, idx) => {
+                      if (stg.kind === "gt") {
+                        const palObj = SGK_GT_PALETTE[stg.colorIdx % SGK_GT_PALETTE.length];
+                        const isCur = !sgkSolverState.showAnswer && sgkSolverState.activeGt === stg.gtId;
+                        return `
+                          <button type="button" data-sgk-timeline-idx="${idx}"
+                            style="${isCur ? "background:" + palObj.hex + "; color:#fff;" : ""}"
+                            class="shrink-0 px-2.5 py-1 rounded-xl text-[11px] font-extrabold transition ${
+                              isCur ? "shadow ring-2 ring-white" : "bg-white/10 hover:bg-white/20 text-slate-200"
+                            }">
+                            ${escapeHtml(stg.label)}
+                          </button>
+                        `;
+                      }
+                      if (stg.kind === "step") {
+                        const isCur = !sgkSolverState.showAnswer && sgkSolverState.activeGt === "all" && sgkSolverState.buildStep === stg.step;
+                        const isDone = sgkSolverState.activeGt === "all" && sgkSolverState.buildStep > stg.step;
+                        return `
+                          <button type="button" data-sgk-timeline-idx="${idx}"
+                            class="shrink-0 px-2.5 py-1 rounded-xl text-[11px] font-extrabold transition ${
+                              isCur
+                                ? "bg-teal-500 text-slate-950 font-black shadow ring-2 ring-white"
+                                : isDone
+                                ? "bg-teal-500/25 text-teal-200"
+                                : "bg-white/10 hover:bg-white/20 text-slate-200"
+                            }">
+                            ${escapeHtml(stg.label)}
+                          </button>
+                        `;
+                      }
+                      return `
+                        <button type="button" data-sgk-timeline-idx="${idx}"
+                          class="shrink-0 px-2.5 py-1 rounded-xl text-[11px] font-extrabold transition ${
+                            sgkSolverState.showAnswer
+                              ? "bg-emerald-400 text-slate-950 font-black shadow ring-2 ring-white"
+                              : "bg-white/10 hover:bg-white/20 text-emerald-300"
+                          }">
+                          Đáp số
+                        </button>
+                      `;
+                    }).join("")}
+
+                    <button type="button" data-sgk-timeline-delta="1" ${curStageIdx >= timeline.length - 1 ? "disabled" : ""}
+                      class="w-7 h-7 rounded-xl bg-amber-400 hover:bg-amber-300 disabled:opacity-30 text-slate-950 text-xs font-black flex items-center justify-center shrink-0">
+                      <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                  </div>
+                </div>
+              ` : ""}
             </div>
           </section>
         </div>
       `;
 
       renderMath(document.getElementById("sgkLeftScrollBody"));
+      renderMath(document.getElementById("sgkCollapsedAnsPill"));
     }
 
-    // =========================================================================
-    // ENGINE ĐỒ HỌA 3D ĐẬM NÉT NHIỀU MÀU SẮC & TƯƠNG TÁC THEO TỪNG GIẢ THIẾT (BÀI 13)
-    // =========================================================================
     function drawSgkExercise3DCanvas() {
       const canvas = document.getElementById("sgkExercise3DCanvas");
       if (!canvas) return;
@@ -8396,14 +8705,13 @@
       const isLight = theme === "daylight";
       const isChalk = theme === "chalk";
       const bgCol = isLight ? "#ffffff" : isChalk ? "#0b291e" : "#050914";
-      const gridCol = isLight ? "rgba(15,23,42,0.055)" : "rgba(255,255,255,0.055)";
+      const gridCol = isLight ? "rgba(15,23,42,0.05)" : "rgba(255,255,255,0.05)";
       const baseVisCol = isLight ? "#0f172a" : "#f8fafc";
       const baseHidCol = isLight ? "#64748b" : "rgba(203,213,225,0.58)";
 
       ctx.fillStyle = bgCol;
       ctx.fillRect(0, 0, W, H);
 
-      // Subtle geometric grid
       ctx.strokeStyle = gridCol;
       ctx.lineWidth = 1;
       for (let gx = (W * 0.5) % 44; gx < W; gx += 44) {
@@ -8428,16 +8736,18 @@
         return isLight ? p.fillLight : p.fillDark;
       };
 
-      // Camera basis
       const cp = Math.cos(sgkSolverState.pitch), sp = Math.sin(sgkSolverState.pitch);
       const cy = Math.cos(sgkSolverState.yaw), sy = Math.sin(sgkSolverState.yaw);
       const rHat = [cy, sy, 0];
       const uHat = [-sy * sp, cy * sp, cp];
       const cHat = [sy * cp, -cy * cp, sp];
 
-      const scale = Math.min(W * 0.88, H * 0.86) * 0.255 * (sgkSolverState.zoom || 1);
+      const scale = Math.min(W * 0.88, H * 0.84) * 0.255 * (sgkSolverState.zoom || 1);
       const cx = W * 0.5;
-      const cyScreen = H * 0.58;
+      const cyScreen = H * (sgkSolverState.leftCollapsed ? 0.53 : 0.57);
+
+      const snapVertices = [];
+      const snapEdges = [];
 
       const p3 = (pt) => ({
         sx: cx + vecDot3(pt, rHat) * scale,
@@ -8452,6 +8762,7 @@
       const isSpotlight = (tag) => activeGt !== "all" && activeGt === tag;
 
       const drawSeg = (A, B, col, widthBase = 3.0, dash = null, tag = null) => {
+        snapEdges.push([A, B]);
         const a = gtAlpha(tag);
         const spot = isSpotlight(tag);
         const pA = p3(A), pB = p3(B);
@@ -8474,6 +8785,7 @@
       };
 
       const drawPoly = (pts, fillCol, strokeCol, widthBase = 2.8, dash = null, tag = null) => {
+        for (let i = 0; i < pts.length; i++) snapEdges.push([pts[i], pts[(i + 1) % pts.length]]);
         const a = gtAlpha(tag);
         const spot = isSpotlight(tag);
         const sPts = pts.map(p3);
@@ -8500,7 +8812,6 @@
         ctx.restore();
       };
 
-      // Equal-length tick marks (|, ||, |||) perpendicular to 3D segment!
       const drawTicks = (A, B, count, col, tag = null) => {
         const a = gtAlpha(tag);
         const pA = p3(A), pB = p3(B);
@@ -8527,7 +8838,6 @@
         ctx.restore();
       };
 
-      // Parallel directional chevron arrows (>, >>) on parallel lines!
       const drawChevron = (A, B, count, col, tag = null, posT = 0.52) => {
         const a = gtAlpha(tag);
         const pA = p3(A), pB = p3(B);
@@ -8622,7 +8932,11 @@
       const drawLabels = (vertsMap, colorByVertex = {}, tagByVertex = {}) => {
         const entries = Object.entries(vertsMap);
         let mcx = 0, mcy = 0;
-        entries.forEach(([, pt]) => { const s = p3(pt); mcx += s.sx; mcy += s.sy; });
+        entries.forEach(([lbl, pt]) => {
+          const s = p3(pt);
+          mcx += s.sx; mcy += s.sy;
+          snapVertices.push({ label: lbl, pt3d: pt, sx: s.sx, sy: s.sy });
+        });
         mcx /= Math.max(1, entries.length);
         mcy /= Math.max(1, entries.length);
 
@@ -8672,17 +8986,12 @@
       const PT = part.partId;
       const C0 = getGtColor(0), C1 = getGtColor(1), C2 = getGtColor(2), C3 = getGtColor(3), C4 = getGtColor(4);
 
-      // =======================================================================
-      // 1. BÀI 4.21 (4 CÂU a, b, c, d): BA MẶT PHẲNG PHÂN BIỆT (P), (Q), (R)
-      // =======================================================================
       if (EX === "b4_21") {
         if (PT === "a" || PT === "b") {
-          // Plane (Q) horizontal at z = -0.7
           const Q1 = [-1.8, -1.35, -0.7], Q2 = [1.8, -1.35, -0.7], Q3 = [1.8, 1.35, -0.7], Q4 = [-1.8, 1.35, -0.7];
           drawPoly([Q1, Q2, Q3, Q4], getGtFill(0, isSpotlight("gt1")), C0, 2.8, null, "gt1");
           drawPlaneBadge([1.45, -1.05, -0.7], "(Q)", C0, "gt1");
 
-          // Line a // (Q) above
           const A1 = [-1.5, -0.35, 0.55], A2 = [1.5, -0.35, 0.55];
           drawSeg(A1, A2, C1, 4.0, null, "gt2");
           drawChevron(A1, A2, 1, C1, "gt2", 0.5);
@@ -8696,7 +9005,6 @@
           }
 
           if (step >= 2) {
-            // Slanted plane (P) containing a (and b) that CUTS (Q) along line Delta = (-1.5..1.5, 0.31, -0.7)!
             const P_bot1 = [-1.55, 0.32, -0.7], P_bot2 = [1.55, 0.32, -0.7];
             const P_top2 = [1.55, -0.62, 1.06], P_top1 = [-1.55, -0.62, 1.06];
             drawPoly([P_bot1, P_bot2, P_top2, P_top1], getGtFill(2), C2, 3.0, null, "gt1");
@@ -8704,25 +9012,23 @@
             if (step >= 3) {
               drawSeg(P_bot1, P_bot2, C3, 4.2, null, null);
               drawChevron(P_bot1, P_bot2, 1, C3, null, 0.5);
-              drawPlaneBadge([0, 0.45, -0.7], "Δ = (P) ∩ (Q)", C3, null);
+              drawPlaneBadge([0, 0.45, -0.7], "Δ", C3, null);
             }
           }
         } else if (PT === "c") {
-          // 3 Parallel stacked planes: (R) middle/bottom, (P) top, (Q) middle
           const mkPlane = (z) => [[-1.65, -1.1, z], [1.65, -1.1, z], [1.65, 1.1, z], [-1.65, 1.1, z]];
           drawPoly(mkPlane(-1.05), getGtFill(1, isSpotlight("gt1")), C1, 3.0, null, "gt1");
           drawPlaneBadge([1.35, -0.85, -1.05], "(R)", C1, "gt1");
 
           if (step >= 2 || activeGt === "gt2") {
             drawPoly(mkPlane(0.95), getGtFill(0, isSpotlight("gt2")), C0, 3.0, null, "gt2");
-            drawPlaneBadge([1.35, -0.85, 0.95], "(P) // (R)", C0, "gt2");
+            drawPlaneBadge([1.35, -0.85, 0.95], "(P)", C0, "gt2");
           }
           if (step >= 3 || activeGt === "gt3") {
             drawPoly(mkPlane(-0.05), getGtFill(2, isSpotlight("gt3")), C2, 3.0, null, "gt3");
-            drawPlaneBadge([1.35, -0.85, -0.05], "(Q) // (R)", C2, "gt3");
+            drawPlaneBadge([1.35, -0.85, -0.05], "(Q)", C2, "gt3");
           }
         } else {
-          // Câu d: (P) and (Q) both cut (R) AND cut each other!
           const Rpl = [[-1.85, -1.35, -0.8], [1.85, -1.35, -0.8], [1.85, 1.35, -0.8], [-1.85, 1.35, -0.8]];
           drawPoly(Rpl, getGtFill(1, isSpotlight("gt1")), C1, 2.8, null, "gt1");
           drawPlaneBadge([1.5, -1.05, -0.8], "(R)", C1, "gt1");
@@ -8741,13 +9047,7 @@
             drawPlaneBadge([1.05, -0.9, 0.9], "(Q)", C3, "gt3");
           }
         }
-        return;
-      }
-
-      // =======================================================================
-      // 2. BÀI 4.22: LĂNG TRỤ TAM GIÁC ABC.A'B'C' & TRUNG ĐIỂM M, N, P
-      // =======================================================================
-      if (EX === "b4_22") {
+      } else if (EX === "b4_22") {
         const A = [-1.25, 0.75, -1.05], B = [-0.55, -1.05, -1.05], C = [1.35, -0.15, -1.05];
         const sh = [0.25, 0.12, 2.15];
         const Ap = vecAdd3(A, sh), Bp = vecAdd3(B, sh), Cp = vecAdd3(C, sh);
@@ -8760,63 +9060,45 @@
           ["A", "B", "B'", "A'"], ["B", "C", "C'", "B'"], ["C", "A", "A'", "C'"]
         ], "gt1", C0);
 
-        // GT2: M midpoint AA'
         drawSeg(A, Ap, C1, 3.8, null, "gt2");
-        drawTicks(A, M, 1, C1, "gt2");
-        drawTicks(M, Ap, 1, C1, "gt2");
+        drawTicks(A, M, 1, C1, "gt2"); drawTicks(M, Ap, 1, C1, "gt2");
 
-        // GT3: N midpoint BB'
         drawSeg(B, Bp, C3, 3.8, null, "gt3");
-        drawTicks(B, N, 2, C3, "gt3");
-        drawTicks(N, Bp, 2, C3, "gt3");
+        drawTicks(B, N, 2, C3, "gt3"); drawTicks(N, Bp, 2, C3, "gt3");
 
-        // GT4: P midpoint CC'
         drawSeg(C, Cp, C4, 3.8, null, "gt4");
-        drawTicks(C, P, 3, C4, "gt4");
-        drawTicks(P, Cp, 3, C4, "gt4");
+        drawTicks(C, P, 3, C4, "gt4"); drawTicks(P, Cp, 3, C4, "gt4");
 
         if (step >= 2) {
           drawSeg(M, N, C2, 4.0, null, null);
           drawSeg(N, P, C2, 4.0, null, null);
-          drawChevron(M, N, 1, C2, null, 0.5);
-          drawChevron(A, B, 1, C0, null, 0.5);
-          drawChevron(N, P, 2, C2, null, 0.5);
-          drawChevron(B, C, 2, C0, null, 0.5);
+          drawChevron(M, N, 1, C2, null, 0.5); drawChevron(A, B, 1, C0, null, 0.5);
+          drawChevron(N, P, 2, C2, null, 0.5); drawChevron(B, C, 2, C0, null, 0.5);
         }
         if (step >= 3) {
           drawPoly([M, N, P], getGtFill(2, true), C2, 3.8, null, null);
         }
-
         drawLabels(
           { ...baseV, M, N, P },
           { A: C0, B: C0, C: C0, "A'": C0, "B'": C0, "C'": C0, M: C1, N: C3, P: C4 },
           { A: "gt1", B: "gt1", C: "gt1", "A'": "gt1", "B'": "gt1", "C'": "gt1", M: "gt2", N: "gt3", P: "gt4" }
         );
-        return;
-      }
-
-      // =======================================================================
-      // 3. BÀI 4.23: HÌNH THANG ABCD (AB // CD) & HAI ĐƯỜNG m // n QUA A, D
-      // =======================================================================
-      if (EX === "b4_23") {
+      } else if (EX === "b4_23") {
         const A = [-1.45, -0.85, -0.85], B = [1.45, -0.85, -0.85];
         const C = [0.75, 0.95, -0.85], D = [-0.95, 0.95, -0.85];
         const dirMN = [0.35, 0.15, 2.05];
         const Am = vecAdd3(A, dirMN), A_low = vecAdd3(A, vecScale3(dirMN, -0.18));
         const Dn = vecAdd3(D, dirMN), D_low = vecAdd3(D, vecScale3(dirMN, -0.18));
 
-        // GT1: Hình thang ABCD (AB // CD)
         drawPoly([A, B, C, D], getGtFill(0, isSpotlight("gt1")), C0, 3.2, null, "gt1");
         drawSeg(A, B, C0, 4.2, null, "gt1");
         drawSeg(D, C, C0, 4.2, null, "gt1");
         drawChevron(A, B, 1, C0, "gt1", 0.5);
         drawChevron(D, C, 1, C0, "gt1", 0.5);
 
-        // GT2: Đường thẳng m qua A
         drawSeg(A_low, Am, C1, 4.2, null, "gt2");
         drawPlaneBadge(vecAdd3(Am, [-0.15, 0, 0.14]), "m", C1, "gt2");
 
-        // GT3: Đường thẳng n qua D và m // n
         drawSeg(D_low, Dn, C4, 4.2, null, "gt3");
         drawChevron(A, Am, 2, C1, "gt2", 0.58);
         drawChevron(D, Dn, 2, C4, "gt3", 0.58);
@@ -8831,22 +9113,11 @@
           const Cn_top = vecAdd3(C, vecScale3(dirMN, 0.88));
           drawPoly([A, B, Bm_top, vecAdd3(A, vecScale3(dirMN, 0.88))], getGtFill(1, true), C1, 3.2, null, null);
           drawPoly([D, C, Cn_top, vecAdd3(D, vecScale3(dirMN, 0.88))], getGtFill(2, true), C2, 3.2, null, null);
-          drawPlaneBadge(vecAdd3(B, [0.22, -0.1, 1.35]), "mp(B, m)", C1, null);
-          drawPlaneBadge(vecAdd3(C, [0.22, 0.1, 1.35]), "mp(C, n)", C2, null);
+          drawPlaneBadge(vecAdd3(B, [0.22, -0.1, 1.35]), "mp(B,m)", C1, null);
+          drawPlaneBadge(vecAdd3(C, [0.22, 0.1, 1.35]), "mp(C,n)", C2, null);
         }
-
-        drawLabels(
-          { A, B, C, D },
-          { A: C1, B: C0, C: C0, D: C4 },
-          { A: "gt2", B: "gt1", C: "gt1", D: "gt3" }
-        );
-        return;
-      }
-
-      // =======================================================================
-      // 4. BÀI 4.24: TỨ DIỆN SABC & ĐỊNH LÍ THALÈS (AA₁ = A₁A₂ = A₂S)
-      // =======================================================================
-      if (EX === "b4_24") {
+        drawLabels({ A, B, C, D }, { A: C1, B: C0, C: C0, D: C4 }, { A: "gt2", B: "gt1", C: "gt1", D: "gt3" });
+      } else if (EX === "b4_24") {
         const S = [-0.1, 0.08, 1.55];
         const A = [-1.45, 0.72, -1.05], B = [-0.35, -1.18, -1.05], C = [1.48, 0.15, -1.05];
         const A2 = vecLerp3(S, A, 1 / 3), A1 = vecLerp3(S, A, 2 / 3);
@@ -8855,15 +9126,10 @@
 
         const baseV = { S, A, B, C };
         drawPoly([A, B, C], getGtFill(0, isSpotlight("gt1")), C0, 2.5, null, "gt1");
-        drawSolidWireframe(baseV, [
-          ["A", "C", "B"], ["S", "A", "B"], ["S", "B", "C"], ["S", "C", "A"]
-        ], "gt1", C0);
+        drawSolidWireframe(baseV, [["A", "C", "B"], ["S", "A", "B"], ["S", "B", "C"], ["S", "C", "A"]], "gt1", C0);
 
-        // GT2: AA1 = A1A2 = A2S on SA
         drawSeg(S, A, C1, 4.2, null, "gt2");
-        drawTicks(S, A2, 1, C1, "gt2");
-        drawTicks(A2, A1, 1, C1, "gt2");
-        drawTicks(A1, A, 1, C1, "gt2");
+        drawTicks(S, A2, 1, C1, "gt2"); drawTicks(A2, A1, 1, C1, "gt2"); drawTicks(A1, A, 1, C1, "gt2");
 
         const lbls = { ...baseV, "A₁": A1, "A₂": A2 };
         const colMap = { S: C0, A: C0, B: C0, C: C0, "A₁": C1, "A₂": C1 };
@@ -8884,22 +9150,12 @@
           tagMap["B₂"] = "gt4"; tagMap["C₂"] = "gt4";
 
           if (step >= 3) {
-            drawTicks(S, B2, 2, C2, null);
-            drawTicks(B2, B1, 2, C2, null);
-            drawTicks(B1, B, 2, C2, null);
-            drawTicks(S, C2, 3, C4, null);
-            drawTicks(C2, C1_pt, 3, C4, null);
-            drawTicks(C1_pt, C, 3, C4, null);
+            drawTicks(S, B2, 2, C2, null); drawTicks(B2, B1, 2, C2, null); drawTicks(B1, B, 2, C2, null);
+            drawTicks(S, C2, 3, C4, null); drawTicks(C2, C1_pt, 3, C4, null); drawTicks(C1_pt, C, 3, C4, null);
           }
         }
         drawLabels(lbls, colMap, tagMap);
-        return;
-      }
-
-      // =======================================================================
-      // 5. BÀI 4.25: LĂNG TRỤ TỨ GIÁC ABCD.A'B'C'D' & MẶT CẮT (A''B''C''D'')
-      // =======================================================================
-      if (EX === "b4_25") {
+      } else if (EX === "b4_25") {
         const A = [-1.15, 0.85, -1.05], B = [-1.42, -0.82, -1.05], C = [0.95, -0.92, -1.05], D = [1.28, 0.78, -1.05];
         const sh = [0.32, 0.14, 2.15];
         const Ap = vecAdd3(A, sh), Bp = vecAdd3(B, sh), Cp = vecAdd3(C, sh), Dp = vecAdd3(D, sh);
@@ -8908,10 +9164,7 @@
 
         const fullV = { A, B, C, D, "A'": Ap, "B'": Bp, "C'": Cp, "D'": Dp };
         drawPoly([Ap, Bp, Cp, Dp], getGtFill(0, isSpotlight("gt1")), C0, 2.5, null, "gt1");
-        drawSolidWireframe(fullV, [
-          ["A", "D", "C", "B"], ["A'", "B'", "C'", "D'"],
-          ["A", "B", "B'", "A'"], ["B", "C", "C'", "B'"], ["C", "D", "D'", "C'"], ["D", "A", "A'", "D'"]
-        ], "gt1", C0);
+        drawSolidWireframe(fullV, [["A", "D", "C", "B"], ["A'", "B'", "C'", "D'"], ["A", "B", "B'", "A'"], ["B", "C", "C'", "B'"], ["C", "D", "D'", "C'"], ["D", "A", "A'", "D'"]], "gt1", C0);
 
         const lbls = { ...fullV };
         const cols = { A: C0, B: C0, C: C0, D: C0, "A'": C0, "B'": C0, "C'": C0, "D'": C0 };
@@ -8928,13 +9181,7 @@
           [[A, App], [B, Bpp], [C, Cpp], [D, Dpp]].forEach(([u, v]) => drawSeg(u, v, C2, 4.2, null, null));
         }
         drawLabels(lbls, cols, tags);
-        return;
-      }
-
-      // =======================================================================
-      // 6. BÀI 4.26: LĂNG TRỤ TAM GIÁC ABC.A'B'C' & HAI TRỌNG TÂM G, G' (CÂU a, b)
-      // =======================================================================
-      if (EX === "b4_26") {
+      } else if (EX === "b4_26") {
         const A = [-1.30, 0.78, -1.05], B = [-0.52, -1.08, -1.05], C = [1.38, -0.12, -1.05];
         const sh = [0.24, 0.12, 2.15];
         const Ap = vecAdd3(A, sh), Bp = vecAdd3(B, sh), Cp = vecAdd3(C, sh);
@@ -8942,10 +9189,7 @@
         const G = vecLerp3(A, M, 2 / 3), Gp = vecLerp3(Ap, N, 2 / 3);
 
         const baseV = { A, B, C, "A'": Ap, "B'": Bp, "C'": Cp };
-        drawSolidWireframe(baseV, [
-          ["A", "C", "B"], ["A'", "B'", "C'"],
-          ["A", "B", "B'", "A'"], ["B", "C", "C'", "B'"], ["C", "A", "A'", "C'"]
-        ], "gt1", C0);
+        drawSolidWireframe(baseV, [["A", "C", "B"], ["A'", "B'", "C'"], ["A", "B", "B'", "A'"], ["B", "C", "C'", "B'"], ["C", "A", "A'", "C'"]], "gt1", C0);
 
         const lbls = { ...baseV, G, "G'": Gp };
         const cols = { A: C0, B: C0, C: C0, "A'": C0, "B'": C0, "C'": C0, G: C1, "G'": C3 };
@@ -8954,20 +9198,13 @@
         if (PT === "a") {
           drawSeg(A, M, C1, 2.8, [6, 4], "gt2");
           drawSeg(Ap, N, C3, 2.8, null, "gt3");
-          lbls.M = M; lbls.N = N;
-          cols.M = C1; cols.N = C3;
-          tags.M = "gt2"; tags.N = "gt3";
-
-          if (step >= 2) {
-            drawSeg(M, N, C4, 2.6, [6, 4], null);
-          }
+          lbls.M = M; lbls.N = N; cols.M = C1; cols.N = C3; tags.M = "gt2"; tags.N = "gt3";
+          if (step >= 2) drawSeg(M, N, C4, 2.6, [6, 4], null);
           if (step >= 3) {
             drawPoly([A, G, Gp, Ap], getGtFill(2, true), C2, 3.8, null, null);
-            drawChevron(A, G, 1, C2, null, 0.5);
-            drawChevron(Ap, Gp, 1, C2, null, 0.5);
+            drawChevron(A, G, 1, C2, null, 0.5); drawChevron(Ap, Gp, 1, C2, null, 0.5);
           }
         } else {
-          // Câu b: Khối lăng trụ AGC.A'G'C'
           drawPoly([A, G, Gp, Ap], getGtFill(2, isSpotlight("gt2")), C2, 3.2, null, "gt2");
           if (step >= 2 || activeGt === "gt2") {
             drawSeg(G, C, C2, 3.2, [6, 4], "gt2");
@@ -8980,27 +9217,15 @@
           }
         }
         drawLabels(lbls, cols, tags);
-        return;
-      }
-
-      // =======================================================================
-      // 7. BÀI 4.27: HÌNH HỘP ABCD.A'B'C'D' & MẶT CẮT // (ABB'A')
-      // =======================================================================
-      if (EX === "b4_27") {
+      } else if (EX === "b4_27") {
         const A = [-1.25, 0.82, -1.0], B = [-1.52, -0.82, -1.0], C = [0.98, -0.82, -1.0], D = [1.25, 0.82, -1.0];
         const sh = [0.28, 0.14, 2.05];
         const Ap = vecAdd3(A, sh), Bp = vecAdd3(B, sh), Cp = vecAdd3(C, sh), Dp = vecAdd3(D, sh);
         const tCut = 0.54;
-        const M = vecLerp3(A, D, tCut), N = vecLerp3(B, C, tCut);
-        const Mp = vecLerp3(Ap, Dp, tCut), Np = vecLerp3(Bp, Cp, tCut);
+        const M = vecLerp3(A, D, tCut), N = vecLerp3(B, C, tCut), Mp = vecLerp3(Ap, Dp, tCut), Np = vecLerp3(Bp, Cp, tCut);
 
         const baseV = { A, B, C, D, "A'": Ap, "B'": Bp, "C'": Cp, "D'": Dp };
-        drawSolidWireframe(baseV, [
-          ["A", "D", "C", "B"], ["A'", "B'", "C'", "D'"],
-          ["A", "B", "B'", "A'"], ["B", "C", "C'", "B'"], ["C", "D", "D'", "C'"], ["D", "A", "A'", "D'"]
-        ], "gt1", C0);
-
-        // GT2: Mặt bên (ABB'A')
+        drawSolidWireframe(baseV, [["A", "D", "C", "B"], ["A'", "B'", "C'", "D'"], ["A", "B", "B'", "A'"], ["B", "C", "C'", "B'"], ["C", "D", "D'", "C'"], ["D", "A", "A'", "D'"]], "gt1", C0);
         drawPoly([A, B, Bp, Ap], getGtFill(3, isSpotlight("gt2")), C3, 3.5, null, "gt2");
 
         const lbls = { ...baseV };
@@ -9019,61 +9244,30 @@
           drawPoly([Ap, Bp, Np, Mp], getGtFill(1), C1, 3.0, null, null);
         }
         drawLabels(lbls, cols, tags);
-        return;
-      }
-
-      // =======================================================================
-      // 8. BÀI 4.28: CẦU THANG XƯƠNG CÁ & CÁC MÉP BẬC TRÊN TƯỜNG (HÌNH 4.55)
-      // =======================================================================
-      if (EX === "b4_28") {
-        // Wall plane (W) at back y = 0.85, Floor at z = -1.15
+      } else if (EX === "b4_28") {
         const W1 = [-1.85, 0.85, -1.15], W2 = [1.85, 0.85, -1.15], W3 = [1.85, 0.85, 1.45], W4 = [-1.85, 0.85, 1.45];
         const F1 = [-1.85, 0.85, -1.15], F2 = [1.85, 0.85, -1.15], F3 = [1.85, -1.25, -1.15], F4 = [-1.85, -1.25, -1.15];
-
         drawPoly([F1, F2, F3, F4], getGtFill(1), baseHidCol, 1.8, null, "gt1");
         drawPoly([W1, W2, W3, W4], getGtFill(0, isSpotlight("gt2")), C0, 3.0, null, "gt2");
-        drawPlaneBadge([-1.45, 0.85, 1.2], "Tường (W)", C0, "gt2");
-
-        // Central spine beam ("xương cá")
+        drawPlaneBadge([-1.45, 0.85, 1.2], "(W)", C0, "gt2");
         drawSeg([-1.55, -0.05, -1.15], [1.45, -0.05, 1.25], baseVisCol, 4.5, null, "gt1");
 
-        // 4 Horizontal stair treads parallel to floor, touching wall (W) at y = 0.85!
         for (let i = 0; i < 4; i++) {
-          const xL = -1.35 + i * 0.68;
-          const xR = xL + 0.56;
-          const zT = -0.72 + i * 0.50;
-          const T_wall1 = [xL, 0.85, zT];
-          const T_wall2 = [xR, 0.85, zT];
-          const T_front2 = [xR, -0.78, zT];
-          const T_front1 = [xL, -0.78, zT];
-
-          if (step >= 2 || activeGt === "gt1") {
-            drawPoly([T_wall1, T_wall2, T_front2, T_front1], getGtFill(1, isSpotlight("gt1")), C1, 2.8, null, "gt1");
-          }
+          const xL = -1.35 + i * 0.68, xR = xL + 0.56, zT = -0.72 + i * 0.50;
+          const T_wall1 = [xL, 0.85, zT], T_wall2 = [xR, 0.85, zT], T_front2 = [xR, -0.78, zT], T_front1 = [xL, -0.78, zT];
+          if (step >= 2 || activeGt === "gt1") drawPoly([T_wall1, T_wall2, T_front2, T_front1], getGtFill(1, isSpotlight("gt1")), C1, 2.8, null, "gt1");
           if (step >= 3 || activeGt === "gt3") {
             drawSeg(T_wall1, T_wall2, C2, 5.0, null, "gt3");
             drawChevron(T_wall1, T_wall2, 1, C2, "gt3", 0.52);
             drawPlaneBadge([xL + 0.28, 0.85, zT + 0.16], "d" + (i + 1), C2, "gt3");
           }
         }
-        return;
-      }
-
-      // =======================================================================
-      // 9. VÍ DỤ 2, 3 & LUYỆN TẬP 3 (TR. 90-91): CHÓP S.ABCD & GIAO TUYẾN (EMQ)∩(ABCD)
-      // =======================================================================
-      if (EX === "vd_lt3") {
-        const A = [-1.05, 0.85, -1.0], D = [1.35, 0.85, -1.0];
-        const B = [-1.45, -0.85, -1.0], C = [0.95, -0.85, -1.0];
-        const S = [-0.15, 0.05, 1.48];
+      } else if (EX === "vd_lt3") {
+        const A = [-1.05, 0.85, -1.0], D = [1.35, 0.85, -1.0], B = [-1.45, -0.85, -1.0], C = [0.95, -0.85, -1.0], S = [-0.15, 0.05, 1.48];
         const M = vecLerp3(S, A, 0.5), N = vecLerp3(S, B, 0.5), P = vecLerp3(S, C, 0.5), Q = vecLerp3(S, D, 0.5);
-
         const baseV = { S, A, B, C, D };
         drawPoly([A, B, C, D], getGtFill(0, isSpotlight("gt1")), C0, 2.6, null, "gt1");
-        drawSolidWireframe(baseV, [
-          ["A", "D", "C", "B"],
-          ["S", "A", "B"], ["S", "B", "C"], ["S", "C", "D"], ["S", "D", "A"]
-        ], "gt1", C0);
+        drawSolidWireframe(baseV, [["A", "D", "C", "B"], ["S", "A", "B"], ["S", "B", "C"], ["S", "C", "D"], ["S", "D", "A"]], "gt1", C0);
 
         const lbls = { ...baseV, M, N, P, Q };
         const cols = { S: C0, A: C0, B: C0, C: C0, D: C0, M: C1, N: C1, P: C1, Q: C1 };
@@ -9085,19 +9279,13 @@
           if (step >= 2) {
             drawSeg(M, N, C2, 3.6, null, null);
             drawSeg(M, Q, C2, 3.6, [6, 4], null);
-            drawChevron(M, N, 1, C2, null, 0.5);
-            drawChevron(A, B, 1, C0, null, 0.5);
+            drawChevron(M, N, 1, C2, null, 0.5); drawChevron(A, B, 1, C0, null, 0.5);
           }
-          if (step >= 3) {
-            drawPoly([M, N, P, Q], getGtFill(2, true), C2, 3.6, null, null);
-          }
+          if (step >= 3) drawPoly([M, N, P, Q], getGtFill(2, true), C2, 3.6, null, null);
         } else {
-          // Luyện tập 3: Giao tuyến (EMQ) ∩ (ABCD) = EH // MQ // AD
           drawPoly([M, N, P, Q], getGtFill(0, isSpotlight("gt1")), C0, 3.0, null, "gt1");
-          const E = vecLerp3(A, B, 0.58);
-          const H_pt = vecLerp3(D, C, 0.58);
+          const E = vecLerp3(A, B, 0.58), H_pt = vecLerp3(D, C, 0.58);
           lbls.E = E; cols.E = C3; tags.E = "gt2";
-
           if (step >= 2 || activeGt === "gt2") {
             drawSeg(E, M, C3, 3.6, null, "gt2");
             drawSeg(M, Q, C3, 3.6, [6, 4], "gt2");
@@ -9106,14 +9294,31 @@
           if (step >= 3) {
             drawPoly([E, M, Q, H_pt], getGtFill(2, true), C2, 3.4, null, null);
             drawSeg(E, H_pt, C2, 4.6, null, null);
-            drawChevron(E, H_pt, 1, C2, null, 0.5);
-            drawChevron(M, Q, 1, C2, null, 0.5);
-            drawChevron(A, D, 1, C0, null, 0.5);
+            drawChevron(E, H_pt, 1, C2, null, 0.5); drawChevron(M, Q, 1, C2, null, 0.5); drawChevron(A, D, 1, C0, null, 0.5);
             lbls.H = H_pt; cols.H = C2;
           }
         }
         drawLabels(lbls, cols, tags);
       }
+
+      // Also include user-placed custom 3D points in snapVertices!
+      const sceneKey = getSgkSceneDrawKey();
+      getCurrentSceneStrokes(sceneKey).forEach((it) => {
+        if (it.type === "point" && it.p1) {
+          const spPt = p3(it.p1);
+          snapVertices.push({ label: it.name || "", pt3d: it.p1, sx: spPt.sx, sy: spPt.sy });
+        }
+      });
+
+      geomDrawState.last3DProj = {
+        cx, cy: cyScreen, scale, rHat, uHat, cHat,
+        vertices: snapVertices,
+        edges: snapEdges,
+        isLight
+      };
+
+      // Render Teacher's Auxiliary Solid / Dashed / Line / Ray / Point / Pen Drawings in 3D!
+      renderCustom3DDrawingsOverlay(ctx, W, H, p3, strokeMult, isLight, sceneKey);
     }
 
     function getSpace11ModelForLesson(lessonId) {
@@ -18878,7 +19083,7 @@
       customKnowledgeCards: {},
       cardStudio: {
         theme: "royal",
-        signature: "📘 Sổ Tay Toán THPT — Kết Nối Tri Thức",
+        signature: "Thầy Vũ Tiến Lực — Toán THPT",
         editing: false
       },
       mathLab: createInitialLabState(),
@@ -19393,10 +19598,10 @@
       const gLbl = document.getElementById("globalFsLabel");
       if (gBtn && gIcon && gLbl) {
         gIcon.className = active ? "fa-solid fa-compress text-xs" : "fa-solid fa-expand text-xs";
-        gLbl.textContent = active ? "Thoát Full" : "Full";
+        gLbl.textContent = active ? "Thoát" : "Full";
         gBtn.className = active
-          ? "px-2.5 h-9 rounded-xl bg-emerald-400 text-slate-950 ring-2 ring-emerald-200 active:scale-95 transition flex items-center justify-center gap-1 font-black text-[11px] shadow-sm"
-          : "px-2.5 h-9 rounded-xl bg-amber-400/25 hover:bg-amber-400/40 ring-1 ring-amber-300/60 active:scale-95 transition flex items-center justify-center gap-1 text-amber-200 font-extrabold text-[11px]";
+          ? "px-2.5 h-8 rounded-xl bg-emerald-400 text-slate-950 ring-2 ring-emerald-200 active:scale-95 transition flex items-center justify-center gap-1 font-black text-[11px] shadow-sm whitespace-nowrap"
+          : "px-2.5 h-8 rounded-xl bg-amber-400/25 hover:bg-amber-400/40 ring-1 ring-amber-300/60 active:scale-95 transition flex items-center justify-center gap-1 text-amber-200 font-extrabold text-[11px] whitespace-nowrap";
       }
 
       document.querySelectorAll(".modal-fs-toggle-btn").forEach((btn) => {
@@ -19541,8 +19746,8 @@
       if (state.navSection === "lessons" && !state.uiFullscreen) {
         // Chế độ Điện thoại (Mobile Frame) mặc định cho phần Sổ tay Mở đầu Bài giảng
         appShell.className = "max-w-md mx-auto min-h-dvh bg-slate-50 dark:bg-slate-900 shadow-2xl relative flex flex-col overflow-x-clip border-x border-slate-200/70 dark:border-slate-800 transition-all duration-200";
-        appHeader.className = "sticky top-0 z-30 bg-gradient-to-br from-indigo-700 via-indigo-600 to-violet-700 text-white shadow-lg px-4 pt-4 pb-3.5";
-        appHeaderInner.className = "w-full";
+        appHeader.className = "sticky top-0 z-30 bg-gradient-to-br from-indigo-700 via-indigo-600 to-violet-700 text-white shadow-lg px-3.5 pt-3 pb-3";
+        appHeaderInner.className = "w-full space-y-2";
         if (bottomNav) {
           bottomNav.className = "fixed-bottom-dock fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-x border-slate-200/90 dark:border-slate-800 px-2 pt-1.5 shadow-[0_-6px_24px_rgba(15,23,42,0.10)]";
         }
@@ -19551,12 +19756,11 @@
         mainEl.className = "flex-1 px-3.5 py-3.5 space-y-3 pb-12";
         lessonsHeader.classList.remove("hidden");
         sectionHeader.classList.add("hidden");
-        searchInput.placeholder = "Tìm nhanh bài học, chương, từ khóa (VD: Bayes, Đạo hàm)...";
+        searchInput.placeholder = "Tìm bài học, chủ đề...";
       } else if (state.navSection === "lessons" && state.uiFullscreen) {
-        // Khi người dùng bật nút Full Màn Hình ở mục Bài giảng -> mở rộng 100% toàn màn hình!
         appShell.className = "w-full max-w-none min-h-dvh bg-slate-100 dark:bg-slate-950 relative flex flex-col overflow-x-clip transition-all duration-200";
-        appHeader.className = "sticky top-0 z-30 bg-gradient-to-br from-indigo-700 via-indigo-600 to-violet-700 text-white shadow-lg px-4 md:px-8 pt-4 pb-3.5";
-        appHeaderInner.className = "w-full max-w-[1600px] mx-auto";
+        appHeader.className = "sticky top-0 z-30 bg-gradient-to-br from-indigo-700 via-indigo-600 to-violet-700 text-white shadow-lg px-4 md:px-8 pt-3 pb-3";
+        appHeaderInner.className = "w-full max-w-[1600px] mx-auto space-y-2";
         if (bottomNav) {
           bottomNav.className = "fixed-bottom-dock fixed bottom-0 inset-x-0 w-full z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-2 pt-1.5 shadow-[0_-6px_24px_rgba(15,23,42,0.10)]";
         }
@@ -19565,12 +19769,11 @@
         mainEl.className = "flex-1 w-full max-w-[1600px] mx-auto px-4 md:px-8 py-5 space-y-3.5 pb-14";
         lessonsHeader.classList.remove("hidden");
         sectionHeader.classList.add("hidden");
-        searchInput.placeholder = "Tìm nhanh bài học, chương, từ khóa (Đang ở chế độ Full Màn Hình)...";
+        searchInput.placeholder = "Tìm bài học, chủ đề...";
       } else {
-        // Chế độ Full Màn Hình Máy Tính cho các menu Phương pháp, Trò chơi & Công cụ Lớp
         appShell.className = "w-full max-w-none min-h-dvh bg-slate-100 dark:bg-slate-950 relative flex flex-col overflow-x-clip transition-all duration-200";
-        appHeader.className = "sticky top-0 z-30 bg-gradient-to-br from-indigo-700 via-indigo-600 to-violet-700 text-white shadow-lg px-4 md:px-8 pt-4 pb-3.5";
-        appHeaderInner.className = "w-full max-w-[1600px] mx-auto";
+        appHeader.className = "sticky top-0 z-30 bg-gradient-to-br from-indigo-700 via-indigo-600 to-violet-700 text-white shadow-lg px-4 md:px-8 pt-3 pb-3";
+        appHeaderInner.className = "w-full max-w-[1600px] mx-auto space-y-2";
         if (bottomNav) {
           bottomNav.className = "fixed-bottom-dock fixed bottom-0 inset-x-0 w-full z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-2 pt-1.5 shadow-[0_-6px_24px_rgba(15,23,42,0.10)]";
         }
@@ -19580,13 +19783,13 @@
         lessonsHeader.classList.add("hidden");
         sectionHeader.classList.remove("hidden");
         if (state.navSection === "methods") {
-          searchInput.placeholder = "Tìm phương pháp dạy học tích cực (VD: WODB, Khăn trải bàn, Trạm)...";
+          searchInput.placeholder = "Tìm phương pháp dạy học...";
         } else if (state.navSection === "games") {
-          searchInput.placeholder = "Tìm trong 28 trò chơi Toán THPT (VD: Tarsia, Scavenger Hunt, Grudgeball, Estimathon)...";
+          searchInput.placeholder = "Tìm trò chơi Toán học...";
         } else if (state.navSection === "ecosystem") {
-          searchInput.placeholder = "Tìm trong 36 công cụ Toán thế giới & GitHub (VD: GeoGebra 3D, Seeing Theory, Manim, SymPy)...";
+          searchInput.placeholder = "Tìm công cụ Toán & GitHub...";
         } else {
-          searchInput.placeholder = "Công cụ điều hành lớp học trực tiếp trên màn hình máy tính / máy chiếu...";
+          searchInput.placeholder = "Công cụ lớp học...";
         }
       }
       requestAnimationFrame(() => {
@@ -21178,31 +21381,21 @@
       summaryEl.innerHTML = `Đã có kịch bản: <strong class="text-indigo-600 dark:text-indigo-400">${readyLessons}/${totalLessons}</strong> bài`;
 
       const space11BannerHtml = state.activeTab === "11" ? `
-        <div class="p-3.5 rounded-2xl bg-gradient-to-br from-slate-900 via-indigo-950 to-cyan-950 text-white border border-cyan-500/30 shadow-md space-y-2.5">
-          <div class="flex items-start justify-between gap-2.5">
-            <div class="space-y-0.5">
-              <div class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-cyan-400/20 text-cyan-200 text-[10px] font-extrabold uppercase tracking-wider">
-                <i class="fa-brands fa-github"></i> 12 Mô Hình Hình Không Gian 11 • Full Màn Hình
-              </div>
-              <h2 class="text-sm font-extrabold leading-snug">Sân Khấu Trình Chiếu 3D Chương IV & Chương VII</h2>
-              <p class="text-[11px] text-slate-300 leading-relaxed">Tự động phân biệt nét liền / nét đứt chuẩn SGK, dựng hình từng bước (Thiết diện, Phép chiếu, Góc nhị diện, Khoảng cách, Chóp cụt & Trải phẳng PolyNet).</p>
-            </div>
+        <div class="p-3 rounded-2xl bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white border border-indigo-500/30 shadow-sm space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-extrabold text-cyan-300">🧊 Hình Học Không Gian 11</span>
+            <span class="text-[10.5px] font-semibold text-slate-300">Thầy Vũ Tiến Lực</span>
           </div>
-          <button type="button" data-open-sgk-geom="11-13"
-            class="w-full py-2.5 px-3 rounded-xl bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 hover:opacity-95 text-slate-950 text-xs font-black shadow-md active:scale-95 transition flex items-center justify-center gap-1.5">
-            <i class="fa-solid fa-compass-drafting"></i>
-            <span>📐 Giải BT Hình SGK 11 — Bài 13: Hai Mặt Phẳng Song Song (Bảng 1/3 GT-KL & 2/3 Hình 3D)</span>
-          </button>
           <div class="grid grid-cols-2 gap-2">
-            <button type="button" data-open-space11-proj="m11_10"
-              class="py-2.5 px-3 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-500 hover:opacity-95 text-white text-xs font-extrabold shadow-sm active:scale-95 transition flex items-center justify-center gap-1.5">
-              <i class="fa-solid fa-expand"></i>
-              <span>🧊 Chiếu 3D Full Ngay</span>
+            <button type="button" data-open-sgk-geom="11-13"
+              class="py-2 px-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-black active:scale-95 transition flex items-center justify-center gap-1.5">
+              <i class="fa-solid fa-compass-drafting"></i>
+              <span>Giải BT Hình 11</span>
             </button>
-            <button type="button" id="btnJumpGitHubSolid11"
-              class="py-2.5 px-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-cyan-100 text-xs font-bold active:scale-95 transition flex items-center justify-center gap-1.5">
-              <i class="fa-brands fa-github"></i>
-              <span>Kho 3D GitHub (8)</span>
+            <button type="button" data-open-space11-proj="m11_10"
+              class="py-2 px-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 text-xs font-black active:scale-95 transition flex items-center justify-center gap-1.5">
+              <i class="fa-solid fa-cube"></i>
+              <span>12 Mô Hình 3D</span>
             </button>
           </div>
         </div>
@@ -22865,38 +23058,135 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
         openSgkGeomExerciseModal("11-13");
       });
 
-      // SGK 3D Canvas Drag & Wheel Zoom
+      // SGK 3D Canvas Rotate + Auxiliary 3D Line/Dashed/Ray/Point/Pen Drawing!
       let sgkDragActive = false;
+      let sgkDrawingActive = false;
       let sgkLastX = 0, sgkLastY = 0;
+
+      const getCanvasRelCoords = (canvas, ev) => {
+        const r = canvas.getBoundingClientRect();
+        return { x: ev.clientX - r.left, y: ev.clientY - r.top };
+      };
+
       document.addEventListener("pointerdown", (e) => {
         if (e.target && e.target.id === "sgkExercise3DCanvas") {
-          sgkDragActive = true;
-          sgkLastX = e.clientX;
-          sgkLastY = e.clientY;
+          const canvas = e.target;
+          if (canvas.setPointerCapture) {
+            try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
+          }
+          if (geomDrawState.tool === "rotate") {
+            sgkDragActive = true;
+            sgkLastX = e.clientX;
+            sgkLastY = e.clientY;
+            return;
+          }
+
+          const { x, y } = getCanvasRelCoords(canvas, e);
+          const snap = resolvePointer3DSnap(x, y);
+          const sceneKey = getSgkSceneDrawKey();
+          const strokes = getCurrentSceneStrokes(sceneKey);
+
+          if (geomDrawState.tool === "point") {
+            const usedCount = strokes.filter((s) => s.type === "point").length;
+            const autoName = AUTO_POINT_NAMES[usedCount % AUTO_POINT_NAMES.length];
+            strokes.push({
+              type: "point",
+              p1: snap.pt3d,
+              name: autoName,
+              color: geomDrawState.color
+            });
+            renderSgkExerciseModalUI();
+            requestAnimationFrame(() => drawSgkExercise3DCanvas());
+            return;
+          }
+
+          sgkDrawingActive = true;
+          if (geomDrawState.tool === "pen") {
+            geomDrawState.activeDraft = {
+              type: "pen",
+              pts: [snap.pt3d],
+              color: geomDrawState.color
+            };
+          } else {
+            geomDrawState.activeDraft = {
+              type: geomDrawState.tool, // "solid" | "dashed" | "infline" | "ray"
+              p1: snap.pt3d,
+              p2: snap.pt3d,
+              color: geomDrawState.color
+            };
+          }
+          drawSgkExercise3DCanvas();
         }
       });
+
       document.addEventListener("pointermove", (e) => {
-        if (!sgkDragActive) return;
-        const dx = e.clientX - sgkLastX;
-        const dy = e.clientY - sgkLastY;
-        sgkLastX = e.clientX;
-        sgkLastY = e.clientY;
-        sgkSolverState.yaw -= dx * 0.011;
-        sgkSolverState.pitch = Math.max(-1.3, Math.min(1.3, sgkSolverState.pitch + dy * 0.01));
-        drawSgkExercise3DCanvas();
+        const canvas = document.getElementById("sgkExercise3DCanvas");
+        if (sgkDragActive) {
+          const dx = e.clientX - sgkLastX;
+          const dy = e.clientY - sgkLastY;
+          sgkLastX = e.clientX;
+          sgkLastY = e.clientY;
+          sgkSolverState.yaw -= dx * 0.011;
+          sgkSolverState.pitch = Math.max(-1.3, Math.min(1.3, sgkSolverState.pitch + dy * 0.01));
+          drawSgkExercise3DCanvas();
+          return;
+        }
+
+        if (canvas && e.target === canvas && geomDrawState.tool !== "rotate") {
+          const { x, y } = getCanvasRelCoords(canvas, e);
+          const snap = resolvePointer3DSnap(x, y);
+          geomDrawState.hoverSnap = snap;
+          if (sgkDrawingActive && geomDrawState.activeDraft) {
+            if (geomDrawState.activeDraft.type === "pen") {
+              geomDrawState.activeDraft.pts.push(snap.pt3d);
+            } else {
+              geomDrawState.activeDraft.p2 = snap.pt3d;
+            }
+          }
+          drawSgkExercise3DCanvas();
+        } else if (sgkDrawingActive && canvas && geomDrawState.activeDraft) {
+          const { x, y } = getCanvasRelCoords(canvas, e);
+          const snap = resolvePointer3DSnap(x, y);
+          if (geomDrawState.activeDraft.type === "pen") geomDrawState.activeDraft.pts.push(snap.pt3d);
+          else geomDrawState.activeDraft.p2 = snap.pt3d;
+          drawSgkExercise3DCanvas();
+        }
       });
-      document.addEventListener("pointerup", () => { sgkDragActive = false; });
+
+      document.addEventListener("pointerup", () => {
+        sgkDragActive = false;
+        if (sgkDrawingActive && geomDrawState.activeDraft) {
+          const draft = geomDrawState.activeDraft;
+          const sceneKey = getSgkSceneDrawKey();
+          const strokes = getCurrentSceneStrokes(sceneKey);
+          if (draft.type === "pen") {
+            if (draft.pts.length > 1) strokes.push(draft);
+          } else if (vecLen3(vecSub3(draft.p2, draft.p1)) > 0.04) {
+            strokes.push(draft);
+          }
+          geomDrawState.activeDraft = null;
+          sgkDrawingActive = false;
+          renderSgkExerciseModalUI();
+          requestAnimationFrame(() => drawSgkExercise3DCanvas());
+        }
+      });
 
       document.addEventListener("wheel", (e) => {
         if (e.target && e.target.id === "sgkExercise3DCanvas") {
           e.preventDefault();
           const factor = e.deltaY < 0 ? 1.08 : 0.92;
           sgkSolverState.zoom = Math.max(0.55, Math.min(2.4, sgkSolverState.zoom * factor));
-          const zBtn = document.querySelector('[data-sgk-zoom="reset"]');
-          if (zBtn) zBtn.textContent = Math.round(sgkSolverState.zoom * 100) + "%";
           drawSgkExercise3DCanvas();
         }
       }, { passive: false });
+
+      document.addEventListener("change", (e) => {
+        if (e.target && e.target.id === "selCollapsedEx") {
+          selectSgkExercise(e.target.value);
+          renderSgkExerciseModalUI();
+          requestAnimationFrame(() => drawSgkExercise3DCanvas());
+        }
+      });
 
       document.addEventListener("click", (e) => {
         const openSgkBtn = e.target.closest("[data-open-sgk-geom]");
@@ -22917,6 +23207,62 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           return;
         }
 
+        if (e.target.closest("#btnCollapseSgkLeft") || e.target.closest("#btnToggleSgkLeftBar")) {
+          sgkSolverState.leftCollapsed = !sgkSolverState.leftCollapsed;
+          renderSgkExerciseModalUI();
+          requestAnimationFrame(() => drawSgkExercise3DCanvas());
+          return;
+        }
+
+        const toolBtn = e.target.closest("[data-geom-tool]");
+        if (toolBtn) {
+          geomDrawState.tool = toolBtn.dataset.geomTool;
+          geomDrawState.hoverSnap = null;
+          renderSgkExerciseModalUI();
+          requestAnimationFrame(() => drawSgkExercise3DCanvas());
+          return;
+        }
+
+        const colBtn = e.target.closest("[data-geom-color]");
+        if (colBtn) {
+          geomDrawState.color = colBtn.dataset.geomColor;
+          if (geomDrawState.tool === "rotate") geomDrawState.tool = "solid";
+          renderSgkExerciseModalUI();
+          requestAnimationFrame(() => drawSgkExercise3DCanvas());
+          return;
+        }
+
+        const drawActBtn = e.target.closest("[data-geom-act]");
+        if (drawActBtn) {
+          const act = drawActBtn.dataset.geomAct;
+          const sceneKey = getSgkSceneDrawKey();
+          const list = getCurrentSceneStrokes(sceneKey);
+          if (act === "undo") list.pop();
+          else if (act === "clear") list.length = 0;
+          renderSgkExerciseModalUI();
+          requestAnimationFrame(() => drawSgkExercise3DCanvas());
+          return;
+        }
+
+        const tlIdxBtn = e.target.closest("[data-sgk-timeline-idx]");
+        if (tlIdxBtn) {
+          const { part } = getActiveSgkExerciseObj();
+          applyUnifiedStageByIndex(part, Number(tlIdxBtn.dataset.sgkTimelineIdx));
+          renderSgkExerciseModalUI();
+          requestAnimationFrame(() => drawSgkExercise3DCanvas());
+          return;
+        }
+
+        const tlDeltaBtn = e.target.closest("[data-sgk-timeline-delta]");
+        if (tlDeltaBtn) {
+          const { part } = getActiveSgkExerciseObj();
+          const cur = getCurrentUnifiedStageIndex(part);
+          applyUnifiedStageByIndex(part, cur + Number(tlDeltaBtn.dataset.sgkTimelineDelta));
+          renderSgkExerciseModalUI();
+          requestAnimationFrame(() => drawSgkExercise3DCanvas());
+          return;
+        }
+
         if (e.target.closest("#btnSgkFullscreen")) {
           if (!isNativeFullscreenActive()) {
             requestDocumentNativeFullscreen(sgkModal).then(() => {
@@ -22932,9 +23278,9 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           return;
         }
 
-        const exBtn = e.target.closest("[data-sgk-ex]") || e.target.closest("[data-sgk-prev-next]");
+        const exBtn = e.target.closest("[data-sgk-ex]");
         if (exBtn) {
-          selectSgkExercise(exBtn.dataset.sgkEx || exBtn.dataset.sgkPrevNext);
+          selectSgkExercise(exBtn.dataset.sgkEx);
           renderSgkExerciseModalUI();
           requestAnimationFrame(() => drawSgkExercise3DCanvas());
           return;
@@ -22945,6 +23291,7 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           sgkSolverState.partId = partBtn.dataset.sgkPart;
           sgkSolverState.activeGt = "all";
           sgkSolverState.buildStep = 1;
+          sgkSolverState.showAnswer = false;
           renderSgkExerciseModalUI();
           requestAnimationFrame(() => drawSgkExercise3DCanvas());
           return;
@@ -22994,20 +23341,12 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           return;
         }
 
-        const strokeBtn = e.target.closest("[data-sgk-stroke]");
-        if (strokeBtn) {
-          sgkSolverState.strokeLevel = strokeBtn.dataset.sgkStroke;
-          renderSgkExerciseModalUI();
-          requestAnimationFrame(() => drawSgkExercise3DCanvas());
-          return;
-        }
-
         const camBtn = e.target.closest("[data-sgk-cam]");
         if (camBtn) {
           const { ex } = getActiveSgkExerciseObj();
           sgkSolverState.yaw = ex.defaultYaw ?? -0.46;
           sgkSolverState.pitch = ex.defaultPitch ?? 0.33;
-          sgkSolverState.zoom = 1.05;
+          sgkSolverState.zoom = 1.08;
           renderSgkExerciseModalUI();
           requestAnimationFrame(() => drawSgkExercise3DCanvas());
           return;
@@ -23016,8 +23355,7 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
         const zoomBtn = e.target.closest("[data-sgk-zoom]");
         if (zoomBtn) {
           const zv = zoomBtn.dataset.sgkZoom;
-          if (zv === "reset") sgkSolverState.zoom = 1.05;
-          else sgkSolverState.zoom = Math.max(0.55, Math.min(2.4, sgkSolverState.zoom + Number(zv)));
+          sgkSolverState.zoom = Math.max(0.55, Math.min(2.4, sgkSolverState.zoom + Number(zv)));
           renderSgkExerciseModalUI();
           requestAnimationFrame(() => drawSgkExercise3DCanvas());
           return;
