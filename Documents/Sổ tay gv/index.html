@@ -164,6 +164,7 @@
     dialog.projector-stage-modal {
       position: fixed !important;
       margin: 0 !important;
+      padding: 0 !important;
       width: 100vw !important;
       max-width: 100vw !important;
       height: 100dvh !important;
@@ -7411,7 +7412,7 @@
                         "id": "t1",
                         "badge": "Phần 1",
                         "title": "Các tính chất thừa nhận & Giao tuyến hai mặt phẳng",
-                        "keyFormula": "$A, B \\in d,\\; A, B \\in (P) \\Rightarrow d \\subset (P) \\quad|\\quad M \\in (P) \\cap (Q) \\Rightarrow (P) \\cap (Q) = \\Delta$",
+                        "keyFormula": "$A, B \\in d\\; (A \\neq B),\\; A, B \\in (P) \\Rightarrow d \\subset (P) \\quad|\\quad M \\in (P) \\cap (Q),\\; (P) \\neq (Q) \\Rightarrow (P) \\cap (Q) = \\Delta\\; (M \\in \\Delta)$",
                         "bullets": [
                               "Có một và chỉ một **đường thẳng** đi qua hai điểm phân biệt cho trước.",
                               "Có một và chỉ một **mặt phẳng** đi qua ba điểm không thẳng hàng cho trước.",
@@ -26899,7 +26900,7 @@
             </header>
 
             <!-- Scrollable TOC Body -->
-            <div id="sgkTocCardsContainer" class="flex-1 overflow-y-auto p-3.5 sm:p-6 space-y-5 max-w-[1600px] w-full mx-auto">
+            <div id="sgkTocCardsContainer" class="flex-1 overflow-y-auto p-3 sm:p-5 space-y-4 w-full">
               ${renderSgkTocCardsGridHtml()}
             </div>
           </div>
@@ -26923,27 +26924,47 @@
       // =====================================================================
       if (isFullTheory) {
         const fSizeFull = sgkSolverState.theoryFont || "lg";
-        const fullTitleCls = fSizeFull === "xl" ? "text-[26px] sm:text-[34px]" : fSizeFull === "lg" ? "text-[22px] sm:text-[28px]" : "text-[19px] sm:text-[23px]";
-        const fullFormulaCls = fSizeFull === "xl" ? "text-[21px] sm:text-[26px]" : fSizeFull === "lg" ? "text-[18px] sm:text-[22px]" : "text-[15.5px] sm:text-[18.5px]";
-        const fullBulletCls = fSizeFull === "xl" ? "text-[20px] sm:text-[24px] leading-relaxed" : fSizeFull === "lg" ? "text-[17.5px] sm:text-[20.5px] leading-relaxed" : "text-[15.5px] sm:text-[17.5px] leading-relaxed";
         const showAllSecs = Boolean(sgkSolverState.theoryFullAllSections);
+        const bullets = theory.bullets || [];
+        const useTwoColBullets = bullets.length >= 4;
+
+        // Fluid viewport-filling classroom typography so content scales & fills 100% of any screen!
+        const titleStyle = fSizeFull === "xl"
+          ? "font-size: clamp(1.75rem, 2.7vw, 3.1rem);"
+          : fSizeFull === "lg"
+            ? "font-size: clamp(1.45rem, 2.25vw, 2.55rem);"
+            : "font-size: clamp(1.25rem, 1.8vw, 2.05rem);";
+
+        const formulaStyle = fSizeFull === "xl"
+          ? "font-size: clamp(1.3rem, 2.0vw, 2.35rem);"
+          : fSizeFull === "lg"
+            ? "font-size: clamp(1.12rem, 1.65vw, 1.95rem);"
+            : "font-size: clamp(1.0rem, 1.35vw, 1.55rem);";
+
+        const bulletStyle = fSizeFull === "xl"
+          ? (useTwoColBullets ? "font-size: clamp(1.18rem, 1.55vw, 1.85rem);" : "font-size: clamp(1.32rem, 1.85vw, 2.2rem);")
+          : fSizeFull === "lg"
+            ? (useTwoColBullets ? "font-size: clamp(1.05rem, 1.35vw, 1.6rem);" : "font-size: clamp(1.18rem, 1.6vw, 1.9rem);")
+            : "font-size: clamp(0.95rem, 1.15vw, 1.35rem);";
+
+        const allColsCls = pack.theorySections.length === 3 ? "lg:grid-cols-3" : "lg:grid-cols-2";
 
         const curLessonOrderIdxF = SGK_GEOM11_ORDER.indexOf(pack.lessonId);
         const prevLessonIdF = curLessonOrderIdxF > 0 ? SGK_GEOM11_ORDER[curLessonOrderIdxF - 1] : null;
         const nextLessonIdF = curLessonOrderIdxF >= 0 && curLessonOrderIdxF < SGK_GEOM11_ORDER.length - 1 ? SGK_GEOM11_ORDER[curLessonOrderIdxF + 1] : null;
 
         root.innerHTML = `
-          <div class="flex-1 min-h-0 w-full flex flex-col bg-slate-100 dark:bg-slate-950 overflow-hidden">
-            <!-- Thanh điều khiển trên cùng của Full Màn Hình Lý Thuyết -->
-            <header class="shrink-0 px-3.5 sm:px-6 py-2.5 bg-gradient-to-r from-indigo-900 via-indigo-800 to-teal-800 text-white shadow-md flex flex-wrap items-center justify-between gap-2">
-              <div class="flex items-center gap-2 min-w-0">
+          <div class="flex-1 min-h-0 w-full h-full flex flex-col bg-slate-100 dark:bg-slate-950 overflow-hidden">
+            <!-- Thanh điều khiển gọn 1 hàng duy nhất để nhường tối đa diện tích cho Lý thuyết -->
+            <header class="shrink-0 px-3 sm:px-4 py-2 bg-gradient-to-r from-indigo-900 via-indigo-800 to-teal-800 text-white shadow-md flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-1.5 min-w-0">
                 <button type="button" id="btnBackToSgkToc"
-                  class="shrink-0 px-3 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-black active:scale-95 transition inline-flex items-center gap-1.5">
+                  class="shrink-0 px-2.5 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-black active:scale-95 transition inline-flex items-center gap-1">
                   <i class="fa-solid fa-list-ul"></i>
                   <span>Mục lục</span>
                 </button>
                 <select id="selSgkLessonSwitch" aria-label="Chọn bài học Hình 11"
-                  class="max-w-[240px] sm:max-w-xs px-2.5 py-1.5 rounded-xl bg-white/15 hover:bg-white/20 text-white text-xs sm:text-sm font-extrabold outline-none border border-white/20 truncate">
+                  class="max-w-[210px] sm:max-w-xs px-2.5 py-1.5 rounded-xl bg-white/15 hover:bg-white/20 text-white text-xs font-extrabold outline-none border border-white/20 truncate">
                   <optgroup label="Tập 1 • Chương IV: Quan hệ song song" class="text-slate-900">
                     ${["11-10","11-11","11-12","11-13","11-14"].map((id) => `
                       <option value="${id}" ${id === pack.lessonId ? "selected" : ""} class="text-slate-900">${escapeHtml(SGK_GEOM11_LESSONS[id].lessonTitle)}</option>
@@ -26957,26 +26978,26 @@
                 </select>
               </div>
 
-              <!-- Cụm chuyển 3 chế độ hiển thị: Full Lý thuyết | Chia đôi (LT + Hình 3D) | Full Hình vẽ -->
-              <div class="inline-flex items-center p-1 rounded-xl bg-black/30 border border-white/15 text-xs font-extrabold">
+              <!-- Cụm chuyển 3 chế độ bố cục -->
+              <div class="inline-flex items-center p-0.5 rounded-xl bg-black/30 border border-white/15 text-xs font-extrabold">
                 <button type="button" data-sgk-layout="full-theory"
-                  class="px-3 py-1 rounded-lg bg-amber-400 text-slate-950 font-black shadow-sm inline-flex items-center gap-1.5">
+                  class="px-2.5 py-1 rounded-lg bg-amber-400 text-slate-950 font-black shadow-sm inline-flex items-center gap-1">
                   <i class="fa-solid fa-book-open"></i>
                   <span>Full Lý thuyết</span>
                 </button>
                 <button type="button" data-sgk-layout="split"
-                  class="px-3 py-1 rounded-lg text-white/90 hover:bg-white/10 transition inline-flex items-center gap-1.5">
+                  class="px-2.5 py-1 rounded-lg text-white/90 hover:bg-white/10 transition inline-flex items-center gap-1">
                   <i class="fa-solid fa-table-columns"></i>
                   <span>Kèm Hình 3D</span>
                 </button>
                 <button type="button" data-sgk-layout="full-figure"
-                  class="px-3 py-1 rounded-lg text-white/90 hover:bg-white/10 transition inline-flex items-center gap-1.5">
+                  class="px-2.5 py-1 rounded-lg text-white/90 hover:bg-white/10 transition inline-flex items-center gap-1">
                   <i class="fa-solid fa-cube"></i>
                   <span>Full Hình 3D</span>
                 </button>
               </div>
 
-              <!-- Chế độ xem Từng phần / Toàn bài + Cỡ chữ + Full F11 + Đóng -->
+              <!-- Từng phần / Toàn bài + Cỡ chữ + Sang Bài tập + Full F11 + Đóng -->
               <div class="flex items-center gap-1.5 flex-wrap">
                 <div class="inline-flex items-center p-0.5 rounded-xl bg-white/15 text-xs font-extrabold">
                   <button type="button" data-sgk-fulltheory-mode="slide"
@@ -27002,174 +27023,171 @@
                   `).join("")}
                 </div>
 
+                <button type="button" data-sgk-tab="exercise"
+                  class="px-2.5 py-1.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-black active:scale-95 transition inline-flex items-center gap-1">
+                  <i class="fa-solid fa-compass-drafting"></i>
+                  <span>Bài tập (${pack.exercises.length})</span>
+                </button>
+
                 <button type="button" id="btnSgkFullscreen"
-                  class="px-3 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs transition active:scale-95 inline-flex items-center gap-1">
+                  class="px-2.5 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs transition active:scale-95 inline-flex items-center gap-1">
                   <i class="fa-solid ${isFs ? "fa-compress" : "fa-expand"}"></i>
-                  <span>${isFs ? "Thoát Full" : "Full"}</span>
+                  <span>${isFs ? "Thoát" : "Full"}</span>
                 </button>
 
                 <button type="button" id="btnCloseSgkModal"
-                  class="px-3 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-black text-xs transition active:scale-95 inline-flex items-center gap-1">
+                  class="px-2.5 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-black text-xs transition active:scale-95 inline-flex items-center gap-1">
                   <i class="fa-solid fa-xmark"></i>
                   <span>Đóng</span>
                 </button>
               </div>
             </header>
 
-            <!-- Vùng nội dung Full Màn Hình Lý Thuyết rộng thoáng -->
-            <div id="sgkFullTheoryScrollBody" class="flex-1 overflow-y-auto px-4 sm:px-8 py-5 sm:py-7">
-              <div class="max-w-6xl mx-auto space-y-6">
-                <!-- Tiêu đề bài học lớn -->
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b-2 border-indigo-200 dark:border-slate-800">
-                  <div>
-                    <div class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-indigo-600 dark:text-amber-400">
-                      ${escapeHtml(pack.chapterBadge || "Hình học 11")} • Tác giả: Thầy Vũ Tiến Lực
-                    </div>
-                    <h1 class="text-xl sm:text-3xl font-black text-slate-900 dark:text-white mt-0.5">
-                      ${escapeHtml(pack.lessonTitle)}
-                    </h1>
-                  </div>
-                  <button type="button" data-sgk-tab="exercise"
-                    class="self-start sm:self-auto shrink-0 px-4 py-2.5 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-black shadow-md active:scale-95 transition inline-flex items-center gap-2">
-                    <i class="fa-solid fa-compass-drafting"></i>
-                    <span>Sang Phần B: Bài tập (${pack.exercises.length} bài) →</span>
-                  </button>
-                </div>
-
-                ${!showAllSecs ? `
-                  <!-- CHẾ ĐỘ 1: SLIDE TRÌNH CHIẾU TỪNG PHẦN CHỮ ĐẠI -->
-                  <div class="flex flex-wrap items-center gap-2">
-                    ${pack.theorySections.map((tSec, idx) => `
-                      <button type="button" data-sgk-theory-idx="${idx}"
-                        class="px-4 py-2 rounded-2xl text-xs sm:text-sm font-black transition ${
-                          idx === theoryIdx
-                            ? "bg-indigo-600 text-white shadow-md ring-2 ring-indigo-300 dark:ring-amber-400"
-                            : "bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:bg-slate-50"
-                        }">
-                        Phần ${idx + 1}: ${escapeHtml(tSec.title)}
-                      </button>
-                    `).join("")}
-                  </div>
-
-                  <article class="rounded-3xl border-2 border-indigo-300 dark:border-indigo-800 bg-white dark:bg-slate-900 p-6 sm:p-9 shadow-lg space-y-6">
-                    <div class="flex flex-wrap items-start justify-between gap-3">
-                      <div class="space-y-2">
-                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300 text-xs sm:text-sm font-black uppercase tracking-wider">
-                          <i class="fa-solid fa-star"></i>
-                          <span>Phần ${theoryIdx + 1} / ${pack.theorySections.length} • Kiến thức trọng tâm</span>
+            <!-- VÙNG LÝ THUYẾT TRÀN LẤP ĐẦY 100% CHIỀU NGANG & CHIỀU DỌC MÀN HÌNH (KHÔNG CÒN LỀ TRỐNG 2 BÊN) -->
+            <div id="sgkFullTheoryScrollBody" class="flex-1 min-h-0 w-full overflow-y-auto p-2 sm:p-3 flex flex-col">
+              ${!showAllSecs ? `
+                <!-- CHẾ ĐỘ SLIDE TRÀN VIỀN 100% MÀN HÌNH -->
+                <article class="w-full flex-1 min-h-0 rounded-2xl border-2 border-indigo-300 dark:border-indigo-800 bg-white dark:bg-slate-900 px-4 sm:px-7 py-3.5 sm:py-5 shadow-lg flex flex-col justify-between gap-3.5">
+                  <!-- Đầu bảng: Tên bài + Chọn Phần + Tiêu đề cực lớn + Nút mở Hình 3D -->
+                  <div class="shrink-0 space-y-2.5">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                      <div class="flex flex-wrap items-center gap-1.5">
+                        <span class="px-3 py-1 rounded-xl bg-indigo-950 dark:bg-amber-400 text-amber-300 dark:text-slate-950 text-xs sm:text-sm font-black">
+                          ${escapeHtml(pack.lessonTitle)}
                         </span>
-                        <h2 class="${fullTitleCls} font-black text-slate-900 dark:text-white leading-tight">
-                          ${escapeHtml(theory.title)}
-                        </h2>
+                        ${pack.theorySections.map((tSec, idx) => `
+                          <button type="button" data-sgk-theory-idx="${idx}"
+                            class="px-3 py-1 rounded-xl text-xs sm:text-sm font-black transition ${
+                              idx === theoryIdx
+                                ? "bg-indigo-600 text-white shadow-sm ring-2 ring-indigo-300 dark:ring-amber-400"
+                                : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200"
+                            }">
+                            Phần ${idx + 1}: ${escapeHtml(tSec.title)}
+                          </button>
+                        `).join("")}
                       </div>
 
                       <button type="button" data-sgk-layout="split"
-                        class="shrink-0 px-4 py-2.5 rounded-2xl bg-indigo-50 hover:bg-indigo-100 dark:bg-indigo-950/70 dark:hover:bg-indigo-900 border border-indigo-300 dark:border-indigo-700 text-indigo-800 dark:text-amber-300 text-xs sm:text-sm font-black transition active:scale-95 inline-flex items-center gap-2">
+                        class="shrink-0 px-3.5 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 dark:bg-indigo-950 dark:hover:bg-indigo-900 border-2 border-indigo-300 dark:border-indigo-700 text-indigo-800 dark:text-amber-300 text-xs sm:text-sm font-black transition active:scale-95 inline-flex items-center gap-1.5">
                         <i class="fa-solid fa-cube"></i>
-                        <span>Mở Hình 3D minh hoạ phần này</span>
+                        <span>Xem kèm Hình 3D</span>
                       </button>
                     </div>
 
+                    <div class="flex flex-wrap items-baseline justify-between gap-2 border-b border-slate-200 dark:border-slate-800 pb-2">
+                      <h1 style="${titleStyle}" class="font-black text-slate-900 dark:text-white leading-tight">
+                        <span class="text-indigo-600 dark:text-amber-400 mr-2">Phần ${theoryIdx + 1}.</span>${escapeHtml(theory.title)}
+                      </h1>
+                      <span class="text-xs font-bold text-slate-500 dark:text-slate-400">Tác giả: Thầy Vũ Tiến Lực</span>
+                    </div>
+
                     ${theory.keyFormula ? `
-                      <div class="p-5 sm:p-6 rounded-2xl bg-gradient-to-r from-indigo-50 via-blue-50/70 to-amber-50/50 dark:from-indigo-950/60 dark:via-slate-800/80 dark:to-slate-800 border-l-8 border-indigo-600 dark:border-amber-400 overflow-x-auto">
-                        <div class="${fullFormulaCls} font-extrabold text-indigo-950 dark:text-amber-200 leading-relaxed">
+                      <div class="w-full px-4 sm:px-6 py-3 sm:py-4 rounded-2xl bg-gradient-to-r from-indigo-50 via-blue-50/80 to-amber-50/70 dark:from-indigo-950/70 dark:via-slate-800/90 dark:to-slate-800 border-l-8 border-indigo-600 dark:border-amber-400 overflow-x-auto">
+                        <div style="${formulaStyle}" class="font-extrabold text-indigo-950 dark:text-amber-200 leading-relaxed">
                           ${theory.keyFormula}
                         </div>
                       </div>
                     ` : ""}
+                  </div>
 
-                    <ul class="space-y-4 ${fullBulletCls} font-medium text-slate-800 dark:text-slate-100">
-                      ${(theory.bullets || []).map((b) => `
-                        <li class="flex items-start gap-3.5">
-                          <span class="mt-2.5 w-3 h-3 rounded-full bg-indigo-600 dark:bg-amber-400 shrink-0"></span>
-                          <span class="flex-1">${formatTheoryRichText(b)}</span>
-                        </li>
-                      `).join("")}
-                    </ul>
-                  </article>
+                  <!-- Thân bảng: Lưới các thẻ kiến thức tự động co giãn lấp đầy 100% không gian màn hình -->
+                  <div class="flex-1 min-h-0 grid ${useTwoColBullets ? "grid-cols-1 md:grid-cols-2" : "grid-cols-1"} auto-rows-fr gap-2.5 sm:gap-3.5">
+                    ${bullets.map((b, bIdx) => `
+                      <div class="rounded-2xl bg-slate-50/95 dark:bg-slate-800/75 border border-slate-200/90 dark:border-slate-700/80 px-4 sm:px-5 py-3 flex items-center gap-3.5 shadow-sm">
+                        <span class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-indigo-600 dark:bg-amber-400 text-white dark:text-slate-950 text-sm sm:text-base font-black flex items-center justify-center shrink-0 shadow-sm">
+                          ${bIdx + 1}
+                        </span>
+                        <div style="${bulletStyle}" class="flex-1 font-semibold text-slate-800 dark:text-slate-100 leading-snug">
+                          ${formatTheoryRichText(b)}
+                        </div>
+                      </div>
+                    `).join("")}
+                  </div>
 
-                  <!-- Thanh chuyển Slide trước / tiếp theo -->
-                  <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
-                    <button type="button" data-sgk-theory-idx="${Math.max(0, theoryIdx - 1)}" ${theoryIdx <= 0 ? "disabled" : ""}
-                      class="px-5 py-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 text-sm font-black disabled:opacity-35 active:scale-95 transition">
-                      ◀ Phần trước
-                    </button>
+                  <!-- Chân bảng tích hợp gọn ngay trong khung tràn màn hình -->
+                  <div class="shrink-0 pt-2 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex items-center gap-2">
+                      <button type="button" data-sgk-theory-idx="${Math.max(0, theoryIdx - 1)}" ${theoryIdx <= 0 ? "disabled" : ""}
+                        class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 text-slate-800 dark:text-slate-200 text-xs sm:text-sm font-black disabled:opacity-35 active:scale-95 transition">
+                        ◀ Phần trước
+                      </button>
+                      ${prevLessonIdF ? `
+                        <button type="button" data-sgk-goto-lesson="${prevLessonIdF}" data-sgk-goto-mode="theory" data-sgk-goto-idx="0"
+                          class="hidden sm:inline-flex px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold hover:bg-slate-100">
+                          ⏮ ${escapeHtml(SGK_GEOM11_LESSONS[prevLessonIdF].lessonNumber)}
+                        </button>
+                      ` : ""}
+                    </div>
+
+                    <div class="text-xs sm:text-sm font-extrabold text-slate-500 dark:text-slate-400">
+                      Mục ${theoryIdx + 1} / ${pack.theorySections.length}
+                    </div>
 
                     <div class="flex items-center gap-2">
+                      ${nextLessonIdF ? `
+                        <button type="button" data-sgk-goto-lesson="${nextLessonIdF}" data-sgk-goto-mode="theory" data-sgk-goto-idx="0"
+                          class="hidden sm:inline-flex px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold hover:bg-slate-100">
+                          ${escapeHtml(SGK_GEOM11_LESSONS[nextLessonIdF].lessonNumber)} ⏭
+                        </button>
+                      ` : ""}
                       ${theoryIdx < pack.theorySections.length - 1 ? `
                         <button type="button" data-sgk-theory-idx="${theoryIdx + 1}"
-                          class="px-6 py-3 rounded-2xl bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-black shadow-md active:scale-95 transition">
-                          Phần tiếp theo (${theoryIdx + 2}/${pack.theorySections.length}) ▶
+                          class="px-5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs sm:text-sm font-black shadow-sm active:scale-95 transition">
+                          Phần tiếp (${theoryIdx + 2}/${pack.theorySections.length}) ▶
                         </button>
                       ` : `
                         <button type="button" data-sgk-tab="exercise"
-                          class="px-6 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-black shadow-md active:scale-95 transition inline-flex items-center gap-2">
+                          class="px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-black shadow-sm active:scale-95 transition inline-flex items-center gap-1.5">
                           <i class="fa-solid fa-compass-drafting"></i>
-                          <span>Hoàn tất Lý thuyết • Vào Giải Bài Tập →</span>
+                          <span>Vào Phần B: Giải Bài Tập →</span>
                         </button>
                       `}
                     </div>
                   </div>
-                ` : `
-                  <!-- CHẾ ĐỘ 2: XEM TOÀN BỘ CÁC MỤC LÝ THUYẾT CỦA BÀI TRÊN 1 MÀN HÌNH LỚN -->
-                  <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
-                    ${pack.theorySections.map((tSec, idx) => `
-                      <article class="rounded-3xl border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-7 shadow-sm flex flex-col justify-between space-y-4">
-                        <div class="space-y-4">
-                          <div class="flex items-start justify-between gap-2">
-                            <div>
-                              <span class="inline-block px-2.5 py-0.5 rounded-full bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-amber-300 text-xs font-black uppercase">
-                                Phần ${idx + 1} / ${pack.theorySections.length}
-                              </span>
-                              <h2 class="text-lg sm:text-2xl font-black text-slate-900 dark:text-white mt-1 leading-snug">
-                                ${escapeHtml(tSec.title)}
-                              </h2>
-                            </div>
-                            <button type="button" data-sgk-open-sec-3d="${idx}"
-                              class="shrink-0 px-3 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-amber-300 border border-indigo-200 dark:border-indigo-800 text-xs font-extrabold transition active:scale-95 inline-flex items-center gap-1.5">
-                              <i class="fa-solid fa-cube"></i>
-                              <span>Hình 3D</span>
-                            </button>
+                </article>
+              ` : `
+                <!-- CHẾ ĐỘ XEM TOÀN BÀI TRÀN LẤP ĐẦY 100% MÀN HÌNH -->
+                <div class="w-full flex-1 grid grid-cols-1 ${allColsCls} auto-rows-fr gap-3">
+                  ${pack.theorySections.map((tSec, idx) => `
+                    <article class="rounded-2xl border-2 border-indigo-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 sm:p-5 shadow-sm flex flex-col justify-between gap-3">
+                      <div class="space-y-3">
+                        <div class="flex items-start justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-2">
+                          <div>
+                            <span class="inline-block px-2.5 py-0.5 rounded-full bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-amber-300 text-xs font-black uppercase">
+                              Phần ${idx + 1} / ${pack.theorySections.length}
+                            </span>
+                            <h2 class="text-lg sm:text-xl xl:text-2xl font-black text-slate-900 dark:text-white mt-1 leading-snug">
+                              ${escapeHtml(tSec.title)}
+                            </h2>
                           </div>
-
-                          ${tSec.keyFormula ? `
-                            <div class="p-3.5 sm:p-4 rounded-2xl bg-indigo-50/80 dark:bg-slate-800/90 border-l-4 border-indigo-600 dark:border-amber-400 overflow-x-auto">
-                              <div class="text-base sm:text-lg font-extrabold text-indigo-950 dark:text-amber-200 leading-relaxed">
-                                ${tSec.keyFormula}
-                              </div>
-                            </div>
-                          ` : ""}
-
-                          <ul class="space-y-2.5 ${fullBulletCls} font-medium text-slate-800 dark:text-slate-100">
-                            ${(tSec.bullets || []).map((b) => `
-                              <li class="flex items-start gap-2.5">
-                                <span class="mt-2.5 w-2.5 h-2.5 rounded-full bg-indigo-600 dark:bg-amber-400 shrink-0"></span>
-                                <span class="flex-1">${formatTheoryRichText(b)}</span>
-                              </li>
-                            `).join("")}
-                          </ul>
+                          <button type="button" data-sgk-open-sec-3d="${idx}"
+                            class="shrink-0 px-3 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-amber-300 border border-indigo-200 dark:border-indigo-800 text-xs font-extrabold transition active:scale-95 inline-flex items-center gap-1">
+                            <i class="fa-solid fa-cube"></i>
+                            <span>Hình 3D</span>
+                          </button>
                         </div>
-                      </article>
-                    `).join("")}
-                  </div>
-                `}
 
-                <!-- Điều hướng Bài trước / Bài sau ở cuối trang Full Lý thuyết -->
-                <div class="pt-4 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between gap-2 text-xs sm:text-sm font-extrabold">
-                  ${prevLessonIdF ? `
-                    <button type="button" data-sgk-goto-lesson="${prevLessonIdF}" data-sgk-goto-mode="theory" data-sgk-goto-idx="0"
-                      class="px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-50">
-                      ◀ ${escapeHtml(SGK_GEOM11_LESSONS[prevLessonIdF].lessonTitle)}
-                    </button>
-                  ` : `<span></span>`}
-                  ${nextLessonIdF ? `
-                    <button type="button" data-sgk-goto-lesson="${nextLessonIdF}" data-sgk-goto-mode="theory" data-sgk-goto-idx="0"
-                      class="px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-50">
-                      ${escapeHtml(SGK_GEOM11_LESSONS[nextLessonIdF].lessonTitle)} ▶
-                    </button>
-                  ` : `<span></span>`}
+                        ${tSec.keyFormula ? `
+                          <div class="p-3 sm:p-3.5 rounded-xl bg-indigo-50/80 dark:bg-slate-800/90 border-l-4 border-indigo-600 dark:border-amber-400 overflow-x-auto">
+                            <div class="text-sm sm:text-base xl:text-lg font-extrabold text-indigo-950 dark:text-amber-200 leading-relaxed">
+                              ${tSec.keyFormula}
+                            </div>
+                          </div>
+                        ` : ""}
+
+                        <ul class="space-y-2 text-sm sm:text-base xl:text-[17.5px] font-medium text-slate-800 dark:text-slate-100 leading-snug">
+                          ${(tSec.bullets || []).map((b, bi) => `
+                            <li class="flex items-start gap-2.5">
+                              <span class="mt-0.5 w-6 h-6 rounded-lg bg-indigo-600/15 dark:bg-amber-400/20 text-indigo-700 dark:text-amber-300 text-xs font-black flex items-center justify-center shrink-0">${bi + 1}</span>
+                              <span class="flex-1">${formatTheoryRichText(b)}</span>
+                            </li>
+                          `).join("")}
+                        </ul>
+                      </div>
+                    </article>
+                  `).join("")}
                 </div>
-              </div>
+              `}
             </div>
           </div>
         `;
@@ -38901,7 +38919,7 @@
       } else {
         state.uiFullscreen = false;
         document.querySelectorAll("dialog.projector-stage-modal").forEach((d) => {
-          if (d.id !== "interactiveLabModal") d.classList.remove("projector-stage-modal");
+          if (d.id !== "interactiveLabModal" && d.id !== "sgkExerciseModal") d.classList.remove("projector-stage-modal");
         });
         await exitDocumentNativeFullscreen();
         syncBottomNavAndHeaders();

@@ -13,7 +13,7 @@
         "id": "t1",
         "badge": "Phần 1",
         "title": "Các tính chất thừa nhận & Giao tuyến hai mặt phẳng",
-        "keyFormula": "$A, B \\in d,\\; A, B \\in (P) \\Rightarrow d \\subset (P) \\quad|\\quad M \\in (P) \\cap (Q) \\Rightarrow (P) \\cap (Q) = \\Delta$",
+        "keyFormula": "$A, B \\in d\\; (A \\neq B),\\; A, B \\in (P) \\Rightarrow d \\subset (P) \\quad|\\quad M \\in (P) \\cap (Q),\\; (P) \\neq (Q) \\Rightarrow (P) \\cap (Q) = \\Delta\\; (M \\in \\Delta)$",
         "bullets": [
           "Có một và chỉ một **đường thẳng** đi qua hai điểm phân biệt cho trước.",
           "Có một và chỉ một **mặt phẳng** đi qua ba điểm không thẳng hàng cho trước.",
