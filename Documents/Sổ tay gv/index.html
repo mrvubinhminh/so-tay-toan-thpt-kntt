@@ -26345,13 +26345,35 @@
     const AUTO_POINT_NAMES = ["I", "K", "H", "E", "F", "O", "J", "L", "R", "T", "U", "V"];
 
     const geomDrawState = {
-      tool: "rotate",       // "rotate" | "solid" | "dashed" | "infline" | "ray" | "point" | "pen"
+      tool: "rotate",       // "rotate" | "pan" | "solid" | "dashed" | "infline" | "ray" | "point" | "pen"
       color: "#ef4444",
       strokesByScene: {},   // key -> Array of 3D strokes/points
+      labelOffsetsByScene: {}, // sceneKey -> { [labelKey]: { dx, dy } }
+      renderedLabelBoxes: [],  // [{ labelKey, x1, y1, x2, y2, ox, oy, vx, vy }]
+      hoveredLabelKey: null,
       activeDraft: null,
       hoverSnap: null,
       last3DProj: null
     };
+
+    function getSceneLabelOffsets(sceneKey) {
+      if (!geomDrawState.labelOffsetsByScene[sceneKey]) {
+        geomDrawState.labelOffsetsByScene[sceneKey] = {};
+      }
+      return geomDrawState.labelOffsetsByScene[sceneKey];
+    }
+
+    function findHitSgkLabelBox(px, py) {
+      const boxes = geomDrawState.renderedLabelBoxes || [];
+      const pad = 6;
+      for (let i = boxes.length - 1; i >= 0; i--) {
+        const b = boxes[i];
+        if (px >= b.x1 - pad && px <= b.x2 + pad && py >= b.y1 - pad && py <= b.y2 + pad) {
+          return b;
+        }
+      }
+      return null;
+    }
 
     const sgkSolverState = {
       viewMode: "toc",        // "toc" (Mục lục hệ thống) | "theory" (A. Kiến thức trọng tâm) | "exercise" (B. Bài tập)
@@ -26446,7 +26468,8 @@
       const list = getCurrentSceneStrokes(sceneKey);
       const allItems = geomDrawState.activeDraft ? [...list, geomDrawState.activeDraft] : list;
 
-      allItems.forEach((item) => {
+      const customOffsets = getSceneLabelOffsets(sceneKey);
+      allItems.forEach((item, itemIdx) => {
         ctx.save();
         ctx.strokeStyle = item.color || "#ef4444";
         ctx.fillStyle = item.color || "#ef4444";
@@ -26500,17 +26523,58 @@
           }
         } else if (item.type === "point") {
           const sp = p3(item.p1);
+          const colPt = item.color || "#ef4444";
           ctx.beginPath();
-          ctx.arc(sp.sx, sp.sy, 5.2 * strokeMult, 0, Math.PI * 2);
+          ctx.arc(sp.sx, sp.sy, 6.5 * strokeMult, 0, Math.PI * 2);
           ctx.fill();
           if (item.name) {
-            const fPx = Math.round(15 * strokeMult);
-            ctx.font = `900 ${fPx}px system-ui, sans-serif`;
+            const lblKey = "__customPt_" + itemIdx;
+            const fPx = Math.round(30 * strokeMult); // Gấp 2 lần cỡ chữ tên điểm hiện tại!
+            ctx.font = `900 ${fPx}px system-ui, -apple-system, sans-serif`;
             const tw = ctx.measureText(item.name).width;
-            ctx.fillStyle = isLight ? "rgba(255,255,255,0.92)" : "rgba(15,23,42,0.90)";
-            ctx.fillRect(sp.sx + 7, sp.sy - fPx - 4, tw + 8, fPx + 4);
-            ctx.fillStyle = item.color || "#ef4444";
-            ctx.fillText(item.name, sp.sx + 11, sp.sy - 5);
+            const padX = 8.5 * strokeMult;
+            const bh = fPx * 1.16;
+            const savedOff = customOffsets[lblKey];
+            const ox = savedOff ? savedOff.dx : (26 * strokeMult);
+            const oy = savedOff ? savedOff.dy : (-24 * strokeMult);
+            const lx = sp.sx + ox;
+            const ly = sp.sy + oy;
+
+            if (Math.hypot(ox, oy) > 46 * strokeMult) {
+              ctx.save();
+              ctx.setLineDash([4, 4]);
+              ctx.strokeStyle = colPt;
+              ctx.globalAlpha = 0.65;
+              ctx.lineWidth = 1.7 * strokeMult;
+              ctx.beginPath();
+              ctx.moveTo(sp.sx, sp.sy);
+              ctx.lineTo(lx, ly);
+              ctx.stroke();
+              ctx.restore();
+            }
+
+            const bx = lx - tw * 0.5 - padX;
+            const by = ly - bh * 0.5;
+            const bw = tw + padX * 2;
+            const isHov = geomDrawState.hoveredLabelKey === lblKey;
+            ctx.fillStyle = isLight ? "rgba(255,255,255,0.95)" : "rgba(15,23,42,0.92)";
+            ctx.strokeStyle = isHov ? "#f59e0b" : colPt;
+            ctx.lineWidth = isHov ? 3.2 : 2.0;
+            ctx.beginPath();
+            if (ctx.roundRect) ctx.roundRect(bx, by, bw, bh, 10);
+            else ctx.rect(bx, by, bw, bh);
+            ctx.fill();
+            ctx.stroke();
+
+            ctx.fillStyle = colPt;
+            ctx.textBaseline = "middle";
+            ctx.fillText(item.name, lx - tw * 0.5, ly + 1);
+
+            geomDrawState.renderedLabelBoxes.push({
+              labelKey: lblKey,
+              x1: bx, y1: by, x2: bx + bw, y2: by + bh,
+              ox, oy, vx: sp.sx, vy: sp.sy
+            });
           }
         } else if (item.type === "pen" && Array.isArray(item.pts) && item.pts.length > 1) {
           ctx.lineWidth = 2.8 * strokeMult;
@@ -27771,6 +27835,9 @@
 
       const snapVertices = [];
       const snapEdges = [];
+      geomDrawState.renderedLabelBoxes = [];
+      const activeSceneKeyForLabels = getSgkSceneDrawKey();
+      const sceneLabelOffsets = getSceneLabelOffsets(activeSceneKeyForLabels);
 
       const p3 = (pt) => ({
         sx: cx + vecDot3(pt, rHat) * scale,
@@ -28058,8 +28125,9 @@
         mcx /= Math.max(1, entries.length);
         mcy /= Math.max(1, entries.length);
 
+        const ptFontPx = Math.round(fontPx * 2.0); // Gấp 2 kích thước tên điểm hiện tại!
         ctx.save();
-        ctx.font = `900 ${fontPx}px system-ui, -apple-system, sans-serif`;
+        ctx.font = `900 ${ptFontPx}px system-ui, -apple-system, sans-serif`;
         entries.forEach(([lbl, pt]) => {
           const vTag = tagByVertex[lbl] || null;
           const a = gtAlpha(vTag);
@@ -28070,31 +28138,60 @@
           ctx.globalAlpha = a;
           ctx.fillStyle = col;
           ctx.beginPath();
-          ctx.arc(sp.sx, sp.sy, (spot ? 6.2 : 4.5) * strokeMult, 0, Math.PI * 2);
+          ctx.arc(sp.sx, sp.sy, (spot ? 7.6 : 5.6) * strokeMult, 0, Math.PI * 2);
           ctx.fill();
 
           let dx = sp.sx - mcx, dy = sp.sy - mcy;
           const dl = Math.hypot(dx, dy) || 1;
           dx /= dl; dy /= dl;
           if (pt[2] > 1.25) { dy = -0.92; dx *= 0.35; }
-          const dist = 20 * strokeMult;
-          const lx = sp.sx + dx * dist, ly = sp.sy + dy * dist;
-          const tw = ctx.measureText(lbl).width;
-          const pad = 5 * strokeMult;
-          const bh = fontPx * 1.22;
+          const dist = 34 * strokeMult;
 
-          ctx.fillStyle = isLight ? "rgba(255,255,255,0.93)" : "rgba(15,23,42,0.90)";
-          ctx.strokeStyle = spot ? col : (isLight ? "#cbd5e1" : "rgba(148,163,184,0.45)");
-          ctx.lineWidth = spot ? 2.2 : 1.1;
+          const savedOff = sceneLabelOffsets[lbl];
+          const ox = savedOff ? savedOff.dx : (dx * dist);
+          const oy = savedOff ? savedOff.dy : (dy * dist);
+          const lx = sp.sx + ox;
+          const ly = sp.sy + oy;
+
+          if (Math.hypot(ox, oy) > 48 * strokeMult) {
+            ctx.save();
+            ctx.setLineDash([4, 4]);
+            ctx.strokeStyle = col;
+            ctx.globalAlpha = a * 0.65;
+            ctx.lineWidth = 1.7 * strokeMult;
+            ctx.beginPath();
+            ctx.moveTo(sp.sx, sp.sy);
+            ctx.lineTo(lx, ly);
+            ctx.stroke();
+            ctx.restore();
+          }
+
+          const tw = ctx.measureText(lbl).width;
+          const pad = 8.5 * strokeMult;
+          const bh = ptFontPx * 1.16;
+          const bx = lx - tw * 0.5 - pad;
+          const by = ly - bh * 0.5;
+          const bw = tw + pad * 2;
+          const isHov = geomDrawState.hoveredLabelKey === lbl;
+
+          ctx.fillStyle = isLight ? "rgba(255,255,255,0.95)" : "rgba(15,23,42,0.92)";
+          ctx.strokeStyle = isHov ? "#f59e0b" : (spot ? col : (isLight ? "#cbd5e1" : "rgba(148,163,184,0.5)"));
+          ctx.lineWidth = isHov ? 3.2 : (spot ? 2.6 : 1.4);
           ctx.beginPath();
-          if (ctx.roundRect) ctx.roundRect(lx - tw * 0.5 - pad, ly - bh * 0.5, tw + pad * 2, bh, 6);
-          else ctx.rect(lx - tw * 0.5 - pad, ly - bh * 0.5, tw + pad * 2, bh);
+          if (ctx.roundRect) ctx.roundRect(bx, by, bw, bh, 10);
+          else ctx.rect(bx, by, bw, bh);
           ctx.fill();
           ctx.stroke();
 
           ctx.fillStyle = col;
           ctx.textBaseline = "middle";
-          ctx.fillText(lbl, lx - tw * 0.5, ly + 0.5);
+          ctx.fillText(lbl, lx - tw * 0.5, ly + 1);
+
+          geomDrawState.renderedLabelBoxes.push({
+            labelKey: lbl,
+            x1: bx, y1: by, x2: bx + bw, y2: by + bh,
+            ox, oy, vx: sp.sx, vy: sp.sy
+          });
         });
         ctx.restore();
       };
@@ -28592,6 +28689,8 @@
         panX: 0,
         panY: 0,
         spaceDragMode: "rotate", // "rotate" | "pan"
+        labelOffsets: {},        // modelId:label -> { dx, dy }
+        hoveredLabel: null,
         autoRotate3d: false,
         showShadedFaces: true,
         projTheme: "neon", // "neon" | "daylight" | "chalk"
@@ -29305,7 +29404,9 @@
         return { faceRecords, edgeVis };
       };
 
-      // High-clarity Vertex Badges (never obscured by crossing lines!)
+      // High-clarity 2x Vertex Badges + Draggable Repositioning!
+      if (!ls.labelOffsets) ls.labelOffsets = {};
+      canvas._renderedSpace11Labels = [];
       const drawVertexLabels = (vertsMap, highlightKeys = [], customColors = {}) => {
         let cx2 = 0, cy2 = 0, cnt = 0;
         const entries = Object.entries(vertsMap);
@@ -29317,48 +29418,73 @@
         cy2 /= Math.max(1, cnt);
 
         const hlSet = new Set(highlightKeys);
+        const ptFontPx = Math.round(fontPx * 2.0); // Gấp 2 kích thước tên điểm hiện tại!
         ctx.save();
-        ctx.font = `900 ${fontPx}px system-ui, -apple-system, sans-serif`;
+        ctx.font = `900 ${ptFontPx}px system-ui, -apple-system, sans-serif`;
         entries.forEach(([label, pt]) => {
           const sp = p3(pt);
           const isHl = hlSet.has(label);
           const dotCol = customColors[label] || (isHl ? pal.lblHighlight : pal.edgeVis);
 
-          // Vertex dot
           ctx.fillStyle = dotCol;
           ctx.beginPath();
-          ctx.arc(sp.sx, sp.sy, (isHl ? 5.2 : 4.0) * strokeMult, 0, Math.PI * 2);
+          ctx.arc(sp.sx, sp.sy, (isHl ? 6.8 : 5.2) * strokeMult, 0, Math.PI * 2);
           ctx.fill();
 
-          // Push label radially outward from figure screen center so it never sits on vertices!
           let dx = sp.sx - cx2;
           let dy = sp.sy - cy2;
           const dLen = Math.hypot(dx, dy) || 1;
           dx /= dLen; dy /= dLen;
           if (pt[2] > 1.3) { dy = -0.92; dx *= 0.35; }
 
-          const dist = (isProjector ? 21 : 16) * strokeMult;
-          const lx = sp.sx + dx * dist;
-          const ly = sp.sy + dy * dist;
+          const dist = (isProjector ? 34 : 26) * strokeMult;
+          const offKey = (ls.space11Model || "m11") + ":" + label;
+          const savedOff = ls.labelOffsets[offKey];
+          const ox = savedOff ? savedOff.dx : (dx * dist);
+          const oy = savedOff ? savedOff.dy : (dy * dist);
+          const lx = sp.sx + ox;
+          const ly = sp.sy + oy;
+
+          if (Math.hypot(ox, oy) > 48 * strokeMult) {
+            ctx.save();
+            ctx.setLineDash([4, 4]);
+            ctx.strokeStyle = dotCol;
+            ctx.globalAlpha = 0.65;
+            ctx.lineWidth = 1.6 * strokeMult;
+            ctx.beginPath();
+            ctx.moveTo(sp.sx, sp.sy);
+            ctx.lineTo(lx, ly);
+            ctx.stroke();
+            ctx.restore();
+          }
+
           const tw = ctx.measureText(label).width;
-          const padX = 5 * strokeMult;
-          const boxH = fontPx * 1.24;
+          const padX = 8 * strokeMult;
+          const boxH = ptFontPx * 1.16;
+          const bx = lx - tw * 0.5 - padX;
+          const by = ly - boxH * 0.5;
+          const bw = tw + padX * 2;
+          const isHov = ls.hoveredLabel === offKey;
 
           ctx.fillStyle = pal.lblBg;
-          ctx.strokeStyle = isHl ? dotCol : pal.lblBorder;
-          ctx.lineWidth = isHl ? 1.6 : 1;
+          ctx.strokeStyle = isHov ? "#f59e0b" : (isHl ? dotCol : pal.lblBorder);
+          ctx.lineWidth = isHov ? 3.0 : (isHl ? 2.2 : 1.3);
           ctx.beginPath();
           if (ctx.roundRect) {
-            ctx.roundRect(lx - tw * 0.5 - padX, ly - boxH * 0.5, tw + padX * 2, boxH, 6);
+            ctx.roundRect(bx, by, bw, boxH, 10);
           } else {
-            ctx.rect(lx - tw * 0.5 - padX, ly - boxH * 0.5, tw + padX * 2, boxH);
+            ctx.rect(bx, by, bw, boxH);
           }
           ctx.fill();
           ctx.stroke();
 
           ctx.fillStyle = customColors[label] || (isHl ? pal.lblHighlight : pal.lblText);
           ctx.textBaseline = "middle";
-          ctx.fillText(label, lx - tw * 0.5, ly + 0.5);
+          ctx.fillText(label, lx - tw * 0.5, ly + 1);
+
+          canvas._renderedSpace11Labels.push({
+            offKey, x1: bx, y1: by, x2: bx + bw, y2: by + boxH, ox, oy
+          });
         });
         ctx.restore();
       };
@@ -42276,6 +42402,7 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
       let sgkDragActive = false;
       let sgkPanActive = false;
       let sgkDrawingActive = false;
+      let sgkLabelDrag = null; // { sceneKey, labelKey, startX, startY, origOx, origOy }
       let sgkLastX = 0, sgkLastY = 0;
       const sgkActivePointers = new Map();
       let sgkPrevPinchDist = 0;
@@ -42305,12 +42432,33 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
             sgkDragActive = false;
             sgkPanActive = false;
             sgkDrawingActive = false;
+            sgkLabelDrag = null;
             geomDrawState.activeDraft = null;
             const pts = Array.from(sgkActivePointers.values());
             sgkPrevMidX = (pts[0].x + pts[1].x) * 0.5;
             sgkPrevMidY = (pts[0].y + pts[1].y) * 0.5;
             sgkPrevPinchDist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y) || 1;
             return;
+          }
+
+          // Ưu tiên kiểm tra chạm/click vào nhãn tên điểm để kéo tên điểm sang vị trí rõ nhất!
+          if ((geomDrawState.tool === "rotate" || geomDrawState.tool === "pan" || e.altKey) && e.button === 0 && !e.shiftKey) {
+            const rel = getCanvasRelCoords(canvas, e);
+            const hitBox = findHitSgkLabelBox(rel.x, rel.y);
+            if (hitBox) {
+              sgkLabelDrag = {
+                sceneKey: getSgkSceneDrawKey(),
+                labelKey: hitBox.labelKey,
+                startX: rel.x,
+                startY: rel.y,
+                origOx: hitBox.ox,
+                origOy: hitBox.oy
+              };
+              geomDrawState.hoveredLabelKey = hitBox.labelKey;
+              canvas.style.cursor = "grabbing";
+              drawSgkExercise3DCanvas();
+              return;
+            }
           }
 
           // Pan mode: "pan" tool OR Shift+Drag OR Right-click (button 2) OR Middle-click (button 1)
@@ -42391,6 +42539,17 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           return;
         }
 
+        if (sgkLabelDrag && canvas) {
+          const rel = getCanvasRelCoords(canvas, e);
+          const offsets = getSceneLabelOffsets(sgkLabelDrag.sceneKey);
+          offsets[sgkLabelDrag.labelKey] = {
+            dx: sgkLabelDrag.origOx + (rel.x - sgkLabelDrag.startX),
+            dy: sgkLabelDrag.origOy + (rel.y - sgkLabelDrag.startY)
+          };
+          drawSgkExercise3DCanvas();
+          return;
+        }
+
         if (sgkPanActive) {
           const dx = e.clientX - sgkLastX;
           const dy = e.clientY - sgkLastY;
@@ -42418,6 +42577,17 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           return;
         }
 
+        if (canvas && e.target === canvas && (geomDrawState.tool === "rotate" || geomDrawState.tool === "pan") && !sgkDragActive && !sgkPanActive && !sgkLabelDrag) {
+          const { x, y } = getCanvasRelCoords(canvas, e);
+          const hitBox = findHitSgkLabelBox(x, y);
+          const nextHover = hitBox ? hitBox.labelKey : null;
+          if (nextHover !== geomDrawState.hoveredLabelKey) {
+            geomDrawState.hoveredLabelKey = nextHover;
+            canvas.style.cursor = nextHover ? "move" : "";
+            drawSgkExercise3DCanvas();
+          }
+        }
+
         if (canvas && e.target === canvas && geomDrawState.tool !== "rotate" && geomDrawState.tool !== "pan") {
           const { x, y } = getCanvasRelCoords(canvas, e);
           const snap = resolvePointer3DSnap(x, y);
@@ -42442,6 +42612,11 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
       const finishSgkPointer = (e) => {
         if (e && e.pointerId !== undefined) sgkActivePointers.delete(e.pointerId);
         if (sgkActivePointers.size < 2) sgkPrevPinchDist = 0;
+        if (sgkLabelDrag) {
+          sgkLabelDrag = null;
+          const c = document.getElementById("sgkExercise3DCanvas");
+          if (c) c.style.cursor = "";
+        }
         sgkDragActive = false;
         sgkPanActive = false;
         if (sgkDrawingActive && geomDrawState.activeDraft) {
@@ -42461,6 +42636,19 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
       };
       document.addEventListener("pointerup", finishSgkPointer);
       document.addEventListener("pointercancel", finishSgkPointer);
+
+      // Nhấp đúp vào tên điểm để đặt lại vị trí tự động của tên điểm đó
+      document.addEventListener("dblclick", (e) => {
+        if (e.target && e.target.id === "sgkExercise3DCanvas") {
+          const rel = getCanvasRelCoords(e.target, e);
+          const hitBox = findHitSgkLabelBox(rel.x, rel.y);
+          if (hitBox) {
+            const offsets = getSceneLabelOffsets(getSgkSceneDrawKey());
+            delete offsets[hitBox.labelKey];
+            drawSgkExercise3DCanvas();
+          }
+        }
+      });
 
       document.addEventListener("wheel", (e) => {
         if (e.target && e.target.id === "sgkExercise3DCanvas") {
@@ -42769,6 +42957,7 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           sgkSolverState.zoom = 1.08;
           sgkSolverState.panX = 0;
           sgkSolverState.panY = 0;
+          geomDrawState.labelOffsetsByScene[getSgkSceneDrawKey()] = {};
           renderSgkExerciseModalUI();
           requestAnimationFrame(() => drawSgkExercise3DCanvas());
           return;
@@ -42908,25 +43097,50 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
       // 3D Pointer Rotate + Pan (Up/Down/Left/Right) + 2-Finger Touch Pan/Pinch on Math Lab Canvas
       let dragCanvasActive = false;
       let dragCanvasPan = false;
+      let labLabelDrag = null; // { canvas, offKey, startX, startY, origOx, origOy }
       let lastDragX = 0;
       let lastDragY = 0;
       const labActivePointers = new Map();
       let labPrevPinchDist = 0;
       let labPrevMidX = 0, labPrevMidY = 0;
 
+      const findHitLabLabel = (canvas, px, py) => {
+        const list = canvas._renderedSpace11Labels || [];
+        const pad = 6;
+        for (let i = list.length - 1; i >= 0; i--) {
+          const b = list[i];
+          if (px >= b.x1 - pad && px <= b.x2 + pad && py >= b.y1 - pad && py <= b.y2 + pad) return b;
+        }
+        return null;
+      };
+
       document.addEventListener("pointerdown", (e) => {
         if (e.target.matches && e.target.matches('canvas[data-math-lab-canvas="1"]')) {
-          if (e.target.setPointerCapture) {
-            try { e.target.setPointerCapture(e.pointerId); } catch (err) {}
+          const canvas = e.target;
+          if (canvas.setPointerCapture) {
+            try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
           }
           labActivePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
           if (labActivePointers.size === 2) {
             dragCanvasActive = false;
+            labLabelDrag = null;
             const pts = Array.from(labActivePointers.values());
             labPrevMidX = (pts[0].x + pts[1].x) * 0.5;
             labPrevMidY = (pts[0].y + pts[1].y) * 0.5;
             labPrevPinchDist = Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y) || 1;
             return;
+          }
+          if (e.button === 0 && !e.shiftKey && state.mathLab.activeLab === "lab_space3d") {
+            const r = canvas.getBoundingClientRect();
+            const rx = e.clientX - r.left, ry = e.clientY - r.top;
+            const hit = findHitLabLabel(canvas, rx, ry);
+            if (hit) {
+              labLabelDrag = { canvas, offKey: hit.offKey, startX: rx, startY: ry, origOx: hit.ox, origOy: hit.oy };
+              state.mathLab.hoveredLabel = hit.offKey;
+              canvas.style.cursor = "grabbing";
+              drawAllVisibleMathLabCanvases();
+              return;
+            }
           }
           dragCanvasActive = true;
           dragCanvasPan = (state.mathLab.spaceDragMode === "pan" || e.shiftKey || e.button === 1 || e.button === 2);
@@ -42952,6 +43166,27 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           drawAllVisibleMathLabCanvases();
           return;
         }
+        if (labLabelDrag) {
+          const r = labLabelDrag.canvas.getBoundingClientRect();
+          const rx = e.clientX - r.left, ry = e.clientY - r.top;
+          if (!state.mathLab.labelOffsets) state.mathLab.labelOffsets = {};
+          state.mathLab.labelOffsets[labLabelDrag.offKey] = {
+            dx: labLabelDrag.origOx + (rx - labLabelDrag.startX),
+            dy: labLabelDrag.origOy + (ry - labLabelDrag.startY)
+          };
+          drawAllVisibleMathLabCanvases();
+          return;
+        }
+        if (e.target && e.target.matches && e.target.matches('canvas[data-math-lab-canvas="1"]') && !dragCanvasActive && state.mathLab.activeLab === "lab_space3d") {
+          const r = e.target.getBoundingClientRect();
+          const hit = findHitLabLabel(e.target, e.clientX - r.left, e.clientY - r.top);
+          const nextH = hit ? hit.offKey : null;
+          if (nextH !== state.mathLab.hoveredLabel) {
+            state.mathLab.hoveredLabel = nextH;
+            e.target.style.cursor = nextH ? "move" : "";
+            drawAllVisibleMathLabCanvases();
+          }
+        }
         if (!dragCanvasActive) return;
         const dx = e.clientX - lastDragX;
         const dy = e.clientY - lastDragY;
@@ -42971,6 +43206,10 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
       const finishLabPointer = (e) => {
         if (e && e.pointerId !== undefined) labActivePointers.delete(e.pointerId);
         if (labActivePointers.size < 2) labPrevPinchDist = 0;
+        if (labLabelDrag) {
+          labLabelDrag.canvas.style.cursor = "";
+          labLabelDrag = null;
+        }
         dragCanvasActive = false;
         dragCanvasPan = false;
       };
@@ -43061,6 +43300,7 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           const m = getSpace11ModelMeta(state.mathLab.space11Model);
           state.mathLab.panX = 0;
           state.mathLab.panY = 0;
+          state.mathLab.labelOffsets = {};
           if (mode === "sgk") {
             state.mathLab.yaw = m.defaultYaw;
             state.mathLab.pitch = m.defaultPitch;
