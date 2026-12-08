@@ -60754,6 +60754,9 @@
         .replace(/\\Rightarrow/g, "⇒")
         .replace(/\\Leftrightarrow/g, "⇔")
         .replace(/\\rightarrow|\\to/g, "→")
+        .replace(/\\times|\\cdot/g, "×")
+        .replace(/\\dots/g, "...")
+        .replace(/\\text\{([^{}]+)\}/g, "$1")
         .replace(/\\mathbb\{R\}/g, "ℝ")
         .replace(/[{}]/g, "");
     }
@@ -70234,6 +70237,450 @@
     }
 
 
+    const BOOK_COVER_PALETTES = {
+      navy: {
+        id: "navy",
+        label: "Xanh Navy Hàn Lâm",
+        primary: "#1e3a8a",
+        border: "#1e3a8a",
+        tint: "#eff6ff",
+        accentBg: "#fef3c7",
+        accentBorder: "#b45309",
+        accentText: "#78350f"
+      },
+      crimson: {
+        id: "crimson",
+        label: "Đỏ Đô Trang Trọng",
+        primary: "#881337",
+        border: "#9f1239",
+        tint: "#fff1f2",
+        accentBg: "#fef3c7",
+        accentBorder: "#b45309",
+        accentText: "#78350f"
+      },
+      emerald: {
+        id: "emerald",
+        label: "Xanh Ngọc Sư Phạm",
+        primary: "#065f46",
+        border: "#047857",
+        tint: "#ecfdf5",
+        accentBg: "#fef3c7",
+        accentBorder: "#b45309",
+        accentText: "#78350f"
+      }
+    };
+
+    function getBookSubjectCatalogMeta(bCfg) {
+      const subj = bCfg.subject || "toan-10";
+      const sem = bCfg.semester || "HK1";
+      const semTitle =
+        sem === "HK1"
+          ? "QUYỂN I — HỌC KỲ I"
+          : sem === "HK2"
+            ? "QUYỂN II — HỌC KỲ II"
+            : "TRỌN BỘ CẢ NĂM HỌC (HỌC KỲ I & HỌC KỲ II)";
+      const semSlug = sem === "HK1" ? "Quyen-1-Hoc-Ky-1" : sem === "HK2" ? "Quyen-2-Hoc-Ky-2" : "Tron-Bo-Ca-Nam";
+
+      if (subj === "hdtn-10-gvbm") {
+        const list = HDTN10_GVBM_LESSONS.filter((x) =>
+          sem === "HK1" ? x.semester === "HK1" : sem === "HK2" ? x.semester === "HK2" : true
+        );
+        const semSub =
+          sem === "HK1"
+            ? `Học kỳ I • Gồm ${list.length} tiết dạy của Giáo viên Bộ môn (Tiết PPCT 3 → 54: Chủ đề 2, 4, 5, KT Cuối HKI & Chủ đề 8)`
+            : sem === "HK2"
+              ? `Học kỳ II • Gồm ${list.length} tiết dạy của Giáo viên Bộ môn (Tiết PPCT 57 → 105: Chủ đề 8, 9, 10, KT Cuối HKII & Chủ đề 11)`
+              : `Cả năm học • Trọn bộ ${list.length} tiết dạy của Giáo viên Bộ môn (7 Chủ đề GVBM & 02 tiết Kiểm tra cuối kì)`;
+        return {
+          isHdtn: true,
+          grade: "10",
+          crestText: "HĐTNHN 10 • DẠY HỌC TRẢI NGHIỆM TRÒ CHƠI • GVBM",
+          subjectCoverTitle: "HOẠT ĐỘNG TRẢI NGHIỆM, HƯỚNG NGHIỆP 10",
+          subjectRoleBadge: "PHẦN DÀNH RIÊNG CHO GIÁO VIÊN BỘ MÔN (KHÔNG TÍNH TIẾT GVCN & SHDC)",
+          seriesSubtitle: "Bộ sách: Kết nối tri thức với cuộc sống • Tích hợp Trò chơi trải nghiệm & Khung Năng lực AI",
+          subjectShortLine: "Hoạt động trải nghiệm, hướng nghiệp 10 (Phần GVBM)",
+          defaultDept: "BAN HĐTNHN • GIÁO VIÊN BỘ MÔN",
+          semTitle,
+          semSub,
+          semSlug,
+          fileSubjectSlug: "HDTNHN-10-GVBM",
+          totalItems: list.length,
+          totalPeriods: list.length,
+          items: list
+        };
+      }
+
+      const grade = subj.replace("toan-", "") || "10";
+      const curGrade = CURRICULUM[grade] || CURRICULUM["10"];
+      const targetChapters = curGrade.chapters.filter((ch) =>
+        sem === "HK1" ? ch.volume === "Tập 1" : sem === "HK2" ? ch.volume === "Tập 2" : true
+      );
+      const mathItems = [];
+      targetChapters.forEach((ch) => {
+        ch.lessons.forEach((l) => {
+          const lMeta = findLessonMeta(l.id);
+          const rec = getRecommendedActivitiesForLesson(lMeta);
+          const method = rec.methods[0] || ACTIVE_METHODS[0];
+          const game = rec.games[0] || MATH_GAMES[0];
+          const tool = (rec.tools && rec.tools[0]) || GLOBAL_MATH_TOOLS[0];
+          const nls = getMathDigitalCompetencyProfile(lMeta, tool, game);
+          mathItems.push({
+            chapter: ch,
+            lesson: l,
+            meta: lMeta,
+            method,
+            game,
+            tool,
+            nls
+          });
+        });
+      });
+
+      const chFirst = targetChapters[0]?.code || "Chương I";
+      const chLast = targetChapters[targetChapters.length - 1]?.code || chFirst;
+      const volNote = sem === "HK1" ? "Tập 1" : sem === "HK2" ? "Tập 2" : "Tập 1 & Tập 2";
+      const periodsEach = Math.max(1, Number(bCfg.periodsPerMathLesson) || 2);
+      const crestMap = {
+        "10": "TOÁN HỌC THPT • ∑  π  ℝ  • KHỐI LỚP 10",
+        "11": "TOÁN HỌC THPT • lim  cos  3D • KHỐI LỚP 11",
+        "12": "TOÁN HỌC THPT • f'(x)  ∫  Oxyz • KHỐI LỚP 12"
+      };
+
+      return {
+        isHdtn: false,
+        grade,
+        crestText: crestMap[grade] || crestMap["10"],
+        subjectCoverTitle: `MÔN: TOÁN — KHỐI LỚP ${grade}`,
+        subjectRoleBadge: "",
+        seriesSubtitle: "Bộ sách: Kết nối tri thức với cuộc sống • Tích hợp Khung Năng lực số (TT 02/2025/TT-BGDĐT)",
+        subjectShortLine: `Toán ${grade} — Bộ sách Kết nối tri thức với cuộc sống`,
+        defaultDept: "TỔ: TOÁN",
+        semTitle,
+        semSub: `${volNote} (${chFirst} → ${chLast}) • Gồm ${mathItems.length} Kế hoạch bài dạy (${mathItems.length * periodsEach} tiết chuẩn 5512)`,
+        semSlug,
+        fileSubjectSlug: `TOAN-${grade}`,
+        totalItems: mathItems.length,
+        totalPeriods: mathItems.length * periodsEach,
+        items: mathItems
+      };
+    }
+
+    function buildBookHardPageBreak(forWordExport = false) {
+      return forWordExport
+        ? `<br clear="all" style="mso-special-character:line-break; page-break-before:always;" />`
+        : `<div class="print-page-break"></div>`;
+    }
+
+    function buildLessonBookCoverHtml(bCfg, cat, forWordExport = false) {
+      const pal = BOOK_COVER_PALETTES[bCfg.coverTheme] || BOOK_COVER_PALETTES.navy;
+      const gov = (bCfg.governingBody || "").trim();
+      const school = (bCfg.schoolName || "TRƯỜNG THPT NGUYỄN HỮU CẢNH").trim();
+      const dept = (bCfg.deptName || cat.defaultDept).trim();
+      const teacher = (bCfg.teacherName || "Thầy Vũ Tiến Lực").trim();
+      const year = (bCfg.schoolYear || "2026 – 2027").trim();
+      const classes = (bCfg.classNames || "").trim();
+      const frameHeight = forWordExport ? "24.2cm" : "258mm";
+
+      return `
+        <div class="print-avoid-break" style="font-family:'Times New Roman', Times, serif; color:#0f172a; background:#ffffff; padding:${forWordExport ? "0" : "6px"};">
+          <table style="width:100%; border-collapse:collapse; border:4.5pt double ${pal.border};">
+            <tr>
+              <td style="border:1.2pt solid ${pal.border}; padding:18pt 22pt; height:${frameHeight}; vertical-align:top;">
+                <table style="width:100%; height:100%; border-collapse:collapse; border:none;">
+                  <!-- KHỐI ĐẦU BÌA: CƠ QUAN CHỦ QUẢN - TRƯỜNG - TỔ CHUYÊN MÔN -->
+                  <tr>
+                    <td style="border:none; text-align:center; vertical-align:top; padding-bottom:8pt;">
+                      ${gov ? `<div style="font-size:12pt; font-weight:bold; text-transform:uppercase; color:#334155; letter-spacing:0.03em;">${escapeHtml(gov)}</div>` : ""}
+                      <div style="font-size:16pt; font-weight:bold; text-transform:uppercase; color:${pal.primary}; margin-top:3pt; letter-spacing:0.03em;">
+                        ${escapeHtml(school)}
+                      </div>
+                      <div style="font-size:13pt; font-weight:bold; text-transform:uppercase; color:#0f172a; margin-top:3pt;">
+                        ${escapeHtml(dept)}
+                      </div>
+                      <div style="font-size:12pt; color:${pal.accentBorder}; margin-top:5pt; letter-spacing:0.15em;">
+                        ────────── ❖ ──────────
+                      </div>
+                    </td>
+                  </tr>
+
+                  <!-- KHỐI GIỮA BÌA: BIỂU TRƯNG - TÊN SỔ GIÁO ÁN - MÔN HỌC - HỌC KỲ -->
+                  <tr>
+                    <td style="border:none; text-align:center; vertical-align:middle; padding:12pt 0;">
+                      <div style="display:inline-block; padding:4pt 14pt; border:1pt solid ${pal.border}; background:${pal.tint}; color:${pal.primary}; font-size:10.5pt; font-weight:bold; letter-spacing:0.08em; text-transform:uppercase;">
+                        ${escapeHtml(cat.crestText)}
+                      </div>
+
+                      <div style="font-size:12pt; font-weight:bold; text-transform:uppercase; color:#475569; margin-top:16pt; letter-spacing:0.08em;">
+                        HỒ SƠ CHUYÊN MÔN • PHỤ LỤC IV CÔNG VĂN 5512/BGDĐT-GDTrH
+                      </div>
+
+                      <div style="font-size:30pt; font-weight:bold; text-transform:uppercase; color:${pal.primary}; margin-top:6pt; letter-spacing:0.04em; line-height:1.2;">
+                        KẾ HOẠCH BÀI DẠY
+                      </div>
+
+                      <table style="width:90%; margin:16pt auto 10pt auto; border-collapse:collapse; border:2pt solid ${pal.primary}; background:${pal.tint};">
+                        <tr>
+                          <td style="border:none; padding:12pt 14pt; text-align:center;">
+                            <div style="font-size:19pt; font-weight:bold; text-transform:uppercase; color:${pal.primary}; line-height:1.3;">
+                              ${escapeHtml(cat.subjectCoverTitle)}
+                            </div>
+                            ${cat.subjectRoleBadge ? `<div style="font-size:10.5pt; font-weight:bold; color:#9f1239; margin-top:4pt; text-transform:uppercase;">${escapeHtml(cat.subjectRoleBadge)}</div>` : ""}
+                            <div style="font-size:11.5pt; font-style:italic; color:#1e293b; margin-top:5pt;">
+                              ${escapeHtml(cat.seriesSubtitle)}
+                            </div>
+                          </td>
+                        </tr>
+                      </table>
+
+                      <table style="width:82%; margin:12pt auto 0 auto; border-collapse:collapse; border:1.5pt solid ${pal.accentBorder}; background:${pal.accentBg};">
+                        <tr>
+                          <td style="border:none; padding:9pt 14pt; text-align:center;">
+                            <div style="font-size:15.5pt; font-weight:bold; text-transform:uppercase; color:${pal.accentText}; letter-spacing:0.04em;">
+                              ${escapeHtml(cat.semTitle)}
+                            </div>
+                            <div style="font-size:11.5pt; color:#1e293b; margin-top:3pt; font-weight:bold;">
+                              ${escapeHtml(cat.semSub)}
+                            </div>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+
+                  <!-- KHỐI CUỐI BÌA: KHUNG THÔNG TIN GIÁO VIÊN & NĂM HỌC -->
+                  <tr>
+                    <td style="border:none; vertical-align:bottom; padding-top:10pt;">
+                      <table style="width:86%; margin:0 auto 16pt auto; border-collapse:collapse; border:1.5pt solid ${pal.border}; background:#ffffff;">
+                        <tr>
+                          <td style="border:none; padding:11pt 16pt;">
+                            <table style="width:100%; border-collapse:collapse; border:none; font-size:13pt; line-height:1.6;">
+                              <tr>
+                                <td style="width:41%; white-space:nowrap; border:none; padding:2pt 4pt; font-weight:bold; color:#334155;">Giáo viên giảng dạy:</td>
+                                <td style="width:59%; border:none; padding:2pt 4pt; font-size:15pt; font-weight:bold; color:${pal.primary};">${escapeHtml(teacher)}</td>
+                              </tr>
+                              <tr>
+                                <td style="border:none; padding:2pt 4pt; font-weight:bold; color:#334155;">Tổ / Bộ phận:</td>
+                                <td style="border:none; padding:2pt 4pt; font-weight:bold; color:#0f172a;">${escapeHtml(dept)}</td>
+                              </tr>
+                              <tr>
+                                <td style="border:none; padding:2pt 4pt; font-weight:bold; color:#334155;">Môn học / Khối lớp:</td>
+                                <td style="border:none; padding:2pt 4pt; color:#0f172a;">${escapeHtml(cat.subjectShortLine)}</td>
+                              </tr>
+                              <tr>
+                                <td style="border:none; padding:2pt 4pt; font-weight:bold; color:#334155;">Lớp giảng dạy:</td>
+                                <td style="border:none; padding:2pt 4pt; font-weight:bold; color:#0f172a;">${classes ? escapeHtml(classes) : "........................................................................."}</td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+
+                      <div style="text-align:center; border-top:1.5pt solid ${pal.border}; padding-top:8pt;">
+                        <div style="font-size:14.5pt; font-weight:bold; text-transform:uppercase; color:${pal.primary}; letter-spacing:0.06em;">
+                          NĂM HỌC: ${escapeHtml(year)}
+                        </div>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </div>
+      `;
+    }
+
+    function buildLessonBookTocAndSignOffHtml(bCfg, cat, forWordExport = false) {
+      const pal = BOOK_COVER_PALETTES[bCfg.coverTheme] || BOOK_COVER_PALETTES.navy;
+      const school = (bCfg.schoolName || "TRƯỜNG THPT NGUYỄN HỮU CẢNH").trim();
+      const dept = (bCfg.deptName || cat.defaultDept).trim();
+      const teacher = (bCfg.teacherName || "Thầy Vũ Tiến Lực").trim();
+      const year = (bCfg.schoolYear || "2026 – 2027").trim();
+      const periodsEach = Math.max(1, Number(bCfg.periodsPerMathLesson) || 2);
+
+      const rowsHtml = cat.isHdtn
+        ? cat.items.map((it, idx) => `
+            <tr>
+              <td style="border:1px solid #000; padding:5pt; text-align:center; font-weight:bold;">${idx + 1}</td>
+              <td style="border:1px solid #000; padding:5pt; text-align:center;">${escapeHtml(it.week.split(" (")[0])}<br/><strong>PPCT: ${it.ppct}</strong></td>
+              <td style="border:1px solid #000; padding:5pt;"><strong>${escapeHtml(it.topicCode)}</strong> — ${escapeHtml(it.topicTitle.replace(/^Chủ đề \d+:\s*/i, ""))}</td>
+              <td style="border:1px solid #000; padding:5pt;">${escapeHtml(it.activityTitle)}</td>
+              <td style="border:1px solid #000; padding:5pt; font-size:11pt;">• ${escapeHtml(it.mainGameName)}<br/><em>• AI: ${escapeHtml(it.aiCompetency.map((a) => a.split(":")[0]).join(", "))}</em></td>
+            </tr>`).join("")
+        : cat.items.map((mIt, idx) => `
+            <tr>
+              <td style="border:1px solid #000; padding:5pt; text-align:center; font-weight:bold;">${idx + 1}</td>
+              <td style="border:1px solid #000; padding:5pt; text-align:center;"><strong>${escapeHtml(mIt.chapter.code)}</strong><br/>(${escapeHtml(mIt.chapter.volume)})</td>
+              <td style="border:1px solid #000; padding:5pt;"><strong>Bài ${mIt.lesson.num}.</strong> ${escapeHtml(plainTextFromMath(mIt.lesson.title))}</td>
+              <td style="border:1px solid #000; padding:5pt; text-align:center; font-weight:bold;">${periodsEach} tiết</td>
+              <td style="border:1px solid #000; padding:5pt; font-size:11pt;">• PP: ${escapeHtml(mIt.method.title)}<br/>• Game: ${escapeHtml(mIt.game.title)}<br/><em>• ${escapeHtml(mIt.nls.shortCodes)}</em></td>
+            </tr>`).join("");
+
+      return `
+        <div style="font-family:'Times New Roman', Times, serif; font-size:12.5pt; line-height:1.4; color:#000000; background:#ffffff; padding:${forWordExport ? "0" : "12px"};">
+          <div style="text-align:center; margin-bottom:10pt;">
+            <div style="font-size:11.5pt; font-weight:bold; text-transform:uppercase; color:#334155;">${escapeHtml(school)} • ${escapeHtml(dept)}</div>
+            <div style="font-size:15pt; font-weight:bold; text-transform:uppercase; color:${pal.primary}; margin-top:4pt;">
+              MỤC LỤC KẾ HOẠCH BÀI DẠY — ${escapeHtml(cat.semTitle)}
+            </div>
+            <div style="font-size:11.5pt; font-style:italic;">
+              Môn: ${escapeHtml(cat.subjectShortLine)} • Giáo viên: <strong>${escapeHtml(teacher)}</strong> • Năm học: ${escapeHtml(year)}
+            </div>
+          </div>
+
+          <table border="1" cellspacing="0" cellpadding="5" style="width:100%; border-collapse:collapse; border:1px solid #000; font-size:11.5pt;">
+            <tr style="background:${pal.tint}; font-weight:bold; text-align:center;">
+              <th style="width:6%; border:1px solid #000; padding:6pt;">STT</th>
+              <th style="width:15%; border:1px solid #000; padding:6pt;">${cat.isHdtn ? "Tuần / PPCT" : "Chương"}</th>
+              <th style="width:${cat.isHdtn ? "21%" : "36%"}; border:1px solid #000; padding:6pt;">${cat.isHdtn ? "Chủ đề GVBM" : "Tên Bài dạy (SGK Kết nối tri thức)"}</th>
+              <th style="width:${cat.isHdtn ? "31%" : "10%"}; border:1px solid #000; padding:6pt;">${cat.isHdtn ? "Hoạt động giáo dục" : "Thời lượng"}</th>
+              <th style="width:${cat.isHdtn ? "27%" : "33%"}; border:1px solid #000; padding:6pt;">Phương pháp • Trò chơi • ${cat.isHdtn ? "Năng lực AI" : "Năng lực số"}</th>
+            </tr>
+            ${rowsHtml}
+          </table>
+
+          <div class="print-avoid-break" style="margin-top:16pt;">
+            <div style="font-size:13pt; font-weight:bold; text-transform:uppercase; color:${pal.primary}; margin-bottom:6pt; text-align:center;">
+              BẢNG THEO DÕI KIỂM TRA – KÝ DUYỆT HỒ SƠ KẾ HOẠCH BÀI DẠY (${escapeHtml(cat.semTitle)})
+            </div>
+            <table border="1" cellspacing="0" cellpadding="6" style="width:100%; border-collapse:collapse; border:1px solid #000; font-size:11.5pt;">
+              <tr style="background:#f1f5f9; font-weight:bold; text-align:center;">
+                <th style="width:20%; border:1px solid #000;">Đợt kiểm tra / Ngày</th>
+                <th style="width:52%; border:1px solid #000;">Nhận xét của Tổ trưởng chuyên môn / Ban Giám hiệu</th>
+                <th style="width:28%; border:1px solid #000;">Chữ ký &amp; Họ tên người duyệt</th>
+              </tr>
+              ${["Đợt 1 (Đầu kỳ)", "Đợt 2 (Giữa kỳ)", "Đợt 3 (Cuối kỳ)", "Kiểm tra chuyên đề"].map((lbl) => `
+                <tr>
+                  <td style="border:1px solid #000; height:38pt; vertical-align:top;"><strong>${lbl}</strong><br/>Ngày ..../..../202...</td>
+                  <td style="border:1px solid #000; height:38pt;"></td>
+                  <td style="border:1px solid #000; height:38pt;"></td>
+                </tr>
+              `).join("")}
+            </table>
+
+            <table style="width:100%; border-collapse:collapse; border:none; margin-top:14pt; font-size:12pt;">
+              <tr>
+                <td style="width:50%; border:none; text-align:center; vertical-align:top;">
+                  <div style="font-weight:bold;">TỔ TRƯỞNG CHUYÊN MÔN</div>
+                  <div style="font-style:italic; font-size:11pt;">(Ký và ghi rõ họ tên)</div>
+                  <br/><br/><br/>
+                </td>
+                <td style="width:50%; border:none; text-align:center; vertical-align:top;">
+                  <div style="font-weight:bold;">GIÁO VIÊN GIẢNG DẠY</div>
+                  <div style="font-style:italic; font-size:11pt;">(Ký và ghi rõ họ tên)</div>
+                  <br/><br/><br/>
+                  <div style="font-weight:bold;">${escapeHtml(teacher)}</div>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      `;
+    }
+
+    function buildFullLessonBookHtml(bCfg, opts = {}) {
+      const forWordExport = Boolean(opts.forWordExport);
+      const summaryOnly = Boolean(opts.summaryOnly);
+      const cat = getBookSubjectCatalogMeta(bCfg);
+      const school = (bCfg.schoolName || "TRƯỜNG THPT NGUYỄN HỮU CẢNH").trim();
+      const dept = (bCfg.deptName || cat.defaultDept).trim();
+      const teacher = (bCfg.teacherName || "Thầy Vũ Tiến Lực").trim();
+      const brk = buildBookHardPageBreak(forWordExport);
+
+      const parts = [buildLessonBookCoverHtml(bCfg, cat, forWordExport)];
+      if (bCfg.includeTocAndSignOff !== false) {
+        parts.push(brk + buildLessonBookTocAndSignOffHtml(bCfg, cat, forWordExport));
+      }
+
+      const itemsToRender = summaryOnly ? cat.items.slice(0, 1) : cat.items;
+      itemsToRender.forEach((entry) => {
+        if (cat.isHdtn) {
+          parts.push(brk + buildHdtn10Lesson5512Html(entry, false, { schoolName: school, deptName: dept, teacherName: teacher }));
+        } else {
+          const singleCfg = {
+            grade: cat.grade,
+            lessonId: entry.lesson.id,
+            periods: Math.max(1, Number(bCfg.periodsPerMathLesson) || 2),
+            schoolName: school,
+            deptName: dept,
+            teacherName: teacher,
+            digitalNote: state.plan5512.digitalNote || "",
+            hookIdx: 0,
+            methodId: entry.method.id,
+            gameId: entry.game.id,
+            toolId: entry.tool.id
+          };
+          parts.push(brk + build5512DocumentHtml(singleCfg, forWordExport));
+        }
+      });
+
+      if (summaryOnly && cat.items.length > 1) {
+        parts.push(`
+          <div style="margin-top:16px; padding:14px 16px; border:2px dashed #6366f1; border-radius:12px; background:#eef2ff; color:#1e1b4b; font-family:'Be Vietnam Pro',sans-serif; font-size:12.5px; text-align:center;">
+            <strong>📚 Chế độ xem trước nhanh:</strong> Đang hiển thị <strong>Trang Bìa + Mục lục &amp; Phiếu ký duyệt + Bài 01 mẫu</strong>.
+            Khi bấm <strong>"🖨️ In Quyển A4 / Xuất PDF"</strong> hoặc <strong>"📄 Tải Quyển Word (.doc)"</strong>, hệ thống sẽ tự động xuất <strong>đầy đủ 100% cả ${cat.items.length} bài giáo án</strong> của <strong>${escapeHtml(cat.semTitle)}</strong>!
+          </div>
+        `);
+      }
+
+      return parts.join("");
+    }
+
+    function downloadLessonBookWordDoc(bCfgOverride = null) {
+      const bCfg = bCfgOverride || state.book5512;
+      const cat = getBookSubjectCatalogMeta(bCfg);
+      const innerHtml = buildFullLessonBookHtml(bCfg, { forWordExport: true, summaryOnly: false });
+      const wordDoc = `<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+  <meta charset="utf-8">
+  <title>${escapeHtml(cat.semTitle)} - ${escapeHtml(cat.subjectCoverTitle)}</title>
+  <style>
+    @page Section1 { size: 21cm 29.7cm; margin: 1.5cm 1.6cm 1.5cm 2.2cm; }
+    div.Section1 { page: Section1; }
+    body { font-family: 'Times New Roman', serif; font-size: 13pt; line-height: 1.42; color: #000000; }
+    table { border-collapse: collapse; width: 100%; }
+  </style>
+</head>
+<body><div class="Section1">${innerHtml}</div></body>
+</html>`;
+
+      const yearSlug = stripVietnameseTones(bCfg.schoolYear || "2026-2027").replace(/[^a-z0-9]+/gi, "-").replace(/^-|-$/g, "");
+      const fileName = `${cat.semSlug}-Giao-An-${cat.fileSubjectSlug}-${yearSlug || "2026-2027"}.doc`;
+
+      const blob = new Blob(["\ufeff", wordDoc], { type: "application/msword;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = fileName;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 5000);
+      showToast(`📚 Đã tải Quyển Giáo án Word: ${fileName}`);
+    }
+
+    function openLessonBookModal(presetSubject = null, presetSemester = "HK1") {
+      const hdtnDlg = document.getElementById("hdtn10GvbmModal");
+      if (hdtnDlg && hdtnDlg.open) hdtnDlg.close();
+      const lessonDlg = document.getElementById("lessonModal");
+      if (lessonDlg && lessonDlg.open) lessonDlg.close();
+
+      state.plan5512.mode = "book";
+      if (presetSubject) {
+        state.book5512.subject = presetSubject;
+        if (presetSubject === "hdtn-10-gvbm" && state.book5512.deptName === "TỔ: TOÁN") {
+          state.book5512.deptName = "BAN HĐTNHN • GIÁO VIÊN BỘ MÔN";
+        } else if (presetSubject.startsWith("toan-") && state.book5512.deptName.includes("HĐTNHN")) {
+          state.book5512.deptName = "TỔ: TOÁN";
+        }
+      }
+      if (presetSemester) state.book5512.semester = presetSemester;
+
+      renderLessonPlan5512Modal();
+      const dlg = document.getElementById("lessonPlan5512Modal");
+      if (dlg && !dlg.open) dlg.showModal();
+    }
+
     function openLessonPlan5512Modal(presetLessonId = null) {
       const lid = normalizeLessonId(presetLessonId || state.currentLessonId || "12-01");
       const meta = findLessonMeta(lid) || findLessonMeta("12-01");
@@ -70264,12 +70711,207 @@
     function refresh5512PreviewOnly() {
       const paper = document.getElementById("plan5512PreviewPaper");
       if (!paper) return;
-      paper.innerHTML = build5512DocumentHtml(state.plan5512, false);
+      if (state.plan5512.mode === "book") {
+        paper.innerHTML = buildFullLessonBookHtml(state.book5512, {
+          forWordExport: false,
+          summaryOnly: state.book5512.previewScope !== "full"
+        });
+      } else {
+        paper.innerHTML = build5512DocumentHtml(state.plan5512, false);
+      }
       renderMath(paper);
     }
 
     function renderLessonPlan5512Modal() {
       const cfg = state.plan5512;
+      const bCfg = state.book5512;
+      const isBookMode = cfg.mode === "book";
+      const bodyEl = document.getElementById("plan5512ModalBody");
+
+      const modeSwitcherHtml = `
+        <div class="max-w-7xl mx-auto mb-3 p-1.5 rounded-2xl bg-slate-200/80 dark:bg-slate-800/90 border border-slate-300/70 dark:border-slate-700 flex flex-wrap items-center justify-between gap-2">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 w-full">
+            <button type="button" data-5512-mode="single"
+              class="py-2.5 px-3 rounded-xl text-xs font-extrabold transition flex items-center justify-center gap-2 ${!isBookMode ? "bg-white dark:bg-slate-950 text-indigo-700 dark:text-indigo-300 shadow-sm ring-1 ring-indigo-300 dark:ring-indigo-700" : "text-slate-600 dark:text-slate-300 hover:bg-white/50"}">
+              <i class="fa-solid fa-file-lines"></i>
+              <span>📄 Soạn Giáo Án Lẻ Từng Bài (01 Bài)</span>
+            </button>
+            <button type="button" data-5512-mode="book"
+              class="py-2.5 px-3 rounded-xl text-xs font-extrabold transition flex items-center justify-center gap-2 ${isBookMode ? "bg-gradient-to-r from-indigo-700 to-blue-700 text-white shadow-md" : "text-slate-700 dark:text-slate-200 hover:bg-white/60"}">
+              <i class="fa-solid fa-book-bookmark"></i>
+              <span>📚 In Thành Quyển Học Kỳ 1 &amp; Học Kỳ 2 (Có Bìa Theo Môn)</span>
+            </button>
+          </div>
+        </div>
+      `;
+
+      if (isBookMode) {
+        const cat = getBookSubjectCatalogMeta(bCfg);
+        const bookPreviewHtml = buildFullLessonBookHtml(bCfg, {
+          forWordExport: false,
+          summaryOnly: bCfg.previewScope !== "full"
+        });
+
+        bodyEl.innerHTML = `
+          ${modeSwitcherHtml}
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start max-w-7xl mx-auto">
+            <!-- Left Book Binding & Cover Configuration Panel -->
+            <div class="lg:col-span-5 p-4 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 space-y-3 text-xs shadow-sm">
+              <div class="flex items-center justify-between gap-2 pb-1 border-b border-slate-200 dark:border-slate-700">
+                <div>
+                  <div class="text-[11px] font-black uppercase tracking-wide text-indigo-600 dark:text-indigo-400">📚 Đóng Quyển Hồ Sơ Chuyên Môn</div>
+                  <div class="text-sm font-extrabold text-slate-900 dark:text-white">Trang Bìa + Mục Lục + Ký Duyệt + Trọn Bộ Giáo Án</div>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-amber-100 dark:bg-amber-950 text-amber-800 dark:text-amber-300 font-black text-[11px] shrink-0">
+                  ${cat.totalItems} bài
+                </span>
+              </div>
+
+              <div>
+                <label class="block font-bold mb-1 text-indigo-700 dark:text-indigo-300">1. Chọn Môn học &amp; Khối lớp đóng quyển</label>
+                <select id="selBookSubject" class="w-full px-2.5 py-2 rounded-xl bg-indigo-50/70 dark:bg-slate-900 border border-indigo-300 dark:border-slate-700 font-extrabold">
+                  <option value="toan-10" ${bCfg.subject === "toan-10" ? "selected" : ""}>📘 Môn Toán — Khối 10 (HK1: 14 bài | HK2: 13 bài)</option>
+                  <option value="toan-11" ${bCfg.subject === "toan-11" ? "selected" : ""}>📗 Môn Toán — Khối 11 (HK1: 17 bài | HK2: 16 bài)</option>
+                  <option value="toan-12" ${bCfg.subject === "toan-12" ? "selected" : ""}>📕 Môn Toán — Khối 12 (HK1: 10 bài | HK2: 09 bài)</option>
+                  <option value="hdtn-10-gvbm" ${bCfg.subject === "hdtn-10-gvbm" ? "selected" : ""}>🎯 Môn HĐTNHN 10 — Giáo viên Bộ môn (HK1: 18 tiết | HK2: 17 tiết)</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block font-bold mb-1 text-emerald-700 dark:text-emerald-300">2. Chọn Quyển Học kỳ cần in / xuất Word</label>
+                <div class="grid grid-cols-3 gap-1.5">
+                  ${[
+                    { id: "HK1", lbl: "📕 Quyển HK1" },
+                    { id: "HK2", lbl: "📗 Quyển HK2" },
+                    { id: "FULL", lbl: "📚 Cả Năm" }
+                  ].map((s) => `
+                    <button type="button" data-book-sem="${s.id}"
+                      class="py-2 px-2 rounded-xl font-extrabold border transition ${bCfg.semester === s.id ? "bg-emerald-600 text-white border-emerald-600 shadow-sm" : "bg-slate-50 dark:bg-slate-900 border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200"}">
+                      ${s.lbl}
+                    </button>
+                  `).join("")}
+                </div>
+              </div>
+
+              <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-700 space-y-2.5">
+                <div class="font-extrabold text-slate-800 dark:text-slate-100">3. Thông tin đề trên Trang Bìa &amp; Tiêu đề Giáo án</div>
+
+                <div>
+                  <label class="block font-semibold text-[11px] text-slate-600 dark:text-slate-300 mb-0.5">Sở GD&amp;ĐT / Cơ quan chủ quản (có thể xóa nếu không dùng)</label>
+                  <input id="inpBookGov" type="text" value="${escapeHtml(bCfg.governingBody)}" placeholder="SỞ GIÁO DỤC VÀ ĐÀO TẠO..."
+                    class="w-full px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold text-[11px] text-slate-600 dark:text-slate-300 mb-0.5">Tên Trường THPT</label>
+                    <input id="inpBookSchool" type="text" value="${escapeHtml(bCfg.schoolName)}" placeholder="TRƯỜNG THPT NGUYỄN HỮU CẢNH"
+                      class="w-full px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-bold">
+                  </div>
+                  <div>
+                    <label class="block font-semibold text-[11px] text-slate-600 dark:text-slate-300 mb-0.5">Tổ / Bộ phận</label>
+                    <input id="inpBookDept" type="text" value="${escapeHtml(bCfg.deptName)}" placeholder="TỔ: TOÁN"
+                      class="w-full px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-bold">
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold text-[11px] text-slate-600 dark:text-slate-300 mb-0.5">Họ và tên Giáo viên đứng lớp</label>
+                    <input id="inpBookTeacher" type="text" value="${escapeHtml(bCfg.teacherName)}" placeholder="Thầy Vũ Tiến Lực"
+                      class="w-full px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-bold">
+                  </div>
+                  <div>
+                    <label class="block font-semibold text-[11px] text-slate-600 dark:text-slate-300 mb-0.5">Năm học</label>
+                    <input id="inpBookYear" type="text" value="${escapeHtml(bCfg.schoolYear)}" placeholder="2026 – 2027"
+                      class="w-full px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-bold">
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                  <div class="sm:col-span-2">
+                    <label class="block font-semibold text-[11px] text-slate-600 dark:text-slate-300 mb-0.5">Lớp giảng dạy (để trống sẽ in dòng chấm điền tay)</label>
+                    <input id="inpBookClasses" type="text" value="${escapeHtml(bCfg.classNames)}" placeholder="VD: 10A1, 10A2, 10A5..."
+                      class="w-full px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700">
+                  </div>
+                  ${!cat.isHdtn ? `
+                  <div>
+                    <label class="block font-semibold text-[11px] text-slate-600 dark:text-slate-300 mb-0.5">Số tiết / bài Toán</label>
+                    <select id="selBookPeriods" class="w-full px-2 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-bold">
+                      ${[1, 2, 3, 4].map((p) => `<option value="${p}" ${Number(bCfg.periodsPerMathLesson) === p ? "selected" : ""}>${p} tiết/bài</option>`).join("")}
+                    </select>
+                  </div>` : `
+                  <div class="flex items-end">
+                    <span class="w-full py-1.5 px-2 rounded-lg bg-amber-100/80 dark:bg-amber-950 text-amber-900 dark:text-amber-300 font-bold text-[11px] text-center">01 tiết / PPCT</span>
+                  </div>`}
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-1.5">
+                  <span class="font-bold text-[11px]">Màu khung bìa:</span>
+                  ${Object.values(BOOK_COVER_PALETTES).map((p) => `
+                    <button type="button" data-book-theme="${p.id}"
+                      class="px-2.5 py-1 rounded-lg text-[11px] font-extrabold border transition ${bCfg.coverTheme === p.id ? "text-white shadow-sm" : "bg-slate-50 dark:bg-slate-900 text-slate-700 dark:text-slate-300"}"
+                      style="${bCfg.coverTheme === p.id ? `background:${p.primary}; border-color:${p.primary};` : ""}">
+                      ${p.id === "navy" ? "Xanh Navy" : p.id === "crimson" ? "Đỏ Đô" : "Xanh Ngọc"}
+                    </button>
+                  `).join("")}
+                </div>
+
+                <label class="inline-flex items-center gap-1.5 font-bold text-[11px] cursor-pointer">
+                  <input id="chkBookToc" type="checkbox" ${bCfg.includeTocAndSignOff !== false ? "checked" : ""} class="rounded accent-indigo-600">
+                  <span>Kèm Mục lục &amp; Trang ký duyệt</span>
+                </label>
+              </div>
+
+              <div class="space-y-2 pt-1">
+                <button type="button" id="btnPrintBookA4"
+                  class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-extrabold text-xs shadow-md active:scale-95 transition flex items-center justify-center gap-2">
+                  <i class="fa-solid fa-print"></i>
+                  <span>🖨️ In Ngay ${escapeHtml(cat.semTitle)} (Khổ A4 / Lưu PDF)</span>
+                </button>
+
+                <button type="button" id="btnExportBookWord"
+                  class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-extrabold text-xs shadow-md active:scale-95 transition flex items-center justify-center gap-2">
+                  <i class="fa-solid fa-file-word"></i>
+                  <span>📄 Tải ${escapeHtml(cat.semTitle)} File Word (.doc)</span>
+                </button>
+
+                <button type="button" id="btnExportBothSemBooks"
+                  class="w-full py-2.5 px-3 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-black text-xs shadow-sm active:scale-95 transition flex items-center justify-center gap-1.5">
+                  <i class="fa-solid fa-layer-group"></i>
+                  <span>⚡ Tải Trọn Bộ 2 Quyển Riêng: Quyển HK1 (.doc) + Quyển HK2 (.doc)</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Right Live A4 Book Cover + TOC + Content Preview -->
+            <div class="lg:col-span-7 space-y-2">
+              <div class="flex items-center justify-between gap-2 px-1 text-xs">
+                <span class="font-extrabold text-slate-700 dark:text-slate-200">
+                  👁️ Xem trước Trang Bìa, Mục lục, Phiếu ký duyệt &amp; Giáo án (${escapeHtml(cat.semTitle)})
+                </span>
+                <div class="inline-flex rounded-lg bg-slate-200 dark:bg-slate-800 p-0.5 text-[11px] font-bold">
+                  <button type="button" data-book-preview-scope="summary"
+                    class="px-2.5 py-1 rounded-md ${bCfg.previewScope !== "full" ? "bg-white dark:bg-slate-950 text-indigo-700 dark:text-indigo-300 shadow-sm" : "text-slate-600 dark:text-slate-300"}">
+                    Bìa + Mục lục + Bài 1 (Nhanh)
+                  </button>
+                  <button type="button" data-book-preview-scope="full"
+                    class="px-2.5 py-1 rounded-md ${bCfg.previewScope === "full" ? "bg-white dark:bg-slate-950 text-indigo-700 dark:text-indigo-300 shadow-sm" : "text-slate-600 dark:text-slate-300"}">
+                    Toàn bộ ${cat.totalItems} bài
+                  </button>
+                </div>
+              </div>
+              <div id="plan5512PreviewPaper" class="a4-preview-paper max-h-[76dvh] overflow-y-auto">${bookPreviewHtml}</div>
+            </div>
+          </div>
+        `;
+
+        renderMath(document.getElementById("plan5512PreviewPaper"));
+        return;
+      }
+
       const meta = findLessonMeta(cfg.lessonId) || findLessonMeta("12-01");
       const hooks = getHooksForLesson(meta.lesson.id);
       const tool = GLOBAL_MATH_TOOLS.find((t) => t.id === cfg.toolId) || GLOBAL_MATH_TOOLS[0];
@@ -70284,9 +70926,9 @@
       });
 
       const docPreviewHtml = build5512DocumentHtml(cfg, false);
-      const bodyEl = document.getElementById("plan5512ModalBody");
 
       bodyEl.innerHTML = `
+        ${modeSwitcherHtml}
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start max-w-7xl mx-auto">
           <!-- Left Config Panel -->
           <div class="lg:col-span-5 p-4 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 space-y-3 text-xs shadow-sm">
@@ -70393,7 +71035,7 @@
 
           <!-- Right A4 Document Preview -->
           <div class="lg:col-span-7">
-            <div id="plan5512PreviewPaper" class="a4-preview-paper max-h-[78dvh] overflow-y-auto">${docPreviewHtml}</div>
+            <div id="plan5512PreviewPaper" class="a4-preview-paper max-h-[76dvh] overflow-y-auto">${docPreviewHtml}</div>
           </div>
         </div>
       `;
@@ -77549,6 +78191,7 @@
         projectorReveal: false
       },
       plan5512: {
+        mode: "single",
         grade: "12",
         lessonId: "12-01",
         periods: 2,
@@ -77560,6 +78203,20 @@
         methodId: "M01",
         gameId: "G01",
         toolId: "T01"
+      },
+      book5512: {
+        subject: "toan-10",
+        semester: "HK1",
+        governingBody: "SỞ GIÁO DỤC VÀ ĐÀO TẠO TP. HỒ CHÍ MINH",
+        schoolName: "TRƯỜNG THPT NGUYỄN HỮU CẢNH",
+        deptName: "TỔ: TOÁN",
+        teacherName: "Thầy Vũ Tiến Lực",
+        schoolYear: "2026 – 2027",
+        classNames: "",
+        periodsPerMathLesson: 2,
+        coverTheme: "navy",
+        includeTocAndSignOff: true,
+        previewScope: "summary"
       },
       multiClass: {
         activeClassId: "all",
@@ -82879,7 +83536,7 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
         }
       });
 
-      // 5512 Lesson Plan Modal Events
+      // 5512 Lesson Plan & Semester Book Compiler Modal Events
       const planBody = document.getElementById("plan5512ModalBody");
       planBody.addEventListener("change", (e) => {
         const id = e.target.id;
@@ -82907,6 +83564,21 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
         } else if (id === "sel5512Tool") {
           state.plan5512.toolId = e.target.value;
           renderLessonPlan5512Modal();
+        } else if (id === "selBookSubject") {
+          const nextSubj = e.target.value;
+          state.book5512.subject = nextSubj;
+          if (nextSubj === "hdtn-10-gvbm" && state.book5512.deptName === "TỔ: TOÁN") {
+            state.book5512.deptName = "BAN HĐTNHN • GIÁO VIÊN BỘ MÔN";
+          } else if (nextSubj.startsWith("toan-") && state.book5512.deptName.includes("HĐTNHN")) {
+            state.book5512.deptName = "TỔ: TOÁN";
+          }
+          renderLessonPlan5512Modal();
+        } else if (id === "selBookPeriods") {
+          state.book5512.periodsPerMathLesson = Number(e.target.value) || 2;
+          renderLessonPlan5512Modal();
+        } else if (id === "chkBookToc") {
+          state.book5512.includeTocAndSignOff = e.target.checked;
+          renderLessonPlan5512Modal();
         }
       });
 
@@ -82923,11 +83595,69 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
         } else if (e.target.id === "inp5512DigitalNote") {
           state.plan5512.digitalNote = e.target.value;
           refresh5512PreviewOnly();
+        } else if (e.target.id === "inpBookGov") {
+          state.book5512.governingBody = e.target.value;
+          refresh5512PreviewOnly();
+        } else if (e.target.id === "inpBookSchool") {
+          state.book5512.schoolName = e.target.value;
+          refresh5512PreviewOnly();
+        } else if (e.target.id === "inpBookDept") {
+          state.book5512.deptName = e.target.value;
+          refresh5512PreviewOnly();
+        } else if (e.target.id === "inpBookTeacher") {
+          state.book5512.teacherName = e.target.value;
+          refresh5512PreviewOnly();
+        } else if (e.target.id === "inpBookYear") {
+          state.book5512.schoolYear = e.target.value;
+          refresh5512PreviewOnly();
+        } else if (e.target.id === "inpBookClasses") {
+          state.book5512.classNames = e.target.value;
+          refresh5512PreviewOnly();
         }
       });
 
       planBody.addEventListener("click", (e) => {
-        if (e.target.closest("#btnExportWord5512")) {
+        const modeBtn = e.target.closest("[data-5512-mode]");
+        if (modeBtn) {
+          state.plan5512.mode = modeBtn.getAttribute("data-5512-mode");
+          if (state.plan5512.mode === "book" && state.plan5512.grade) {
+            if (state.book5512.subject.startsWith("toan-")) {
+              state.book5512.subject = "toan-" + state.plan5512.grade;
+            }
+          }
+          renderLessonPlan5512Modal();
+          return;
+        }
+        const semBtn = e.target.closest("[data-book-sem]");
+        if (semBtn) {
+          state.book5512.semester = semBtn.dataset.bookSem;
+          renderLessonPlan5512Modal();
+          return;
+        }
+        const themeBtn = e.target.closest("[data-book-theme]");
+        if (themeBtn) {
+          state.book5512.coverTheme = themeBtn.dataset.bookTheme;
+          renderLessonPlan5512Modal();
+          return;
+        }
+        const prevScopeBtn = e.target.closest("[data-book-preview-scope]");
+        if (prevScopeBtn) {
+          state.book5512.previewScope = prevScopeBtn.dataset.bookPreviewScope;
+          renderLessonPlan5512Modal();
+          return;
+        }
+
+        if (e.target.closest("#btnPrintBookA4")) {
+          const fullHtml = buildFullLessonBookHtml(state.book5512, { forWordExport: false, summaryOnly: false });
+          triggerDirectA4PrintHtml(fullHtml);
+        } else if (e.target.closest("#btnExportBookWord")) {
+          downloadLessonBookWordDoc(state.book5512);
+        } else if (e.target.closest("#btnExportBothSemBooks")) {
+          downloadLessonBookWordDoc({ ...state.book5512, semester: "HK1" });
+          setTimeout(() => {
+            downloadLessonBookWordDoc({ ...state.book5512, semester: "HK2" });
+          }, 550);
+        } else if (e.target.closest("#btnExportWord5512")) {
           downloadWord5512Doc(state.plan5512);
         } else if (e.target.closest("#btnPrintPdf5512")) {
           triggerDirectA4PrintHtml(build5512DocumentHtml(state.plan5512, false));
@@ -85371,9 +86101,10 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
         </div>`;
     }
 
-    function buildHdtn10Lesson5512Html(item, withBreak = false) {
-      const school = escapeHtml(hdtn10State.schoolName || "TRƯỜNG THPT NGUYỄN HỮU CẢNH");
-      const teacher = escapeHtml(hdtn10State.teacherName || "Thầy Vũ Tiến Lực");
+    function buildHdtn10Lesson5512Html(item, withBreak = false, overrideMeta = null) {
+      const school = escapeHtml((overrideMeta && overrideMeta.schoolName) || hdtn10State.schoolName || "TRƯỜNG THPT NGUYỄN HỮU CẢNH");
+      const dept = escapeHtml((overrideMeta && overrideMeta.deptName) || "PHÂN CÔNG: GIÁO VIÊN BỘ MÔN (GVBM)");
+      const teacher = escapeHtml((overrideMeta && overrideMeta.teacherName) || hdtn10State.teacherName || "Thầy Vũ Tiến Lực");
       const warmGame = MATH_GAMES.find((g) => g.id === item.warmupGameId);
       const mainGame = MATH_GAMES.find((g) => g.id === item.mainGameId);
       return `
@@ -85381,8 +86112,8 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           <table style="width:100%; border-collapse:collapse; border:none; margin-bottom:8pt;">
             <tr>
               <td style="width:52%; font-weight:bold; border:none;">
-                <div>${school}</div>
-                <div>PHÂN CÔNG: GIÁO VIÊN BỘ MÔN (GVBM)</div>
+                <div style="text-transform:uppercase;">${school}</div>
+                <div style="text-transform:uppercase;">${dept}</div>
               </td>
               <td style="width:48%; text-align:right; font-weight:bold; border:none;">
                 <div>HĐTNHN KHỐI 10 – KẾT NỐI TRI THỨC</div>
@@ -85420,7 +86151,7 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
             <tr>
               <td style="border:1px solid #000; vertical-align:top;">
                 <p><strong>• Chuyển giao luật chơi:</strong> ${escapeHtml(item.warmupSetup)}</p>
-                ${warmGame ? `<p><strong>• Cơ chế gốc (${escapeHtml(warmGame.id)}):</strong> ${escapeHtml(warmGame.prep)}</p>` : ""}
+                ${warmGame ? `<p><strong>• Cơ chế gốc (${escapeHtml(warmGame.id)}):</strong> ${escapeHtml(plainTextFromMath(warmGame.prep))}</p>` : ""}
                 <p><strong>• Tổ chức thi đấu nhanh:</strong> 4 tổ phản xạ theo đồng hồ đếm ngược; GV mời 1–2 đại diện chia sẻ nhanh và cộng điểm mở màn.</p>
               </td>
               <td style="border:1px solid #000; vertical-align:top;">
@@ -85430,7 +86161,7 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
           </table>
 
           <p style="font-weight:bold; margin:9pt 0 3pt 0;">2. Hoạt động 2 &amp; 3: Kết nối &amp; Rèn luyện qua trò chơi "${escapeHtml(item.mainGameName)}" (${item.mainMinutes} phút)</p>
-          <p style="margin:2pt 0;">- <strong>Cách thức tổ chức:</strong> ${escapeHtml(item.mainSetup)} ${mainGame ? `(Chuẩn bị: ${escapeHtml(mainGame.prep)})` : ""}</p>
+          <p style="margin:2pt 0;">- <strong>Cách thức tổ chức:</strong> ${escapeHtml(item.mainSetup)} ${mainGame ? `(Chuẩn bị: ${escapeHtml(plainTextFromMath(mainGame.prep))})` : ""}</p>
           <p style="margin:2pt 0 5pt 0;">- <strong>Tích hợp thực hành Năng lực AI:</strong> ${escapeHtml(item.aiChallenge)}</p>
           <table border="1" cellspacing="0" cellpadding="6" style="width:100%; border-collapse:collapse; border:1px solid #000;">
             <tr style="background:#f1f5f9; font-weight:bold;">
@@ -85458,8 +86189,22 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
         </div>`;
     }
 
-    function buildSelectedHdtn10DocHtml() {
+    function buildSelectedHdtn10DocHtml(forWordExport = false) {
       const cur = getActiveHdtn10Lesson();
+      if (hdtn10State.docScope === "book_hk1" || hdtn10State.docScope === "book_hk2") {
+        const sem = hdtn10State.docScope === "book_hk1" ? "HK1" : "HK2";
+        return buildFullLessonBookHtml(
+          {
+            ...state.book5512,
+            subject: "hdtn-10-gvbm",
+            semester: sem,
+            schoolName: hdtn10State.schoolName || state.book5512.schoolName,
+            deptName: "BAN HĐTNHN • GIÁO VIÊN BỘ MÔN",
+            teacherName: hdtn10State.teacherName || state.book5512.teacherName
+          },
+          { forWordExport, summaryOnly: false }
+        );
+      }
       if (hdtn10State.docScope === "master") {
         return buildHdtn10MasterPlanDocHtml();
       }
@@ -85477,8 +86222,19 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
     function downloadHdtn10WordFile(scopeOverride = null) {
       if (scopeOverride) hdtn10State.docScope = scopeOverride;
       const scope = hdtn10State.docScope;
+      if (scope === "book_hk1" || scope === "book_hk2") {
+        downloadLessonBookWordDoc({
+          ...state.book5512,
+          subject: "hdtn-10-gvbm",
+          semester: scope === "book_hk1" ? "HK1" : "HK2",
+          schoolName: hdtn10State.schoolName || state.book5512.schoolName,
+          deptName: "BAN HĐTNHN • GIÁO VIÊN BỘ MÔN",
+          teacherName: hdtn10State.teacherName || state.book5512.teacherName
+        });
+        return;
+      }
       const cur = getActiveHdtn10Lesson();
-      const inner = buildSelectedHdtn10DocHtml();
+      const inner = buildSelectedHdtn10DocHtml(true);
       const isLandscape = scope === "master";
       const pageRule = isLandscape
         ? "@page Section1 { size: 29.7cm 21cm; mso-page-orientation: landscape; margin: 1.5cm 1.5cm 1.5cm 1.8cm; }"
@@ -85698,6 +86454,11 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
                 </p>
               </div>
               <div class="flex flex-wrap items-center gap-2">
+                <button type="button" data-open-book-subject="hdtn-10-gvbm"
+                  class="px-3.5 py-2.5 rounded-xl bg-white hover:bg-amber-50 text-indigo-950 font-black text-xs shadow-sm active:scale-95 transition flex items-center gap-1.5">
+                  <i class="fa-solid fa-book-bookmark text-indigo-700"></i>
+                  <span>📚 In Quyển HK1 &amp; HK2 (Có Bìa)</span>
+                </button>
                 <button type="button" data-hdtn-dl="master"
                   class="px-3.5 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs shadow-sm active:scale-95 transition flex items-center gap-1.5">
                   <i class="fa-solid fa-file-word"></i>
@@ -85929,8 +86690,10 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
                   <select id="selHdtnDocScope" class="w-full px-2.5 py-2 rounded-xl bg-indigo-50/70 dark:bg-slate-800 border border-indigo-200 dark:border-slate-700 font-extrabold">
                     <option value="single" ${hdtn10State.docScope === "single" ? "selected" : ""}>1. Giáo án 5512 của Tiết đang chọn (01 tiết)</option>
                     <option value="topic" ${hdtn10State.docScope === "topic" ? "selected" : ""}>2. Trọn bộ Giáo án của Chủ đề đang chọn (${cur.topicCode})</option>
-                    <option value="master" ${hdtn10State.docScope === "master" ? "selected" : ""}>3. Bảng Kế hoạch dạy học 35 tiết GVBM cả năm (Ngang A4)</option>
-                    <option value="all35" ${hdtn10State.docScope === "all35" ? "selected" : ""}>4. Trọn bộ 35 Giáo án 5512 GVBM cả năm học</option>
+                    <option value="book_hk1" ${hdtn10State.docScope === "book_hk1" ? "selected" : ""}>3. 📕 Đóng Quyển Học kỳ I có Trang Bìa &amp; Mục lục (18 tiết)</option>
+                    <option value="book_hk2" ${hdtn10State.docScope === "book_hk2" ? "selected" : ""}>4. 📗 Đóng Quyển Học kỳ II có Trang Bìa &amp; Mục lục (17 tiết)</option>
+                    <option value="master" ${hdtn10State.docScope === "master" ? "selected" : ""}>5. Bảng Kế hoạch dạy học 35 tiết GVBM cả năm (Ngang A4)</option>
+                    <option value="all35" ${hdtn10State.docScope === "all35" ? "selected" : ""}>6. Trọn bộ 35 Giáo án 5512 GVBM cả năm học</option>
                   </select>
                 </div>
 
@@ -85956,6 +86719,10 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
                   <button type="button" data-hdtn-act="print-current-doc"
                     class="w-full py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-black text-xs active:scale-95 transition">
                     🖨️ Xuất PDF / In Chuẩn A4
+                  </button>
+                  <button type="button" data-open-book-subject="hdtn-10-gvbm"
+                    class="w-full py-2.5 px-4 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-black text-xs active:scale-95 transition">
+                    📚 Tùy Chỉnh Bìa, Năm Học &amp; Đóng Quyển HK1 / HK2
                   </button>
                 </div>
               </div>
@@ -86008,6 +86775,11 @@ Chỉ trả về DUY NHẤT một khối JSON hợp lệ (không thêm lời bì
 
     // Event Delegation for HĐTNHN 10 (GVBM) Module
     document.addEventListener("click", (e) => {
+      const openBookShortcut = e.target.closest("[data-open-book-subject]");
+      if (openBookShortcut) {
+        openLessonBookModal(openBookShortcut.dataset.openBookSubject || "toan-10", "HK1");
+        return;
+      }
       if (e.target.closest("#btnOpenHdtn10Top")) {
         openHdtn10GvbmModal("plan");
         return;
