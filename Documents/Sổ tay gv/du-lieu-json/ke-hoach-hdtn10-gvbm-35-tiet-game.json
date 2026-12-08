@@ -1,0 +1,2144 @@
+{
+  "school": "TRƯỜNG THPT NGUYỄN HỮU CẢNH",
+  "schoolYear": "2026 - 2027",
+  "roleScope": "CHỈ ÁP DỤNG CHO GIÁO VIÊN BỘ MÔN (GVBM) - ĐÃ LOẠI BỎ TIẾT GVCN & SINH HOẠT DƯỚI CỜ",
+  "totalPeriods": 35,
+  "hk1Periods": 18,
+  "hk2Periods": 17,
+  "topics": {
+    "CĐ2": {
+      "code": "CĐ2",
+      "shortName": "Chủ đề 2: Khám phá bản thân",
+      "fullName": "CHỦ ĐỀ 2: KHÁM PHÁ BẢN THÂN (4 TIẾT GVBM — PPCT: 3, 6, 9, 12)",
+      "fileSlug": "Chu-de-02-Kham-pha-ban-than-4-tiet-GVBM.doc",
+      "equip": "Máy tính, máy chiếu, Bảng điểm 4 Đội, Thẻ xoay 4 chiều ABCD (G08), Bảng 20 ô BAZINGA! (G24), Phiếu Tiếp sức 4 mắt xích (G03), Trục kéo co quan điểm (G13)."
+    },
+    "CĐ4": {
+      "code": "CĐ4",
+      "shortName": "Chủ đề 4: Chủ động, tự tin học tập & giao tiếp",
+      "fullName": "CHỦ ĐỀ 4: CHỦ ĐỘNG, TỰ TIN TRONG HỌC TẬP VÀ GIAO TIẾP (6 TIẾT GVBM — PPCT: 15, 18, 21, 24, 27, 30)",
+      "fileSlug": "Chu-de-04-Chu-dong-tu-tin-giao-tiep-6-tiet-GVBM.doc",
+      "equip": "Máy tính, máy chiếu, Bảng Jeopardy 4×3 (G04), Bảng Bóng rổ 10 Trái tim Grudgeball (G19), Bảng BAZINGA! (G24), Thẻ Domino giao tiếp (G12), Bộ khóa mật mã 4 chữ số Escape Room (G07)."
+    },
+    "CĐ5": {
+      "code": "CĐ5",
+      "shortName": "Chủ đề 5: Trách nhiệm với gia đình",
+      "fullName": "CHỦ ĐỀ 5: TRÁCH NHIỆM VỚI GIA ĐÌNH (4 TIẾT GVBM — PPCT: 33, 36, 39, 45)",
+      "fileSlug": "Chu-de-05-Trach-nhiem-voi-gia-dinh-4-tiet-GVBM.doc",
+      "equip": "Máy tính, máy chiếu, Thẻ Tổ ong lục giác (G28), Bảng Đấu giá tình huống (G02), Phiếu Tiếp sức lịch lao động gia đình (G03), Phiếu Estimathon ngân sách gia đình (G21)."
+    },
+    "CĐ8": {
+      "code": "CĐ8",
+      "shortName": "Chủ đề 8: Bảo vệ môi trường tự nhiên",
+      "fullName": "CHỦ ĐỀ 8: BẢO VỆ MÔI TRƯỜNG TỰ NHIÊN (5 TIẾT GVBM — PPCT: 48, 51, 54, 57, 60)",
+      "fileSlug": "Chu-de-08-Bao-ve-moi-truong-tu-nhien-5-tiet-GVBM.doc",
+      "equip": "Máy tính, máy chiếu, Hồ sơ 4 Trạm thực địa môi trường (G17), Thẻ Tarsia 3R (G01), Bảng Hùng biện Grudgeball 10 tim (G19), Bảng BAZINGA! Chiến dịch xanh (G24)."
+    },
+    "CĐ9": {
+      "code": "CĐ9",
+      "shortName": "Chủ đề 9: Tìm hiểu nghề nghiệp",
+      "fullName": "CHỦ ĐỀ 9: TÌM HIỂU NGHỀ NGHIỆP (5 TIẾT GVBM — PPCT: 63, 66, 69, 72, 75)",
+      "fileSlug": "Chu-de-09-Tim-hieu-nghe-nghiep-5-tiet-GVBM.doc",
+      "equip": "Máy tính, máy chiếu, Thẻ phân loại nghề SX-KD-DV (G22), Bảng Jeopardy nghề 4.0 (G04), 4 Trạm Phóng viên hướng nghiệp (G17), Sàn Đấu giá an toàn lao động (G02), Ghế nóng Nhà tuyển dụng (G09)."
+    },
+    "CĐ10": {
+      "code": "CĐ10",
+      "shortName": "Chủ đề 10: Hiểu bản thân để chọn nghề phù hợp",
+      "fullName": "CHỦ ĐỀ 10: HIỂU BẢN THÂN ĐỂ CHỌN NGHỀ PHÙ HỢP (4 TIẾT GVBM — PPCT: 78, 81, 84, 87)",
+      "fileSlug": "Chu-de-10-Hieu-ban-than-chon-nghe-4-tiet-GVBM.doc",
+      "equip": "Máy tính, máy chiếu, Thẻ Đoán nghề không lời (G09), Thẻ xoay 4 mức chọn nghề (G08), Hồ sơ Hội chẩn 4 ca chọn nghề SGK (G14), Bản đồ Tổ ong lục giác hướng nghiệp (G28), Bảng Grudgeball 10 tim (G19)."
+    },
+    "CĐ11": {
+      "code": "CĐ11",
+      "shortName": "Chủ đề 11: Lập kế hoạch học tập theo định hướng nghề",
+      "fullName": "CHỦ ĐỀ 11: LẬP KẾ HOẠCH HỌC TẬP, RÈN LUYỆN THEO ĐỊNH HƯỚNG NGHỀ NGHIỆP (5 TIẾT GVBM — PPCT: 93, 96, 99, 102, 105)",
+      "fileSlug": "Chu-de-11-Lap-ke-hoach-hoc-tap-nghe-5-tiet-GVBM.doc",
+      "equip": "Máy tính, máy chiếu, 4 Trạm Sàn thông tin trường đào tạo (G17), Bàn tròn Tham vấn 360° (G25), Thẻ Tarsia kế hoạch hướng nghiệp (G01), Gian hàng Triển lãm tuyển sinh (G04), Bảng BAZINGA! tổng kết năm (G24)."
+    },
+    "KT": {
+      "code": "KT",
+      "shortName": "Kiểm tra, đánh giá cuối HKI & HKII (GVBM)",
+      "fullName": "KIỂM TRA, ĐÁNH GIÁ ĐỊNH KỲ CUỐI HKI (TIẾT 42) & CUỐI HKII (TIẾT 90) — PHẦN GVBM",
+      "fileSlug": "Kiem-tra-danh-gia-cuoi-HK1-HK2-thuc-hanh-nhom-GVBM.doc",
+      "equip": "Máy tính, máy chiếu, Thẻ xoay ABCD (G08), Gói đề Thực hành nhóm / Dự án học tập và Bảng Rubric chấm điểm công khai 100 điểm."
+    }
+  },
+  "lessons": [
+    {
+      "seq": 1,
+      "semester": "HK1",
+      "week": "Tuần 1 HKI (07/9 → 13/9)",
+      "ppct": 3,
+      "ppctLabel": "Tiết PPCT: 3",
+      "topicCode": "CĐ2",
+      "topicTitle": "CHỦ ĐỀ 2: KHÁM PHÁ BẢN THÂN",
+      "activityTitle": "HĐ1. Xác định tính cách của bản thân • HĐ2. Tìm hiểu về điều chỉnh tư duy theo hướng tích cực",
+      "objectives": [
+        "Chỉ ra được những đặc điểm tính cách của bản thân qua hành vi, thói quen học tập, giao tiếp hằng ngày và biết phát huy điểm mạnh, hạn chế điểm yếu.",
+        "Phân tích được tác động của tư duy tích cực đối với thái độ ứng xử và thực hành chuyển hóa suy nghĩ tiêu cực sang góc nhìn tích cực."
+      ],
+      "aiCompetency": [
+        "10.A1.1: Thực hành xác định vai trò của con người khi sử dụng AI để hỗ trợ nhận diện, phát triển đặc điểm và tư duy của bản thân.",
+        "10.C2.2: Nêu được ví dụ về cách AI có thể hỗ trợ quá trình học tập, tự học và điều chỉnh cách học."
+      ],
+      "warmupGameId": "G25",
+      "warmupGameName": "Thẩm Vấn Hai Thật – Một Giả: Chân Dung Bí Ẩn (G25)",
+      "warmupMinutes": 8,
+      "warmupSetup": "4 đội cử đại diện đọc 3 câu mô tả thói quen/tính cách của mình (2 câu thật, 1 câu giả). Các đội còn lại thảo luận 20 giây giơ thẻ tìm câu giả, từ đó rút ra cách nhận diện tính cách qua hành vi thực tế và nhận xét của người thân.",
+      "mainGameId": "G14",
+      "mainGameName": "Hội Chẩn Khoa Cấp Cứu Tư Duy Tích Cực (G14 — Math/Mindset Hospital)",
+      "mainMinutes": 25,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "Chia lớp thành 4 Hội đồng Bác sĩ Tâm lý. Mỗi lượt chiếu 1 'Ca bệnh Tư duy tiêu cực' của học sinh đầu cấp THPT. Trong 90 giây, các đội chẩn đoán 'triệu chứng suy nghĩ sai lệch' và kê 'Đơn thuốc Đổi góc nhìn tích cực'. Đội kê đơn thuyết phục nhất ghi +50 điểm trên Bảng điểm 4 Đội.",
+      "aiChallenge": "Trạm Kiểm Chứng AI (5 phút): GV chiếu kết quả AI phân tích tính cách qua 3 dòng mô tả ngắn. Các đội chỉ ra vì sao AI chỉ gợi ý tham khảo còn chính bản thân và trải nghiệm thực tế mới quyết định (10.A1.1, 10.C2.2).",
+      "cards": [
+        {
+          "badge": "Ca hội chẩn 1 • Điểm số đầu năm",
+          "prompt": "Bài kiểm tra 15 phút đầu tiên ở lớp 10 chỉ đạt 4 điểm. Bạn A nghĩ: 'Mình dốt bẩm sinh rồi, lên cấp 3 không thể theo kịp các bạn!'.",
+          "task": "Chẩn đoán lối tư duy tiêu cực và kê 'đơn thuốc' chuyển sang hành động học tập tích cực (kèm 1 cách dùng AI hỗ trợ tự học đúng đắn).",
+          "answer": "Đổi góc nhìn: Điểm 4 chỉ báo hiệu cách học cấp 2 chưa hợp cấp 3. Hành động: Chân thành nhận lỗi chưa nắm chắc bài, hỏi bạn/thầy cô và nhờ AI giải thích lại khái niệm chưa hiểu (không nhờ AI giải hộ)."
+        },
+        {
+          "badge": "Ca hội chẩn 2 • Tình bạn trong giờ kiểm tra",
+          "prompt": "Trong giờ kiểm tra, B quay sang hỏi bài nhưng bạn thân không chỉ. B giận nghĩ: 'Nó ích kỷ, nghỉ chơi luôn từ hôm nay!'.",
+          "task": "Đặt mình vào vị trí của bạn thân để giải mã động cơ tốt đẹp và đề xuất lời nói ứng xử tích cực sau giờ học.",
+          "answer": "Đổi góc nhìn: Bạn không chỉ bài vì tôn trọng kỷ luật phòng thi và giúp cả hai không bị lập biên bản. Ứng xử tích cực: Cảm ơn bạn và nhờ bạn giảng lại dạng bài đó vào giờ ra chơi."
+        },
+        {
+          "badge": "Ca hội chẩn 3 • Điểm mạnh & Điểm yếu tính cách",
+          "prompt": "Bạn C rất nhiệt tình, sáng tạo khi làm việc nhóm nhưng hay nóng vội, dễ tự ái khi bị góp ý thẳng.",
+          "task": "Xác định đâu là điểm mạnh cần phát huy, đâu là điểm yếu cần điều chỉnh và quy tắc 'Dừng 5 giây hít thở' trước khi phản hồi.",
+          "answer": "Điểm mạnh: Nhiệt tình, giàu ý tưởng (phù hợp vai trò khởi xướng). Điểm yếu: Nóng vội, tự ái → Rèn thói quen lắng nghe hết ý kiến, tách biệt 'góp ý cho sản phẩm' với 'phán xét cá nhân'."
+        },
+        {
+          "badge": "Ca hội chẩn 4 • Thử thách Năng lực AI (10.A1.1)",
+          "prompt": "Bạn D dán ngày sinh vào một chatbot AI bói tính cách, thấy AI phán 'Bạn hướng nội, không hợp phát biểu trước đám đông' nên từ chối mọi hoạt động thuyết trình của lớp.",
+          "task": "Phản biện sai lầm của D: Con người giữ vai trò gì khi dùng AI khám phá bản thân?",
+          "answer": "AI không hiểu bối cảnh sống và nỗ lực rèn luyện của mỗi người. Tính cách và kỹ năng thay đổi qua trải nghiệm thực tế; con người chỉ dùng AI làm gương tham khảo, tuyệt đối không để AI dán nhãn giới hạn bản thân."
+        }
+      ],
+      "coreSummary": [
+        "Xác định tính cách dựa trên hành vi, thói quen hằng ngày, kết quả học tập – lao động – giao tiếp và lắng nghe góc nhìn từ người thân, thầy cô, bạn bè.",
+        "Tư duy tích cực dẫn tới giao tiếp, ứng xử tích cực: bình tĩnh, đặt mình vào vị trí người khác, nhìn nhận khách quan, khoan dung, không định kiến.",
+        "Sử dụng AI như trợ lý gợi ý phương pháp tự học (10.C2.2), nhưng con người là chủ thể tự nhận thức và rèn luyện bản thân (10.A1.1)."
+      ],
+      "homeMission": "Viết 'Thẻ Gương Soi 3–2–1' vào sổ tay: 3 nét tính cách tích cực của em – 2 hạn chế cần khắc phục – 1 lần em đã chủ động đổi suy nghĩ tiêu cực thành tích cực trong tuần."
+    },
+    {
+      "seq": 2,
+      "semester": "HK1",
+      "week": "Tuần 2 HKI (14/9 → 21/9)",
+      "ppct": 6,
+      "ppctLabel": "Tiết PPCT: 6",
+      "topicCode": "CĐ2",
+      "topicTitle": "CHỦ ĐỀ 2: KHÁM PHÁ BẢN THÂN",
+      "activityTitle": "HĐ3. Tìm hiểu về quan điểm sống • HĐ4. Lập và thực hiện kế hoạch rèn luyện phát huy điểm mạnh, hạn chế điểm yếu",
+      "objectives": [
+        "Hiểu khái niệm quan điểm sống và phân tích được cách quan điểm sống định hướng lối sống, hành động, ứng xử của cá nhân.",
+        "Lập được bảng kế hoạch rèn luyện phát huy điểm mạnh, khắc phục điểm yếu có mục tiêu, biện pháp và mốc thời gian cụ thể."
+      ],
+      "aiCompetency": [
+        "10.A1.1: Thực hành xác định vai trò của con người khi sử dụng AI để tham khảo, nhưng vẫn tự hình thành và thể hiện quan điểm sống.",
+        "10.D1.1: Xác định được mục tiêu của một hệ thống AI có thể hỗ trợ lập kế hoạch rèn luyện và nêu mối liên hệ với các thành phần chính của hệ thống."
+      ],
+      "warmupGameId": "G02",
+      "warmupGameName": "Sàn Đấu Giá Quan Điểm Sống & Săn Bẫy (G02 — Auction Game)",
+      "warmupMinutes": 14,
+      "warmupSetup": "Mỗi đội được cấp 1.000 điểm vốn trên Bảng điểm 4 Đội. GV chiếu 4 mệnh đề quan điểm sống (có cả mệnh đề đúng đắn từ SGK như 'Có chí thì nên', 'Tốt gỗ hơn tốt nước sơn' và mệnh đề ngụy biện). Các đội đặt cược điểm và hùng biện 45 giây bảo vệ hoặc bác bỏ.",
+      "mainGameId": "G03",
+      "mainGameName": "Tiếp Sức Dây Chuyền 4 Mắt Xích: Bản Đồ Nâng Cấp Bản Thân (G03 — Relay Race)",
+      "mainMinutes": 23,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "Mỗi đội 4 mắt xích truyền phiếu A3 trong 8 phút (bấm Đồng hồ đếm ngược trên máy chiếu): Mắt xích 1 ghi Điểm mạnh & Điểm yếu thực tế → Mắt xích 2 chốt Việc cần làm cụ thể → Mắt xích 3 gắn Khung thời gian & Người đồng hành giám sát → Mắt xích 4 thiết kế Sơ đồ 3 khối Hệ thống AI nhắc lịch rèn luyện (Đầu vào – Xử lý – Đầu ra).",
+      "aiChallenge": "Giải mã Hệ thống AI Lập kế hoạch (10.D1.1): Chỉ rõ Đầu vào (điểm mạnh/yếu thật của HS, lịch học), Xử lý (gợi ý chia nhỏ thói quen), Đầu ra (lịch nhắc nhở) và chốt con người phải tự kiểm duyệt tính khả thi.",
+      "cards": [
+        {
+          "badge": "Phiên đấu giá 1 • Tục ngữ & Lối sống",
+          "prompt": "Mệnh đề đấu giá: 'Thời đại mạng xã hội ngày nay, nước sơn (hình thức hào nhoáng bên ngoài) quan trọng hơn chất gỗ (năng lực và phẩm chất bên trong)'.",
+          "task": "Đặt cược ĐỒNG TÌNH hay PHẢN ĐỐI và nêu 1 ví dụ thực tế của học sinh THPT để bảo vệ lập luận.",
+          "answer": "PHẢN ĐỐI ('Tốt gỗ hơn tốt nước sơn'): Ngoại hình chỉn chu tạo thiện cảm ban đầu, nhưng tri thức, sự trung thực và năng lực thật mới tạo nên giá trị bền vững."
+        },
+        {
+          "badge": "Phiên đấu giá 2 • Thất bại & Ý chí",
+          "prompt": "Mệnh đề đấu giá: 'Thất bại chỉ thực sự là mẹ của thành công khi người trong cuộc dám nhìn thẳng vào nguyên nhân sai lầm để sửa đổi'.",
+          "task": "Phân tích mối liên hệ giữa quan điểm sống này với hành động ứng xử khi gặp khó khăn.",
+          "answer": "ĐỒNG TÌNH: Nếu thất bại mà đổ lỗi cho hoàn cảnh thì sẽ lặp lại thất bại; biết rút kinh nghiệm và kiên trì ('Có chí thì nên') mới dẫn tới thành công."
+        },
+        {
+          "badge": "Dây chuyền Tiếp sức • Mẫu Kế hoạch 4 Cột",
+          "prompt": "Tình huống mẫu: Học sinh có điểm mạnh 'Tư duy logic nhanh' nhưng có điểm yếu 'Hay trì hoãn sát hạn chót mới làm bài và ngại hỏi bài'.",
+          "task": "Hoàn thành 4 mắt xích: (1) Mục tiêu 4 tuần → (2) Việc làm mỗi ngày → (3) Thời gian cố định → (4) Cách xử lý khi gặp trở ngại.",
+          "answer": "Chia bài tập thành chặng 25 phút (Pomodoro) lúc 19h30–21h00 mỗi tối, cất điện thoại sang phòng khác, mỗi tuần chủ động hỏi thầy cô/bạn bè ít nhất 2 câu hỏi."
+        },
+        {
+          "badge": "Thử thách Kiến trúc AI • Mã 10.D1.1",
+          "prompt": "Thiết kế 'Trợ lý AI đồng hành rèn luyện thói quen 21 ngày': Hệ thống gồm những thành phần chính nào và liên kết ra sao?",
+          "task": "Nêu đúng Mục tiêu hệ thống + 3 thành phần (Dữ liệu đầu vào → Mô hình xử lý/lập lịch → Kế hoạch đầu ra & Phản hồi của con người).",
+          "answer": "Mục tiêu: Gợi ý lịch rèn luyện cá nhân hóa. Đầu vào (mục tiêu, quỹ thời gian rảnh của HS) → Xử lý (phân bổ nhiệm vụ vừa sức) → Đầu ra (checklist hằng ngày), trong đó HS trực tiếp nghiệm thu và điều chỉnh."
+        }
+      ],
+      "coreSummary": [
+        "Quan điểm sống là cách nhìn nhận, suy nghĩ về mục đích, ý nghĩa và giá trị cuộc sống; nó trực tiếp định hướng lối sống và hành động của mỗi người.",
+        "Kế hoạch phát huy điểm mạnh, hạn chế điểm yếu phải rõ 4 yếu tố: Nội dung tính cách – Biện pháp cụ thể – Thời gian từ... đến... – Tiêu chí tự kiểm tra.",
+        "Hệ thống AI hỗ trợ lập kế hoạch vận hành theo chuỗi Đầu vào → Xử lý → Đầu ra (10.D1.1), còn quan điểm sống và nghị lực thực hiện thuộc về con người (10.A1.1)."
+      ],
+      "homeMission": "Hoàn thiện Bảng kế hoạch rèn luyện cá nhân 2 tuần vào vở và thực hiện ngay 1 thói quen khắc phục điểm yếu để báo cáo ở tiết sau."
+    },
+    {
+      "seq": 3,
+      "semester": "HK1",
+      "week": "Tuần 3 HKI (21/9 → 27/9)",
+      "ppct": 9,
+      "ppctLabel": "Tiết PPCT: 9",
+      "topicCode": "CĐ2",
+      "topicTitle": "CHỦ ĐỀ 2: KHÁM PHÁ BẢN THÂN",
+      "activityTitle": "HĐ5. Điều chỉnh tư duy của bản thân theo hướng tích cực • HĐ6. Rèn luyện tính cách và tư duy tích cực của bản thân",
+      "objectives": [
+        "Thực hành điều chỉnh suy nghĩ, cảm xúc theo hướng tích cực trong các tình huống xung đột hoặc áp lực thực tế của học sinh lớp 10.",
+        "Chia sẻ được trải nghiệm bước đầu khi thực hiện kế hoạch rèn luyện tính cách và cách vượt qua rào cản thói quen cũ."
+      ],
+      "aiCompetency": [
+        "10.C2.2: Nêu được ví dụ về trường hợp sử dụng AI hỗ trợ học tập, tự học và phát triển tư duy tích cực.",
+        "10.A1.1 & 10.A1.2: Xác định vai trò của con người và giải thích vì sao không phụ thuộc hoàn toàn vào AI khi rèn luyện tư duy, tính cách."
+      ],
+      "warmupGameId": "G08",
+      "warmupGameName": "Thẻ Xoay 4 Chiều ABCD: Phản Xạ Cảm Xúc 10 Giây (G08 — Plickers Style)",
+      "warmupMinutes": 8,
+      "warmupSetup": "Cả lớp giơ Thẻ xoay 4 chiều A/B/C/D trước 5 tình huống bất ngờ (bị gọi lên bảng bất chợt, nhóm làm hỏng mô hình, bố mẹ nhắc nhở chuyện dùng điện thoại) để chọn phản xạ tư duy tích cực nhanh nhất.",
+      "mainGameId": "G24",
+      "mainGameName": "Lật Ô Điểm Bí Mật & Né Bom BAZINGA!: Lăng Kính Tích Cực (G24)",
+      "mainMinutes": 27,
+      "liveBoardMode": "bazinga",
+      "mainSetup": "GV bật trực tiếp Bảng 20 Ô Bí Mật BAZINGA! trên máy chiếu. 4 đội lần lượt xử lý các tình huống 'Chuyển hóa câu nói độc hại thành thông điệp tích cực'. Trả lời xuất sắc được chọn mở 1 ô bí mật (+100 đến +500 điểm, Nhân đôi x2, Khiên bảo vệ hoặc trúng bom Bazinga kịch tính!).",
+      "aiChallenge": "Góc Thực hành AI (10.C2.2 & 10.A1.2): Nhận diện ví dụ tốt (dùng AI đóng vai người phản biện để tự luyện bình tĩnh trước buổi thuyết trình) và ví dụ xấu (phụ thuộc chatbot tâm lý ảo thay vì trò chuyện thật với cha mẹ, thầy cô).",
+      "cards": [
+        {
+          "badge": "Ô Bazinga 1 • Biến áp lực thành động lực",
+          "prompt": "Chuyển hóa câu tự nhủ tiêu cực: 'Bài tập nhóm khó quá, nhóm mình toàn người mới quen chắc chắn làm hỏng thôi!' thành lời nói dẫn dắt nhóm tích cực.",
+          "task": "Đóng vai nhóm trưởng nói 2 câu khích lệ và phân việc rõ ràng trong 30 giây.",
+          "answer": "'Bài này thử thách thật, nhưng mỗi bạn có một thế mạnh riêng! Mình chia thành 4 phần nhỏ, làm xong ghép lại cùng góp ý chắc chắn sẽ ra sản phẩm ấn tượng!'"
+        },
+        {
+          "badge": "Ô Bazinga 2 • Vượt qua sự trì hoãn",
+          "prompt": "Sau 1 tuần lập kế hoạch rèn tính tự giác, bạn M đã bỏ cuộc 3 tối liên tiếp vì lướt video ngắn quá giờ.",
+          "task": "Theo tư duy tích cực, M nên tự trách móc rồi bỏ hẳn kế hoạch hay điều chỉnh lại chiến thuật ra sao?",
+          "answer": "Không bỏ cuộc vì 1–2 ngày vấp ngã! Điều chỉnh môi trường: để điện thoại ngoài bàn học, giảm mục tiêu khởi động xuống 20 phút tập trung tuyệt đối rồi tăng dần."
+        },
+        {
+          "badge": "Ô Bazinga 3 • Không phán xét vội vàng",
+          "prompt": "Thấy bạn cùng bàn sáng nay im lặng không chào mình như mọi khi, bạn H lập tức nghĩ: 'Chắc nó coi thường mình'.",
+          "task": "Áp dụng nguyên tắc khoan dung, không định kiến để đưa ra 2 khả năng khách quan và cách hỏi thăm tinh tế.",
+          "answer": "Có thể bạn đang mệt, lo lắng chuyện gia đình hoặc mải suy nghĩ bài kiểm tra. Cách ứng xử đẹp: Hỏi thăm nhẹ nhàng 'Sáng nay cậu có chuyện gì mệt à, cần mình giúp gì không?'."
+        },
+        {
+          "badge": "Ô Bazinga 4 • Năng lực AI (10.C2.2 & 10.A1.2)",
+          "prompt": "Nêu 1 cách dùng AI thông minh để rèn tư duy tích cực trong tự học và giải thích vì sao không được giao phó cảm xúc, quyết định cá nhân cho AI.",
+          "task": "Trả lời ngắn gọn 2 ý rõ ràng trong 45 giây.",
+          "answer": "Dùng AI tốt: Nhờ AI gợi ý sơ đồ tư duy ôn tập hoặc đặt câu hỏi kiểm tra bài cũ. Giới hạn: AI không có trải nghiệm sống và đạo đức con người, có thể chiều theo cảm xúc sai lệch ('buồng vang') nên con người phải tự chủ kiểm soát."
+        }
+      ],
+      "coreSummary": [
+        "Điều chỉnh tư duy tích cực gồm 3 bước: Dừng lại bình tĩnh → Đặt mình vào hoàn cảnh người khác với thiện chí → Chọn lời nói và hành động xây dựng.",
+        "Rèn luyện tính cách là quá trình kiên trì hằng ngày; khi vấp ngã cần linh hoạt điều chỉnh biện pháp thay vì bỏ cuộc.",
+        "Biết tận dụng AI để mở rộng góc nhìn tự học (10.C2.2) nhưng luôn giữ quyền tự chủ cảm xúc và phán đoán của bản thân (10.A1.2)."
+      ],
+      "homeMission": "Chuẩn bị 1 câu châm ngôn / quan điểm sống tâm đắc nhất của bản thân kèm câu chuyện thực tế 60 giây để tranh tài ở Tiết 4 (Tuần 4)."
+    },
+    {
+      "seq": 4,
+      "semester": "HK1",
+      "week": "Tuần 4 HKI (28/9 → 04/10)",
+      "ppct": 12,
+      "ppctLabel": "Tiết PPCT: 12",
+      "topicCode": "CĐ2",
+      "topicTitle": "CHỦ ĐỀ 2: KHÁM PHÁ BẢN THÂN",
+      "activityTitle": "HĐ7. Thể hiện quan điểm sống của bản thân (Tổng kết Chủ đề 2)",
+      "objectives": [
+        "Tự tin trình bày, bảo vệ quan điểm sống tích cực của bản thân qua lời nói, lập luận và hành vi ứng xử cụ thể.",
+        "Tổng kết, tự đánh giá mức độ tiến bộ của bản thân sau Chủ đề 2."
+      ],
+      "aiCompetency": [
+        "10.A1.2: Giải thích được vì sao con người phải kiểm soát AI và không phụ thuộc hoàn toàn vào kết quả AI khi hình thành quan điểm sống."
+      ],
+      "warmupGameId": "G09",
+      "warmupGameName": "Ghế Nóng Từ Khóa Cấm: Từ Điển Giá Trị Sống (G09 — Hot Seat / Taboo)",
+      "warmupMinutes": 9,
+      "warmupSetup": "4 đại diện ngồi 'Ghế nóng' quay lưng lại màn chiếu. Cả đội dùng lời mô tả hành động thực tế để đồng đội đoán đúng 6 từ khóa giá trị sống (Tự trọng, Trung thực, Kiên trì, Thấu cảm, Trách nhiệm, Tự chủ trước AI) mà không được nói các từ cấm trên bảng.",
+      "mainGameId": "G13",
+      "mainGameName": "Kéo Co Tranh Biện Trên Trục Tọa Độ Quan Điểm (G13 — Tug-of-War Debate)",
+      "mainMinutes": 26,
+      "liveBoardMode": "picker",
+      "mainSetup": "Vẽ trục tọa độ từ -5 (Phản đối hoàn toàn) đến +5 (Đồng tình tuyệt đối). Trước mỗi tình huống va chạm giá trị sống của tuổi 15, các đội chọn vạch đứng và dùng Vòng quay Bốc thăm số ngẫu nhiên gọi đại diện phản biện 60 giây. Mỗi lập luận sắc bén kéo con trỏ điểm về phía đội mình!",
+      "aiChallenge": "Tình huống Chốt Năng lực AI (10.A1.2): 'Khi AI có thể viết hộ một bài phát biểu cực hay về lý tưởng sống chỉ trong 3 giây, vì sao bài viết đó vẫn không phải là quan điểm sống của em?'.",
+      "cards": [
+        {
+          "badge": "Trục kéo co 1 • Sống bản sắc hay sống theo đám đông?",
+          "prompt": "Tình huống: Cả nhóm bạn rủ nhau chế ảnh trêu chọc một bạn khác trên nhóm kín cho vui và bảo 'Ai cũng làm thế, không tham gia là lạc lõng!'.",
+          "task": "Thể hiện rõ quan điểm sống của em bằng lời từ chối dứt khoát nhưng vẫn khéo léo ngăn bạn dừng lại.",
+          "answer": "Quan điểm sống tôn trọng phẩm giá người khác: Dứt khoát không hùa theo đám đông làm tổn thương bạn; nhắc nhóm dừng lại vì đó là bạo lực mạng và vi phạm nội quy."
+        },
+        {
+          "badge": "Trục kéo co 2 • Giá trị của sự trung thực",
+          "prompt": "Tình huống: Nhặt được điểm cộng do thầy/cô cộng nhầm thừa 1,5 điểm trong bài kiểm tra.",
+          "task": "Lựa chọn hành động thể hiện lòng tự trọng và giải thích lợi ích lâu dài của quyết định đó.",
+          "answer": "Chủ động thưa lại với thầy/cô để sửa đúng điểm thực chất. Điểm số thật giúp biết đúng năng lực để cố gắng, còn sự trung thực xây dựng uy tín bền vững."
+        },
+        {
+          "badge": "Trục kéo co 3 • Quan điểm cống hiến & sẻ chia",
+          "prompt": "Có ý kiến cho rằng: 'Học sinh lớp 10 chỉ cần lo học điểm cao cho riêng mình, việc lớp và cộng đồng để sau này lớn rồi tính'.",
+          "task": "Phản biện trong 60 giây dựa trên mục tiêu phát triển toàn diện năng lực – phẩm chất.",
+          "answer": "Tham gia việc lớp, hỗ trợ bạn bè chính là môi trường thực tế nhất để rèn kỹ năng hợp tác, trách nhiệm và tạo nên tuổi học trò ý nghĩa."
+        },
+        {
+          "badge": "Trục kéo co 4 • Bản lĩnh làm chủ AI (10.A1.2)",
+          "prompt": "AI tổng hợp dữ liệu đám đông trên mạng nên đôi khi đề xuất lối sống thực dụng hoặc thiên vị. Vì sao con người phải giữ quyền kiểm soát tối hậu?",
+          "task": "Đưa ra 2 lý do cốt lõi giải thích vì sao không được phụ thuộc hoàn toàn vào AI khi hình thành quan điểm sống.",
+          "answer": "(1) AI chỉ ghép xác suất ngôn ngữ, không có lương tâm và không chịu trách nhiệm đạo đức/pháp lý thay con người; (2) Quan điểm sống chân chính phải đúc kết từ trải nghiệm, giá trị văn hóa gia đình và suy ngẫm độc lập của chính mình."
+        }
+      ],
+      "coreSummary": [
+        "Thể hiện quan điểm sống không nằm ở khẩu hiệu suông mà ở sự nhất quán giữa suy nghĩ tích cực, lời nói văn minh và hành động trung thực hằng ngày.",
+        "Biết lắng nghe, tôn trọng sự khác biệt chính đáng nhưng kiên quyết nói không với hành vi tiêu cực, lệch chuẩn.",
+        "Luôn kiểm soát thông tin từ AI bằng tư duy độc lập và hệ giá trị đạo đức cá nhân (10.A1.2)."
+      ],
+      "homeMission": "Tự đánh giá cuối Chủ đề 2 vào phiếu cá nhân và chuẩn bị 1 tình huống giao tiếp em từng thấy bối rối để bước sang Chủ đề 4 ở Tuần 5."
+    },
+    {
+      "seq": 5,
+      "semester": "HK1",
+      "week": "Tuần 5 HKI (05/10 → 11/10)",
+      "ppct": 15,
+      "ppctLabel": "Tiết PPCT: 15",
+      "topicCode": "CĐ4",
+      "topicTitle": "CHỦ ĐỀ 4: CHỦ ĐỘNG, TỰ TIN TRONG HỌC TẬP VÀ GIAO TIẾP",
+      "activityTitle": "HĐ1. Tìm hiểu biểu hiện của sự chủ động trong các môi trường • HĐ2. Tìm hiểu biểu hiện của sự tự tin, thân thiện trong giao tiếp",
+      "objectives": [
+        "Nhận diện đầy đủ các biểu hiện của sự chủ động học tập, giao tiếp ở 4 môi trường: trường lớp, gia đình, câu lạc bộ và thực tiễn xã hội.",
+        "Chỉ ra được các biểu hiện ngôn ngữ, ánh mắt, cử chỉ, thái độ của người tự tin, thân thiện trong giao tiếp."
+      ],
+      "aiCompetency": [
+        "10.C2.2: Nêu được ví dụ về cách AI hỗ trợ học tập, giao tiếp và chuẩn bị cho các tình huống tương tác.",
+        "10.A1.1: Thực hành xác định vai trò của con người trong sử dụng AI hỗ trợ học tập, giao tiếp; con người vẫn là người quyết định và chịu trách nhiệm."
+      ],
+      "warmupGameId": "G05",
+      "warmupGameName": "Bingo Giao Tiếp Tự Kẻ 4×4 Không Cần In Ấn (G05 — Zero-Print Bingo)",
+      "warmupMinutes": 8,
+      "warmupSetup": "HS kẻ nhanh lưới 3×3 vào nháp, chọn ghi 9 từ khóa từ bảng 15 từ khóa giao tiếp trên màn chiếu (Ánh mắt trực diện, Nụ cười mở đầu, Giơ tay phát biểu, Hỏi lại khi chưa rõ, Lắng nghe tích cực, Ghi công việc trước...). GV đọc tình huống mô tả, ai nối đủ 1 hàng ngang/dọc trước hô 'BINGO TỰ TIN!'.",
+      "mainGameId": "G17",
+      "mainGameName": "Truy Tìm Kho Báu 4 Trạm Môi Trường Giao Tiếp (G17 — Scavenger Hunt)",
+      "mainMinutes": 27,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "4 góc lớp là 4 Trạm Môi Trường (Trạm 1: Ở trường lớp • Trạm 2: Ở gia đình • Trạm 3: Ở CLB & Xã hội • Trạm 4: Trợ lý AI & Không gian số). Các đội xoay vòng mỗi trạm 5 phút (bấm Đồng hồ đếm ngược), giải mật thư tình huống tại trạm để thu thập 4 Mảnh ghép Bí quyết Tự tin.",
+      "aiChallenge": "Trạm số 4 — Luyện giao tiếp cùng AI (10.C2.2 & 10.A1.1): Thực hành nêu ví dụ dùng AI đóng vai khán giả đặt câu hỏi phản biện trước khi thuyết trình, đồng thời chốt con người phải tự nói bằng cảm xúc thật của mình.",
+      "cards": [
+        {
+          "badge": "Trạm 1 • Môi trường Trường, Lớp",
+          "prompt": "Liệt kê 3 hành vi phân biệt một học sinh 'học thụ động chờ nhắc' với học sinh 'chủ động trong giờ học'.",
+          "task": "Đối chiếu với thói quen thực tế ở lớp 10 và đề xuất 1 hành động thay đổi ngay trong tuần này.",
+          "answer": "Chủ động: Đọc trước bài mới ghi sẵn câu hỏi thắc mắc, tích cực phát biểu xây dựng bài, chủ động trao đổi với thầy cô và hợp tác nhóm."
+        },
+        {
+          "badge": "Trạm 2 • Môi trường Gia đình",
+          "prompt": "Nhiều bạn ở lớp rất hoạt bát nhưng về nhà lại đóng cửa phòng, chỉ trả lời bố mẹ cụt lủn 'Vâng', 'Không ạ', 'Bình thường'.",
+          "task": "Nêu 3 biểu hiện chủ động, thân thiện trong giao tiếp ở gia đình giúp bố mẹ yên tâm và tin tưởng.",
+          "answer": "Chủ động kể chuyện trường lớp/khó khăn học tập với bố mẹ, tự giác hoàn thành việc học không đợi nhắc, hỏi thăm sức khỏe ông bà cha mẹ."
+        },
+        {
+          "badge": "Trạm 3 • Ngôn ngữ hình thể Tự tin & Thân thiện",
+          "prompt": "Khi đứng trước lớp trình bày, những yếu tố phi ngôn ngữ nào quyết định 70% ấn tượng tự tin, thuyết phục?",
+          "task": "Thực hành mẫu 20 giây tư thế đứng, ánh mắt, giọng nói và nụ cười thân thiện trước nhóm.",
+          "answer": "Chuẩn bị kỹ nội dung; tư thế thẳng tự nhiên; ánh mắt nhìn trực diện bao quát người nghe; giọng nói rõ ràng, có điểm nhấn; thái độ khiêm tốn, cầu thị."
+        },
+        {
+          "badge": "Trạm 4 • Năng lực AI trong Giao tiếp (10.C2.2 & 10.A1.1)",
+          "prompt": "Làm thế nào để dùng AI hỗ trợ chuẩn bị cho một buổi giao lưu CLB tiếng Anh/CLB học thuật mà vẫn giữ nguyên sự chân thực của bản thân?",
+          "task": "Chỉ rõ việc AI hỗ trợ chuẩn bị vs trách nhiệm quyết định trực tiếp của con người.",
+          "answer": "AI hỗ trợ gợi ý câu hỏi mở đầu, kiểm tra lỗi diễn đạt hoặc đóng vai đối thoại thử (10.C2.2); nhưng khi giao tiếp thật, con người phải tự lắng nghe, ứng biến chân thành và chịu trách nhiệm về lời nói của mình (10.A1.1)."
+        }
+      ],
+      "coreSummary": [
+        "Biểu hiện chủ động: Tự giác chuẩn bị bài, tích cực phát biểu ở lớp; chủ động chia sẻ việc học với gia đình; mạnh dạn làm quen, học hỏi ở CLB và xã hội.",
+        "Biểu hiện tự tin, thân thiện: Nói rõ ràng có điểm nhấn, ánh mắt trực diện bao quát, ngôn ngữ cơ thể linh hoạt, thái độ khiêm tốn, tôn trọng và biết lắng nghe.",
+        "AI có thể giúp tập dượt kịch bản tương tác, nhưng sự chân thành và trách nhiệm trong giao tiếp luôn thuộc về con người."
+      ],
+      "homeMission": "Mỗi cá nhân chủ động bắt chuyện thân thiện với 1 bạn ít nói trong lớp và chuẩn bị 1 chủ đề nói 90 giây cho trò chơi Jeopardy ở Tuần 6."
+    },
+    {
+      "seq": 6,
+      "semester": "HK1",
+      "week": "Tuần 6 HKI (12/10 → 18/10)",
+      "ppct": 18,
+      "ppctLabel": "Tiết PPCT: 18",
+      "topicCode": "CĐ4",
+      "topicTitle": "CHỦ ĐỀ 4: CHỦ ĐỘNG, TỰ TIN TRONG HỌC TẬP VÀ GIAO TIẾP",
+      "activityTitle": "HĐ3. Thể hiện sự chủ động học tập, giao tiếp trong các môi trường",
+      "objectives": [
+        "Trực tiếp thể hiện sự chủ động, tự tin trước tập thể thông qua các nhiệm vụ thuyết trình ngắn, dẫn chương trình, phỏng vấn, giới thiệu sách.",
+        "Biết lắng nghe, góp ý tích cực và rút kinh nghiệm để nâng cao phong thái giao tiếp của bản thân."
+      ],
+      "aiCompetency": [
+        "10.A1.1: Thực hành xác định vai trò của con người khi sử dụng, vận hành hoặc tùy chỉnh một công cụ AI hỗ trợ học tập và giao tiếp."
+      ],
+      "warmupGameId": "G10",
+      "warmupGameName": "Đấu Trường Sinh Tử: Trụ Lại Cuối Cùng (G10 — Last Standing)",
+      "warmupMinutes": 7,
+      "warmupSetup": "Cả lớp đứng tại chỗ. GV đọc nhanh 8 hành vi giao tiếp; nếu là 'Chủ động – Tự tin' thì giơ 2 tay chữ V, nếu là 'Thụ động – Né tránh' thì khoanh tay chữ X. Ai phản xạ sai ngồi xuống, tìm ra 5 Chiến binh Giao tiếp trụ lại cuối cùng!",
+      "mainGameId": "G04",
+      "mainGameName": "Ma Trận Ô Điểm Mạo Hiểm Jeopardy: Sân Khấu 90 Giây Tự Tin (G04)",
+      "mainMinutes": 28,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "Chiếu bảng Jeopardy 4 cột × 3 mức điểm (100 – 200 – 300) bám sát 6 nhiệm vụ thực hành trong KHBD gốc: (1) Giới thiệu 1 cuốn sách hay; (2) MC dẫn chương trình Khai giảng/Sinh hoạt CLB; (3) Phỏng vấn người nổi tiếng; (4) Tùy chỉnh công cụ AI học tập. Đội chọn ô nào cử đại diện lên bục thể hiện trực tiếp trong 90 giây!",
+      "aiChallenge": "Ô 300 điểm Cột 4 (10.A1.1): Thực hành tùy chỉnh yêu cầu cho công cụ AI (chỉnh giọng điệu phù hợp lứa tuổi lớp 10, yêu cầu AI chỉ gợi ý dàn ý 3 ý chính chứ không viết nguyên bài văn mẫu để đọc chép).",
+      "cards": [
+        {
+          "badge": "Jeopardy 200đ • Thử thách MC Sân khấu",
+          "prompt": "Đóng vai MC dẫn lời chào mở đầu 60 giây cho buổi giao lưu 'Những ngày đầu vào Lớp 10 tại Trường THPT Nguyễn Hữu Cảnh'.",
+          "task": "Thể hiện rõ: Ánh mắt bao quát 3 góc lớp, giọng nói có điểm nhấn và 1 câu tương tác khuấy động khán giả.",
+          "answer": "Tiêu chí chấm điểm tối đa: Mở đầu có nụ cười + lời chào giàu năng lượng + câu hỏi tương tác mời cả lớp vỗ tay hưởng ứng + kết nối đúng chủ đề."
+        },
+        {
+          "badge": "Jeopardy 200đ • Đại sứ Văn hóa Đọc",
+          "prompt": "Giới thiệu 1 cuốn sách hoặc 1 phương pháp tự học hiệu quả ở bậc THPT trong 90 giây sao cho ít nhất 3 bạn trong lớp muốn tìm đọc ngay.",
+          "task": "Áp dụng cấu trúc 3 phần gọn sắc: Câu hỏi gợi tò mò → 1 chi tiết đắt giá nhất → Thông điệp đọng lại.",
+          "answer": "Trình bày tự nhiên không nhìn giấy đọc chép, nêu được trải nghiệm thật của bản thân khi áp dụng cuốn sách/phương pháp đó."
+        },
+        {
+          "badge": "Jeopardy 300đ • Phóng viên Tương tác",
+          "prompt": "Đóng vai cặp đôi Phóng viên – Khách mời (một học sinh đạt giải học thuật hoặc thủ lĩnh CLB) thực hiện cuộc phỏng vấn nhanh 3 câu hỏi.",
+          "task": "Thể hiện sự chủ động đặt câu hỏi mở ('Vì sao...', 'Bí quyết nào...') và phản hồi thân thiện, tôn trọng khách mời.",
+          "answer": "Phóng viên biết lắng nghe câu trả lời trước để hỏi nối tiếp tự nhiên, không hỏi máy móc như đọc biên bản."
+        },
+        {
+          "badge": "Jeopardy 300đ • Tùy chỉnh AI (10.A1.1)",
+          "prompt": "Nhóm dùng AI soạn kịch bản thuyết trình nhưng AI xuất ra bài viết dài dòng, dùng toàn thuật ngữ dịch thuật xa lạ với học sinh lớp 10.",
+          "task": "Nêu 3 thao tác con người cần tùy chỉnh/điều khiển lại công cụ AI để phục vụ đúng mục tiêu giao tiếp.",
+          "answer": "(1) Tùy chỉnh ràng buộc cho AI: yêu cầu rút thành 3 gạch đầu dòng ngắn gọn, ngôn từ gần gũi học sinh THPT; (2) Kiểm chứng độ chính xác của số liệu; (3) Tự lồng ghép ví dụ thực tế của lớp mình."
+        }
+      ],
+      "coreSummary": [
+        "Sự tự tin không tự nhiên sinh ra mà hình thành khi ta chủ động chuẩn bị kỹ nội dung và dám bước lên thực hành thường xuyên.",
+        "Khi giao tiếp trước tập thể: mở đầu ấn tượng, nói rõ trọng tâm, kết hợp ánh mắt – cử chỉ tự nhiên và lắng nghe phản hồi cầu thị.",
+        "Khi vận hành công cụ AI hỗ trợ học tập, con người đóng vai trò đạo diễn: tùy chỉnh yêu cầu, chọn lọc ý tưởng và thể hiện bằng phong cách riêng (10.A1.1)."
+      ],
+      "homeMission": "Quay 1 đoạn video ngắn 60 giây (hoặc tập nói trước gương) giới thiệu thế mạnh của nhóm mình để chuẩn bị cho tiết thực hành ứng xử với bạn bè ở Tuần 7."
+    },
+    {
+      "seq": 7,
+      "semester": "HK1",
+      "week": "Tuần 7 HKI (19/10 → 25/10)",
+      "ppct": 21,
+      "ppctLabel": "Tiết PPCT: 21",
+      "topicCode": "CĐ4",
+      "topicTitle": "CHỦ ĐỀ 4: CHỦ ĐỘNG, TỰ TIN TRONG HỌC TẬP VÀ GIAO TIẾP",
+      "activityTitle": "HĐ4. Thực hành giao tiếp, ứng xử tự tin, thân thiện với bạn bè trong trường học",
+      "objectives": [
+        "Xử lý linh hoạt, tự tin, thân thiện và công bằng các tình huống giao tiếp, hiểu lầm hoặc bất đồng với bạn bè ở trường học.",
+        "Biết đặt câu lệnh (prompt) phù hợp khi tham khảo AI chuẩn bị tình huống ứng xử và kiểm soát yếu tố an toàn, tôn trọng bạn bè."
+      ],
+      "aiCompetency": [
+        "10.A1.2: Giải thích được vì sao con người cần kiểm soát AI khi tham khảo cách ứng xử, bảo đảm an toàn, công bằng và quyền lợi trong giao tiếp.",
+        "10.C3.1: Mô tả được các yêu cầu để đặt prompt phù hợp khi dùng AI hỗ trợ chuẩn bị tình huống giao tiếp, ứng xử."
+      ],
+      "warmupGameId": "G12",
+      "warmupGameName": "Vòng Lặp Domino Toàn Lớp: Lời Nói Kết Nối Bạn Bè (G12 — Loop Cards)",
+      "warmupMinutes": 8,
+      "warmupSetup": "12 thẻ Domino nối tiếp phát cho 4 tổ: Nửa trên là 'Tình huống bạn bè cần sẻ chia', nửa dưới là 'Câu phản hồi thân thiện, tinh tế'. Tổ nào có câu phản hồi khớp với tình huống vừa đọc sẽ đứng dậy nối vòng Domino khép kín trong thời gian kỷ lục!",
+      "mainGameId": "G19",
+      "mainGameName": "Bóng Rổ Phục Hận 10 Trái Tim (Grudgeball): Hóa Giải Hiểu Lầm Bạn Bè (G19)",
+      "mainMinutes": 27,
+      "liveBoardMode": "grudgeball",
+      "mainSetup": "Mở Bảng Sinh Tồn Grudgeball 10 Trái Tim (10 ❤️/đội) trên máy chiếu! 4 đội bốc thăm đóng vai xử lý các tình huống hóc búa với bạn bè trong KHBD gốc (bị nghi oan mất tiền, bị bạn thân hiểu lầm, bất đồng làm bài nhóm...). Đội xử lý thấu tình đạt lý được quyền xóa 2 ❤️ đội khác hoặc hồi +1 ❤️ cho đội mình!",
+      "aiChallenge": "Đấu trường Viết Prompt Ứng xử (10.C3.1 & 10.A1.2): Nêu đủ 4 yêu cầu của 1 Prompt tốt khi nhờ AI gợi ý lời xin lỗi/hòa giải với bạn (Bối cảnh – Mối quan hệ – Thái độ thiện chí – Bảo mật không nêu tên thật/thông tin nhạy cảm của bạn).",
+      "cards": [
+        {
+          "badge": "Grudgeball TH1 • Bị nghi ngờ oan trong lớp (KHBD gốc)",
+          "prompt": "Lớp có một bạn mất số tiền khá lớn; đúng thời điểm đó em có mặt gần chỗ bạn ấy nên vài bạn xì xào nghi ngờ em.",
+          "task": "Đóng vai xử lý trong 60 giây: Làm sao giữ bình tĩnh, bảo vệ danh dự tự tin mà không gây gổ mất đoàn kết?",
+          "answer": "Giữ bình tĩnh tuyệt đối (không la hét xúc phạm lại), chủ động báo ngay với GVCN/cán sự lớp đề nghị xác minh minh bạch theo quy định và sẵn sàng hợp tác làm rõ."
+        },
+        {
+          "badge": "Grudgeball TH2 • Bị bạn thân hiểu nhầm",
+          "prompt": "Người bạn thân hiểu nhầm em tiết lộ bí mật của bạn ấy cho người khác nên lạnh nhạt và chặn tin nhắn của em.",
+          "task": "Đề xuất cách tiếp cận trực tiếp chân thành, thân thiện để tháo gỡ hiểu lầm.",
+          "answer": "Chờ bạn nguôi giận, gặp riêng trực tiếp ở không gian yên tĩnh, lắng nghe lý do bạn buồn trước rồi bình tĩnh giải thích rõ sự thật bằng thái độ trân trọng tình bạn."
+        },
+        {
+          "badge": "Grudgeball TH3 • Góp ý thành viên trễ hẹn trong nhóm",
+          "prompt": "Một bạn trong nhóm nộp phần việc chậm làm ảnh hưởng cả nhóm, nhưng bạn ấy lại khá nhạy cảm.",
+          "task": "Thực hành công thức giao tiếp 'Khen ghi nhận – Góp ý vào công việc – Cùng tìm hướng hỗ trợ' trong 45 giây.",
+          "answer": "Ghi nhận phần bạn đã cố gắng, nêu rõ ảnh hưởng tới tiến độ chung (không công kích cá nhân), hỏi xem bạn vướng chỗ nào để nhóm cùng hỗ trợ chốt hạn mới."
+        },
+        {
+          "badge": "Grudgeball TH4 • Viết Prompt & Kiểm soát AI (10.C3.1 & 10.A1.2)",
+          "prompt": "Bạn K chụp nguyên đoạn tin nhắn riêng tư có họ tên, lớp của bạn bè đưa lên AI công cộng để hỏi cách 'cãi thắng bạn'.",
+          "task": "Chỉ ra 2 sai lầm nghiêm trọng của K và viết lại 1 Prompt chuẩn mực, an toàn.",
+          "answer": "Sai lầm: Làm lộ quyền riêng tư của bạn và dùng AI với mục đích thắng-thua hiếu thắng (10.A1.2). Prompt chuẩn (10.C3.1): Ẩn danh hoàn toàn, nêu rõ bối cảnh học đường, yêu cầu gợi ý cách đối thoại cầu thị, công bằng để giữ gìn tình bạn."
+        }
+      ],
+      "coreSummary": [
+        "Giao tiếp tự tin, thân thiện với bạn bè cần sự bình tĩnh, trung thực, tôn trọng cảm xúc của bạn và ưu tiên đối thoại trực tiếp để tháo gỡ hiểu lầm.",
+        "Khi đặt prompt nhờ AI gợi ý tình huống giao tiếp (10.C3.1): nêu rõ bối cảnh, mục tiêu hòa giải thiện chí, ngôn ngữ phù hợp lứa tuổi và tuyệt đối ẩn danh thông tin cá nhân.",
+        "Con người phải kiểm soát gợi ý của AI để bảo đảm công bằng, an toàn và chân thành trong tình bạn (10.A1.2)."
+      ],
+      "homeMission": "Thực hành nói 1 lời khen ngợi hoặc cảm ơn chân thành tới một người bạn trong lớp đã hỗ trợ mình từ đầu năm học."
+    },
+    {
+      "seq": 8,
+      "semester": "HK1",
+      "week": "Tuần 8 HKI (26/10 → 01/11)",
+      "ppct": 24,
+      "ppctLabel": "Tiết PPCT: 24",
+      "topicCode": "CĐ4",
+      "topicTitle": "CHỦ ĐỀ 4: CHỦ ĐỘNG, TỰ TIN TRONG HỌC TẬP VÀ GIAO TIẾP",
+      "activityTitle": "HĐ5. Thực hành giao tiếp, ứng xử với thầy, cô giáo",
+      "objectives": [
+        "Thực hành giao tiếp tự tin, lễ phép, cầu thị và đúng mực với thầy, cô giáo trong các tình huống học tập và rèn luyện tại trường.",
+        "Biết kiểm soát ngôn từ khi tham khảo AI soạn tin nhắn/email trao đổi với thầy cô, bảo đảm sự tôn trọng và chân thực."
+      ],
+      "aiCompetency": [
+        "10.A1.2: Giải thích được vì sao con người cần kiểm soát AI khi tham khảo nội dung giao tiếp, bảo đảm an toàn và quyền lợi của người dùng."
+      ],
+      "warmupGameId": "G08",
+      "warmupGameName": "Thẻ Xoay 4 Chiều ABCD: Tinh Tế Khi Giao Tiếp Cùng Thầy Cô (G08)",
+      "warmupMinutes": 8,
+      "warmupSetup": "Chiếu 5 tình huống nhắn tin/gặp gỡ thầy cô bộ môn (hỏi bài, xin phúc khảo điểm, xin phép nghỉ ốm, nộp bài qua email). HS xoay thẻ A/B/C/D chọn cách thưa gửi vừa lễ phép ('Tôn sư trọng đạo') vừa tự tin, rõ ràng.",
+      "mainGameId": "G14",
+      "mainGameName": "Hội Chẩn Bác Sĩ Giao Tiếp Sư Phạm: 4 Tình Huống Khó Nói (G14)",
+      "mainMinutes": 27,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "Lấy trực tiếp 4 tình huống đắt giá nhất trong KHBD gốc Chủ đề 4 làm 4 ca diễn xuất đối kháng giữa 4 tổ (1 HS đóng vai Giáo viên bộ môn – 1 HS đóng vai Học sinh). Tổ xử lý vừa lễ phép, vừa bảo vệ được quyền lợi chính đáng một cách thuyết phục nhận tối đa +50 điểm.",
+      "aiChallenge": "Bắt lỗi 'Email AI Vô Cảm' (10.A1.2): GV chiếu 1 email do AI viết hộ học sinh đòi thầy cô sửa điểm với giọng văn dịch thuật cứng nhắc, thiếu xưng hô lễ phép tiếng Việt để các đội biên tập lại.",
+      "cards": [
+        {
+          "badge": "Tình huống 1 • Đi học muộn 20 phút (KHBD gốc)",
+          "prompt": "Một lần xe hỏng đột xuất nên em đi học muộn 20 phút, thầy/cô bộ môn đang giảng bài nghiêm khắc yêu cầu em đứng ngoài cửa theo dõi.",
+          "task": "Đóng vai ứng xử ngay lúc đó và sau khi hết tiết học để thầy/cô hiểu và thông cảm.",
+          "answer": "Lúc đó: Lễ phép vâng lời, nghiêm túc ghi chép bài từ cửa lớp để không làm gián đoạn tiết học. Cuối tiết: Chủ động gặp thầy/cô xin lỗi, trình bày ngắn gọn lý do thật và xin phép chép bù/hỏi phần bài đầu tiết."
+        },
+        {
+          "badge": "Tình huống 2 • Thắc mắc điểm kiểm tra (KHBD gốc)",
+          "prompt": "Khi nhận lại bài kiểm tra, em nhận thấy thầy/cô cộng thiếu điểm hoặc chấm sót một ý đúng theo cách giải khác của em.",
+          "task": "Thực hành lời thưa hỏi lại điểm vừa tự tin, rõ ràng vừa giữ trọn thái độ lễ phép, tôn trọng thầy/cô.",
+          "answer": "Chọn thời điểm phù hợp (cuối tiết hoặc giờ ra chơi), thưa lễ phép: 'Thưa thầy/cô, ở câu 3 em giải theo hướng này, nhờ thầy/cô xem và giải thích giúp em xem lập luận của em còn thiếu chỗ nào ạ!'."
+        },
+        {
+          "badge": "Tình huống 3 • Phát hiện nhầm lẫn trên bảng (KHBD gốc)",
+          "prompt": "Trong tiết học, em phát hiện thầy/cô ghi nhầm một dấu hoặc con số trên bảng.",
+          "task": "Nêu cách giơ tay phát biểu tinh tế, lịch sự thay vì xì xào ở dưới hoặc hô to thiếu lễ phép.",
+          "answer": "Giơ tay xin phép phát biểu dưới dạng câu hỏi cầu thị: 'Thưa thầy/cô, ở dòng thứ 2 chỗ dấu cộng/trừ em tính ra kết quả khác một chút, nhờ thầy/cô kiểm tra lại giúp lớp ạ!'."
+        },
+        {
+          "badge": "Tình huống 4 • Bày tỏ nguyện vọng & Kiểm soát AI (10.A1.2)",
+          "prompt": "Em có năng khiếu thể thao/học thuật muốn xin thử sức vào CLB/đội tuyển của thầy cô bộ môn nhưng ngại nên định copy nguyên văn mẫu AI gửi Zalo không đầu không cuối.",
+          "task": "Giải thích rủi ro khi copy nguyên văn AI và thực hành lời trình bày trực tiếp tự tin trước thầy/cô.",
+          "answer": "Văn mẫu AI thiếu thông tin thật và dễ sai văn hóa xưng hô thầy – trò Việt Nam (10.A1.2). Cần chủ động gặp trực tiếp hoặc viết tin nhắn có thưa gửi rõ họ tên, lớp, niềm yêu thích thật và mong muốn được thử sức."
+        }
+      ],
+      "coreSummary": [
+        "Giao tiếp với thầy, cô giáo luôn kết hợp hài hòa hai yếu tố: Thái độ lễ phép, cầu thị ('Tôn sư trọng đạo') và Sự chủ động, tự tin bày tỏ ý kiến/nguyện vọng chính đáng.",
+        "Chọn đúng thời điểm, đúng không gian và dùng lời hỏi cầu thị khi cần thắc mắc bài học hoặc điểm số.",
+        "Tuyệt đối kiểm soát, biên tập lại ngôn từ nếu tham khảo AI để giữ gìn sự chân thành và văn hóa ứng xử học đường (10.A1.2)."
+      ],
+      "homeMission": "Chủ động trao đổi trực tiếp với 1 thầy/cô bộ môn về một câu hỏi mở rộng của môn học mà em yêu thích trong tuần."
+    },
+    {
+      "seq": 9,
+      "semester": "HK1",
+      "week": "Tuần 9 HKI (02/11 → 08/11)",
+      "ppct": 27,
+      "ppctLabel": "Tiết PPCT: 27",
+      "topicCode": "CĐ4",
+      "topicTitle": "CHỦ ĐỀ 4: CHỦ ĐỘNG, TỰ TIN TRONG HỌC TẬP VÀ GIAO TIẾP",
+      "activityTitle": "HĐ6. Thực hành ứng xử phù hợp trong giao tiếp ở gia đình",
+      "objectives": [
+        "Ứng xử lễ phép, tự tin, thấu cảm và linh hoạt trong các tình huống giao tiếp với ông bà, cha mẹ, anh chị em và khách đến chơi nhà.",
+        "Hiểu lý do phải kiểm soát AI và bảo mật thông tin gia đình khi tham khảo cách giải quyết bất đồng thế hệ."
+      ],
+      "aiCompetency": [
+        "10.A1.2: Giải thích được vì sao con người cần kiểm soát AI khi tham khảo cách ứng xử trong gia đình, gắn với an toàn và quyền lợi con người."
+      ],
+      "warmupGameId": "G09",
+      "warmupGameName": "Ghế Nóng Từ Khóa Cấm: Ngôn Ngữ Yêu Thương Gia Đình (G09)",
+      "warmupMinutes": 8,
+      "warmupSetup": "4 lượt chơi tốc độ 60 giây đoán các từ khóa giao tiếp gia đình (Lắng nghe cha mẹ, Lời xin lỗi chân thành, Đón tiếp khách lịch sự, Khoảng cách thế hệ, Chia sẻ áp lực thi cử).",
+      "mainGameId": "G24",
+      "mainGameName": "Lật Ô Điểm Bí Mật BAZINGA!: Cầu Nối Thế Hệ Trong Gia Đình (G24)",
+      "mainMinutes": 27,
+      "liveBoardMode": "bazinga",
+      "mainSetup": "Bật Bảng 20 Ô BAZINGA! trên màn chiếu. 4 đội bốc thăm giải quyết các tình huống gia đình sát thực tế từ KHBD gốc (ở nhà một mình có khách xa đến, gặp sự cố nấu nướng, bất đồng với bố mẹ về thời gian dùng điện thoại/chọn môn...). Trả lời xuất sắc được lật ô săn Siêu sao +500 điểm!",
+      "aiChallenge": "Tình huống An toàn AI Gia đình (10.A1.2): Vì sao khi có khúc mắc với bố mẹ, không được cung cấp thông tin cá nhân/tài chính gia đình lên các công cụ AI trôi nổi và không áp dụng máy móc lời khuyên phương Tây thiếu phù hợp văn hóa gia đình Việt?",
+      "cards": [
+        {
+          "badge": "Bazinga Gia đình 1 • Khách ở xa đến chơi (KHBD gốc)",
+          "prompt": "Khi em đang ở nhà một mình thì có người quen ở xa của bố mẹ đến chơi.",
+          "task": "Trình diễn quy trình đón tiếp tự tin, lễ phép VÀ đảm bảo nguyên tắc an toàn khi ở nhà một mình.",
+          "answer": "Hỏi rõ thông tin và gọi điện ngay cho bố mẹ xác nhận trước khi mở cửa mời vào (đảm bảo an toàn); sau khi bố mẹ xác nhận là người thân quen thì lễ phép chào hỏi, mời nước và trò chuyện lịch sự chờ bố mẹ về."
+        },
+        {
+          "badge": "Bazinga Gia đình 2 • Sự cố khi làm việc nhà (KHBD gốc)",
+          "prompt": "Khi tham gia nấu nướng phụ gia đình, em lỡ tay làm khét món ăn hoặc làm vỡ chiếc đĩa quý của mẹ.",
+          "task": "Chọn cách ứng xử trung thực, chủ động khắc phục thay vì giấu giếm hoặc đổ lỗi.",
+          "answer": "Đảm bảo an toàn (tắt bếp, thu dọn mảnh vỡ cẩn thận tránh đứt tay), chủ động nhận lỗi chân thành với mẹ và rút kinh nghiệm lần sau."
+        },
+        {
+          "badge": "Bazinga Gia đình 3 • Hóa giải bất đồng thế hệ",
+          "prompt": "Bố mẹ lo em mất tập trung nên muốn cấm hoàn toàn việc tham gia CLB ngoại khóa của trường, trong khi em rất đam mê.",
+          "task": "Đóng vai cuộc trò chuyện 60 giây thuyết phục bố mẹ bằng kế hoạch cam kết cụ thể thay vì cãi bướng hay chiến tranh lạnh.",
+          "answer": "Lắng nghe nỗi lo chính đáng của bố mẹ trước, sau đó tự tin trình bày thời gian biểu cam kết giữ vững kết quả học tập và lợi ích rèn kỹ năng của CLB để xin thử nghiệm 1 tháng."
+        },
+        {
+          "badge": "Bazinga Gia đình 4 • Kiểm soát AI trong gia đình (10.A1.2)",
+          "prompt": "Một chatbot AI khuyên bạn N nên 'tuyên bố quyền tự quyết cá nhân và phớt lờ ý kiến phụ huynh' khi bố mẹ nhắc nhở giờ giấc sinh hoạt.",
+          "task": "Phân tích vì sao lời khuyên này của AI lệch chuẩn và nêu nguyên tắc kiểm soát AI.",
+          "answer": "AI thường huấn luyện trên dữ liệu đa văn hóa nên có thể đưa lời khuyên cực đoan, thiếu sự hiếu thảo và gắn kết gia đình Việt Nam; ngoài ra chia sẻ chuyện riêng lên AI còn tiềm ẩn rủi ro lộ dữ liệu gia đình (10.A1.2)."
+        }
+      ],
+      "coreSummary": [
+        "Giao tiếp trong gia đình cần sự lễ phép với ông bà cha mẹ, nhường nhịn gắn kết anh chị em, bình tĩnh đối thoại khi có khác biệt góc nhìn giữa các thế hệ.",
+        "Khi đón tiếp khách của gia đình: tự tin, chu đáo, lịch thiệp nhưng luôn tuân thủ nguyên tắc xác nhận an toàn với bố mẹ.",
+        "Bảo vệ quyền riêng tư gia đình và sàng lọc lời khuyên của AI phù hợp chuẩn mực đạo đức, truyền thống hiếu nghĩa Việt Nam (10.A1.2)."
+      ],
+      "homeMission": "Thực hiện 1 cuộc trò chuyện sâu 15 phút không điện thoại với bố hoặc mẹ trong bữa tối cuối tuần để lắng nghe câu chuyện tuổi 15 của bố mẹ."
+    },
+    {
+      "seq": 10,
+      "semester": "HK1",
+      "week": "Tuần 10 HKI (09/11 → 15/11)",
+      "ppct": 30,
+      "ppctLabel": "Tiết PPCT: 30",
+      "topicCode": "CĐ4",
+      "topicTitle": "CHỦ ĐỀ 4: CHỦ ĐỘNG, TỰ TIN TRONG HỌC TẬP VÀ GIAO TIẾP",
+      "activityTitle": "HĐ7. Rèn luyện tính chủ động, tự tin trong học tập và giao tiếp (Tổng kết Chủ đề 4)",
+      "objectives": [
+        "Vận dụng tổng hợp kỹ năng chủ động, tự tin, thân thiện để xử lý liên hoàn các tình huống học tập – giao tiếp đa môi trường.",
+        "Chủ động kiểm tra, đánh giá và quyết định cách sử dụng AI hỗ trợ học tập, giao tiếp một cách có trách nhiệm."
+      ],
+      "aiCompetency": [
+        "10.A1.1: Thực hành xác định vai trò của con người trong sử dụng AI hỗ trợ học tập và giao tiếp; chủ động kiểm tra và quyết định cách sử dụng."
+      ],
+      "warmupGameId": "G10",
+      "warmupGameName": "Khởi Động Phản Xạ Nhanh 60 Giây: Phong Thái Tự Tin (G10)",
+      "warmupMinutes": 6,
+      "warmupSetup": "Trò chơi 'Làm theo lời tôi nói, đừng làm theo động tác tôi làm' rèn sự tập trung cao độ, tiếng cười sảng khoái và phong thái đĩnh đạc trước khi bước vào Phòng Giải Mã.",
+      "mainGameId": "G07",
+      "mainGameName": "Mật Mã Giải Cứu Phòng Học 4 Chữ Số: Mở Khóa Bản Lĩnh Tự Tin (G07 — Escape Room)",
+      "mainMinutes": 29,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "Cả lớp chia làm 4 Đội Đặc Nhiệm vượt qua 4 Ải liên hoàn (bấm Đồng hồ đếm ngược 20 phút). Giải đúng mỗi Ải tìm được 1 chữ số của Chiếc Khóa Vàng 4 chữ số [ _ _ _ _ ]: Ải 1 Chủ động tự học • Ải 2 Ứng xử bạn bè • Ải 3 Giao tiếp thầy cô & gia đình • Ải 4 Bản lĩnh làm chủ AI. Đội mở khóa đúng đầu tiên giành Cúp Chủ đề 4!",
+      "aiChallenge": "Ải số 4 — Chốt Quy tắc 3K khi dùng AI trong học tập & giao tiếp (10.A1.1): Kiểm chứng thông tin – Không sao chép thụ động – Không tiết lộ dữ liệu nhạy cảm.",
+      "cards": [
+        {
+          "badge": "Ải 1 (Chữ số thứ nhất = 4) • Chủ động học tập",
+          "prompt": "Trong 6 thói quen sau, có bao nhiêu thói quen thể hiện SỰ CHỦ ĐỘNG học tập ở THPT? (1) Đọc bài mới trước khi lên lớp; (2) Chờ sát ngày thi mới mượn vở photo; (3) Tự ghi câu hỏi thắc mắc để hỏi GVBM; (4) Tắt thông báo mạng xã hội trong giờ tự học; (5) Chép nguyên lời giải trên mạng; (6) Tự tóm tắt sơ đồ bài học.",
+          "task": "Đếm chính xác số lượng thói quen đúng để mở Chữ số thứ nhất của khóa mật mã!",
+          "answer": "Chữ số 1 = 4 (gồm các thói quen số 1, 3, 4 và 6)."
+        },
+        {
+          "badge": "Ải 2 (Chữ số thứ hai = 3) • Giao tiếp bạn bè",
+          "prompt": "Khi làm dự án nhóm có 2 bạn tranh cãi gay gắt khiến nhóm bế tắc, quy trình hòa giải tự tin gồm mấy bước cốt lõi và bước nào thực hiện đầu tiên?",
+          "task": "Xác định con số bước chuẩn (Lắng nghe hạ nhiệt → Tìm điểm chung mục tiêu nhóm → Thống nhất phương án tối ưu) và đóng vai lời nói 30 giây của nhóm trưởng.",
+          "answer": "Chữ số 2 = 3 (3 bước hòa giải hợp tác; bước đầu tiên luôn là bình tĩnh lắng nghe cả hai phía, không thiên vị)."
+        },
+        {
+          "badge": "Ải 3 (Chữ số thứ ba = 5) • Ứng xử Thầy cô & Gia đình",
+          "prompt": "Chọn tổ hợp 2 phương án ứng xử chuẩn mực nhất: (2) Nhờ bạn xin phép nghỉ học miệng hộ; (5) Chủ động thưa chuyện lễ phép và cam kết bằng kế hoạch cụ thể khi xin phép bố mẹ/thầy cô.",
+          "task": "Ghép con số phương án đúng kèm 1 câu thoại mẫu thể hiện sự tự tin, lễ phép.",
+          "answer": "Chữ số 3 = 5 (Chủ động thưa chuyện trực tiếp, trung thực và có kế hoạch rõ ràng tạo dựng niềm tin với người lớn)."
+        },
+        {
+          "badge": "Ải 4 (Chữ số thứ tư = 1) • Làm chủ AI (10.A1.1)",
+          "prompt": "Ai là người duy nhất chịu trách nhiệm cuối cùng về tính chính xác, đạo đức và thái độ của sản phẩm học tập/lời nói khi có sử dụng công cụ AI hỗ trợ? (1) Chính con người sử dụng; (2) Phần mềm AI; (3) Nhà mạng Internet.",
+          "task": "Chốt chữ số cuối cùng để mở ổ khóa 4351 và nêu nguyên tắc kiểm tra AI trước khi sử dụng.",
+          "answer": "Chữ số 4 = 1 → Mật mã chiến thắng: 4351! Con người luôn là người kiểm tra, điều chỉnh và quyết định cuối cùng (10.A1.1)."
+        }
+      ],
+      "coreSummary": [
+        "Chủ động, tự tin và thân thiện là kỹ năng hoàn toàn rèn luyện được qua sự chuẩn bị chu đáo và thực hành mỗi ngày ở lớp, ở nhà và ngoài xã hội.",
+        "4 chìa khóa giao tiếp thành công: Chuẩn bị nội dung – Ngôn ngữ rõ ràng, lễ phép – Ánh mắt & cử chỉ chân thành – Lắng nghe cầu thị.",
+        "Luôn giữ vai trò chủ động kiểm tra và quyết định khi dùng bất kỳ công cụ AI nào trong học tập và giao tiếp (10.A1.1)."
+      ],
+      "homeMission": "Duy trì 1 thử thách giao tiếp tự tin ngoài lớp học và quan sát các công việc hằng ngày bố mẹ đang gánh vác để chuẩn bị vào Chủ đề 5 (Trách nhiệm với gia đình)."
+    },
+    {
+      "seq": 11,
+      "semester": "HK1",
+      "week": "Tuần 11 HKI (16/11 → 22/11)",
+      "ppct": 33,
+      "ppctLabel": "Tiết PPCT: 33",
+      "topicCode": "CĐ5",
+      "topicTitle": "CHỦ ĐỀ 5: TRÁCH NHIỆM VỚI GIA ĐÌNH",
+      "activityTitle": "HĐ1. Tìm hiểu về trách nhiệm với gia đình",
+      "objectives": [
+        "Nhận biết đầy đủ 3 khía cạnh trách nhiệm của học sinh lớp 10 đối với gia đình: quan tâm chăm sóc tinh thần người thân, tham gia lao động việc nhà và góp phần tiết kiệm/phát triển kinh tế gia đình.",
+        "Bày tỏ thái độ biết ơn, yêu thương và ý thức tự giác san sẻ trách nhiệm cùng ông bà, bố mẹ."
+      ],
+      "aiCompetency": [
+        "10.A1.1: Thực hành xác định vai trò của con người khi sử dụng AI hỗ trợ tìm hiểu và thực hiện trách nhiệm với gia đình."
+      ],
+      "warmupGameId": "G16",
+      "warmupGameName": "Ô Chữ Bí Mật Mở Cổng Từ Khóa Dọc: ĐIỂM TỰA GIA ĐÌNH (G16 — Crossword)",
+      "warmupMinutes": 8,
+      "warmupSetup": "Chiếu 6 hàng ngang gợi ý nhanh về công ơn cha mẹ, bữa cơm sum họp, chia sẻ việc nhà, lời biết ơn... Đội nào giải được từ khóa hàng dọc 'GIA ĐÌNH' sớm nhất giành +40 điểm mở màn!",
+      "mainGameId": "G28",
+      "mainGameName": "Bản Đồ Tổ Ong Lục Giác: 3 Trụ Cột Trách Nhiệm Gia Đình (G28 — Hexagonal Thinking)",
+      "mainMinutes": 27,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "Mỗi đội nhận 12 thẻ lục giác ghi các việc làm cụ thể (chăm sóc khi người thân ốm, nói lời yêu thương, tự giác nấu cơm/dọn nhà, tiết kiệm điện nước, phụ bán hàng/vườn tược, hóa giải bất hòa...). Các đội ghép thành Mạng Tổ Ong kết nối quanh 3 Lục Giác Trung Tâm (Tinh thần – Lao động – Kinh tế) và thuyết minh các cạnh nối đắt giá nhất!",
+      "aiChallenge": "Góc Suy ngẫm AI (10.A1.1): AI có thể gợi ý danh sách 50 món quà hay thực đơn chăm sóc người ốm, nhưng điều gì trong trách nhiệm gia đình mà không AI nào làm thay con cái được?",
+      "cards": [
+        {
+          "badge": "Cụm Lục giác 1 • Trách nhiệm Tinh thần & Ứng xử",
+          "prompt": "Kể 4 việc làm thiết thực nhất thể hiện sự quan tâm, chăm sóc tinh thần đối với ông bà, bố mẹ, anh chị em trong gia đình.",
+          "task": "Ghép thẻ lục giác và giải thích vì sao lời nói yêu thương, biết ơn lại tạo sức mạnh gắn kết lớn.",
+          "answer": "Tự nguyện chăm sóc khi người thân mệt/ốm; nói lời yêu thương, biết ơn; lắng nghe chia sẻ nỗi vất vả của bố mẹ; chủ động nhường nhịn, hòa giải vấn đề nảy sinh."
+        },
+        {
+          "badge": "Cụm Lục giác 2 • Trách nhiệm Lao động Việc nhà",
+          "prompt": "Có bạn nghĩ: 'Bố mẹ chỉ cần em học giỏi là đủ, dọn dẹp nấu nướng đã có bố mẹ lo hết'. Quan điểm này thiếu sót ở đâu?",
+          "task": "Phản biện ngắn gọn và nêu các việc lao động gia đình phù hợp sức học sinh lớp 10.",
+          "answer": "Việc nhà không phải trách nhiệm riêng của bố mẹ. Tự giác nấu cơm, rửa bát, giặt đồ, dọn nhà, chăm cây vừa giảm gánh nặng cho bố mẹ vừa rèn kỹ năng tự lập suốt đời."
+        },
+        {
+          "badge": "Cụm Lục giác 3 • Góp phần Kinh tế Gia đình",
+          "prompt": "Ở tuổi 15 đang đi học THPT, học sinh góp phần phát triển kinh tế gia đình bằng những cách hợp pháp, vừa sức nào?",
+          "task": "Nêu ít nhất 3 cách phù hợp cả với gia đình thành thị (TP.HCM) và gia đình buôn bán/sản xuất.",
+          "answer": "Chi tiêu tiết kiệm hợp lý (điện, nước, đồ dùng học tập); giữ gìn tài sản gia đình bền lâu; phụ giúp việc kinh doanh/buôn bán của gia đình ngoài giờ học mà không ảnh hưởng việc học chính."
+        },
+        {
+          "badge": "Cạnh nối AI • Trái tim con người vs Công cụ AI (10.A1.1)",
+          "prompt": "Khi bà hoặc mẹ bị ốm nhẹ, bạn A dùng AI tra cách nấu cháo dinh dưỡng rồi tự xuống bếp nấu mời mẹ; bạn B chỉ copy một đoạn tin nhắn chúc sức khỏe do AI viết gửi qua Zalo rồi chơi game tiếp.",
+          "task": "So sánh vai trò của con người trong 2 cách làm trên.",
+          "answer": "Bạn A dùng AI đúng vai trò công cụ tra cứu kiến thức (10.A1.1) nhưng tự tay hành động bằng tình yêu thương thật; bạn B phó mặc cảm xúc cho máy móc, thiếu trách nhiệm thực tế."
+        }
+      ],
+      "coreSummary": [
+        "Gia đình là điểm tựa yêu thương suốt đời; mỗi thành viên đều phải san sẻ trách nhiệm xây dựng tổ ấm.",
+        "3 trụ cột trách nhiệm của HS lớp 10 với gia đình: (1) Yêu thương, lễ phép, chăm sóc người thân; (2) Tự giác lao động việc nhà; (3) Tiết kiệm và phụ giúp kinh tế vừa sức.",
+        "AI chỉ hỗ trợ tra cứu mẹo vặt đời sống, còn sự hiện diện, sẻ chia và hành động hiếu thảo phải xuất phát từ chính mỗi người con (10.A1.1)."
+      ],
+      "homeMission": "Tự nguyện đảm nhận trọn vẹn 1 công việc nhà vốn lâu nay mẹ hoặc bố vẫn làm giúp em và ghi nhận lại cảm xúc của bố mẹ."
+    },
+    {
+      "seq": 12,
+      "semester": "HK1",
+      "week": "Tuần 12 HKI (23/11 → 29/11)",
+      "ppct": 36,
+      "ppctLabel": "Tiết PPCT: 36",
+      "topicCode": "CĐ5",
+      "topicTitle": "CHỦ ĐỀ 5: TRÁCH NHIỆM VỚI GIA ĐÌNH",
+      "activityTitle": "HĐ2. Thể hiện trách nhiệm với gia đình",
+      "objectives": [
+        "Đưa ra và thực hành được cách ứng xử, hành động cụ thể thể hiện trách nhiệm với gia đình trong những tình huống khó khăn, bận rộn hoặc nảy sinh mâu thuẫn.",
+        "Rèn luyện sự tự giác hỗ trợ lao động gia đình không chờ nhắc nhở."
+      ],
+      "aiCompetency": [
+        "10.A1.1: Thực hành xác định vai trò của con người khi sử dụng AI hỗ trợ lập kế hoạch và thực hiện trách nhiệm đối với hoạt động gia đình."
+      ],
+      "warmupGameId": "G25",
+      "warmupGameName": "Thẩm Vấn Hai Thật – Một Giả: Việc Nhà Tuần Qua Của Tôi (G25)",
+      "warmupMinutes": 8,
+      "warmupSetup": "Dùng Vòng quay Bốc thăm số chọn 3 bạn chia sẻ nhanh 2 việc nhà đã thực sự tự giác làm trong tuần qua + 1 việc chưa làm để cả lớp đoán nhanh, tạo không khí hào hứng, trung thực.",
+      "mainGameId": "G02",
+      "mainGameName": "Đấu Giá Giải Pháp Tình Huống: Người Con Trách Nhiệm (G02 — Situation Auction)",
+      "mainMinutes": 27,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "4 đội đấu giá quyền giải quyết 4 tình huống thực tế của các gia đình hiện đại (bố mẹ tăng ca về muộn, ông bà lớn tuổi trái tính, em nhỏ nghiện điện thoại không chịu học, gia đình gặp giai đoạn chi tiêu eo hẹp). Đội giành quyền trình diễn tiểu phẩm xử lý 90 giây; các đội khác phản biện để chia điểm thưởng!",
+      "aiChallenge": "Tình huống AI (10.A1.1): Khi nhờ AI gợi ý thực đơn bữa tối nhanh 50.000đ cho gia đình 4 người lúc mẹ về muộn, con người cần kiểm tra lại những yếu tố thực tế nào trước khi đi chợ/nấu bếp?",
+      "cards": [
+        {
+          "badge": "Tình huống Đấu giá 1 • Bố mẹ tăng ca về muộn",
+          "prompt": "Tối thứ Tư em có khá nhiều bài tập, nhưng bố mẹ báo tin phải tăng ca đến 20h30 mới về tới nhà, trong nhà còn em nhỏ học lớp 4 chưa ăn tối.",
+          "task": "Đề xuất thứ tự ưu tiên công việc thông minh thể hiện trách nhiệm người anh/chị trong gia đình.",
+          "answer": "Chủ động cắm cơm/chuẩn bị bữa tối đơn giản an toàn cho hai anh em ăn đúng giờ, nhắc em nhỏ học bài, dọn gọn bếp để bố mẹ về có sẵn cơm nóng rồi mình tập trung làm bài tập."
+        },
+        {
+          "badge": "Tình huống Đấu giá 2 • Thấu cảm cùng Ông Bà",
+          "prompt": "Ông bà ở quê lên chơi, hay nhắc đi nhắc lại chuyện cũ và chưa quen dùng thiết bị thông minh trong nhà.",
+          "task": "Đóng vai cách cư xử kiên nhẫn, lễ phép, ấm áp giúp ông bà vui và không cảm thấy lạc lõng.",
+          "answer": "Lắng nghe ông bà kể chuyện với thái độ trân trọng, kiên nhẫn hướng dẫn từng bước nhỏ hoặc dán nhãn chữ to dễ hiểu giúp ông bà dùng TV/điện thoại an toàn."
+        },
+        {
+          "badge": "Tình huống Đấu giá 3 • Chia sẻ khi gia đình khó khăn",
+          "prompt": "Công việc kinh doanh của bố mẹ dịp cuối năm gặp khó khăn, thu nhập giảm nhưng đôi giày thể thao em thích vừa ra mẫu mới.",
+          "task": "Thể hiện trách nhiệm và sự trưởng thành qua quyết định chi tiêu và lời động viên bố mẹ.",
+          "answer": "Tự nguyện gác lại nhu cầu mua sắm chưa thiết yếu, giữ gìn đồ dùng đang có, động viên bố mẹ và phụ giúp thêm việc nhà để bố mẹ yên tâm công tác."
+        },
+        {
+          "badge": "Tình huống Đấu giá 4 • Kiểm duyệt gợi ý AI (10.A1.1)",
+          "prompt": "Bạn H nhờ AI lên thực đơn và lịch dọn nhà cuối tuần cho cả gia đình, AI xếp lịch dày đặc từ 5h sáng và gợi ý nguyên liệu đắt đỏ không hợp khẩu vị người lớn tuổi trong nhà.",
+          "task": "Chỉ rõ vai trò quyết định và điều chỉnh của H khi áp dụng vào gia đình mình.",
+          "answer": "Con người hiểu rõ sức khỏe ông bà, khẩu vị, ngân sách và nếp sinh hoạt thực của gia đình mình nên phải chủ động chỉnh sửa lại thực đơn, phân công vừa sức từng thành viên (10.A1.1)."
+        }
+      ],
+      "coreSummary": [
+        "Trách nhiệm với gia đình thể hiện rõ nhất khi gia đình bận rộn hoặc gặp khó khăn: chủ động gánh vác phần việc vừa sức mà không đợi ai nhắc.",
+        "Biết trân trọng giá trị gia đình, quan tâm ông bà, đỡ đần bố mẹ và đồng hành cùng anh chị em.",
+        "Khi dùng AI hỗ trợ việc nhà (thực đơn, mẹo dọn dẹp, lịch sinh hoạt), con người luôn phải kiểm tra độ an toàn, ngân sách và sự phù hợp với từng người thân (10.A1.1)."
+      ],
+      "homeMission": "Ghi chép lại danh sách các công việc lao động gia đình trong 1 tuần để tiết sau (Tuần 13) lập Bản kế hoạch lao động cá nhân chuẩn mực."
+    },
+    {
+      "seq": 13,
+      "semester": "HK1",
+      "week": "Tuần 13 HKI (30/11 → 06/12)",
+      "ppct": 39,
+      "ppctLabel": "Tiết PPCT: 39",
+      "topicCode": "CĐ5",
+      "topicTitle": "CHỦ ĐỀ 5: TRÁCH NHIỆM VỚI GIA ĐÌNH",
+      "activityTitle": "HĐ3. Xây dựng kế hoạch thực hiện hoạt động lao động trong gia đình",
+      "objectives": [
+        "Xây dựng được Bảng kế hoạch thực hiện hoạt động lao động trong gia đình rõ 5 cột chuẩn: Hoạt động – Biện pháp – Thời gian – Điều kiện/Địa điểm – Kết quả dự kiến.",
+        "Biết tự rà soát những việc chưa xong hoặc chưa tốt để hoàn thiện đến cùng."
+      ],
+      "aiCompetency": [
+        "10.D1.1: Xác định được mục tiêu của một hệ thống AI có thể hỗ trợ lập kế hoạch hoạt động lao động gia đình và nêu mối liên hệ với các thành phần chính."
+      ],
+      "warmupGameId": "G11",
+      "warmupGameName": "Thử Thách Con Số Mục Tiêu: Ngân Hàng 24 Giờ Vàng (G11 — Make 24 Hours)",
+      "warmupMinutes": 8,
+      "warmupSetup": "Thử thách chia đúng 24 giờ/ngày của học sinh lớp 10 thành tổng các con số hợp lý: Giờ học trên lớp + Tự học + Ngủ đủ giấc + Vận động + Lao động giúp gia đình sao cho vẫn dành được ít nhất 45–60 phút/ngày san sẻ việc nhà!",
+      "mainGameId": "G03",
+      "mainGameName": "Tiếp Sức Dây Chuyền 4 Mắt Xích: Kiến Trúc Lịch Lao Động Gia Đình (G03)",
+      "mainMinutes": 27,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "4 đội đua tiếp sức thiết kế 'Bảng Kế hoạch Lao động Gia đình Tuần Mẫu' (5 cột chuẩn KHBD gốc) kết hợp vẽ Sơ đồ Hệ thống Trợ lý AI Phân Công Việc Nhà (10.D1.1) trong 10 phút đếm ngược. Đội có kế hoạch thực tế, không xung đột lịch học và phân tích đúng mô hình hệ thống AI giành chiến thắng!",
+      "aiChallenge": "Mô hình hóa Hệ thống AI Lập kế hoạch việc nhà (10.D1.1): Xác định rõ Mục tiêu (cân bằng việc học & việc nhà) ↔ Đầu vào (thời khóa biểu các thành viên, danh mục việc nhà) ↔ Xử lý (sắp xếp khung giờ tối ưu) ↔ Đầu ra (bảng lịch tuần & nhắc việc).",
+      "cards": [
+        {
+          "badge": "Mắt xích 1 • Lựa chọn danh mục việc nhà thực tế",
+          "prompt": "Chọn và phân nhóm hợp lý các việc lao động gia đình theo tần suất: Việc hằng ngày vs Việc cuối tuần.",
+          "task": "Liệt kê tối thiểu 3 việc hằng ngày (15–30 phút) và 2 việc tổng vệ sinh/chăm sóc cuối tuần.",
+          "answer": "Hằng ngày: Nấu cơm/rửa bát bữa tối, quét nhà/đổ rác, tưới cây/phơi gấp quần áo. Cuối tuần: Tổng vệ sinh phòng ốc, giặt chăn màn, đi chợ/sơ chế thực phẩm cùng mẹ."
+        },
+        {
+          "badge": "Mắt xích 2 • Thiết lập 5 cột chuẩn Kế hoạch SGK",
+          "prompt": "Một kế hoạch ghi chung chung: 'Rảnh lúc nào thì phụ mẹ dọn nhà lúc đó'. Vì sao kế hoạch này cầm chắc 90% thất bại?",
+          "task": "Sửa lại thành dòng kế hoạch chuẩn đủ 5 cột: Tên việc – Biện pháp – Khung giờ cố định – Địa điểm/Dụng cụ – Tiêu chí kết quả.",
+          "answer": "Ví dụ chuẩn: Chăm sóc cây & quét sân | Tưới nước vừa đủ, nhặt lá úa, phân loại rác | 17h15–17h40 hằng ngày | Ban công/sân nhà | Sân sạch thoáng, cây xanh tốt."
+        },
+        {
+          "badge": "Mắt xích 3 • Nguyên tắc Nghiệm thu 2 Câu hỏi",
+          "prompt": "Cuối mỗi tuần thực hiện kế hoạch lao động gia đình, học sinh cần tự hỏi 2 câu hỏi kiểm điểm nào theo hướng dẫn SGK?",
+          "task": "Nêu chính xác 2 câu hỏi tự rà soát trách nhiệm cá nhân.",
+          "answer": "(1) Những việc nào làm chưa xong, em cần sắp xếp làm tiếp lúc nào? (2) Những việc nào làm chưa tốt, em cần rút kinh nghiệm làm lại ra sao?"
+        },
+        {
+          "badge": "Mắt xích 4 • Hệ thống AI Lập kế hoạch (10.D1.1)",
+          "prompt": "Nếu dữ liệu đầu vào cung cấp cho AI bị thiếu 'Lịch học thêm/CLB chiều thứ Năm', hệ thống AI lập lịch việc nhà sẽ gặp lỗi gì ở đầu ra?",
+          "task": "Giải thích mối liên hệ chặt chẽ giữa Thành phần Dữ liệu đầu vào – Bộ xử lý lập lịch – Kết quả đầu ra của hệ thống AI.",
+          "answer": "Các thành phần liên kết nhân quả: Đầu vào thiếu chính xác khiến Bộ xử lý xếp trùng giờ học với giờ nấu cơm ở Đầu ra → cần cập nhật đủ ràng buộc đầu vào và con người duyệt lại cuối cùng (10.D1.1)."
+        }
+      ],
+      "coreSummary": [
+        "Bảng kế hoạch lao động gia đình hiệu quả cần cụ thể hóa 5 yếu tố: Công việc – Biện pháp – Khung giờ cố định – Điều kiện/Địa điểm – Kết quả dự kiến.",
+        "Tinh thần trách nhiệm thể hiện ở sự cam kết: việc chưa xong phải làm tiếp, việc chưa tốt chủ động sửa và làm lại.",
+        "Hiểu rõ mục tiêu và mối liên hệ Đầu vào – Xử lý – Đầu ra của hệ thống AI hỗ trợ lập kế hoạch (10.D1.1) giúp ta cung cấp dữ liệu đúng và làm chủ lịch trình."
+      ],
+      "homeMission": "Áp dụng Bảng kế hoạch lao động gia đình trong 7 ngày tới, xin chữ ký/nhận xét vui của phụ huynh và ôn tập Chủ đề 2, 4, 5 cho tiết Kiểm tra HKI ở Tuần 14!"
+    },
+    {
+      "seq": 14,
+      "semester": "HK1",
+      "week": "Tuần 14 HKI (07/12 → 13/12)",
+      "ppct": 42,
+      "ppctLabel": "Tiết PPCT: 42 (Kiểm tra HKI)",
+      "topicCode": "KTHK1",
+      "topicTitle": "KIỂM TRA, ĐÁNH GIÁ CUỐI HỌC KÌ I (PHẦN GVBM)",
+      "activityTitle": "Đánh giá thực hành nhóm các yêu cầu cần đạt của Chủ đề 2, Chủ đề 4 và Chủ đề 5",
+      "objectives": [
+        "Củng cố, vận dụng tổng hợp kinh nghiệm và kỹ năng đã trải nghiệm ở Chủ đề 2 (Khám phá bản thân), Chủ đề 4 (Chủ động, tự tin giao tiếp) và Chủ đề 5 (Trách nhiệm với gia đình).",
+        "Đánh giá công bằng năng lực xây dựng kế hoạch, hợp tác nhóm và xử lý tình huống thực tiễn theo hình thức Bài thực hành nhóm / Dự án học tập."
+      ],
+      "aiCompetency": [
+        "Tổng hợp HKI (10.A1.1, 10.A1.2, 10.C3.1, 10.D1.1): Thể hiện tư duy làm chủ, kiểm soát an toàn và trách nhiệm cá nhân khi ứng dụng AI trong học tập, giao tiếp và lập kế hoạch."
+      ],
+      "warmupGameId": "G08",
+      "warmupGameName": "Chặng 1 Kiểm Tra (8 phút): Phản Xạ Thẻ Xoay ABCD Khởi Động Tâm Thế (G08)",
+      "warmupMinutes": 8,
+      "warmupSetup": "6 câu hỏi trắc nghiệm tình huống cốt lõi Chủ đề 2–4–5 bằng Thẻ xoay ABCD giúp cả lớp giải tỏa căng thẳng thi cử và kiểm tra nhanh nhận thức nền tảng.",
+      "mainGameId": "G04",
+      "mainGameName": "Chặng 2 & 3 Kiểm Tra Thực Hành Nhóm: Sân Khấu Tình Huống & Bảo Vệ Kế Hoạch (G04)",
+      "mainMinutes": 30,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "Tổ chức đúng hình thức 'Bài thực hành nhóm' trong Kế hoạch Ban HĐTNHN Trường THPT Nguyễn Hữu Cảnh: 4 nhóm bốc thăm 1 Gói Tình Huống Tích Hợp (kết hợp Tư duy tích cực + Giao tiếp ứng xử + Kế hoạch trách nhiệm gia đình). Nhóm thảo luận 7 phút, trình diễn/bảo vệ 4 phút trước Rubric 100 điểm công khai trên máy chiếu (Đạt / Chưa đạt kèm nhận xét phát triển).",
+      "aiChallenge": "Tiêu chí Rubric AI (15/100 điểm): Nhóm giải thích rõ cách dùng AI hỗ trợ lập kế hoạch mà vẫn giữ quyền tự chủ, bảo mật và chân thành.",
+      "cards": [
+        {
+          "badge": "Đề Thực hành Nhóm số 1 • Chủ đề 2 + Chủ đề 4",
+          "prompt": "Một học sinh lớp 10 tự ti vì nói lắp nhẹ khi đứng trước đám đông nên luôn từ chối thuyết trình nhóm, thậm chí nhờ AI đọc lồng tiếng thay hoàn toàn.",
+          "task": "(1) Áp dụng tư duy tích cực và kế hoạch rèn luyện (CĐ2) để lập lộ trình 4 tuần khắc phục; (2) Đóng vai nhóm trưởng giao tiếp khích lệ bạn tự tin tham gia phần nói vừa sức (CĐ4).",
+          "answer": "Rubric Đạt xuất sắc: Lộ trình chia bước nhỏ (tập nói nhóm đôi → nói 30s → tăng dần); lời khích lệ chân thành, tôn trọng; dùng AI để luyện phát âm ở nhà chứ không dùng AI nói thay trên lớp."
+        },
+        {
+          "badge": "Đề Thực hành Nhóm số 2 • Chủ đề 4 + Chủ đề 5",
+          "prompt": "Cuối học kì lịch ôn thi dày đặc, bố mẹ hiểu lầm em thức khuya dùng máy tính để chơi game nên lớn tiếng mắng và định cắt Internet, trong khi em đang làm dự án nhóm.",
+          "task": "(1) Đóng vai ứng xử lễ phép, bình tĩnh giải tỏa hiểu lầm với bố mẹ (CĐ4); (2) Trình bày Bảng kế hoạch cân đối giờ ôn thi và giờ phụ việc nhà hợp lý (CĐ5).",
+          "answer": "Rubric Đạt xuất sắc: Tuyệt đối không cãi hỗn hay sập cửa; bình tĩnh mời bố mẹ xem sản phẩm học tập, xin lỗi vì thức quá khuya ảnh hưởng sức khỏe và cam kết bảng giờ giấc minh bạch."
+        },
+        {
+          "badge": "Đề Thực hành Nhóm số 3 • Chủ đề 2 + Chủ đề 5",
+          "prompt": "Em có điểm mạnh về công nghệ thông tin, còn gia đình đang kinh doanh cửa hàng tạp hóa/ăn uống nhỏ gặp khó khăn trong việc ghi chép đơn hàng và quảng bá.",
+          "task": "Xây dựng Kế hoạch phát huy điểm mạnh cá nhân để thực hiện trách nhiệm hỗ trợ công việc gia đình cuối tuần mà vẫn đảm bảo việc học.",
+          "answer": "Rubric Đạt xuất sắc: Kế hoạch đủ 5 cột rõ khung giờ cuối tuần, ứng dụng công nghệ/AI an toàn để tạo bảng tính/menu gọn đẹp phụ bố mẹ, có tiêu chí tự đánh giá."
+        },
+        {
+          "badge": "Bảng Rubric Chấm Thực Hành Nhóm (Chuẩn Đánh Giá HĐTNHN)",
+          "prompt": "4 tiêu chí công khai (Tổng 100 điểm → Quy đổi ĐẠT khi ≥ 50 điểm và tích cực tham gia):",
+          "task": "1. Nội dung giải pháp & Kế hoạch khả thi (35đ) • 2. Phong thái giao tiếp, đóng vai tự tin (25đ) • 3. Phối hợp đồng đội 100% thành viên (25đ) • 4. Tư duy kiểm soát AI đúng đắn (15đ).",
+          "answer": "100% học sinh tham gia đều được đánh giá qua quan sát quá trình + sản phẩm nhóm + phản biện chéo công bằng."
+        }
+      ],
+      "coreSummary": [
+        "Kiểm tra cuối HKI đánh giá năng lực hành động thực tiễn: Tự nhận thức tích cực (CĐ2) – Giao tiếp chủ động, tự tin, lễ phép (CĐ4) – Sống có trách nhiệm với gia đình (CĐ5).",
+        "Kỹ năng lập kế hoạch và hợp tác nhóm là năng lực đặc thù xuyên suốt của Hoạt động trải nghiệm, hướng nghiệp."
+      ],
+      "homeMission": "Khảo sát nhanh 1 mô hình kinh doanh hoặc cách tiết kiệm chi tiêu hiệu quả trong gia đình/khu phố để chuẩn bị cho tiết hoàn tất Chủ đề 5 ở Tuần 15."
+    },
+    {
+      "seq": 15,
+      "semester": "HK1",
+      "week": "Tuần 15 HKI (14/12 → 20/12)",
+      "ppct": 45,
+      "ppctLabel": "Tiết PPCT: 45",
+      "topicCode": "CĐ5",
+      "topicTitle": "CHỦ ĐỀ 5: TRÁCH NHIỆM VỚI GIA ĐÌNH",
+      "activityTitle": "HĐ4. Đề xuất biện pháp phát triển kinh tế gia đình, lập kế hoạch và thực hiện • HĐ5. Thực hiện trách nhiệm với gia đình",
+      "objectives": [
+        "Đề xuất được các biện pháp phát triển kinh tế và tiết kiệm chi tiêu phù hợp với điều kiện gia đình và nhu cầu thực tế địa phương.",
+        "Lập kế hoạch tham gia đóng góp vừa sức vào hoạt động kinh tế/tiết kiệm của gia đình và cam kết thực hiện."
+      ],
+      "aiCompetency": [
+        "10.D1.1: Xác định được mục tiêu của hệ thống AI có thể hỗ trợ đề xuất biện pháp phát triển kinh tế gia đình và lập kế hoạch, nêu mối liên hệ với các thành phần chính.",
+        "10.A1.1: Thực hành xác định vai trò của con người khi sử dụng AI hỗ trợ thực hiện trách nhiệm với gia đình; con người tự lựa chọn và chịu trách nhiệm."
+      ],
+      "warmupGameId": "G08",
+      "warmupGameName": "Thẻ Xoay ABCD: Tiết Kiệm Thông Minh Hay Lãng Phí Ngầm? (G08)",
+      "warmupMinutes": 7,
+      "warmupSetup": "5 câu hỏi nhanh bóc tách 'lãng phí ngầm' trong gia đình (để thiết bị điện chờ standby, mua thực phẩm quá đà giảm giá rồi bỏ hỏng, chạy theo đồ công nghệ mới...).",
+      "mainGameId": "G21",
+      "mainGameName": "Đấu Trường Ước Lượng Khoảng Ngân Sách (Estimathon) & Sàn Ý Tưởng Kinh Tế Gia Đình (G21)",
+      "mainMinutes": 28,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "Vòng 1 (10p - Estimathon G21): 4 đội ước lượng khoảng số liệu thực tế về chi tiêu điện, nước, thực phẩm hộ gia đình TP.HCM và số tiền tiết kiệm được mỗi năm nếu áp dụng thói quen xanh. Vòng 2 (18p - Sàn Pitching 2 phút): Mỗi đội thiết kế 1 Kế hoạch 'Góp Sức Kinh Tế Gia Đình Tuổi 15' dựa trên điều kiện gia đình + nhu cầu địa phương.",
+      "aiChallenge": "Phân tích Hệ thống AI Gợi ý Kinh tế hộ gia đình (10.D1.1 & 10.A1.1): Chỉ rõ Đầu vào (nguồn lực gia đình, nhu cầu khu phố) → Xử lý → Đầu ra, và cảnh báo rủi ro nếu nghe theo AI đầu tư tài chính ảo/kinh doanh quá sức lứa tuổi học sinh!",
+      "cards": [
+        {
+          "badge": "Estimathon Tài chính • Một đồng tiết kiệm bằng một đồng làm ra",
+          "prompt": "Nếu một gia đình 4 người tại TP.HCM tối ưu việc tắt thiết bị điện không dùng, nấu ăn tại nhà hợp lý và tránh mua đồ theo cảm hứng, mỗi tháng tiết kiệm khoảng 800.000đ – 1.200.000đ thì sau 3 năm THPT tích lũy được bao nhiêu?",
+          "task": "Tính nhanh quỹ tích lũy 3 năm và đề xuất 3 biện pháp tiết kiệm học sinh lớp 10 làm được ngay từ hôm nay.",
+          "answer": "Tích lũy 28,8 – 43,2 triệu đồng (đủ học phí năm đầu Đại học!). 3 việc làm ngay: Quản lý thiết bị điện/nước trong nhà, bảo quản sách vở đồ dùng bền đẹp, phân biệt 'Thứ cần' và 'Thứ muốn'."
+        },
+        {
+          "badge": "Sàn Pitching 1 • Gia đình kinh doanh dịch vụ / tạp hóa",
+          "prompt": "Gia đình mở tiệm tạp hóa hoặc quán ăn sáng nhỏ tại khu dân cư đông đúc.",
+          "task": "Đề xuất 2 việc học sinh lớp 10 có thể phụ giúp ngoài giờ học để tăng hiệu quả kinh doanh cho bố mẹ.",
+          "answer": "Phụ kiểm kê/sắp xếp kệ hàng ngăn nắp dễ tìm, thiết kế bảng giá/thực đơn rõ đẹp, hỗ trợ ghi đơn hoặc chăm sóc khách hàng niềm nở vào cuối tuần."
+        },
+        {
+          "badge": "Sàn Pitching 2 • Tận dụng không gian xanh đô thị",
+          "prompt": "Gia đình có sân thượng hoặc khoảng vườn nhỏ, nhu cầu rau sạch an toàn ở khu phố rất cao.",
+          "task": "Lập kế hoạch nhỏ: Trồng rau mầm/rau thủy canh vừa cung cấp bữa ăn sạch tiết kiệm cho nhà vừa chia sẻ sản phẩm sạch.",
+          "answer": "Kế hoạch xác định rõ chi phí hạt giống thấp, lịch tưới chăm sóc 20 phút chiều, giảm chi phí chợ hằng tuần và gắn kết lao động cả nhà."
+        },
+        {
+          "badge": "Trạm Kiểm soát Hệ thống AI (10.D1.1 & 10.A1.1)",
+          "prompt": "Khi hỏi AI 'Cách kiếm tiền nhanh phụ giúp gia đình cho học sinh cấp 3', một số hệ thống gợi ý làm cộng tác viên nạp tiền online hoặc kinh doanh vốn lớn.",
+          "task": "Dùng tư duy kiểm soát AI để vạch trần bẫy lừa đảo mạng và khẳng định giới hạn an toàn, pháp luật.",
+          "answer": "Hệ thống AI tổng hợp thông tin đại trà nên dễ lẫn mô hình rủi ro; học sinh tuyệt đối tránh xa mọi chiêu trò 'việc nhẹ lương cao/nạp tiền cọc online', chỉ chọn hoạt động lao động thật cùng gia đình dưới sự đồng thuận của bố mẹ (10.A1.1)."
+        }
+      ],
+      "coreSummary": [
+        "Đề xuất phát triển kinh tế gia đình phải xuất phát từ 2 căn cứ thực tế: Điều kiện/nguồn lực sẵn có của gia đình và Nhu cầu lành mạnh của địa phương.",
+        "Với học sinh lớp 10, tiết kiệm chi tiêu hợp lý, bảo quản tài sản và phụ giúp công việc kinh doanh/sản xuất của bố mẹ ngoài giờ học là đóng góp thiết thực nhất.",
+        "Hiểu cơ chế hệ thống AI lập kế hoạch (10.D1.1) và kiên quyết sàng lọc rủi ro, tự chịu trách nhiệm cùng gia đình (10.A1.1)."
+      ],
+      "homeMission": "Thực hiện 1 sáng kiến tiết kiệm điện/nước hoặc phụ giúp kinh tế gia đình trong tuần và quan sát 1 vấn đề môi trường tại khu phố để chuẩn bị sang Chủ đề 8 (Tuần 16)."
+    },
+    {
+      "seq": 16,
+      "semester": "HK1",
+      "week": "Tuần 16 HKI",
+      "ppct": 48,
+      "ppctLabel": "Tiết PPCT: 48",
+      "topicCode": "CĐ8",
+      "topicTitle": "CHỦ ĐỀ 8: BẢO VỆ MÔI TRƯỜNG TỰ NHIÊN",
+      "activityTitle": "HĐ1. Phân tích, đánh giá thực trạng môi trường tự nhiên ở địa phương",
+      "objectives": [
+        "Khảo sát, phân tích và đánh giá khách quan thực trạng môi trường đất, nước, không khí tại địa phương và chỉ rõ tác động của con người.",
+        "Hiểu vai trò của chất lượng dữ liệu thực tế đối với độ chính xác khi dùng AI hỗ trợ phân tích môi trường."
+      ],
+      "aiCompetency": [
+        "10.C2.1: Xác định được vấn đề thực tế về môi trường địa phương có thể ứng dụng AI để hỗ trợ phân tích, đánh giá và đề xuất giải pháp.",
+        "10.C4.1: Phân tích được sự ảnh hưởng của chất lượng dữ liệu đến chất lượng AI khi hỗ trợ phân tích thực trạng môi trường địa phương."
+      ],
+      "warmupGameId": "G06",
+      "warmupGameName": "20 Câu Hỏi Yes/No: Truy Tìm Điểm Nóng Môi Trường (G06 — Polygraph Inquiry)",
+      "warmupMinutes": 8,
+      "warmupSetup": "GV giấu 3 thẻ 'Điểm nóng ô nhiễm đô thị' (Kênh rạch bị xả rác sinh hoạt; Bụi mịn PM2.5 giờ cao điểm; Đốt rác tự phát). Các đội chỉ được đặt tối đa 10 câu hỏi Đúng/Sai để khoanh vùng và gọi tên chính xác nguyên nhân do con người gây ra!",
+      "mainGameId": "G17",
+      "mainGameName": "Trạm Điều Tra Thực Địa: Hồ Sơ Xanh Địa Phương & Kiểm Chứng Dữ Liệu AI (G17)",
+      "mainMinutes": 27,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "4 Trạm Hồ Sơ Thực Địa quanh lớp: Trạm Đất & Rác thải rắn • Trạm Nước & Kênh rạch • Trạm Không khí & Tiếng ồn • Trạm Kiểm toán Dữ liệu AI (10.C4.1). Các đội phân tích bảng số liệu/hình ảnh thực trạng địa phương, chỉ ra nguyên nhân từ thói quen sinh hoạt – sản xuất và đề xuất hướng khắc phục.",
+      "aiChallenge": "Trạm Kiểm toán Dữ liệu AI (10.C4.1): So sánh 2 bộ dữ liệu đưa vào AI phân tích môi trường phường (Bộ 1: số liệu cũ 10 năm trước, chỉ chụp 1 góc đường sạch vs Bộ 2: khảo sát nhiều khung giờ, nhiều điểm dân cư, số liệu quan trắc mới). Rút ra quy luật 'Dữ liệu sai lệch → Kết luận AI sai lệch'!",
+      "cards": [
+        {
+          "badge": "Trạm Điều tra 1 • Môi trường Đất & Rác thải sinh hoạt",
+          "prompt": "Tại nhiều khu dân cư, rác nhựa dùng một lần, pin cũ và rác hữu cơ vẫn bị bỏ chung vào một túi nilon để ngoài vỉa hè.",
+          "task": "Phân tích hậu quả đối với môi trường đất/mạch nước ngầm và chỉ ra thói quen cần thay đổi của người dân, học sinh.",
+          "answer": "Pin chứa kim loại nặng gây độc đất và nước ngầm; nhựa mất hàng trăm năm phân hủy. Cần phân loại rác tại nguồn (hữu cơ – tái chế – nguy hại) và giảm nhựa dùng 1 lần."
+        },
+        {
+          "badge": "Trạm Điều tra 2 • Môi trường Nước đô thị",
+          "prompt": "Nhiều tuyến kênh rạch thoát nước bị ứ đọng dầu mỡ từ hàng quán và rác thải sinh hoạt làm tắc dòng chảy mùa mưa.",
+          "task": "Đánh giá tác động hai chiều: Con người tác động tới nguồn nước → Nguồn nước ô nhiễm tác động ngược lại sức khỏe cộng đồng ra sao?",
+          "answer": "Gây ngập úng đô thị, phát sinh dịch bệnh sốt xuất huyết, ô nhiễm mùi và hủy hoại hệ thủy sinh ngay tại nơi người dân sinh sống."
+        },
+        {
+          "badge": "Trạm Điều tra 3 • Môi trường Không khí",
+          "prompt": "Khói bụi phương tiện giao thông cá nhân giờ cao điểm, bụi công trình không che chắn và việc đốt rác/vàng mã tự phát.",
+          "task": "Xếp hạng mức độ phổ biến tại địa phương em và đề xuất 2 hành động giảm phát thải thiết thực cho học sinh THPT.",
+          "answer": "Ưu tiên đi xe buýt/xe đạp/đi bộ quãng gần, tắt máy xe khi chờ đèn đỏ lâu, trồng và chăm sóc cây xanh học đường, tuyên truyền không đốt rác tự phát."
+        },
+        {
+          "badge": "Trạm Điều tra 4 • Chất lượng Dữ liệu & AI (10.C2.1 & 10.C4.1)",
+          "prompt": "Một nhóm HS nhờ AI đánh giá chất lượng không khí khu phố nhưng chỉ nhập dữ liệu đo vào sáng Chủ nhật sau cơn mưa lớn rồi kết luận 'Không khí khu phố tuyệt đối trong lành quanh năm'.",
+          "task": "Phân tích lỗi chất lượng dữ liệu ở đây ảnh hưởng thế nào đến kết quả phân tích của AI (10.C4.1)?",
+          "answer": "Dữ liệu mẫu bị thiên lệch thời điểm (thiếu giờ cao điểm ngày thường, mùa khô), không đại diện thực tế nên AI đưa ra đánh giá sai lệch và giải pháp thiếu hiệu quả. Muốn AI phân tích đúng, dữ liệu khảo sát phải trung thực, đa thời điểm và kiểm chứng được."
+        }
+      ],
+      "coreSummary": [
+        "Đánh giá thực trạng môi trường địa phương cần khảo sát đồng bộ 3 thành phần: Môi trường đất, Môi trường nước, Môi trường không khí và chỉ rõ tác động từ hoạt động của con người.",
+        "Có thể ứng dụng AI để tổng hợp số liệu khảo sát và gợi ý giải pháp môi trường (10.C2.1).",
+        "Chất lượng dữ liệu đầu vào (tính cập nhật, đầy đủ, khách quan) quyết định trực tiếp độ chính xác của kết quả phân tích từ AI (10.C4.1)."
+      ],
+      "homeMission": "Chụp 1–2 bức ảnh thực tế (điểm xanh đẹp hoặc điểm rác cần cải thiện tại khu phố) làm tư liệu cho bài Thuyết trình bảo vệ môi trường ở Tuần 17–18."
+    },
+    {
+      "seq": 17,
+      "semester": "HK1",
+      "week": "Tuần 17 HKI",
+      "ppct": 51,
+      "ppctLabel": "Tiết PPCT: 51",
+      "topicCode": "CĐ8",
+      "topicTitle": "CHỦ ĐỀ 8: BẢO VỆ MÔI TRƯỜNG TỰ NHIÊN",
+      "activityTitle": "HĐ2. Thuyết trình về ý nghĩa của việc bảo vệ môi trường tự nhiên (Tiết 1 — Thiết kế thông điệp & Prompt theo đối tượng)",
+      "objectives": [
+        "Xác định đúng cách điều chỉnh nội dung, giọng điệu thuyết trình về ý nghĩa bảo vệ môi trường phù hợp với từng nhóm đối tượng khác nhau (học sinh, hộ gia đình, tiểu thương chợ, cán bộ khu phố).",
+        "Thiết kế được câu lệnh (prompt) chuẩn xác để khai thác AI hỗ trợ chuẩn bị dàn ý thuyết trình."
+      ],
+      "aiCompetency": [
+        "10.C2.2: Nêu được ví dụ về trường hợp sử dụng AI hỗ trợ chuẩn bị nội dung và trình bày về bảo vệ môi trường.",
+        "10.C3.1: Mô tả được các yêu cầu để đặt prompt phù hợp khi dùng AI hỗ trợ chuẩn bị nội dung thuyết trình về bảo vệ môi trường."
+      ],
+      "warmupGameId": "G09",
+      "warmupGameName": "Ghế Nóng Từ Khóa Cấm: Từ Điển Hành Tinh Xanh (G09)",
+      "warmupMinutes": 8,
+      "warmupSetup": "Đoán nhanh 6 khái niệm cốt lõi (Phân loại rác tại nguồn, Bụi mịn PM2.5, Kinh tế tuần hoàn, Hiệu ứng nhà kính, Sống xanh 3R, Đa dạng sinh học) trong 60 giây không dùng từ cấm.",
+      "mainGameId": "G20",
+      "mainGameName": "Đấu Nhóm Đối Kháng: Cùng Chủ Đề – Khác Khán Giả & Đua Tài Viết Prompt Chuẩn (G20)",
+      "mainMinutes": 27,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "Cùng 1 thông điệp gốc 'Giảm rác thải nhựa & giữ sạch kênh rạch khu phố', nhưng 4 đội bốc thăm 4 Đối Tượng Nghe khác nhau: Đội 1 nói trước Học sinh toàn trường • Đội 2 nói với Tiểu thương khu chợ • Đội 3 nói với Các bà nội trợ/Hộ gia đình • Đội 4 báo cáo trước Đoàn Phường. Trong 12 phút, mỗi đội thiết kế Prompt AI 4 thành phần + Bản khung thuyết trình 3 phần sắc gọn!",
+      "aiChallenge": "Công thức Prompt 4 Thành phần (10.C3.1): [1. Vai trò] + [2. Thực trạng cụ thể địa phương] + [3. Đặc điểm đối tượng người nghe] + [4. Yêu cầu cấu trúc & độ dài bài thuyết trình 3 phút].",
+      "cards": [
+        {
+          "badge": "Khán giả 1 • Học sinh THPT trong giờ sinh hoạt",
+          "prompt": "Thuyết trình cho các bạn học sinh lớp 10 vốn rất thích uống trà sữa ly nhựa và đồ ăn vặt cổng trường.",
+          "task": "Chọn cách mở đầu và giải pháp kêu gọi nào chạm trúng tâm lý giới trẻ thay vì đọc số liệu khô khan?",
+          "answer": "Mở đầu bằng con số giật mình: '1 ly trà sữa uống 15 phút nhưng vỏ nhựa nằm lại Trái Đất 500 năm!'; phát động trào lưu mang bình nước cá nhân cực chất nhận điểm thưởng CLB."
+        },
+        {
+          "badge": "Khán giả 2 • Cô bác tiểu thương tại khu chợ dân sinh",
+          "prompt": "Thuyết trình vận động cô bác tiểu thương hạn chế phát 3–4 túi nilon cho một món hàng nhỏ.",
+          "task": "Điều chỉnh ngôn từ xưng hô, lợi ích kinh tế và lý lẽ thế nào để cô bác thấy gần gũi, dễ đồng thuận?",
+          "answer": "Xưng hô lễ phép, mộc mạc; nhấn mạnh việc tiết kiệm chi phí mua túi nilon mỗi tháng cho sạp hàng, giữ chợ sạch không tắc cống mùi hôi để đông khách hơn."
+        },
+        {
+          "badge": "Khán giả 3 • Các hộ gia đình trong tổ dân phố",
+          "prompt": "Thuyết trình về ý nghĩa của việc phân loại rác sinh hoạt và không đổ dầu mỡ thừa xuống cống thoát nước.",
+          "task": "Nêu đủ 3 ý chuẩn SGK: Vai trò môi trường → Thực trạng khu phố → Ý nghĩa trực tiếp tới sức khỏe con cháu trong nhà.",
+          "answer": "Gắn trực tiếp ý nghĩa bảo vệ môi trường với việc chống ngập nước trước cửa nhà, giảm muỗi sốt xuất huyết và bảo vệ lá phổi của ông bà, trẻ nhỏ."
+        },
+        {
+          "badge": "Thử thách Prompt Chuẩn • Mã 10.C3.1 & 10.C2.2",
+          "prompt": "So sánh Prompt A: 'Viết bài thuyết trình bảo vệ môi trường' với Prompt B: 'Đóng vai tuyên truyền viên CLB Xanh THPT tại TP.HCM, gợi ý dàn ý thuyết trình 3 phút vận động tiểu thương chợ giảm túi nilon, ngôn từ lễ phép, gần gũi, nêu lợi ích tiết kiệm chi phí và giữ chợ sạch'.",
+          "task": "Giải thích vì sao Prompt B cho kết quả vượt trội và nêu 4 yêu cầu bắt buộc khi đặt prompt (10.C3.1).",
+          "answer": "Prompt B xác định rõ: (1) Bối cảnh địa phương; (2) Đối tượng người nghe cụ thể; (3) Giọng điệu/ngôn từ phù hợp; (4) Giới hạn thời lượng & cấu trúc 3 phần (Vai trò – Thực trạng – Ý nghĩa/Hành động)."
+        }
+      ],
+      "coreSummary": [
+        "Bài thuyết trình về ý nghĩa bảo vệ môi trường luôn gồm 3 mạch cốt lõi: Vai trò của môi trường đối với đời sống → Thực trạng tại địa phương → Ý nghĩa cấp thiết & Lời kêu gọi hành động.",
+        "Muốn thuyết phục phải 'đo ni đóng giày' ngôn từ và lợi ích sát với từng đối tượng người nghe.",
+        "Đặt prompt cho AI hỗ trợ thuyết trình cần mô tả rõ đối tượng nghe, bối cảnh địa phương, giọng điệu và thời lượng (10.C3.1)."
+      ],
+      "homeMission": "Các nhóm hoàn thiện poster/slide tối giản (tối đa 3 slide nhiều hình ảnh thực tế địa phương) và phân công luyện nói lưu loát cho Vòng Chung Kết Hùng Biện ở Tuần 18."
+    },
+    {
+      "seq": 18,
+      "semester": "HK1",
+      "week": "Tuần 18 HKI (04/01 → 10/01)",
+      "ppct": 54,
+      "ppctLabel": "Tiết PPCT: 54",
+      "topicCode": "CĐ8",
+      "topicTitle": "CHỦ ĐỀ 8: BẢO VỆ MÔI TRƯỜNG TỰ NHIÊN",
+      "activityTitle": "HĐ2. Thuyết trình về ý nghĩa của việc bảo vệ môi trường tự nhiên (Tiết 2 — Tranh tài Hùng biện Tiếng Nói Xanh)",
+      "objectives": [
+        "Trực tiếp thuyết trình tự tin, mạch lạc, giàu cảm xúc trước lớp với vai trò tuyên truyền viên hướng tới các nhóm đối tượng xã hội khác nhau.",
+        "Biết đặt câu hỏi phản biện và đánh giá bài thuyết trình của nhóm bạn theo tiêu chí rõ ràng."
+      ],
+      "aiCompetency": [
+        "10.C2.2: Nêu được ví dụ về trường hợp sử dụng AI hỗ trợ chuẩn bị nội dung thuyết trình và truyền đạt thông tin về môi trường.",
+        "10.C3.1: Mô tả được các yêu cầu để đặt prompt phù hợp khi dùng AI hỗ trợ chuẩn bị nội dung thuyết trình về bảo vệ môi trường."
+      ],
+      "warmupGameId": "G10",
+      "warmupGameName": "Khởi Động Khẩu Hình & Năng Lượng Diễn Giả 60 Giây (G10)",
+      "warmupMinutes": 5,
+      "warmupSetup": "Cả lớp đứng dậy thực hành bài vè nhịp vỗ tay 'Xanh trường – Sạch phố – Giảm nhựa – Trồng cây' tăng âm lượng và sự tự tin trước giờ lên sân khấu.",
+      "mainGameId": "G19",
+      "mainGameName": "Đấu Trường Hùng Biện & Bóng Rổ 10 Trái Tim (Grudgeball): Tiếng Nói Xanh (G19)",
+      "mainMinutes": 32,
+      "liveBoardMode": "grudgeball",
+      "mainSetup": "Bật Bảng Sinh Tồn Grudgeball 10 Trái Tim + Đồng hồ đếm ngược 3 phút/đội trên máy chiếu. Mỗi đội cử 1–2 Diễn giả thuyết trình đúng đối tượng khán giả đã bốc thăm, còn 3 đội kia đóng vai chính đối tượng khán giả đó đặt 1 câu hỏi chất vấn khó! Đội thuyết trình & trả lời chất vấn thuyết phục giữ nguyên tim và được xóa 2 ❤️ của đội chất vấn chưa sắc bén!",
+      "aiChallenge": "Phản biện Minh bạch AI (10.C2.2 & 10.C3.1): Mỗi đội công bố ngắn gọn 20 giây: 'Nhóm đã dùng Prompt nào để tra cứu ý tưởng từ AI và nhóm đã tự bổ sung hình ảnh/số liệu thực tế địa phương nào của riêng nhóm?'.",
+      "cards": [
+        {
+          "badge": "Lượt Hùng biện 1 • Thuyết phục Cộng đồng Học sinh THPT",
+          "prompt": "Câu hỏi chất vấn từ 'Khán giả Học sinh': 'Mang bình nước cá nhân và hộp đựng đi học rất lỉnh kỉnh nặng cặp, làm sao duy trì được lâu dài mà không bỏ cuộc sau 3 ngày?'.",
+          "task": "Diễn giả phản hồi nhanh trong 45 giây bằng giải pháp thực tế, truyền cảm hứng.",
+          "answer": "Chọn bình gọn nhẹ dùng chung cho cả ngày học, trường bố trí bình lọc nước miễn phí mỗi tầng (tiết kiệm 10.000đ–20.000đ mua nước đóng chai mỗi ngày!)."
+        },
+        {
+          "badge": "Lượt Hùng biện 2 • Thuyết phục Hộ dân & Tiểu thương",
+          "prompt": "Câu hỏi chất vấn từ 'Khán giả Người dân': 'Nhà tôi phân loại rác kỹ rồi nhưng xe thu gom lại đổ dồn chung vào một thùng thì phân loại có ích gì không?'.",
+          "task": "Diễn giả giải đáp thấu đáo, thực tế để người dân không nản lòng.",
+          "answer": "Tách riêng rác tái chế (vỏ lon, chai nhựa sạch, giấy bìa) bán/tặng ve chai hoặc đổi cây xanh tại ngày hội Phường là đã giảm ngay 30% rác chôn lấp và tránh pin độc hại lẫn vào rác sinh hoạt."
+        },
+        {
+          "badge": "Lượt Hùng biện 3 • Thuyết phục Thanh niên Khu phố",
+          "prompt": "Câu hỏi chất vấn: 'Một nhóm học sinh lớp 10 nhỏ bé thì thay đổi được gì trước vấn đề ô nhiễm môi trường rộng lớn?'.",
+          "task": "Đáp trả bằng thông điệp bài hát mở đầu Chủ đề 8 ('Điều đó tùy thuộc hành động của bạn') kèm con số lan tỏa cấp số nhân.",
+          "answer": "1 lớp 45 học sinh giảm 1 chai nhựa/ngày = hơn 13.000 chai nhựa/năm học; toàn khối 10 lan tỏa tới gia đình sẽ tạo thay đổi thực chất cho cả phường!"
+        },
+        {
+          "badge": "Tiêu chí Chấm Hùng biện & Minh bạch AI (10.C2.2 & 10.C3.1)",
+          "prompt": "Rubric 4 tiêu chí bình chọn Diễn giả Xanh xuất sắc nhất tiết học:",
+          "task": "1. Đúng 3 phần nội dung (Vai trò – Thực trạng – Ý nghĩa) • 2. Ngôn từ trúng tâm lý đối tượng • 3. Phong thái tự tin, đúng 3 phút • 4. Dùng Prompt AI thông minh nhưng có dẫn chứng địa phương thật.",
+          "answer": "Tôn vinh các đội biết biến gợi ý thô của AI thành câu chuyện người thật, việc thật tại mái trường THPT Nguyễn Hữu Cảnh và địa phương sinh sống."
+        }
+      ],
+      "coreSummary": [
+        "Thuyết trình bảo vệ môi trường thành công khi chạm được cả Lý trí (số liệu thực trạng xác thực) và Cảm xúc/Hành động cụ thể phù hợp từng đối tượng nghe.",
+        "Sử dụng AI với prompt rõ ràng giúp tiết kiệm thời gian chuẩn bị cấu trúc bài nói (10.C2.2, 10.C3.1), nhưng hình ảnh thực địa và nhiệt huyết truyền đạt của học sinh mới tạo sức thuyết phục thật sự."
+      ],
+      "homeMission": "Trong kỳ nghỉ giữa hai học kỳ, mỗi nhóm lên ý tưởng 1 giải pháp hành động xanh thực tế tại trường hoặc khu phố để triển khai ở Tuần 1–2 Học kỳ II."
+    },
+    {
+      "seq": 19,
+      "semester": "HK2",
+      "week": "Tuần 1 HKII",
+      "ppct": 57,
+      "ppctLabel": "Tiết PPCT: 57",
+      "topicCode": "CĐ8",
+      "topicTitle": "CHỦ ĐỀ 8: BẢO VỆ MÔI TRƯỜNG TỰ NHIÊN",
+      "activityTitle": "HĐ3. Thực hiện các giải pháp bảo vệ môi trường tự nhiên",
+      "objectives": [
+        "Đề xuất được hệ thống giải pháp khả thi bảo vệ môi trường đất, nước, không khí phù hợp điều kiện học sinh THPT và phân công thực hiện.",
+        "Phân tích được các rủi ro đối với con người, xã hội của một sản phẩm AI hỗ trợ bảo vệ môi trường và nêu biện pháp hạn chế rủi ro."
+      ],
+      "aiCompetency": [
+        "10.A2.1: Thực hành phân tích các rủi ro đối với con người, xã hội của một sản phẩm AI hỗ trợ bảo vệ môi trường và nêu biện pháp hạn chế rủi ro."
+      ],
+      "warmupGameId": "G01",
+      "warmupGameName": "Ghép Hình Đa Giác Tarsia: Nguyên Nhân – Hệ Quả – Giải Pháp Xanh (G01 — Tarsia Puzzle)",
+      "warmupMinutes": 8,
+      "warmupSetup": "4 đội đua ghép nhanh 9 mảnh tam giác Tarsia nối đúng cặp [Nguồn gây ô nhiễm] ↔ [Giải pháp xử lý tận gốc 3R: Tiết giảm – Tái sử dụng – Tái chế] trong 4 phút!",
+      "mainGameId": "G14",
+      "mainGameName": "Hội Chẩn Kiểm Toán Giải Pháp Xanh & Bắt Lỗi Rủi Ro Sản Phẩm AI Môi Trường (G14)",
+      "mainMinutes": 27,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "Mỗi đội đóng vai 'Ban Kiểm Toán Môi Trường' vừa lập Bản kế hoạch hành động xanh 5 mục tại địa phương (Tên giải pháp – Người thực hiện – Địa điểm – Thời gian – Minh chứng dự kiến) vừa mổ xẻ 4 ca rủi ro khi ứng dụng sản phẩm AI môi trường thiếu kiểm soát!",
+      "aiChallenge": "Trọng tâm Năng lực AI (10.A2.1): Phân tích rủi ro của Camera AI bắt lỗi xả rác hoặc App AI nhận diện rác tái chế (nhận diện nhầm người vô tội gây bêu xấu trên mạng, lộ dữ liệu khuôn mặt/vị trí, tiêu tốn năng lượng máy chủ lớn) và đề xuất biện pháp con người kiểm duyệt.",
+      "cards": [
+        {
+          "badge": "Hồ sơ Giải pháp 1 • Lớp học không rác nhựa dùng 1 lần",
+          "prompt": "Đề xuất giải pháp giảm 80% chai/ly nhựa dùng một lần trong chính lớp học của mình mà không gây bất tiện cho các bạn.",
+          "task": "Nêu rõ cách tổ chức, phân công và cách đo lường kết quả sau 1 tuần thực hiện.",
+          "answer": "Phát động 'Bình nước cá nhân – Góc thu gom vỏ lon sạch gây quỹ lớp', thống kê số túi rác nhựa giảm mỗi cuối buổi học."
+        },
+        {
+          "badge": "Hồ sơ Giải pháp 2 • Khu phố sạch & Điểm thu hồi pin cũ",
+          "prompt": "Nhiều hộ gia đình không biết bỏ pin đồng hồ, điều khiển hỏng ở đâu nên vứt lẫn vào thùng rác bếp.",
+          "task": "Thiết kế mô hình 'Chiếc Hộp Nuốt Pin Độc Hại' đặt tại lớp hoặc bảng tin khu phố.",
+          "answer": "Làm hộp thu gom từ can nhựa tái chế dán nhãn hướng dẫn rõ ràng, cuối tháng bàn giao cho điểm thu hồi rác nguy hại chính thức của Phường/Siêu thị."
+        },
+        {
+          "badge": "Kiểm toán AI 1 • Rủi ro Camera AI phạt xả rác (10.A2.1)",
+          "prompt": "Một khu dân cư lắp Camera AI tự động nhận diện khuôn mặt người xả rác và tự động đăng ảnh công khai lên fanpage để 'răn đe', nhưng AI nhận diện nhầm người đang cúi nhặt rác giúp khu phố.",
+          "task": "Phân tích rủi ro đối với danh dự, quyền riêng tư công dân và đề xuất quy trình hạn chế rủi ro.",
+          "answer": "Rủi ro xâm phạm quyền riêng tư, xúc phạm danh dự người vô tội do AI nhận diện sai bối cảnh. Biện pháp: Cấm tự động đăng ảnh bêu tên công khai; bắt buộc có cán bộ con người kiểm tra chéo video trước khi xử lý theo quy định pháp luật (10.A2.1)."
+        },
+        {
+          "badge": "Kiểm toán AI 2 • Nghịch lý tiêu thụ năng lượng của AI (10.A2.1)",
+          "prompt": "Huấn luyện và chạy các mô hình AI khổng lồ tiêu tốn lượng điện năng và nước làm mát trung tâm dữ liệu rất lớn.",
+          "task": "Nêu biện pháp sử dụng công nghệ AI có trách nhiệm, tiết kiệm tài nguyên.",
+          "answer": "Chỉ dùng AI cho bài toán thực sự cần thiết (như tối ưu lộ trình xe gom rác, dự báo ngập), không lạm dụng tạo ảnh/video AI vô bổ gây lãng phí tài nguyên năng lượng."
+        }
+      ],
+      "coreSummary": [
+        "Giải pháp bảo vệ môi trường hiệu quả phải bắt đầu từ hành động nhỏ, dễ duy trì tại gia đình, trường học, khu phố theo nguyên tắc 3R (Tiết giảm – Tái sử dụng – Tái chế).",
+        "Mọi sản phẩm AI phục vụ môi trường đều tiềm ẩn rủi ro (sai số nhận diện, quyền riêng tư, tiêu hao năng lượng) nên bắt buộc có quy trình con người kiểm soát và bảo mật dữ liệu (10.A2.1)."
+      ],
+      "homeMission": "Các nhóm trực tiếp thực hiện giải pháp bảo vệ môi trường đã đăng ký tại khu phố/trường học, chụp ảnh minh chứng để báo cáo tổng kết Chủ đề 8 vào Tuần 2 HKII."
+    },
+    {
+      "seq": 20,
+      "semester": "HK2",
+      "week": "Tuần 2 HKII",
+      "ppct": 60,
+      "ppctLabel": "Tiết PPCT: 60",
+      "topicCode": "CĐ8",
+      "topicTitle": "CHỦ ĐỀ 8: BẢO VỆ MÔI TRƯỜNG TỰ NHIÊN",
+      "activityTitle": "HĐ4. Thực hiện bảo vệ môi trường tự nhiên ở địa phương (Tổng kết Chủ đề 8)",
+      "objectives": [
+        "Báo cáo được kết quả, minh chứng thực hiện các giải pháp bảo vệ môi trường tại địa phương và cách tháo gỡ khó khăn phát sinh.",
+        "Củng cố kỹ năng đánh giá rủi ro và sử dụng an toàn các ứng dụng AI hỗ trợ môi trường."
+      ],
+      "aiCompetency": [
+        "10.A2.1: Thực hành phân tích rủi ro đối với con người, xã hội của một sản phẩm AI dùng trong bảo vệ môi trường và nêu biện pháp hạn chế rủi ro."
+      ],
+      "warmupGameId": "G12",
+      "warmupGameName": "Vòng Lặp Domino Toàn Lớp: Vòng Đời Tái Sinh Của Rác (G12)",
+      "warmupMinutes": 7,
+      "warmupSetup": "Ghép chuỗi Domino nhanh từ Vỏ hộp sữa giấy / Chai PET / Vỏ rau củ / Pin cũ → đúng quy trình xử lý tái chế hoặc ủ phân compost an toàn.",
+      "mainGameId": "G24",
+      "mainGameName": "Đại Chiến Lật Ô BAZINGA!: Báo Cáo Chiến Dịch Xanh Địa Phương (G24)",
+      "mainMinutes": 28,
+      "liveBoardMode": "bazinga",
+      "mainSetup": "Bật Bảng 20 Ô BAZINGA! trên máy chiếu. Mỗi đội trình bày Báo cáo 5 mục (Người thực hiện – Địa điểm – Thời gian – Giải pháp đã làm – Đánh giá & Khó khăn) trong 2 phút để nhận 2 lượt lật ô Bazinga, sau đó tranh tài giải 4 tình huống thực địa để mở các ô điểm kho báu còn lại!",
+      "aiChallenge": "Tình huống AI Thực địa (10.A2.1): Khi dùng ứng dụng AI quét ảnh phân loại rác hoặc bản đồ báo điểm rác tự phát, làm sao bảo vệ an toàn thông tin vị trí GPS của học sinh và kiểm chứng hướng dẫn xử lý rác nguy hại?",
+      "cards": [
+        {
+          "badge": "Báo cáo Thực địa 1 • Tháo gỡ khó khăn khi thực hiện",
+          "prompt": "Khi nhóm thực hiện dọn vệ sinh/tuyên truyền phân loại rác ở hẻm phố, ban đầu một số người dân còn thờ ơ hoặc tiện tay vứt rác lại.",
+          "task": "Chia sẻ kinh nghiệm kiên trì thuyết phục bằng hành động gương mẫu thay vì nản lòng.",
+          "answer": "Duy trì làm sạch đều đặn kết hợp đặt thùng phân loại có bảng hướng dẫn trực quan, lễ phép nhờ tổ trưởng dân phố/phụ huynh cùng đồng hành nhắc nhở."
+        },
+        {
+          "badge": "Ô Bazinga 2 • Xử lý rác điện tử & hóa chất gia đình",
+          "prompt": "Bóng đèn huỳnh quang vỡ, nhiệt kế thủy ngân hoặc bình ắc quy cũ tuyệt đối không được xử lý như rác tái chế thông thường vì sao?",
+          "task": "Nêu quy trình đóng gói an toàn và nơi bàn giao đúng quy định.",
+          "answer": "Chứa thủy ngân/chì cực độc nếu phát tán ra môi trường; cần bọc kín, dán nhãn cảnh báo rõ 'Rác nguy hại' và chuyển tới điểm thu gom chất thải nguy hại chuyên dụng."
+        },
+        {
+          "badge": "Ô Bazinga 3 • Duy trì thói quen sống xanh bền vững",
+          "prompt": "Làm thế nào để hoạt động bảo vệ môi trường không chỉ dừng lại ở 1 bài báo cáo lấy điểm mà trở thành thói quen suốt năm học?",
+          "task": "Đề xuất 1 cam kết 'Mỗi tuần 1 hành động xanh' gắn với sinh hoạt lớp học.",
+          "answer": "Duy trì '5 phút sạch ngăn bàn cuối buổi học', góc đổi sách cũ/đồ dùng học tập và tắt toàn bộ quạt, đèn, máy chiếu khi rời phòng học."
+        },
+        {
+          "badge": "Ô Bazinga 4 • Rủi ro App AI Bản đồ Xanh (10.A2.1)",
+          "prompt": "Một ứng dụng AI cộng đồng cho phép học sinh chụp ảnh điểm ngập/điểm rác gửi lên mạng kèm tự động chia sẻ vị trí GPS thời gian thực của tài khoản cá nhân.",
+          "task": "Phân tích rủi ro an toàn đối với học sinh và nêu 2 biện pháp hạn chế rủi ro (10.A2.1).",
+          "answer": "Rủi ro lộ lịch trình di chuyển và địa chỉ nhà riêng của học sinh cho kẻ xấu. Biện pháp: Tắt chia sẻ vị trí trực tiếp liên tục, ẩn danh tài khoản và chỉ gắn tên tuyến đường/khu vực công cộng khi gửi báo cáo."
+        }
+      ],
+      "coreSummary": [
+        "Giá trị cốt lõi của Chủ đề 8 là biến nhận thức môi trường thành hành động thực tế có minh chứng và duy trì bền bỉ tại trường, lớp, địa phương.",
+        "Khi sử dụng ứng dụng AI hỗ trợ môi trường, luôn kiểm tra độ tin cậy chuyên môn và bảo vệ an toàn thông tin, vị trí cá nhân (10.A2.1)."
+      ],
+      "homeMission": "Tìm hiểu trước 3 hoạt động sản xuất, kinh doanh, dịch vụ nổi bật quanh nơi em sống ở TP.HCM để bước vào hành trình Hướng nghiệp — Chủ đề 9 ở Tuần 3 HKII!"
+    },
+    {
+      "seq": 21,
+      "semester": "HK2",
+      "week": "Tuần 3 HKII",
+      "ppct": 63,
+      "ppctLabel": "Tiết PPCT: 63",
+      "topicCode": "CĐ9",
+      "topicTitle": "CHỦ ĐỀ 9: TÌM HIỂU NGHỀ NGHIỆP",
+      "activityTitle": "HĐ1. Tìm hiểu yêu cầu của việc chọn nghề phù hợp & Hoạt động sản xuất, kinh doanh, dịch vụ ở địa phương",
+      "objectives": [
+        "Nhận diện và phân loại đúng các hoạt động sản xuất, kinh doanh, dịch vụ tại địa phương cùng thông tin, yêu cầu cơ bản của từng nhóm nghề trong thời đại 4.0.",
+        "Biết cách tìm hiểu thông tin nghề nghiệp và mô tả yêu cầu đặt prompt phù hợp khi dùng AI tra cứu thông tin nghề."
+      ],
+      "aiCompetency": [
+        "10.C2.1: Xác định được vấn đề thực tế trong việc chọn nghề phù hợp có thể ứng dụng AI để hỗ trợ thu thập và hệ thống hóa thông tin.",
+        "10.C3.1: Mô tả được các yêu cầu để đặt prompt phù hợp khi dùng AI hỗ trợ tìm hiểu yêu cầu của nghề."
+      ],
+      "warmupGameId": "G22",
+      "warmupGameName": "Phân Loại Thẻ Tốc Độ (Card Sort): 3 Mảnh Ghép Kinh Tế Địa Phương (G22)",
+      "warmupMinutes": 8,
+      "warmupSetup": "Trên màn chiếu xuất hiện 12 nghề quen thuộc tại TP.HCM (Kỹ sư tự động hóa khu công nghiệp, Chuyên viên Logistics cảng biển, Bác sĩ gia đình, Kỹ thuật viên nông nghiệp công nghệ cao, Quản trị thương mại điện tử...). 4 đội đua xếp nhanh vào đúng 3 rổ: SẢN XUẤT – KINH DOANH – DỊCH VỤ!",
+      "mainGameId": "G04",
+      "mainGameName": "Ma Trận Jeopardy: Bản Đồ Thế Giới Nghề Nghiệp 4.0 & Prompt Săn Tin Nghề (G04)",
+      "mainMinutes": 27,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "Bảng Jeopardy 4 cột bám sát bộ câu hỏi Tọa đàm xu hướng nghề nghiệp 4.0 trong KHBD gốc Chủ đề 9: (1) Sản xuất – Công nghệ cao; (2) Kinh doanh – Thương mại số; (3) Dịch vụ – Xã hội; (4) Viết Prompt Săn Tin Nghề Chuẩn. Giải đúng mỗi ô cộng 100–300 điểm!",
+      "aiChallenge": "Ô 300đ Cột 4 (10.C2.1 & 10.C3.1): Viết Prompt yêu cầu AI hệ thống hóa thông tin 1 nghề theo đúng bảng 4 tiêu chí SGK (Công việc chính – Năng lực cần có – Phẩm chất cần có – Bối cảnh thị trường Việt Nam hiện nay).",
+      "cards": [
+        {
+          "badge": "Jeopardy 200đ • Bóc tách định kiến nghề nghiệp (KHBD gốc)",
+          "prompt": "Có ý kiến cho rằng: 'Trong thời đại 4.0, ngành Nông nghiệp là tụt hậu, chỉ nên lao vào các nghề đang hot trên mạng'. Đúng hay sai? Giải thích!",
+          "task": "Phản biện thuyết phục trong 45 giây kèm dẫn chứng thực tiễn Việt Nam.",
+          "answer": "SAI! Nông nghiệp công nghệ cao (IoT, giống sinh học, xuất khẩu nông sản sạch) đang là trụ cột chiến lược rất khát nhân lực chất lượng cao; mọi nghề chân chính tạo giá trị cho xã hội đều đáng trân trọng."
+        },
+        {
+          "badge": "Jeopardy 200đ • Phân biệt Sản xuất – Kinh doanh – Dịch vụ",
+          "prompt": "Cùng xoay quanh một ly cà phê Việt Nam: Hãy chỉ ra 1 nghề thuộc nhóm Sản xuất, 1 nghề thuộc nhóm Kinh doanh và 1 nghề thuộc nhóm Dịch vụ.",
+          "task": "Phân biệt rõ đặc trưng sản phẩm/giá trị tạo ra của 3 nhóm nghề đó.",
+          "answer": "Sản xuất: Kỹ sư trồng/chế biến rang xay cà phê; Kinh doanh: Nhà phân phối/xuất nhập khẩu cà phê; Dịch vụ: Barista pha chế & Quản lý trải nghiệm quán cà phê."
+        },
+        {
+          "badge": "Jeopardy 300đ • Điều nhà tuyển dụng thời 4.0 cần (KHBD gốc)",
+          "prompt": "Ngoài kiến thức chuyên môn, hãy nêu 4 nhóm kỹ năng – phẩm chất cốt lõi mà mọi nhà tuyển dụng thời đại số đều tìm kiếm ở ứng viên trẻ.",
+          "task": "Đối chiếu xem học sinh lớp 10 có thể bắt đầu rèn những yếu tố nào ngay trên ghế nhà trường.",
+          "answer": "Ngoại ngữ & Công nghệ số/AI; Giao tiếp & Làm việc nhóm; Giải quyết vấn đề & Thích ứng nhanh; Thái độ trách nhiệm, trung thực, kỷ luật đúng giờ."
+        },
+        {
+          "badge": "Jeopardy 300đ • Prompt Tra cứu Nghề chuẩn (10.C2.1 & 10.C3.1)",
+          "prompt": "Nếu chỉ hỏi AI 'Nghề Logistics là gì?', AI trả lời lý thuyết dịch từ nước ngoài rất chung chung.",
+          "task": "Mô tả 4 yêu cầu cần có trong câu Prompt để thu được bức tranh nghề sát thực tế TP.HCM và Việt Nam.",
+          "answer": "Prompt chuẩn cần nêu rõ: (1) Tên nghề & bối cảnh thị trường lao động tại TP.HCM/Việt Nam; (2) Công việc hằng ngày cụ thể; (3) Yêu cầu năng lực chuyên môn & phẩm chất; (4) Thách thức/áp lực thực tế của nghề (tránh chỉ tô hồng)."
+        }
+      ],
+      "coreSummary": [
+        "Hoạt động nghề nghiệp ở địa phương chia thành 3 lĩnh vực gắn bó mật thiết: Sản xuất (tạo ra sản phẩm vật chất/nông-công nghiệp), Kinh doanh (lưu thông, thương mại) và Dịch vụ (phục vụ đời sống, tri thức, y tế, giáo dục, du lịch...).",
+        "Tìm hiểu nghề cần nắm toàn diện: Công việc đặc trưng, Yêu cầu năng lực – phẩm chất và Xu hướng phát triển 4.0.",
+        "Biết ứng dụng AI với prompt rõ bối cảnh Việt Nam để thu thập, hệ thống hóa thông tin nghề nghiệp đa chiều (10.C2.1, 10.C3.1)."
+      ],
+      "homeMission": "Mỗi học sinh chọn 1 nghề cụ thể tại địa phương mà mình tò mò nhất để sưu tầm thông tin chuẩn bị cho trò chơi Trạm Phóng Viên ở Tuần 4 HKII."
+    },
+    {
+      "seq": 22,
+      "semester": "HK2",
+      "week": "Tuần 4 HKII",
+      "ppct": 66,
+      "ppctLabel": "Tiết PPCT: 66",
+      "topicCode": "CĐ9",
+      "topicTitle": "CHỦ ĐỀ 9: TÌM HIỂU NGHỀ NGHIỆP",
+      "activityTitle": "HĐ2. Xác định, tìm hiểu các thông tin về nghề/nhóm nghề em quan tâm ở địa phương (Tiết 1)",
+      "objectives": [
+        "Biết cách thu thập thông tin đa nguồn về đặc điểm công việc, yêu cầu năng lực và phẩm chất của nghề/nhóm nghề quan tâm ở địa phương.",
+        "Sử dụng AI kết hợp kiểm chứng thực tế để lập Hồ sơ thông tin nhóm nghề rõ ràng, chính xác."
+      ],
+      "aiCompetency": [
+        "10.C2.1: Xác định được vấn đề thực tế trong tìm hiểu nghề/nhóm nghề ở địa phương có thể ứng dụng AI để hỗ trợ tìm kiếm và hệ thống hóa thông tin.",
+        "10.C3.1: Mô tả được các yêu cầu để đặt prompt phù hợp khi dùng AI hỗ trợ tìm hiểu thông tin về nghề/nhóm nghề."
+      ],
+      "warmupGameId": "G06",
+      "warmupGameName": "Ai Là Chuyên Gia Nghề Này? — 10 Câu Hỏi Yes/No Đoán Nghề (G06)",
+      "warmupMinutes": 8,
+      "warmupSetup": "1 bạn lên bảng giữ thẻ tên Nghề bí mật ở TP.HCM (Kỹ sư phần mềm AI, Dược sĩ lâm sàng, Thiết kế đồ họa truyền thông, Kỹ sư điện công nghiệp). Cả lớp chỉ được hỏi câu hỏi Có/Không về môi trường làm việc, công cụ, phẩm chất để đoán trúng tên nghề!",
+      "mainGameId": "G17",
+      "mainGameName": "Trạm Phóng Viên Hướng Nghiệp: Săn Hồ Sơ 4 Nhóm Nghề Chủ Lực (G17)",
+      "mainMinutes": 27,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "Chia lớp thành 4 Đoàn Phóng Viên luân chuyển qua 4 Trạm Nhóm Nghề tại TP.HCM: Trạm 1 Kỹ thuật & Công nghệ số • Trạm 2 Kinh tế – Tài chính – Thương mại • Trạm 3 Y tế – Giáo dục – Chăm sóc xã hội • Trạm 4 Nghệ thuật – Du lịch – Dịch vụ sáng tạo. Mỗi đội hoàn thiện 'Infographic Hồ Sơ Nghề' và kiểm chứng chéo nguồn tin!",
+      "aiChallenge": "Kiểm chứng Nguồn tin Nghề nghiệp (10.C2.1 & 10.C3.1): Phân biệt thông tin AI tổng hợp với nguồn kiểm chứng thực tế (phỏng vấn người đang làm nghề ở địa phương, cổng thông tin Bộ GD&ĐT / Sở Lao động, báo cáo tuyển dụng chính thống).",
+      "cards": [
+        {
+          "badge": "Trạm Phóng viên 1 • Kênh thu thập thông tin nghề đáng tin cậy",
+          "prompt": "Muốn hiểu thật đúng một nghề ở địa phương (không bị lừa bởi các clip 'một ngày đi làm sang chảnh' trên TikTok), học sinh lớp 10 nên tìm hiểu qua những kênh nào?",
+          "task": "Nêu ít nhất 4 kênh thu thập thông tin nghề đáng tin cậy (kết hợp trực tiếp và số hóa).",
+          "answer": "(1) Trò chuyện/phỏng vấn người thân, anh chị đang làm trực tiếp nghề đó; (2) Quan sát thực tế tại cơ sở sản xuất/dịch vụ địa phương; (3) Cổng thông tin hướng nghiệp Bộ GD&ĐT, trường ĐH/CĐ; (4) Dùng AI tổng hợp sơ bộ rồi đối chiếu chéo."
+        },
+        {
+          "badge": "Trạm Phóng viên 2 • Nhóm nghề Kỹ thuật – Công nghệ số",
+          "prompt": "Phân tích đặc điểm công việc, năng lực cốt lõi và phẩm chất bắt buộc của Kỹ sư CNTT / Kỹ thuật tự động hóa tại các khu công nghệ cao.",
+          "task": "Tóm tắt gọn 3 gạch đầu dòng chuẩn xác.",
+          "answer": "Công việc: Thiết kế, lập trình, vận hành hệ thống số/máy móc. Năng lực: Tư duy Toán – Logic, tự học công nghệ mới, tiếng Anh chuyên ngành. Phẩm chất: Kiên trì, tỉ mỉ, kỷ luật bảo mật thông tin."
+        },
+        {
+          "badge": "Trạm Phóng viên 3 • Nhóm nghề Y dược – Sư phạm – Dịch vụ con người",
+          "prompt": "Điểm chung đặc biệt nhất về yêu cầu PHẨM CHẤT của các nghề làm việc trực tiếp với con người (Bác sĩ, Điều dưỡng, Giáo viên, Tư vấn tâm lý) là gì?",
+          "task": "Giải thích vì sao giỏi kiến thức thôi vẫn chưa đủ để theo đuổi nhóm nghề này.",
+          "answer": "Đòi hỏi lòng nhân ái, sự kiên nhẫn, thấu cảm, đạo đức nghề nghiệp nghiêm ngặt (y đức/tâm huyết sư phạm) và khả năng chịu áp lực tâm lý cao."
+        },
+        {
+          "badge": "Trạm Phóng viên 4 • Lọc 'Ảo giác số liệu lương' của AI (10.C2.1 & 10.C3.1)",
+          "prompt": "Khi hỏi AI mức lương một nghề, AI đôi khi quy đổi thẳng mức lương ở Mỹ ($80.000/năm) sang Việt Nam khiến học sinh ảo tưởng thu nhập mới ra trường.",
+          "task": "Nêu cách viết Prompt ràng buộc dữ liệu địa phương để khắc phục lỗi này (10.C3.1).",
+          "answer": "Trong prompt phải ghi rõ phạm vi 'tại thị trường lao động Việt Nam / TP.HCM đối với sinh viên mới tốt nghiệp (0–2 năm kinh nghiệm)' và yêu cầu nêu rõ nguồn tham khảo để tự kiểm chứng."
+        }
+      ],
+      "coreSummary": [
+        "Tìm hiểu nhóm nghề ở địa phương cần làm rõ 3 trụ cột: (1) Hoạt động đặc trưng hằng ngày; (2) Yêu cầu năng lực chuyên môn & kỹ năng mềm; (3) Phẩm chất đạo đức nghề nghiệp.",
+        "Luôn kết hợp tra cứu số (AI, cổng hướng nghiệp chính thống) với quan sát, hỏi chuyện người làm nghề thực tế tại địa phương (10.C2.1, 10.C3.1)."
+      ],
+      "homeMission": "Phỏng vấn nhanh (5 phút) bố mẹ hoặc 1 người quen đang đi làm về câu hỏi: 'Khó khăn và rủi ro sức khỏe dễ gặp nhất trong nghề của cô/chú là gì?' để chuẩn bị cho Tiết 2 HĐ2 ở Tuần 5."
+    },
+    {
+      "seq": 23,
+      "semester": "HK2",
+      "week": "Tuần 5 HKII",
+      "ppct": 69,
+      "ppctLabel": "Tiết PPCT: 69",
+      "topicCode": "CĐ9",
+      "topicTitle": "CHỦ ĐỀ 9: TÌM HIỂU NGHỀ NGHIỆP",
+      "activityTitle": "HĐ2. Xác định, tìm hiểu các thông tin về nghề/nhóm nghề em quan tâm ở địa phương (Tiết 2 — An toàn & Sức khỏe nghề nghiệp)",
+      "objectives": [
+        "Nhận diện được những điều kiện đảm bảo an toàn lao động và sức khỏe nghề nghiệp đặc thù trong từng lĩnh vực nghề nghiệp.",
+        "Phân tích sâu phẩm chất, năng lực người lao động và biết dùng AI so sánh đa chiều thông tin các nhóm nghề."
+      ],
+      "aiCompetency": [
+        "10.C2.1: Xác định được vấn đề thực tế trong tìm hiểu nghề/nhóm nghề có thể ứng dụng AI để hỗ trợ thu thập, so sánh và hệ thống hóa thông tin.",
+        "10.C3.1: Mô tả được các yêu cầu để đặt prompt phù hợp khi dùng AI hỗ trợ thu thập và hệ thống hóa thông tin nghề nghiệp."
+      ],
+      "warmupGameId": "G08",
+      "warmupGameName": "Thẻ Xoay ABCD: Cảnh Báo Đỏ An Toàn Lao Động (G08)",
+      "warmupMinutes": 8,
+      "warmupSetup": "6 câu hỏi tình huống tốc độ về trang bị bảo hộ và bệnh nghề nghiệp (từ công trường xây dựng, phòng thí nghiệm hóa sinh, xưởng cơ khí đến văn phòng máy tính 8 tiếng/ngày!).",
+      "mainGameId": "G02",
+      "mainGameName": "Sàn Đấu Giá Hồ Sơ Nghề & Săn Bẫy Ngộ Nhận An Toàn Nghề Nghiệp (G02)",
+      "mainMinutes": 27,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "4 đội dùng 1.000 điểm vốn đấu giá 'bắt lỗi' 4 Hồ sơ nghề có cài bẫy ngộ nhận (ví dụ: 'Làm văn phòng máy lạnh thì không có rủi ro sức khỏe nghề nghiệp', 'Thợ lành nghề quen tay rồi không cần đồ bảo hộ'...). Đội chỉ ra đúng rủi ro sức khỏe và quy chuẩn an toàn lao động nhân đôi số điểm cược!",
+      "aiChallenge": "Thực hành Prompt Bảng So Sánh Đôi (10.C2.1 & 10.C3.1): Mô tả câu lệnh yêu cầu AI lập bảng so sánh 2 nghề em đang phân vân theo 5 tiêu chí (Công việc – Năng lực – Phẩm chất – Điều kiện an toàn/sức khỏe – Cơ hội tại địa phương).",
+      "cards": [
+        {
+          "badge": "Phiên đấu giá 1 • Ngộ nhận về nghề Văn phòng / Công nghệ",
+          "prompt": "Mệnh đề cài bẫy: 'Chỉ có nghề xây dựng, cơ khí, hóa chất mới cần quan tâm sức khỏe nghề nghiệp; còn nghề Lập trình viên, Kế toán ngồi phòng máy lạnh thì an toàn tuyệt đối 100%'.",
+          "task": "Săn bẫy sai lầm và nêu các nguy cơ sức khỏe nghề nghiệp của nhóm nghề văn phòng cùng biện pháp phòng ngừa.",
+          "answer": "Mệnh đề SAI! Nhóm nghề máy tính đối mặt hội chứng ống cổ tay, thoái hóa cột sống cổ-lưng, suy giảm thị lực, căng thẳng tâm lý (burnout) → Cần tư thế chuẩn công thái học, quy tắc 20-20-20 cho mắt và vận động thể chất hằng ngày."
+        },
+        {
+          "badge": "Phiên đấu giá 2 • Kỷ luật An toàn trong Sản xuất & Y tế",
+          "prompt": "Tại sao trong các ngành Điện, Cơ khí, Xây dựng, Hóa chất, Y tế, 'Tuân thủ quy trình bảo hộ lao động' được xem là PHẨM CHẤT ĐẠO ĐỨC sống còn chứ không chỉ là kỹ năng?",
+          "task": "Phân tích hậu quả với bản thân và đồng nghiệp/khách hàng nếu chủ quan bỏ qua 1 bước an toàn.",
+          "answer": "Một phút chủ quan không mang đồ bảo hộ/khử khuẩn có thể gây tai nạn nghiêm trọng cho chính mình, đồng nghiệp và bệnh nhân/cộng đồng; tính kỷ luật, cẩn trọng là thước đo chuyên nghiệp số 1."
+        },
+        {
+          "badge": "Phiên đấu giá 3 • Sức khỏe thể chất & Đặc thù tuyển sinh ngành nghề",
+          "prompt": "Một số ngành nghề đặc thù (Phi công, Hàng hải, Công an, Quân đội, Phẫu thuật ngoại khoa, Hướng dẫn viên du lịch đường dài) có yêu cầu riêng gì về sức khỏe mà HS lớp 10 cần biết sớm?",
+          "task": "Nêu ví dụ yêu cầu thể lực/thị lực/thần kinh và lý do phải tìm hiểu sớm từ lớp 10.",
+          "answer": "Đòi hỏi tiêu chuẩn nghiêm ngặt về thị lực, chiều cao, tim mạch, sức bền, không mắc bệnh lý chống chỉ định → Tìm hiểu sớm từ lớp 10 giúp rèn luyện thể lực kịp thời hoặc chọn hướng ngành phù hợp."
+        },
+        {
+          "badge": "Phiên đấu giá 4 • Prompt Bảng So Sánh Nghề (10.C2.1 & 10.C3.1)",
+          "prompt": "Em đang phân vân giữa nghề 'Thiết kế Đồ họa' và 'Marketing Số'. Hãy mô tả cấu trúc Prompt chuẩn để AI lập bảng đối chiếu khách quan giúp em.",
+          "task": "Nêu các cột thông tin bắt buộc phải yêu cầu trong Prompt (bao gồm cả cột An toàn & Sức khỏe nghề nghiệp).",
+          "answer": "Yêu cầu AI xuất dạng bảng 5 cột đối chiếu: (1) Đầu việc thực tế; (2) Môn học/kỹ năng nền tảng từ THPT; (3) Phẩm chất tính cách phù hợp; (4) Áp lực & Điều kiện sức khỏe nghề nghiệp; (5) Nhu cầu tuyển dụng tại địa phương."
+        }
+      ],
+      "coreSummary": [
+        "Mọi lĩnh vực nghề nghiệp đều có yêu cầu riêng về điều kiện đảm bảo an toàn và sức khỏe nghề nghiệp (bảo hộ lao động, môi trường làm việc, phòng chống bệnh nghề nghiệp và áp lực tâm lý).",
+        "Hiểu cả 'mặt hào quang' lẫn 'áp lực & điều kiện an toàn, sức khỏe' của nghề giúp học sinh có cái nhìn thực tế, tôn trọng người lao động.",
+        "Ứng dụng AI lập bảng hệ thống hóa, đối chiếu đa tiêu chí giúp so sánh các nhóm nghề khoa học hơn (10.C2.1, 10.C3.1)."
+      ],
+      "homeMission": "Chọn 1 cơ sở nghề nghiệp gần nhà/trường có thể quan sát hoặc trò chuyện an toàn (nhà thuốc, tiệm bánh, xưởng in, văn phòng, cửa hàng, trường mầm non...) để tiết sau lập Kế hoạch trải nghiệm nghề."
+    },
+    {
+      "seq": 24,
+      "semester": "HK2",
+      "week": "Tuần 6 HKII",
+      "ppct": 72,
+      "ppctLabel": "Tiết PPCT: 72",
+      "topicCode": "CĐ9",
+      "topicTitle": "CHỦ ĐỀ 9: TÌM HIỂU NGHỀ NGHIỆP",
+      "activityTitle": "HĐ3. Lập kế hoạch và thực hiện trải nghiệm nghề",
+      "objectives": [
+        "Lập được Bản kế hoạch trải nghiệm một nghề cụ thể đầy đủ 7 mục chuẩn SGK (Mục tiêu – Thời gian – Địa điểm – Người hỗ trợ – Nội dung trải nghiệm – Phương tiện/An toàn – Dự kiến sản phẩm báo cáo).",
+        "Mô tả được mục tiêu, các thành phần cơ bản của hệ thống AI hỗ trợ lập kế hoạch trải nghiệm nghề và vấn đề phát sinh khi vận hành."
+      ],
+      "aiCompetency": [
+        "10.D1.1: Xác định được nhiệm vụ hoặc mục tiêu của một hệ thống AI có thể hỗ trợ lập kế hoạch và thực hiện trải nghiệm nghề, nêu mối liên hệ với các thành phần chính.",
+        "10.D2.1: Mô tả được các thành phần cơ bản của một hệ thống AI có thể hỗ trợ lập kế hoạch trải nghiệm nghề và nêu vấn đề phát sinh khi vận hành."
+      ],
+      "warmupGameId": "G12",
+      "warmupGameName": "Vòng Lặp Domino: Quy Trình Chuẩn 1 Buổi Trải Nghiệm Nghề Thực Tế (G12)",
+      "warmupMinutes": 7,
+      "warmupSetup": "Sắp xếp nhanh 6 bước của một buổi trải nghiệm nghề an toàn, văn minh: Liên hệ xin phép trước → Tìm hiểu quy tắc an toàn → Quan sát quy trình làm việc → Thử làm việc nhỏ vừa sức → Phỏng vấn nhanh người lao động → Cảm ơn & Viết thu hoạch.",
+      "mainGameId": "G03",
+      "mainGameName": "Tiếp Sức Dây Chuyền 4 Mắt Xích: Thiết Kế Kế Hoạch Trải Nghiệm Nghề & Bắt Lỗi Hệ Thống AI (G03)",
+      "mainMinutes": 28,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "4 đội đua tiếp sức lập Bản Kế Hoạch Trải Nghiệm Nghề Thực Tế cho nhóm đôi/nhóm 4 (10 phút đếm ngược): Mắt xích 1 chốt Nghề, Địa điểm có thật & Mục tiêu → Mắt xích 2 lên Nội dung quan sát + 3 câu hỏi phỏng vấn → Mắt xích 3 chốt Quy tắc an toàn & Trang phục → Mắt xích 4 phân tích Kiến trúc Hệ thống AI Hỗ trợ Trải nghiệm nghề & các lỗi phát sinh khi vận hành (10.D1.1, 10.D2.1)!",
+      "aiChallenge": "Giải phẫu Hệ thống AI (10.D1.1 & 10.D2.1): Mô tả 3 thành phần cơ bản (Cơ sở dữ liệu nghề địa phương – Bộ máy suy luận/lập kế hoạch – Giao diện hỏi đáp với HS) và chỉ ra 2 vấn đề phát sinh khi vận hành (AI bịa địa chỉ cơ sở đã đóng cửa 'hallucination', hoặc gợi ý thao tác máy móc vượt quá quy định an toàn cho học sinh 15 tuổi!).",
+      "cards": [
+        {
+          "badge": "Mắt xích 1 & 2 • Chọn Địa điểm & Nội dung Trải nghiệm Vừa sức",
+          "prompt": "Học sinh lớp 10 muốn trải nghiệm nghề Dược sĩ / Đầu bếp / Kỹ thuật viên máy tính vào sáng Chủ nhật trong 2 tiếng thì nên đăng ký làm những nội dung gì?",
+          "task": "Phân biệt phần việc ĐƯỢC QUAN SÁT/PHỤ GIÚP NHẸ với phần việc CHuyên môn cấm tự ý thao tác.",
+          "answer": "Được làm: Quan sát quy trình, phụ sắp xếp kệ/vệ sinh dụng cụ ngoài, phỏng vấn cô chú làm nghề. Tuyệt đối không tự ý bốc thuốc, vận hành máy công suất lớn hay can thiệp dữ liệu khách hàng."
+        },
+        {
+          "badge": "Mắt xích 3 • Văn hóa & Kỷ luật An toàn khi đến cơ sở",
+          "prompt": "Nêu 4 nguyên tắc vàng về tác phong và an toàn khi nhóm học sinh THPT đến trải nghiệm tại một cơ sở sản xuất, kinh doanh, dịch vụ ở địa phương.",
+          "task": "Trình bày ngắn gọn checklist trước khi xuất phát.",
+          "answer": "(1) Xin phép phụ huynh và người quản lý cơ sở trước; (2) Đúng giờ, trang phục gọn gàng, mang đồ bảo hộ theo yêu cầu; (3) Không làm cản trở khách hàng/dây chuyền; (4) Xin phép trước khi chụp ảnh/quay tư liệu."
+        },
+        {
+          "badge": "Mắt xích 4A • Thành phần Hệ thống AI Hướng nghiệp (10.D1.1)",
+          "prompt": "Một hệ thống AI hỗ trợ lập kế hoạch trải nghiệm nghề cho học sinh gồm những thành phần cơ bản nào và liên hệ với nhau ra sao?",
+          "task": "Mô tả ngắn gọn theo sơ đồ khối dễ hiểu.",
+          "answer": "Gồm: (1) Đầu vào & Kho tri thức nghề/quy chuẩn an toàn → (2) Mô hình xử lý ngôn ngữ ghép nối mục tiêu của HS với quy trình nghề → (3) Đầu ra là dự thảo lịch trình, danh sách câu hỏi phỏng vấn và checklist chuẩn bị."
+        },
+        {
+          "badge": "Mắt xích 4B • Vấn đề phát sinh khi vận hành AI (10.D2.1)",
+          "prompt": "Nêu 2 sự cố thực tế có thể phát sinh khi vận hành hệ thống AI lập kế hoạch trải nghiệm nghề và cách con người khắc phục.",
+          "task": "Liên hệ thực tế địa phương TP.HCM.",
+          "answer": "(1) Dữ liệu địa điểm lỗi thời hoặc 'ảo giác' bịa tên doanh nghiệp không tồn tại; (2) Chưa tính đến quy định giới hạn độ tuổi an toàn tại nhà máy → Học sinh và thầy cô/phụ huynh phải gọi điện/xác minh thực tế trước khi đi (10.D2.1)."
+        }
+      ],
+      "coreSummary": [
+        "Bản kế hoạch trải nghiệm nghề chuẩn gồm: Tên nghề – Mục tiêu – Thời gian & Địa điểm đã liên hệ – Nội dung quan sát/thực hành vừa sức – Quy tắc an toàn – Phân công báo cáo.",
+        "Hệ thống AI hỗ trợ lập kế hoạch gồm dữ liệu đầu vào, mô hình xử lý và giao diện đầu ra, nhưng khi vận hành có thể phát sinh lỗi thông tin cũ/ảo giác nên con người bắt buộc xác minh thực tế (10.D1.1, 10.D2.1)."
+      ],
+      "homeMission": "Thực hiện buổi quan sát / trò chuyện trải nghiệm nghề thực tế theo nhóm vào cuối tuần và ghi thu hoạch ngắn chuẩn bị cho Ngày hội Phỏng vấn ở Tuần 7 HKII."
+    },
+    {
+      "seq": 25,
+      "semester": "HK2",
+      "week": "Tuần 7 HKII",
+      "ppct": 75,
+      "ppctLabel": "Tiết PPCT: 75",
+      "topicCode": "CĐ9",
+      "topicTitle": "CHỦ ĐỀ 9: TÌM HIỂU NGHỀ NGHIỆP",
+      "activityTitle": "HĐ4. Rèn luyện bản thân theo yêu cầu của nghề em quan tâm (Tổng kết Chủ đề 9)",
+      "objectives": [
+        "Phân tích được phẩm chất, năng lực người lao động rút ra từ trải nghiệm nghề và hiểu những điều nhà tuyển dụng cần ở ứng viên.",
+        "Xác định được lộ trình tự rèn luyện kiến thức, kỹ năng, tác phong ngay từ lớp 10 đáp ứng nghề quan tâm."
+      ],
+      "aiCompetency": [
+        "10.C2.2: Nêu được ví dụ về trường hợp sử dụng AI hỗ trợ tự học và rèn luyện theo yêu cầu của nghề quan tâm."
+      ],
+      "warmupGameId": "G10",
+      "warmupGameName": "Phản Xạ Ứng Viên Sáng Giá: Điểm Cộng Hay Điểm Trừ Khi Phỏng Vấn? (G10)",
+      "warmupMinutes": 6,
+      "warmupSetup": "Cả lớp giơ ngón cái 👍 (Điểm cộng tuyển dụng) hoặc 👎 (Điểm trừ loại ngay) trước 8 tác phong đi phỏng vấn/làm việc (đến sớm 10 phút, tìm hiểu kỹ đơn vị, đổ lỗi cho đồng đội cũ, nhìn điện thoại khi người khác đang nói...).",
+      "mainGameId": "G09",
+      "mainGameName": "Ghế Nóng Nhà Tuyển Dụng Tương Lai: Phỏng Vấn Thử – Bản Lĩnh Thật (G09 + Roleplay)",
+      "mainMinutes": 29,
+      "liveBoardMode": "picker",
+      "mainSetup": "Bám sát Tiết 4 'Giao lưu với Nhà tuyển dụng' trong KHBD gốc Chủ đề 9: 4 tổ đóng vai 4 Hội Đồng Tuyển Dụng (Công nghệ – Kinh doanh – Y tế/Giáo dục – Sáng tạo). Dùng Vòng quay Bốc thăm số mời Ứng viên lên 'Ghế Nóng' trả lời 2 câu hỏi phỏng vấn hóc búa trong 90 giây + báo cáo điều học được sau buổi trải nghiệm nghề!",
+      "aiChallenge": "Ứng dụng AI Tự Rèn Nghề Từ Lớp 10 (10.C2.2): Chia sẻ các ví dụ thực tế dùng AI làm 'gia sư luyện phỏng vấn tiếng Anh', 'gợi ý lộ trình học lập trình Python/Excel cơ bản', 'sửa lỗi trình bày slide' theo đúng nghề mơ ước.",
+      "cards": [
+        {
+          "badge": "Ghế nóng Tuyển dụng 1 • Câu hỏi kinh điển về Điểm yếu",
+          "prompt": "Nhà tuyển dụng hỏi: 'Hãy nêu một điểm hạn chế hiện tại của bạn và bạn đang làm gì để khắc phục nó?'.",
+          "task": "Trả lời trung thực, thông minh trong 45 giây theo hướng cầu thị (không nói 'Em không có điểm yếu nào' hay kể điểm yếu chí mạng mà không sửa).",
+          "answer": "Nêu trung thực 1 kỹ năng đang hoàn thiện (ví dụ còn hồi hộp khi thuyết trình nhóm lớn) kèm hành động cụ thể đang rèn luyện hằng tuần ở lớp 10 và kết quả tiến bộ."
+        },
+        {
+          "badge": "Ghế nóng Tuyển dụng 2 • Thái độ khi gặp việc khó mới mẻ",
+          "prompt": "Nhà tuyển dụng hỏi: 'Nếu được giao một nhiệm vụ phần mềm/quy trình mới mà trường chưa từng dạy, bạn sẽ xử lý thế nào?'.",
+          "task": "Thể hiện năng lực tự chủ, tự học và hợp tác chuyên nghiệp.",
+          "answer": "Chủ động tự đọc tài liệu hướng dẫn, tìm kiếm công cụ hỗ trợ học nhanh phần cơ bản, sau đó hỏi thêm kinh nghiệm thực tế từ anh chị đi trước để hoàn thành đúng hạn."
+        },
+        {
+          "badge": "Ghế nóng Tuyển dụng 3 • Thu hoạch từ Trải nghiệm nghề",
+          "prompt": "Điều gì làm em bất ngờ nhất khi quan sát trực tiếp người lao động làm việc ngoài đời so với suy nghĩ trước đây của em?",
+          "task": "Chia sẻ 1 phẩm chất đáng quý của người lao động mà em muốn rèn theo ngay từ hôm nay.",
+          "answer": "Sự tỉ mỉ, kiên nhẫn với từng chi tiết nhỏ, thái độ niềm nở dù cuối ca làm việc mệt mỏi và tinh thần kỷ luật an toàn lao động."
+        },
+        {
+          "badge": "Ghế nóng Tuyển dụng 4 • Dùng AI tự rèn năng lực nghề (10.C2.2)",
+          "prompt": "Nêu 2 ví dụ cụ thể cách một học sinh lớp 10 dùng AI mỗi tuần để tự bồi dưỡng năng lực chuẩn bị cho nghề mình quan tâm.",
+          "task": "Ví dụ phải thiết thực, miễn phí, an toàn và làm tăng năng lực thật của bản thân (10.C2.2).",
+          "answer": "(1) Dùng AI luyện hội thoại tiếng Anh giao tiếp chuyên ngành 15 phút/ngày; (2) Nhờ AI đóng vai nhà tuyển dụng đặt câu hỏi tình huống hoặc giải thích các khái niệm khoa học/kinh tế nền tảng."
+        }
+      ],
+      "coreSummary": [
+        "Nhà tuyển dụng đánh giá ứng viên qua tổ hợp 3 yếu tố: Thái độ/Phẩm chất (trách nhiệm, trung thực, cầu thị) – Kỹ năng mềm (giao tiếp, hợp tác, tự học) – Kiến thức chuyên môn.",
+        "Hành trang nghề nghiệp bắt đầu ngay từ lớp 10 bằng việc học tốt các môn nền tảng, rèn kỷ luật cá nhân và tận dụng AI làm trợ lý tự học thông minh (10.C2.2)."
+      ],
+      "homeMission": "Liệt kê 3 nghề em muốn chọn nhất theo thứ tự ưu tiên 1 – 2 – 3 để tuần sau bước sang Chủ đề 10: Đối chiếu mức độ phù hợp với chính bản thân em!"
+    },
+    {
+      "seq": 26,
+      "semester": "HK2",
+      "week": "Tuần 8 HKII",
+      "ppct": 78,
+      "ppctLabel": "Tiết PPCT: 78",
+      "topicCode": "CĐ10",
+      "topicTitle": "CHỦ ĐỀ 10: HIỂU BẢN THÂN ĐỂ CHỌN NGHỀ PHÙ HỢP",
+      "activityTitle": "HĐ1. Tìm hiểu yêu cầu của việc chọn nghề phù hợp",
+      "objectives": [
+        "Giải thích được trọn vẹn 3 yêu cầu cốt lõi của việc chọn nghề phù hợp: Phù hợp sở thích (đam mê) – Phù hợp năng lực bản thân – Đáp ứng nhu cầu của xã hội.",
+        "Phân tích và đưa ra quyết định hợp lý cho 5 tổ hợp tình huống giữa 'Sở thích' và 'Khả năng' trong SGK."
+      ],
+      "aiCompetency": [
+        "10.C2.1: Xác định được vấn đề thực tế trong lựa chọn nghề phù hợp có thể ứng dụng AI để hỗ trợ thu thập, hệ thống hóa thông tin.",
+        "10.C3.1: Mô tả được các yêu cầu để đặt prompt phù hợp khi dùng AI hỗ trợ tìm hiểu thông tin phục vụ lựa chọn nghề."
+      ],
+      "warmupGameId": "G09",
+      "warmupGameName": "Đoán Ý Đồng Đội – Đoán Nghề Không Lời (G09 — Charades Nghề Nghiệp từ KHBD gốc)",
+      "warmupMinutes": 8,
+      "warmupSetup": "Tổ chức đúng trò chơi 'Đoán ý đồng đội – Đoán nghề' trong KHBD gốc Chủ đề 10 kết hợp Đồng hồ đếm ngược 90 giây trên máy chiếu: Nhóm trưởng bốc thăm nghề và chỉ dùng động tác cơ thể diễn tả ít nhất 3 thao tác đặc trưng để đồng đội gọi tên nghề!",
+      "mainGameId": "G13",
+      "mainGameName": "Thẻ Xoay 4 Mức & Kéo Co Tranh Biện: Tam Giác Vàng Chọn Nghề (G08 + G13)",
+      "mainMinutes": 27,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "Vòng 1: Chiếu 5 tổ hợp kinh điển trong SGK ('Rất thích nhưng không có khả năng', 'Rất thích và có khả năng', 'Không thích và không có khả năng', 'Có khả năng nhưng chưa thích', 'Tương đối thích và tương đối có khả năng') — các đội giơ thẻ chọn [Nên chọn / Có thể chọn / Không nên chọn] và lập luận! Vòng 2: Kéo co tranh biện về 'Tam giác Sở thích – Năng lực – Nhu cầu xã hội' (trọng tâm Đề cương Cuối HKII!).",
+      "aiChallenge": "Thiết kế Prompt Tra cứu Cầu Nhân lực Xã hội (10.C2.1 & 10.C3.1): Cách đặt câu hỏi cho AI để tìm hiểu dự báo nhu cầu nhân lực 5–10 năm tới của một nhóm ngành tại Việt Nam.",
+      "cards": [
+        {
+          "badge": "Tổ hợp SGK 1 • 'Rất thích nhưng KHÔNG có khả năng'",
+          "prompt": "Ví dụ một bạn rất mê thi đấu bóng rổ chuyên nghiệp hoặc ca sĩ opera nhưng thể lực/thính âm bẩm sinh không đáp ứng yêu cầu tối thiểu của nghề.",
+          "task": "Nên chọn hay không nên chọn làm nghề chính? Có hướng chuyển đổi thông minh nào vẫn giữ được đam mê không?",
+          "answer": "KHÔNG NÊN CHỌN làm nghề trực tiếp đòi hỏi năng khiếu đặc thù vì dễ thất bại, mất tự tin; nhưng có thể chuyển sang nghề lân cận phù hợp năng lực (như Truyền thông thể thao, Tổ chức sự kiện âm nhạc!)."
+        },
+        {
+          "badge": "Tổ hợp SGK 2 • 'Có khả năng nhưng hiện tại chưa thích' vs 'Tương đối thích & tương đối có khả năng'",
+          "prompt": "So sánh quyết định chọn nghề giữa hai trường hợp này theo hướng dẫn chuẩn SGK.",
+          "task": "Giải thích vì sao sở thích có thể nuôi dưỡng thêm khi làm tốt công việc.",
+          "answer": "'Có khả năng nhưng chưa thích': CÓ THỂ CHỌN vì làm giỏi tạo ra thành quả, từ thành công dễ nảy sinh hứng thú. 'Tương đối thích & tương đối có khả năng': NÊN CHỌN vì quyết tâm rèn luyện sẽ nâng cao cả hai!"
+        },
+        {
+          "badge": "Trọng tâm Đề cương CHK2 • Tam Giác Vàng Chọn Nghề",
+          "prompt": "Vì sao chọn nghề bắt buộc phải hội tụ đủ 3 đỉnh: (1) Đam mê, sở thích; (2) Năng lực bản thân; (3) Nhu cầu xã hội?",
+          "task": "Nêu hậu quả nếu bị khuyết bất kỳ 1 trong 3 đỉnh tam giác trên.",
+          "answer": "Thiếu Sở thích → dễ bỏ cuộc khi gặp khó; Thiếu Năng lực → không hoàn thành được việc; Thiếu Nhu cầu xã hội → thừa lao động, khó tìm việc làm sau tốt nghiệp."
+        },
+        {
+          "badge": "Thử thách Prompt Hướng nghiệp (10.C2.1 & 10.C3.1)",
+          "prompt": "Mô tả các thông tin cần đưa vào Prompt để nhờ AI gợi ý danh sách 5 nghề giao thoa giữa Sở thích – Năng lực môn học của em – Nhu cầu tuyển dụng tại Việt Nam.",
+          "task": "Nêu đủ 4 thành phần thông tin trong Prompt.",
+          "answer": "Đưa rõ vào Prompt: (1) 2–3 môn học/kỹ năng mạnh nhất; (2) Sở thích hoạt động (làm việc với dữ liệu, máy móc hay con người); (3) Bối cảnh thị trường Việt Nam 5 năm tới; (4) Yêu cầu AI giải thích lý do phù hợp và kỹ năng cần bù đắp."
+        }
+      ],
+      "coreSummary": [
+        "Chọn nghề phù hợp cần thỏa mãn Tam giác vàng 3 yếu tố: Phù hợp đam mê, sở thích – Phù hợp năng lực, điều kiện bản thân – Đáp ứng nhu cầu nhân lực của xã hội.",
+        "Lợi ích chọn nghề phù hợp: Có động lực sáng tạo bền bỉ, phát huy tối đa sở trường, nhanh chóng có việc làm ổn định và hạnh phúc với nghề.",
+        "Khai thác AI với prompt đủ 3 chiều (Sở thích – Năng lực – Thị trường) để mở rộng danh mục nghề tham khảo (10.C2.1, 10.C3.1)."
+      ],
+      "homeMission": "Tự viết nháp Bảng đối chiếu đặc điểm bản thân (sở thích, môn học mạnh, sức khỏe, tính cách) với nghề ưu tiên số 1 của em cho tiết Hội chẩn ở Tuần 9."
+    },
+    {
+      "seq": 27,
+      "semester": "HK2",
+      "week": "Tuần 9 HKII (04/03 → 09/03)",
+      "ppct": 81,
+      "ppctLabel": "Tiết PPCT: 81",
+      "topicCode": "CĐ10",
+      "topicTitle": "CHỦ ĐỀ 10: HIỂU BẢN THÂN ĐỂ CHỌN NGHỀ PHÙ HỢP",
+      "activityTitle": "HĐ2. Lựa chọn nghề nghiệp phù hợp với bản thân • HĐ3. Đánh giá sự phù hợp của bản thân với nghề/nhóm nghề định lựa chọn",
+      "objectives": [
+        "Nhận diện và tránh được 3 sai lầm phổ biến khi chọn nghề (chọn theo trào lưu bạn bè, chọn bất chấp thiếu khả năng, chọn chỉ vì hào nhoáng bên ngoài).",
+        "Thực hành đối chiếu khách quan đặc điểm bản thân với yêu cầu nhóm nghề định lựa chọn."
+      ],
+      "aiCompetency": [
+        "10.A1.1: Thực hành xác định vai trò của con người khi sử dụng AI để tham khảo thông tin nghề nghiệp; con người tự lựa chọn và chịu trách nhiệm.",
+        "10.A1.2: Giải thích được vì sao con người cần kiểm soát AI khi AI hỗ trợ đánh giá sự phù hợp nghề nghiệp, gắn với quyền lợi và mục tiêu của cá nhân."
+      ],
+      "warmupGameId": "G25",
+      "warmupGameName": "Hai Thật – Một Giả: Hồ Sơ Năng Lực Nghề Bí Ẩn (G25)",
+      "warmupMinutes": 7,
+      "warmupSetup": "GV chiếu 3 hồ sơ ghép nối [Đặc điểm học sinh] ↔ [Nghề dự định], trong đó có 2 cặp ghép rất hợp lý và 1 cặp ghép lệch chuẩn để các đội tinh mắt phát hiện ngay trong 15 giây!",
+      "mainGameId": "G14",
+      "mainGameName": "Hội Chẩn Tư Vấn Hướng Nghiệp: Gỡ Rối 4 Ca Chọn Nghề Sai Lầm SGK (G14)",
+      "mainMinutes": 28,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "4 đội đóng vai Chuyên gia Hướng nghiệp gỡ rối 4 nhân vật kinh điển trong KHBD gốc Chủ đề 10 (trường hợp bạn Hoàng chọn nghề theo bạn bè; bạn Mai & Minh chọn nghề thiếu khả năng; bạn Hồng chọn nghề chỉ nhìn hào nhoáng bên ngoài; và ca thứ 4: giao toàn bộ tương lai cho bài test AI 5 phút!). Sau đó mỗi HS hoàn thành Phiếu tự chấm độ phù hợp nghề cá nhân.",
+      "aiChallenge": "Phản biện Trắc nghiệm Hướng nghiệp AI (10.A1.1 & 10.A1.2): Vì sao không được để kết quả từ một chatbot AI quyết định thay nghề nghiệp cả đời của mình?",
+      "cards": [
+        {
+          "badge": "Ca tư vấn 1 • Chọn nghề theo trào lưu bạn bè (Trường hợp bạn Hoàng – SGK)",
+          "prompt": "Hoàng thấy nhóm bạn thân trong lớp đều đăng ký theo ngành Công nghệ thông tin nên cũng chọn theo cho 'có hội có thuyền', dù Hoàng rất sợ lập trình và lại có khiếu giao tiếp, tổ chức sự kiện.",
+          "task": "Đưa ra lời khuyên thuyết phục giúp Hoàng nhận ra hệ lụy và hướng đi đúng.",
+          "answer": "Bạn bè có thể học chung trường nhưng không ai làm việc thay mình suốt 40 năm. Chọn nghề theo đám đông trái sở trường sẽ chán nản, bỏ dở; Hoàng nên cân nhắc Quản trị sự kiện, Truyền thông hoặc Kinh doanh."
+        },
+        {
+          "badge": "Ca tư vấn 2 • Chỉ nhìn vẻ hào nhoáng bên ngoài (Trường hợp bạn Hồng – SGK)",
+          "prompt": "Hồng thích làm Tiếp viên hàng không hoặc Influencer chỉ vì thấy trên ảnh mặc đẹp, được đi du lịch nhiều mà chưa hề tìm hiểu áp lực giờ giấc, ngoại ngữ, sức khỏe và kỷ luật an toàn khắt khe.",
+          "task": "Giúp Hồng lập danh mục các yêu cầu thực chất cần đối chiếu với bản thân.",
+          "answer": "Không chọn nghề qua 'vỏ bọc lung linh'. Phải đối chiếu đủ: Ngoại ngữ, chiều cao – tiền đình – thị lực, khả năng chịu áp lực múi giờ, kỹ năng xử lý tình huống khẩn cấp."
+        },
+        {
+          "badge": "Ca tư vấn 3 • Quy trình 3 bước Tự đánh giá độ phù hợp (SGK)",
+          "prompt": "Mỗi học sinh cần thực hiện đúng 3 bước nào để tự đánh giá mức độ phù hợp của bản thân với nghề ưu tiên số 1?",
+          "task": "Trình bày rõ 3 bước thực hành đối chiếu trên phiếu cá nhân.",
+          "answer": "(1) Ghi 3 nghề ưu tiên và lĩnh vực (SX/KD/DV); (2) Liệt kê trung thực sở thích, học lực, thể lực, tính cách, điểm mạnh/yếu của mình; (3) Đặt song song đối chiếu với yêu cầu nghề để tìm điểm khớp và điểm cần bù đắp."
+        },
+        {
+          "badge": "Ca tư vấn 4 • Kiểm soát AI Đánh giá nghề nghiệp (10.A1.1 & 10.A1.2)",
+          "prompt": "Một trang web AI miễn phí thu thập họ tên, điểm số, tâm sự cá nhân rồi phán chắc nịch: 'Bạn chỉ hợp duy nhất nghề Kế toán, không thể làm nghề Sáng tạo' kèm quảng cáo khóa học.",
+          "task": "Giải thích 2 lý do bắt buộc phải kiểm soát AI khi đánh giá sự phù hợp nghề nghiệp.",
+          "answer": "(1) AI có thể bị thiên lệch thuật toán hoặc gắn mục đích thương mại quảng cáo khóa học, không đo hết tiềm năng phát triển của học sinh lớp 10; (2) Con người phải bảo vệ dữ liệu cá nhân, tự đánh giá đa chiều và tự chịu trách nhiệm về lựa chọn tương lai (10.A1.1, 10.A1.2)."
+        }
+      ],
+      "coreSummary": [
+        "3 'KHÔNG' khi chọn nghề: Không chạy theo trào lưu/bạn bè – Không nhắm mắt chọn nghề vượt quá giới hạn khả năng đặc thù – Không chọn nghề chỉ vì hình thức hào nhoáng bên ngoài.",
+        "Đánh giá sự phù hợp nghề cần đối chiếu trung thực giữa Hồ sơ bản thân (trí tuệ, thể chất, tính cách, sở thích, hoàn cảnh) với Yêu cầu thực tế của nhóm nghề.",
+        "AI chỉ là kênh tham khảo gợi mở, con người phải kiểm soát thiên kiến của AI và tự quyết định nghề nghiệp gắn với quyền lợi, mục tiêu cá nhân (10.A1.1, 10.A1.2)."
+      ],
+      "homeMission": "Xác định rõ 2 điểm mạnh đã phù hợp và 2 năng lực/phẩm chất còn thiếu so với nghề ưu tiên số 1 của em để tiết sau (Tuần 10) thiết kế Bản đồ rèn luyện."
+    },
+    {
+      "seq": 28,
+      "semester": "HK2",
+      "week": "Tuần 10 HKII",
+      "ppct": 84,
+      "ppctLabel": "Tiết PPCT: 84",
+      "topicCode": "CĐ10",
+      "topicTitle": "CHỦ ĐỀ 10: HIỂU BẢN THÂN ĐỂ CHỌN NGHỀ PHÙ HỢP",
+      "activityTitle": "HĐ4. Xây dựng kế hoạch rèn luyện bản thân theo định hướng nghề nghiệp",
+      "objectives": [
+        "Lựa chọn được cách rèn luyện phù hợp về cả phẩm chất và năng lực cần thiết cho nhóm nghề định lựa chọn.",
+        "Xây dựng được Bản kế hoạch rèn luyện bản thân theo định hướng nghề nghiệp rõ mục tiêu, nội dung rèn luyện, biện pháp và mốc kiểm tra."
+      ],
+      "aiCompetency": [
+        "10.D1.1: Xác định được nhiệm vụ hoặc mục tiêu của một hệ thống AI có thể hỗ trợ xây dựng kế hoạch rèn luyện theo định hướng nghề nghiệp và nêu mối liên hệ với các thành phần chính.",
+        "10.D2.1: Mô tả được các thành phần cơ bản của một hệ thống AI có thể hỗ trợ kế hoạch rèn luyện theo nghề và nêu vấn đề phát sinh khi vận hành."
+      ],
+      "warmupGameId": "G05",
+      "warmupGameName": "Bingo Kỹ Năng Nghề Tương Lai 4×4 (G05)",
+      "warmupMinutes": 7,
+      "warmupSetup": "Điền nhanh 9 kỹ năng/phẩm chất rèn luyện từ THPT (Tư duy phản biện, Tiếng Anh giao tiếp, Quản lý thời gian, Tin học văn phòng/AI, Sức bền thể lực, Hợp tác nhóm, Thuyết trình, Tỉ mỉ cẩn trọng, Trung thực) và nối hàng Bingo qua các câu đố nghề nghiệp!",
+      "mainGameId": "G28",
+      "mainGameName": "Bản Đồ Tổ Ong Lục Giác: Kết Nối Hiện Tại Tới Nghề Mơ Ước (G28 — Hexagonal Career Map)",
+      "mainMinutes": 28,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "4 đội thiết kế Bản Đồ Tổ Ong Lục Giác cho 4 Nhóm nghề tiêu biểu: Lục giác Tâm là [Nhóm nghề mục tiêu] → nối vòng 1 với [Phẩm chất & Năng lực nghề đòi hỏi] → nối vòng 2 với [Điểm thiếu hụt hiện tại của HS lớp 10] → nối vòng 3 với [Hành động rèn luyện hằng tuần & Mô hình hệ thống AI theo dõi tiến độ (10.D1.1, 10.D2.1)]!",
+      "aiChallenge": "Phân tích Hệ thống AI Huấn luyện viên Nghề nghiệp (10.D1.1 & 10.D2.1): Mô tả các thành phần (Hồ sơ năng lực hiện tại + Chuẩn đầu ra nghề → Thuật toán tìm khoảng trống kỹ năng 'Skill Gap' → Lộ trình rèn luyện) và vấn đề phát sinh khi vận hành (lộ trình AI đặt ra quá tải hoặc thiếu linh hoạt khi lịch thi trên trường thay đổi).",
+      "cards": [
+        {
+          "badge": "Nhánh Lục giác 1 • Tìm 'Khoảng trống năng lực' (Skill Gap)",
+          "prompt": "Bạn An muốn theo nhóm nghề Kỹ thuật – CNTT (đòi hỏi Toán, Tiếng Anh đọc tài liệu, tính kiên trì gỡ lỗi), hiện An học khá Toán nhưng Tiếng Anh còn yếu và hay nản khi gặp bài khó.",
+          "task": "Xác định chính xác 2 nội dung trọng tâm An cần đưa vào Kế hoạch rèn luyện học kỳ này.",
+          "answer": "(1) Năng lực ngoại ngữ: Học 5 từ vựng tiếng Anh/ngày + nghe 10 phút chủ đề công nghệ; (2) Phẩm chất kiên trì: Tự suy nghĩ tối thiểu 20 phút trước khi xem gợi ý bài Toán khó."
+        },
+        {
+          "badge": "Nhánh Lục giác 2 • Rèn phẩm chất song hành với điểm số",
+          "prompt": "Vì sao Bản kế hoạch rèn luyện theo định hướng nghề nghiệp không chỉ ghi 'Đạt điểm 8,5 môn Toán/Văn/Anh' mà bắt buộc phải có mục 'Rèn luyện phẩm chất và thể chất'?",
+          "task": "Giải thích ngắn gọn kèm ví dụ cho nghề Bác sĩ, Giáo viên hoặc Kỹ sư.",
+          "answer": "Điểm số mới giúp đỗ vào trường đào tạo, còn phẩm chất (trung thực, kỷ luật, cẩn trọng, nhân ái) và sức khỏe bền bỉ mới giúp trụ vững và thành công lâu dài với nghề."
+        },
+        {
+          "badge": "Nhánh Lục giác 3 • Biến mục tiêu xa thành thói quen tuần",
+          "prompt": "Chuyển mục tiêu chung chung 'Rèn kỹ năng giao tiếp để sau này làm Kinh doanh/Du lịch' thành 2 hành động đo đếm được ngay trong tháng 3 lớp 10.",
+          "task": "Viết theo chuẩn SMART (Cụ thể – Đo được – Có thời hạn).",
+          "answer": "Mỗi tuần xung phong thuyết trình/báo cáo nhóm ít nhất 1 lần trên lớp; tham gia ban truyền thông/đối ngoại 1 sự kiện Đoàn trường trong tháng 3."
+        },
+        {
+          "badge": "Nhánh Lục giác 4 • Hệ thống AI Lộ trình nghề (10.D1.1 & 10.D2.1)",
+          "prompt": "Mô tả nhiệm vụ, thành phần cơ bản của hệ thống AI hỗ trợ lập kế hoạch rèn luyện theo nghề và 1 vấn đề thực tế phát sinh khi vận hành.",
+          "task": "Trình bày rõ 3 ý theo chuẩn năng lực AI 10.D1.1 và 10.D2.1.",
+          "answer": "Nhiệm vụ: Đối chiếu năng lực hiện tại với yêu cầu nghề để gợi ý lộ trình bù đắp. Thành phần: Hồ sơ người học + Kho khung năng lực nghề + Bộ lập lịch & phản hồi. Vấn đề phát sinh: AI không tự biết sức khỏe/lịch kiểm tra đột xuất ở trường nên dễ xếp lịch quá tải, cần con người tinh chỉnh linh hoạt."
+        }
+      ],
+      "coreSummary": [
+        "Kế hoạch rèn luyện theo định hướng nghề nghiệp được xây dựng từ 'khoảng cách' giữa yêu cầu của nghề và năng lực, phẩm chất hiện có của bản thân.",
+        "Nội dung kế hoạch phải toàn diện cả 3 mặt: Kiến thức môn học liên quan – Kỹ năng mềm/thể chất – Phẩm chất đạo đức nghề nghiệp, kèm mốc thời gian cụ thể.",
+        "Nắm rõ kiến trúc và hạn chế khi vận hành hệ thống AI lập kế hoạch nghề (10.D1.1, 10.D2.1) để sử dụng hiệu quả, không rập khuôn."
+      ],
+      "homeMission": "Hoàn thành Bản kế hoạch cá nhân rèn luyện theo nghề định chọn vào sổ tay và thực hiện tuần đầu tiên để chia sẻ tại tiết tổng kết Chủ đề 10 (Tuần 11)."
+    },
+    {
+      "seq": 29,
+      "semester": "HK2",
+      "week": "Tuần 11 HKII",
+      "ppct": 87,
+      "ppctLabel": "Tiết PPCT: 87",
+      "topicCode": "CĐ10",
+      "topicTitle": "CHỦ ĐỀ 10: HIỂU BẢN THÂN ĐỂ CHỌN NGHỀ PHÙ HỢP",
+      "activityTitle": "HĐ5. Rèn luyện năng lực, phẩm chất của bản thân theo kế hoạch đã lập (Tổng kết Chủ đề 10)",
+      "objectives": [
+        "Đánh giá bước đầu việc thực hiện kế hoạch rèn luyện năng lực, phẩm chất theo định hướng nghề nghiệp và biết cách điều chỉnh khi gặp vướng mắc.",
+        "Khẳng định vai trò tự chủ của bản thân trong việc lựa chọn, thực hiện và điều chỉnh kế hoạch khi có AI hỗ trợ."
+      ],
+      "aiCompetency": [
+        "10.A1.1: Thực hành xác định vai trò của con người khi sử dụng AI hỗ trợ lập kế hoạch rèn luyện; con người lựa chọn, thực hiện và điều chỉnh kế hoạch."
+      ],
+      "warmupGameId": "G10",
+      "warmupGameName": "Đấu Trường Trụ Lại Cuối Cùng: Ai Kiên Trì Hơn Cám Dỗ? (G10)",
+      "warmupMinutes": 7,
+      "warmupSetup": "6 tình huống thử thách bản lĩnh tự rèn luyện (đến giờ học ngoại ngữ theo kế hoạch thì bạn rủ leo rank game; gặp chuyên đề khó muốn bỏ ngang...). Kiểm tra phản xạ tự chủ của cả lớp!",
+      "mainGameId": "G19",
+      "mainGameName": "Bóng Rổ Phục Hận 10 Trái Tim (Grudgeball): Vượt Chướng Ngại Vật Tới Nghề Mơ Ước (G19)",
+      "mainMinutes": 28,
+      "liveBoardMode": "grudgeball",
+      "mainSetup": "Bật Bảng Grudgeball 10 Trái Tim trên màn chiếu! 4 đội giải quyết các 'Chướng ngại vật thực tế' khi thực hiện kế hoạch rèn luyện nghề nghiệp (quá tải thời gian, đổi sở thích giữa chừng, gia đình chưa ủng hộ, lạm dụng AI làm hộ bài tập chuyên ngành...). Giải đúng giữ vững tim đội nhà và tấn công chiến thuật!",
+      "aiChallenge": "Chốt thông điệp Năng lực AI (10.A1.1): 'AI có thể viết ra bản kế hoạch hoàn hảo trong 5 giây, nhưng AI không thể dậy sớm học từ vựng hay chạy bộ rèn thể lực thay em một phút nào!'.",
+      "cards": [
+        {
+          "badge": "Chướng ngại vật 1 • Kế hoạch quá tải không theo kịp",
+          "prompt": "Sau 1 tuần thực hiện kế hoạch rèn luyện hướng nghiệp, bạn T thấy mệt mỏi vì đặt mục tiêu tự học thêm 4 tiếng/ngày ngoài giờ trên lớp nên định xé bỏ kế hoạch.",
+          "task": "Tư vấn cách ĐIỀU CHỈNH kế hoạch khoa học thay vì bỏ cuộc.",
+          "answer": "Nguyên tắc 'Nhỏ nhưng Đều': Giảm khối lượng xuống 45–60 phút chất lượng cao mỗi ngày, ưu tiên 1–2 kỹ năng cốt lõi nhất trong từng tháng để duy trì đường dài."
+        },
+        {
+          "badge": "Chướng ngại vật 2 • Khi nhận ra nghề ban đầu chưa thật phù hợp",
+          "prompt": "Trong quá trình rèn luyện và trải nghiệm sâu hơn ở lớp 10, em phát hiện mình hợp với một nhánh nghề khác gần đó hơn dự định ban đầu. Điều đó có đáng lo không?",
+          "task": "Giải thích ý nghĩa tích cực của việc phát hiện và điều chỉnh sớm ở lớp 10.",
+          "answer": "Hoàn toàn tích cực! Lớp 10 chính là giai đoạn vàng để thử nghiệm, hiểu mình sâu hơn và tinh chỉnh hướng nghề kịp thời mà vẫn giữ được nền tảng phẩm chất, kỹ năng chung."
+        },
+        {
+          "badge": "Chướng ngại vật 3 • Thuyết phục gia đình bằng hành động",
+          "prompt": "Bố mẹ chưa tin em đủ kiên trì để theo đuổi nghề em yêu thích.",
+          "task": "Cách thuyết phục mạnh mẽ nhất mà không cần tranh cãi lời qua tiếng lại là gì?",
+          "answer": "Chứng minh bằng sự tiến bộ thực chất qua từng tháng thực hiện kế hoạch rèn luyện (điểm số môn nền tảng tăng, sinh hoạt kỷ luật, chủ động tìm hiểu nghề nghiêm túc)."
+        },
+        {
+          "badge": "Chướng ngại vật 4 • Bẫy 'Rèn luyện ảo bằng AI' (10.A1.1)",
+          "prompt": "Bạn P đặt mục tiêu rèn kỹ năng viết lách cho nghề Báo chí – Truyền thông, nhưng mỗi tuần lại nhờ AI viết hộ bài đăng CLB để nộp cho đủ chỉ tiêu kế hoạch.",
+          "task": "Chỉ rõ tác hại đối với năng lực thật của P và khẳng định 3 vai trò của con người (10.A1.1).",
+          "answer": "Dùng AI làm hộ khiến năng lực thật bị thui chột dù bảng kế hoạch nhìn vẫn 'hoàn thành'. Con người phải trực tiếp: (1) Lựa chọn mục tiêu đúng; (2) Tự thân khổ luyện thực hiện; (3) Tự đánh giá và điều chỉnh kế hoạch (10.A1.1)."
+        }
+      ],
+      "coreSummary": [
+        "Kế hoạch rèn luyện theo định hướng nghề nghiệp chỉ có giá trị khi được chuyển thành kỷ luật hành động hằng ngày và định kỳ rà soát, điều chỉnh vừa sức.",
+        "Con người giữ trọn 3 quyền và trách nhiệm trước AI: Tự lựa chọn mục tiêu – Tự thân rèn luyện – Chủ động điều chỉnh kế hoạch (10.A1.1)."
+      ],
+      "homeMission": "Hệ thống hóa lại trọng tâm Chủ đề 8 (Môi trường), Chủ đề 9 (Tìm hiểu nghề) và Chủ đề 10 (Chọn nghề phù hợp) để bước vào tiết Kiểm tra cuối Học kỳ II ở Tuần 12!"
+    },
+    {
+      "seq": 30,
+      "semester": "HK2",
+      "week": "Tuần 12 HKII",
+      "ppct": 90,
+      "ppctLabel": "Tiết PPCT: 90 (trong PPCT ghi 87 • KT HKII)",
+      "topicCode": "KTHK2",
+      "topicTitle": "KIỂM TRA, ĐÁNH GIÁ CUỐI HỌC KÌ II (PHẦN GVBM)",
+      "activityTitle": "Đánh giá thực hành nhóm & dự án học tập các yêu cầu cần đạt của Chủ đề 8, Chủ đề 9 và Chủ đề 10",
+      "objectives": [
+        "Đánh giá toàn diện kinh nghiệm, kỹ năng phân tích, lập kế hoạch và thuyết trình của học sinh qua Chủ đề 8 (Bảo vệ môi trường), Chủ đề 9 (Tìm hiểu nghề nghiệp) và Chủ đề 10 (Hiểu bản thân chọn nghề phù hợp).",
+        "Thực hiện đúng hình thức Bài thực hành nhóm / Dự án học tập theo Kế hoạch kiểm tra đánh giá định kỳ của Ban HĐTNHN."
+      ],
+      "aiCompetency": [
+        "Tổng hợp HKII (10.A2.1, 10.C2.1, 10.C3.1, 10.D1.1, 10.A1.1): Vận dụng an toàn, có kiểm chứng và tự chịu trách nhiệm khi dùng AI trong dự án môi trường và định hướng nghề nghiệp."
+      ],
+      "warmupGameId": "G08",
+      "warmupGameName": "Chặng 1 Kiểm Tra (8 phút): Vòng Phản Xạ Thẻ Xoay ABCD Cốt Lõi CĐ 8–9–10 (G08)",
+      "warmupMinutes": 8,
+      "warmupSetup": "6 câu hỏi cốt lõi bám sát Đề cương Cuối HKII trong hồ sơ chuyên môn (Tam giác 3 yêu cầu chọn nghề phù hợp; 3 nhóm nghề địa phương; Giải pháp môi trường & an toàn dữ liệu AI).",
+      "mainGameId": "G24",
+      "mainGameName": "Chặng 2 & 3 Kiểm Tra Thực Hành Nhóm: Bảo Vệ Dự Án 'Nghề Xanh – Tương Lai Bền Vững' (G24 + Rubric)",
+      "mainMinutes": 30,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "4 nhóm trình bày & phản biện chéo Sản phẩm Thực hành Nhóm tích hợp CĐ 8–9–10 (bám sát Câu 1 Đề cương CHK2 về 3 lý do chọn nghề phù hợp Sở thích – Năng lực – Nhu cầu xã hội + Giải pháp xanh gắn với nghề nghiệp tại địa phương). Chấm công khai trên Bảng điểm 4 Đội theo Rubric 100 điểm chuẩn Đạt / Chưa đạt.",
+      "aiChallenge": "Tiêu chí Rubric AI (15/100đ): Nhóm thuyết minh rõ cách kiểm chứng dữ liệu AI và phân tích rủi ro đạo đức/an toàn khi dùng AI trong dự án.",
+      "cards": [
+        {
+          "badge": "Trọng tâm Đề cương CHK2 • Câu hỏi 1 (Bắt buộc nắm vững)",
+          "prompt": "Giải thích sâu sắc vì sao khi lựa chọn nghề nghiệp phải hội tụ đủ 3 yếu tố: (1) Phù hợp đam mê, sở thích; (2) Phù hợp năng lực bản thân; (3) Đáp ứng nhu cầu của xã hội?",
+          "task": "Các nhóm trình bày lập luận 3 ý mạch lạc kèm ví dụ thực tế của thành viên trong nhóm.",
+          "answer": "(1) Có đam mê, sở thích mới kiên trì vượt khó và sáng tạo lâu dài; (2) Phù hợp năng lực mới làm tốt công việc, không chọn theo áp lực người khác; (3) Đáp ứng nhu cầu xã hội mới có cơ hội việc làm bền vững trước cạnh tranh thị trường."
+        },
+        {
+          "badge": "Đề Thực hành Dự án Nhóm A • Nghề nghiệp Địa phương & Môi trường Xanh",
+          "prompt": "Chọn 1 nhóm nghề phát triển tại TP.HCM (ví dụ Du lịch – Ẩm thực, Logistics, Công nghệ, Xây dựng) và đề xuất giải pháp bảo vệ môi trường tự nhiên ngay trong hoạt động của nghề đó.",
+          "task": "Trình bày Hồ sơ nghề (năng lực, phẩm chất, an toàn lao động) + Giải pháp xanh đi kèm trong 3 phút.",
+          "answer": "Kết hợp nhuần nhuyễn kiến thức CĐ8 + CĐ9: Nêu đúng đặc điểm nghề, điều kiện an toàn sức khỏe nghề nghiệp và giải pháp giảm phát thải/rác thải khả thi."
+        },
+        {
+          "badge": "Đề Thực hành Dự án Nhóm B • Tư vấn ca chọn nghề & Kế hoạch rèn luyện",
+          "prompt": "Xử lý tình huống một học sinh lớp 10 định chọn nghề chỉ vì thấy quảng cáo lương cao trên mạng dù chưa rõ năng lực bản thân, sau đó lập mẫu Kế hoạch rèn luyện hướng nghiệp chuẩn.",
+          "task": "Đóng vai tư vấn 2 phút + Trình bày bảng kế hoạch rèn luyện 3 mặt (Môn học – Kỹ năng – Phẩm chất).",
+          "answer": "Phân tích sắc bén dựa trên Tam giác chọn nghề CĐ10 và lộ trình rèn luyện khả thi, đo lường được."
+        },
+        {
+          "badge": "Rubric Đánh Giá Cuối Học Kì II (Chuẩn Công bằng – Minh bạch)",
+          "prompt": "Thang đánh giá 100 điểm (Quy đổi mức ĐẠT khi ≥ 50 điểm và hoàn thành nhiệm vụ cá nhân trong nhóm):",
+          "task": "1. Chuẩn xác kiến thức CĐ 8–9–10 (35đ) • 2. Tính khả thi của Kế hoạch/Giải pháp (25đ) • 3. Thuyết trình, phản biện & hợp tác nhóm (25đ) • 4. Kiểm soát & phản biện AI an toàn (15đ).",
+          "answer": "Đánh giá sát năng lực hành động thực tế, khích lệ tinh thần sáng tạo và trách nhiệm của từng học sinh."
+        }
+      ],
+      "coreSummary": [
+        "Tổng kết chặng đường Chủ đề 8 – 9 – 10: Sống trách nhiệm với môi trường tự nhiên, hiểu sâu thế giới nghề nghiệp và biết đối chiếu bản thân để chọn nghề đúng đắn.",
+        "Chuẩn bị tâm thế bước vào Chủ đề 11 (5 tiết cuối năm): Tìm hiểu hệ thống trường đào tạo, tham vấn hướng nghiệp và hoàn thiện Bản kế hoạch học tập cho năm lớp 11–12!"
+      ],
+      "homeMission": "Tra cứu tên 2 trường Đại học, Cao đẳng hoặc Trường đào tạo nghề có đào tạo ngành em yêu thích để mang đến lớp vào Tuần 13 HKII."
+    },
+    {
+      "seq": 31,
+      "semester": "HK2",
+      "week": "Tuần 13 HKII",
+      "ppct": 93,
+      "ppctLabel": "Tiết PPCT: 93",
+      "topicCode": "CĐ11",
+      "topicTitle": "CHỦ ĐỀ 11: LẬP KẾ HOẠCH HỌC TẬP, RÈN LUYỆN THEO ĐỊNH HƯỚNG NGHỀ NGHIỆP",
+      "activityTitle": "HĐ1. Tìm hiểu thông tin cơ bản về hệ thống trường đào tạo nghề liên quan đến nghề định lựa chọn",
+      "objectives": [
+        "Trình bày được bức tranh tổng thể hệ thống cơ sở đào tạo nghề nghiệp ở nước ta (từ Đại học, Cao đẳng đến Trung cấp, Sơ cấp nghề).",
+        "Xác định đủ 6 nhóm thông tin cốt lõi cần tìm hiểu về một trường đào tạo trước khi quyết định lựa chọn (trọng tâm Câu 2 Đề cương HKII)."
+      ],
+      "aiCompetency": [
+        "10.C2.1: Xác định được vấn đề thực tế trong tìm hiểu hệ thống trường đào tạo nghề có thể ứng dụng AI để hỗ trợ tìm kiếm và hệ thống hóa thông tin.",
+        "10.C3.1: Mô tả được các yêu cầu để đặt prompt phù hợp khi dùng AI hỗ trợ tìm kiếm và hệ thống hóa thông tin về cơ sở đào tạo nghề."
+      ],
+      "warmupGameId": "G16",
+      "warmupGameName": "Ô Chữ Bí Mật: Bản Đồ Hệ Thống Đào Tạo Nghề Quốc Gia (G16)",
+      "warmupMinutes": 8,
+      "warmupSetup": "Giải nhanh 5 hàng ngang về các bậc đào tạo (ĐẠI HỌC, CAO ĐẲNG, TRUNG CẤP, HỌC BỔNG, TUYỂN SINH) mở ra từ khóa chủ đề 'TRƯỜNG ĐÀO TẠO NGHỀ'.",
+      "mainGameId": "G17",
+      "mainGameName": "Sàn Giao Dịch Thông Tin Tuyển Sinh 4 Trạm & Săn Tin Tuyển Sinh Giả (G17)",
+      "mainMinutes": 27,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "4 Trạm Thông Tin quanh lớp: Trạm 1 Khối trường Đại học • Trạm 2 Khối Cao đẳng & Cao đẳng nghề thực hành • Trạm 3 Trung cấp nghề & Liên thông • Trạm 4 Kiểm chứng Prompt AI Tuyển sinh. Các đội thu thập đủ 6 tiêu chí cốt lõi để đối chiếu với năng lực học tập và điều kiện kinh tế gia đình!",
+      "aiChallenge": "Trạm 4 — Đặt Prompt Tra cứu Trường & Chống ảo giác điểm chuẩn của AI (10.C2.1 & 10.C3.1): Mô tả prompt hệ thống hóa 6 tiêu chí trường đào tạo và nguyên tắc bắt buộc đối chiếu lại trên website chính thức (`.edu.vn`) của nhà trường!",
+      "cards": [
+        {
+          "badge": "Trạm 1 • Toàn cảnh các trình độ đào tạo nghề ở Việt Nam (Đề cương gốc)",
+          "prompt": "Hệ thống trường đào tạo nguồn nhân lực cho các ngành nghề ở nước ta gồm những trình độ đào tạo nào? Mỗi lộ trình có ưu thế gì?",
+          "task": "Phân tích để thấy 'Đại học không phải con đường duy nhất' mà quan trọng là hợp năng lực và hoàn cảnh.",
+          "answer": "Gồm nhiều trình độ từ Đại học, Cao đẳng đến Trung cấp, Sơ cấp nghề ở trung ương và địa phương. Đại học mạnh về nghiên cứu/chuyên sâu; Cao đẳng, Trung cấp nghề thời gian học ngắn, thực hành tay nghề cao, chi phí vừa phải, ra nghề sớm và vẫn có thể học liên thông."
+        },
+        {
+          "badge": "Trạm 2 • 6 Nhóm thông tin sống còn phải tìm hiểu về trường (SGK & Đề cương)",
+          "prompt": "Trước khi chọn một trường đào tạo nghề để theo học, học sinh THPT bắt buộc phải tra cứu 6 nhóm thông tin cơ bản nào?",
+          "task": "Kể đủ 6 nhóm thông tin và giải thích ý nghĩa đối chiếu của từng nhóm.",
+          "answer": "(1) Ngành nghề đào tạo; (2) Điều kiện/tổ hợp môn tuyển sinh (đối chiếu học lực); (3) Học phí, học bổng, ký túc xá/sinh hoạt (đối chiếu kinh tế gia đình); (4) Uy tín chất lượng đào tạo; (5) Cơ hội việc làm sau tốt nghiệp; (6) Vị trí địa lý của trường."
+        },
+        {
+          "badge": "Trạm 3 • Kết nối thực tế tại TP.HCM & Vùng lân cận",
+          "prompt": "Nêu ví dụ ít nhất 3 trường Đại học và 2 trường Cao đẳng/Trường nghề uy tín tại TP.HCM tương ứng với các nhóm nghề Kỹ thuật, Kinh tế, Sư phạm, Y tế.",
+          "task": "Chỉ rõ kênh thông tin chính thống nhất để xem Đề án tuyển sinh hằng năm của các trường này.",
+          "answer": "Ví dụ khối ĐHQG TP.HCM, ĐH Sư phạm TP.HCM, ĐH Kinh tế TP.HCM, ĐH Y Dược, CĐ Kỹ thuật Cao Thắng, CĐ Công thương... Nguồn chuẩn số 1: Trang thông tin tuyển sinh chính thức (.edu.vn) của trường và Cổng tuyển sinh Bộ GD&ĐT."
+        },
+        {
+          "badge": "Trạm 4 • Prompt Tra cứu Trường Đào tạo (10.C2.1 & 10.C3.1)",
+          "prompt": "AI rất dễ nhầm lẫn mã ngành, tổ hợp xét tuyển mới hoặc mức học phí cũ của các năm trước.",
+          "task": "Mô tả cách đặt Prompt hệ thống hóa thông tin trường đào tạo (10.C3.1) và bước kiểm chứng bắt buộc.",
+          "answer": "Prompt yêu cầu AI lập bảng tổng hợp các trường đào tạo ngành [X] tại khu vực [TP.HCM] theo 6 cột (Trình độ, Tổ hợp môn dự kiến, Học phí tham khảo, Điểm mạnh đào tạo, Vị trí, Website chính thức), sau đó HS trực tiếp mở website .edu.vn để kiểm chứng số liệu mới nhất."
+        }
+      ],
+      "coreSummary": [
+        "Hệ thống trường đào tạo nghề ở Việt Nam rất đa dạng về trình độ (Đại học, Cao đẳng, Trung cấp, Sơ cấp nghề) phân bố rộng khắp trung ương và địa phương.",
+        "6 thông tin bắt buộc phải tìm hiểu và đối chiếu: Ngành đào tạo – Điều kiện tuyển sinh – Học phí/Học bổng/Sinh hoạt – Uy tín trường – Cơ hội việc làm – Vị trí địa lý.",
+        "Dùng AI với prompt 6 tiêu chí giúp lập bảng lọc trường nhanh, nhưng mọi con số điểm chuẩn/học phí phải kiểm chứng trên cổng tuyển sinh chính thức (10.C2.1, 10.C3.1)."
+      ],
+      "homeMission": "Lập phiếu thông tin 6 tiêu chí cho 2 cơ sở đào tạo em quan tâm nhất và ghi ra 2 băn khoăn lớn nhất của em để chuẩn bị cho tiết Tham vấn hướng nghiệp ở Tuần 14."
+    },
+    {
+      "seq": 32,
+      "semester": "HK2",
+      "week": "Tuần 14 HKII",
+      "ppct": 96,
+      "ppctLabel": "Tiết PPCT: 96",
+      "topicCode": "CĐ11",
+      "topicTitle": "CHỦ ĐỀ 11: LẬP KẾ HOẠCH HỌC TẬP, RÈN LUYỆN THEO ĐỊNH HƯỚNG NGHỀ NGHIỆP",
+      "activityTitle": "HĐ2. Tìm hiểu về tham vấn chọn nghề và định hướng học tập",
+      "objectives": [
+        "Hiểu rõ khái niệm, mục đích, ý nghĩa và quy trình chuẩn bị câu hỏi, thái độ cầu thị khi xin tham vấn thầy cô, gia đình, bạn bè, chuyên gia về chọn nghề và định hướng học tập.",
+        "Giải thích được vì sao phải kiểm soát AI và biết đặt prompt chuẩn bị câu hỏi khi tham khảo AI trong tham vấn hướng nghiệp."
+      ],
+      "aiCompetency": [
+        "10.A1.2: Giải thích được vì sao con người cần kiểm soát AI khi tham khảo công cụ AI trong tham vấn chọn nghề và định hướng học tập, bảo đảm quyền lợi cá nhân.",
+        "10.C3.1: Mô tả được các yêu cầu để đặt prompt phù hợp khi dùng AI hỗ trợ tham vấn chọn nghề và định hướng học tập."
+      ],
+      "warmupGameId": "G08",
+      "warmupGameName": "Thẻ Xoay ABCD: Tham Vấn Đúng Cách Hay Hỏi Cho Có? (G08)",
+      "warmupMinutes": 7,
+      "warmupSetup": "5 tình huống đối chiếu giữa 'Tham vấn chủ động, có chuẩn bị' với 'Ỷ lại nhờ người lớn quyết định hộ 100% hoặc giấu nhẹm điểm yếu khi xin tư vấn'.",
+      "mainGameId": "G25",
+      "mainGameName": "Bàn Tròn Đóng Vai 360° & Thẩm Vấn Lời Khuyên: Thầy Cô – Gia Đình – Bạn Bè – AI (G25)",
+      "mainMinutes": 28,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "Mỗi đội đóng vai 1 Hội Đồng Tham Vấn 360° giải quyết các ca vướng mắc hướng nghiệp thực tế của học sinh lớp 10 (thích ngành học phí cao vượt khả năng gia đình; phân vân giữa học Đại học xa nhà hay Cao đẳng thực hành gần nhà...). Đội phân tích rõ vai trò của từng nguồn tham vấn và chỉ ra chỗ AI tư vấn hời hợt giành điểm tối đa!",
+      "aiChallenge": "Đối chiếu Tham vấn Con người vs Tham vấn AI (10.A1.2 & 10.C3.1): Dùng Prompt AI để chuẩn bị danh sách câu hỏi sắc bén trước khi gặp thầy cô/cha mẹ, nhưng hiểu rõ thầy cô và cha mẹ mới là người thấu hiểu cá tính, hoàn cảnh thật của em nhất!",
+      "cards": [
+        {
+          "badge": "Bàn tròn 1 • Bản chất & Ý nghĩa của Tham vấn hướng nghiệp (SGK)",
+          "prompt": "Tham vấn chọn nghề có phải là 'nhờ thầy cô, bố mẹ chọn hộ nghề để sau này có gì mình đỡ phải chịu trách nhiệm' hay không?",
+          "task": "Nêu đúng bản chất và mục đích cốt lõi của tham vấn chọn nghề theo SGK.",
+          "answer": "KHÔNG! Tham vấn giúp người học nhận thức rõ hơn sở thích, thực lực bản thân và thông tin nghề/bậc học để TỰ MÌNH tháo gỡ vướng mắc và đưa ra quyết định phù hợp nhất."
+        },
+        {
+          "badge": "Bàn tròn 2 • Quy trình 3 bước để buổi xin tham vấn hiệu quả nhất",
+          "prompt": "Trước, trong và sau khi gặp thầy cô giáo hoặc cha mẹ để xin ý kiến tham vấn chọn nghề/chọn môn học, học sinh cần chuẩn bị và thể hiện thái độ thế nào?",
+          "task": "Tóm tắt quy trình 3 bước chuyên nghiệp, lễ phép.",
+          "answer": "(1) Trước: Xác định rõ vướng mắc cụ thể và viết sẵn câu hỏi + hồ sơ điểm/sở thích; (2) Trong: Cởi mở, trung thực, cầu thị lắng nghe tích cực; (3) Sau: Tổng hợp nhiều góc nhìn để tự cân nhắc quyết định và cảm ơn người tham vấn."
+        },
+        {
+          "badge": "Bàn tròn 3 • Phối hợp 3 nguồn tham vấn: Gia đình – Thầy cô – Bạn bè",
+          "prompt": "Mỗi nhóm người tham vấn (Cha mẹ • Thầy cô bộ môn/GVCN • Bạn bè/Anh chị đi trước) mang lại góc nhìn quý giá riêng nào?",
+          "task": "Ghép đúng thế mạnh tư vấn của từng nhóm.",
+          "answer": "Cha mẹ hiểu rõ sức khỏe, tính cách từ nhỏ và điều kiện kinh tế gia đình; Thầy cô đánh giá khách quan năng lực tư duy môn học và hệ thống trường lớp; Anh chị khóa trên chia sẻ trải nghiệm thực tế giảng đường/nghề."
+        },
+        {
+          "badge": "Bàn tròn 4 • Kiểm soát AI & Đặt Prompt Tham vấn (10.A1.2 & 10.C3.1)",
+          "prompt": "Vì sao không thể chỉ hỏi riêng Chatbot AI rồi chốt chọn trường/nghề mà không tham vấn gia đình, thầy cô?",
+          "task": "Giải thích lý do bảo vệ quyền lợi cá nhân (10.A1.2) và mô tả Prompt dùng AI chuẩn bị trước buổi tham vấn (10.C3.1).",
+          "answer": "AI không nắm được hoàn cảnh tài chính sâu kín, biến động tuyển sinh địa phương hay năng lực thực hành thật của em nên dễ tư vấn phiến diện gây thiệt hại thời gian, chi phí (10.A1.2). Cách dùng đúng (10.C3.1): Đặt prompt nêu rõ sở thích, học lực các môn, băn khoăn hiện tại để nhờ AI gợi ý 'Bộ 5 câu hỏi trọng tâm cần hỏi thầy cô và bố mẹ'."
+        }
+      ],
+      "coreSummary": [
+        "Tham vấn chọn nghề và định hướng học tập giúp học sinh soi chiếu khách quan giữa năng lực thực có, điều kiện gia đình với yêu cầu nghề/trường đào tạo để tự quyết định đúng đắn.",
+        "Để tham vấn hiệu quả: Xác định rõ vướng mắc → Viết sẵn câu hỏi cụ thể → Lắng nghe cầu thị, cởi mở với thầy cô, cha mẹ, bạn bè.",
+        "Dùng AI với prompt rõ bối cảnh để chuẩn bị câu hỏi tham vấn (10.C3.1), nhưng tuyệt đối kiểm soát kết quả AI để bảo vệ quyền lợi và tương lai cá nhân (10.A1.2)."
+      ],
+      "homeMission": "Thực hiện 1 cuộc xin ý kiến tham vấn thật (10 phút) với bố mẹ hoặc 1 thầy/cô bộ môn về định hướng nhóm nghề của em và ghi lại 2 lời khuyên tâm đắc nhất!"
+    },
+    {
+      "seq": 33,
+      "semester": "HK2",
+      "week": "Tuần 15 HKII",
+      "ppct": 99,
+      "ppctLabel": "Tiết PPCT: 99",
+      "topicCode": "CĐ11",
+      "topicTitle": "CHỦ ĐỀ 11: LẬP KẾ HOẠCH HỌC TẬP, RÈN LUYỆN THEO ĐỊNH HƯỚNG NGHỀ NGHIỆP",
+      "activityTitle": "HĐ3. Tìm hiểu cách lập kế hoạch học tập, rèn luyện theo nghề/nhóm nghề lựa chọn",
+      "objectives": [
+        "Nêu được mục đích, ý nghĩa và nắm vững cấu trúc chuẩn của Bản kế hoạch học tập, rèn luyện theo nghề/nhóm nghề định lựa chọn (trọng tâm Câu 2 Đề cương HKII).",
+        "Xác định được mục tiêu, thành phần cơ bản và vấn đề phát sinh khi vận hành hệ thống AI hỗ trợ lập kế hoạch học tập theo nghề."
+      ],
+      "aiCompetency": [
+        "10.D1.1: Xác định được nhiệm vụ hoặc mục tiêu của một hệ thống AI có thể hỗ trợ lập kế hoạch học tập, rèn luyện theo nghề và nêu mối liên hệ với các thành phần chính.",
+        "10.D2.1: Mô tả được các thành phần cơ bản của một hệ thống AI có thể hỗ trợ kế hoạch học tập, rèn luyện theo nghề và nêu vấn đề phát sinh khi vận hành."
+      ],
+      "warmupGameId": "G01",
+      "warmupGameName": "Ghép Hình Đa Giác Tarsia: 5 Mảnh Ghép Của Bản Kế Hoạch Hướng Nghiệp Chuẩn (G01)",
+      "warmupMinutes": 8,
+      "warmupSetup": "4 đội đua ghép 5 mảnh cấu trúc chuẩn SGK của Bản kế hoạch học tập – rèn luyện theo nghề: (1) Nghề & Trường mục tiêu → (2) Yêu cầu phẩm chất, năng lực của nghề & trường → (3) Điểm mạnh, điểm hạn chế hiện tại của bản thân → (4) Chỉ tiêu các môn học trọng tâm & kỹ năng → (5) Biện pháp và mốc thời gian Lớp 10–11–12!",
+      "mainGameId": "G03",
+      "mainGameName": "Tiếp Sức Dây Chuyền 4 Mắt Xích: Thiết Kế Lộ Trình 3 Năm THPT Tới Cánh Cổng Trường Nghề (G03)",
+      "mainMinutes": 27,
+      "liveBoardMode": "scoreboard",
+      "mainSetup": "4 đội thiết kế Bản Mẫu Kế Hoạch Học Tập – Rèn Luyện 3 Giai Đoạn (Cuối Lớp 10 → Năm Lớp 11 → Năm Lớp 12) cho 1 hồ sơ học sinh cụ thể, đồng thời vẽ Sơ đồ Hệ thống AI Tư vấn Lộ trình Học tập & Bắt lỗi vận hành!",
+      "aiChallenge": "Mổ xẻ Hệ thống AI Lập kế hoạch học tập (10.D1.1 & 10.D2.1): Chỉ rõ mối liên hệ giữa Dữ liệu điểm số/mục tiêu trường → Thuật toán phân bổ thời gian ôn luyện → Lộ trình đầu ra; và nêu vấn đề phát sinh khi quy chế thi tốt nghiệp/tuyển sinh cập nhật mới mà dữ liệu AI chưa cập nhật kịp!",
+      "cards": [
+        {
+          "badge": "Mắt xích 1 • Ý nghĩa & Cơ sở lập kế hoạch (SGK & Đề cương CHK2)",
+          "prompt": "Để lập được Bản kế hoạch học tập, rèn luyện sát thực tế (không viển vông), học sinh cần dựa trên những thông tin nền tảng nào đã thu thập từ các bài trước?",
+          "task": "Nêu đủ 3 nguồn thông tin đầu vào bắt buộc.",
+          "answer": "(1) Yêu cầu phẩm chất, năng lực của nghề định chọn; (2) Điều kiện tuyển sinh, đào tạo của các trường dự định đăng ký; (3) Điểm mạnh cần phát huy và điểm hạn chế cần khắc phục của chính bản thân và điều kiện gia đình."
+        },
+        {
+          "badge": "Mắt xích 2 • Chiến lược Môn học Trọng tâm & Môn nền tảng",
+          "prompt": "Một bạn định chọn ngành Kỹ thuật/CNTT nên định chỉ học mỗi Toán – Lý/Tin, bỏ bê hoàn toàn Ngữ văn, Lịch sử và Giáo dục thể chất. Hãy chỉ ra rủi ro nghiêm trọng!",
+          "task": "Hướng dẫn cách phân bổ thời gian học tập thông minh trong kế hoạch.",
+          "answer": "Bỏ bê các môn khác sẽ không đủ điều kiện xét tốt nghiệp THPT, thiếu kỹ năng viết báo cáo/giao tiếp và thiếu thể lực làm việc. Cần đảm bảo chuẩn toàn diện các môn bắt buộc và đầu tư mũi nhọn chuyên sâu vào các môn xét tuyển & ngoại ngữ/tin học."
+        },
+        {
+          "badge": "Mắt xích 3 • Chia chặng lộ trình Hè Lớp 10 → Lớp 11 → Lớp 12",
+          "prompt": "Vì sao kế hoạch hướng nghiệp cần chia thành các cột mốc theo từng học kỳ / từng năm học thay vì dồn hết sang học kỳ II lớp 12?",
+          "task": "Gợi ý trọng tâm thông minh cho giai đoạn Hè lớp 10 lên lớp 11.",
+          "answer": "Ngoại ngữ, tư duy Toán/Văn, chứng chỉ tin học và phẩm chất kỷ luật cần tích lũy dài hạn. Hè lớp 10 và năm lớp 11 là thời điểm vàng củng cố gốc kiến thức, nâng chuẩn ngoại ngữ và trải nghiệm CLB để lớp 12 bứt phá nhẹ nhàng."
+        },
+        {
+          "badge": "Mắt xích 4 • Kiến trúc & Vấn đề vận hành Hệ thống AI (10.D1.1 & 10.D2.1)",
+          "prompt": "Phân tích các thành phần cơ bản của một hệ thống AI hỗ trợ lập kế hoạch học tập theo nghề và nêu 2 vấn đề phát sinh khi vận hành thực tế.",
+          "task": "Trả lời chuẩn xác theo yêu cầu năng lực AI 10.D1.1 và 10.D2.1.",
+          "answer": "Thành phần: (1) Hồ sơ kết quả học tập & nguyện vọng trường nghề; (2) Cơ sở dữ liệu phương thức tuyển sinh & khung chương trình; (3) Bộ máy gợi ý lộ trình & theo dõi tiến độ. Vấn đề vận hành: Phương thức xét tuyển ĐH/CĐ thay đổi hằng năm khiến dữ liệu AI bị trễ; AI không đo được mức độ hiểu sâu thật sự nếu HS nhập điểm ảo → Cần kiểm chứng đề án mới nhất và tự đánh giá trung thực."
+        }
+      ],
+      "coreSummary": [
+        "Lập kế hoạch học tập, rèn luyện theo nghề giúp chủ động nâng cao kết quả các môn học liên quan và bồi dưỡng sớm phẩm chất, năng lực nghề nghiệp.",
+        "Bản kế hoạch chuẩn phải thể hiện rõ: Yêu cầu của nghề & trường đào tạo – Điểm mạnh, hạn chế của bản thân – Nhiệm vụ học tập, rèn luyện và biện pháp cụ thể theo từng chặng thời gian.",
+        "Hiểu rõ thành phần và rủi ro trễ dữ liệu tuyển sinh khi vận hành hệ thống AI hỗ trợ lập kế hoạch học tập (10.D1.1, 10.D2.1)."
+      ],
+      "homeMission": "Chuẩn bị Poster / Phiếu thông tin ngắn gọn (1 trang A4) giới thiệu hệ thống trường đào tạo nghề em định chọn + 2 câu hỏi xin tham vấn cho Ngày hội Triển lãm ở Tuần 16!"
+    },
+    {
+      "seq": 34,
+      "semester": "HK2",
+      "week": "Tuần 16 HKII",
+      "ppct": 102,
+      "ppctLabel": "Tiết PPCT: 102",
+      "topicCode": "CĐ11",
+      "topicTitle": "CHỦ ĐỀ 11: LẬP KẾ HOẠCH HỌC TẬP, RÈN LUYỆN THEO ĐỊNH HƯỚNG NGHỀ NGHIỆP",
+      "activityTitle": "HĐ4. Trình bày một số thông tin cơ bản về hệ thống trường đào tạo nghề em định chọn • HĐ5. Thực hành tham vấn chọn nghề và định hướng học tập",
+      "objectives": [
+        "Trình bày rõ ràng, tự tin các thông tin cơ bản đã thu thập được về hệ thống trường đào tạo liên quan đến nghề định lựa chọn.",
+        "Thực hành phiên tham vấn chọn nghề và định hướng học tập với thái độ cầu thị, lắng nghe tích cực và tự chủ quyết định."
+      ],
+      "aiCompetency": [
+        "10.A1.1: Thực hành xác định vai trò của con người khi sử dụng AI để tham khảo thông tin đào tạo nghề và tham vấn định hướng học tập; con người tự quyết định.",
+        "10.A1.2: Giải thích được vì sao con người cần kiểm soát AI khi tham khảo kết quả AI về nghề nghiệp và học tập, bảo đảm quyền lợi cá nhân."
+      ],
+      "warmupGameId": "G12",
+      "warmupGameName": "Vòng Lặp Domino: Ghép Trường Đúng Ngành – Ghép Ngành Đúng Thế Mạnh (G12)",
+      "warmupMinutes": 7,
+      "warmupSetup": "Khởi động sôi nổi nối nhanh 10 thẻ Domino giữa các nhóm nghề kỹ thuật, kinh tế, y dược, sư phạm, du lịch, cơ khí – điện tử với loại hình trường Đại học / Cao đẳng nghề tiêu biểu.",
+      "mainGameId": "G04",
+      "mainGameName": "Phiên Chợ Triển Lãm Tuyển Sinh & Vòng Quay Tham Vấn Tốc Độ 1–1 (G04 + Gallery Walk)",
+      "mainMinutes": 28,
+      "liveBoardMode": "picker",
+      "mainSetup": "Nửa đầu (14p): 4 tổ mở 4 'Gian Hàng Triển Lãm Trường Đào Tạo Nghề' trình bày thông tin 6 tiêu chí của các trường đã tra cứu kiểm chứng. Nửa sau (14p): Dùng Đồng hồ đếm ngược 3 phút/lượt & Vòng quay Bốc thăm mở 'Phòng Tham Vấn Tốc Độ' (GVBM + đại diện nhóm đóng vai Ban Tham Vấn giải đáp trực tiếp những ca phân vân chọn trường/chọn tổ hợp môn thật của các bạn trong lớp)!",
+      "aiChallenge": "Tình huống Kiểm soát AI Tuyển sinh (10.A1.1 & 10.A1.2): Nhận diện rủi ro khi tin vào các trang chatbot 'Dự đoán tỷ lệ đỗ 99%' yêu cầu đóng phí hoặc nhập CCCD/số điện thoại cá nhân.",
+      "cards": [
+        {
+          "badge": "Gian hàng Triển lãm 1 • Thuyết minh Hồ sơ Trường Đào tạo",
+          "prompt": "Trình bày trong 90 giây thông tin cơ bản về 1 trường Đại học hoặc Cao đẳng đào tạo nghề mà nhóm tâm đắc nhất.",
+          "task": "Đảm bảo đủ các ý cốt lõi: Trình độ đào tạo – Ngành mũi nhọn – Điều kiện tuyển sinh – Học phí/Học bổng – Cơ hội việc làm & Nguồn tra cứu chính thức.",
+          "answer": "Trình bày súc tích, số liệu có trích dẫn nguồn website chính thức của trường, đối chiếu rõ mức độ phù hợp với học sinh khối 10."
+        },
+        {
+          "badge": "Ca Tham vấn Thực hành 1 • Giữa ước mơ trường Top cao và thực lực hiện tại",
+          "prompt": "Bạn L mơ ước vào một ngành có điểm chuẩn rất cao (27–28 điểm), hiện tại học lực lớp 10 của L mới ở mức Khá (khoảng 7,2 điểm các môn xét tuyển) nên bạn rất hoang mang.",
+          "task": "Thực hành phiên tham vấn 2 phút: Vừa khích lệ lộ trình phấn đấu vừa giúp bạn xây dựng phương án dự phòng thông minh.",
+          "answer": "Lắng nghe và khích lệ vì L còn 2 năm rưỡi để bứt phá nếu lập kế hoạch học tập ngay; đồng thời hướng dẫn L tìm hiểu thêm các trường cùng ngành ở phân khúc điểm vừa sức hơn hoặc hệ Cao đẳng chất lượng cao làm phương án 2, 3 an toàn."
+        },
+        {
+          "badge": "Ca Tham vấn Thực hành 2 • Cân đối nguyện vọng cá nhân và kinh tế gia đình",
+          "prompt": "Bạn Q thích một trường tư thục/quốc tế có môi trường hiện đại nhưng mức học phí vượt quá thu nhập của bố mẹ.",
+          "task": "Tư vấn hướng giải quyết hài hòa trách nhiệm gia đình và ước mơ nghề nghiệp.",
+          "answer": "Tra cứu thêm các trường công lập đào tạo cùng ngành có học phí hợp lý, đồng thời tìm hiểu điều kiện săn học bổng khuyến khích học tập ngay từ THPT và trao đổi thẳng thắn, thấu cảm cùng bố mẹ."
+        },
+        {
+          "badge": "Chốt An toàn AI Hướng nghiệp (10.A1.1 & 10.A1.2)",
+          "prompt": "Trên mạng xuất hiện công cụ 'AI Tư vấn chọn trường cam kết đỗ 100%' yêu cầu học sinh điền số CCCD, số điện thoại phụ huynh, bảng điểm để nhận kết quả.",
+          "task": "Giải thích vì sao phải từ chối và kiểm soát chặt chẽ công cụ AI này (10.A1.2).",
+          "answer": "Nguy cơ bị thu thập trái phép dữ liệu cá nhân để lừa đảo tuyển sinh hoặc chèo kéo môi giới du học/khóa học đắt tiền. Mọi tham vấn AI chỉ dùng ẩn danh để gợi mở thông tin, quyết định cuối cùng phải dựa trên đề án Bộ GD&ĐT, tham vấn thầy cô/gia đình và sự tự chủ của bản thân (10.A1.1, 10.A1.2)."
+        }
+      ],
+      "coreSummary": [
+        "Trình bày rõ thông tin hệ thống trường đào tạo nghề giúp cả lớp có ngân hàng dữ liệu tuyển sinh phong phú, đa trình độ để đối chiếu.",
+        "Thực hành tham vấn với thái độ cầu thị, câu hỏi trọng tâm và lắng nghe tích cực giúp tháo gỡ băn khoăn giữa sở thích – thực lực – hoàn cảnh gia đình.",
+        "Luôn bảo mật dữ liệu cá nhân, kiểm chứng chéo kết quả AI và tự chịu trách nhiệm với quyết định học tập, nghề nghiệp của mình (10.A1.1, 10.A1.2)."
+      ],
+      "homeMission": "Dự thảo hoàn chỉnh 'Bản Kế Hoạch Học Tập & Rèn Luyện Cá Nhân Theo Nghề Lựa Chọn' để công bố và vinh danh tại Tiết Tổng Kết Năm Học (Tiết PPCT 105) ở Tuần 17!"
+    },
+    {
+      "seq": 35,
+      "semester": "HK2",
+      "week": "Tuần 17 HKII",
+      "ppct": 105,
+      "ppctLabel": "Tiết PPCT: 105 (Tổng kết năm học)",
+      "topicCode": "CĐ11",
+      "topicTitle": "CHỦ ĐỀ 11: LẬP KẾ HOẠCH HỌC TẬP, RÈN LUYỆN THEO ĐỊNH HƯỚNG NGHỀ NGHIỆP",
+      "activityTitle": "HĐ6. Xây dựng kế hoạch học tập, rèn luyện bản thân theo nghề/nhóm nghề lựa chọn (Tổng kết năm học phần GVBM)",
+      "objectives": [
+        "Hoàn thiện, trình bày và cam kết thực hiện Bản kế hoạch học tập, rèn luyện bản thân theo nghề/nhóm nghề lựa chọn cho giai đoạn hè lớp 10 và năm học lớp 11.",
+        "Khép lại trọn vẹn hành trình 35 tiết HĐTNHN lớp 10 (phần GVBM) với tâm thế tự tin, chủ động và làm chủ công nghệ AI."
+      ],
+      "aiCompetency": [
+        "10.D1.1: Xác định được nhiệm vụ hoặc mục tiêu của một hệ thống AI có thể hỗ trợ xây dựng kế hoạch học tập, rèn luyện theo nghề và nêu mối liên hệ với các thành phần chính.",
+        "10.D2.1: Mô tả được các thành phần cơ bản của một hệ thống AI có thể hỗ trợ kế hoạch học tập, rèn luyện theo nghề và nêu vấn đề phát sinh khi vận hành."
+      ],
+      "warmupGameId": "G07",
+      "warmupGameName": "Mật Mã Mở Cánh Cửa Tương Lai: 4 Chữ Số Hành Trang Lớp 10 (G07)",
+      "warmupMinutes": 9,
+      "warmupSetup": "Giải nhanh khóa số 4 chữ số ôn lại 4 cột mốc trưởng thành suốt 35 tiết GVBM cả năm: Khám phá bản thân (CĐ2) → Tự tin giao tiếp & Trách nhiệm gia đình (CĐ4, CĐ5) → Hành động xanh vì môi trường (CĐ8) → Định hướng nghề & Lập kế hoạch học tập (CĐ9, CĐ10, CĐ11)!",
+      "mainGameId": "G24",
+      "mainGameName": "Đại Chiến Lật Ô BAZINGA! Tổng Kết Năm Học & Lễ Ký Cam Kết 'Bản Đồ Tương Lai Tuổi 16' (G24)",
+      "mainMinutes": 28,
+      "liveBoardMode": "bazinga",
+      "mainSetup": "Bật Bảng 20 Ô BAZINGA! rực rỡ trên màn chiếu! Mỗi tổ cử đại diện bảo vệ Bản kế hoạch học tập – rèn luyện hướng nghiệp xuất sắc nhất của tổ và trả lời câu hỏi tổng kết Hệ thống AI đồng hành dài hạn để mở các ô điểm Siêu Sao +500, trao danh hiệu Đội Quán Quân Trải Nghiệm Năm Học!",
+      "aiChallenge": "Tổng kết Năng lực AI Khối 10 (10.D1.1 & 10.D2.1): Thiết kế quy trình 'Con người làm thuyền trưởng – AI làm la bàn phụ trợ' trong việc theo dõi kế hoạch học tập hè lớp 10 lên lớp 11.",
+      "cards": [
+        {
+          "badge": "Checklist Nghiệm thu • Bản Kế hoạch Học tập Hướng nghiệp Cá nhân",
+          "prompt": "Kiểm tra 5 mục bắt buộc trong sản phẩm cuối cùng của mỗi học sinh lớp 10:",
+          "task": "Rà soát chéo theo cặp đôi trong 3 phút để đảm bảo 100% học sinh có bản kế hoạch chất lượng mang về.",
+          "answer": "(1) Nghề/nhóm nghề & Trường đào tạo mục tiêu; (2) Yêu cầu năng lực, phẩm chất của nghề; (3) Điểm mạnh & Điểm hạn chế hiện tại của bản thân; (4) Mục tiêu môn học trọng tâm & kỹ năng cần đạt ở lớp 11; (5) Lịch hành động cụ thể từ mùa hè này."
+        },
+        {
+          "badge": "Bazinga Tổng kết 1 • Kế hoạch Mùa Hè Chuyển Tiếp Lên Lớp 11",
+          "prompt": "Thay vì để 2 tháng hè trôi qua thụ động với màn hình điện thoại, hãy nêu 3 mục tiêu vừa nghỉ ngơi tái tạo năng lượng vừa tạo đà hướng nghiệp tuyệt vời cho học sinh chuẩn bị lên lớp 11.",
+          "task": "Gợi ý 3 hoạt động cân bằng Học tập – Kỹ năng/Trải nghiệm – Gia đình.",
+          "answer": "(1) Bù đắp 1 môn học/ngoại ngữ còn yếu 45 phút mỗi sáng; (2) Học 1 kỹ năng thực tế hoặc tham gia 1 chiến dịch tình nguyện xanh/trải nghiệm nghề; (3) Phụ giúp bố mẹ việc nhà và rèn luyện 1 môn thể thao."
+        },
+        {
+          "badge": "Bazinga Tổng kết 2 • Cam kết đồng hành & đánh giá định kỳ",
+          "prompt": "Làm thế nào để Bản kế hoạch lập hôm nay không bị cất quên trong ngăn kéo khi bước vào năm học lớp 11?",
+          "task": "Đề xuất cơ chế tự theo dõi và người đồng hành giám sát.",
+          "answer": "Dán bảng mục tiêu cốt lõi ở góc học tập, chia sẻ kế hoạch với bố mẹ/bạn thân cùng chí hướng để nhắc nhau rà soát vào ngày Chủ nhật cuối mỗi tháng."
+        },
+        {
+          "badge": "Bazinga Tổng kết 3 • Làm chủ Hệ thống AI trên chặng đường Lớp 11–12 (10.D1.1 & 10.D2.1)",
+          "prompt": "Tổng kết vai trò của Hệ thống AI hỗ trợ kế hoạch học tập hướng nghiệp và nguyên tắc khắc phục các vấn đề phát sinh khi vận hành dài hạn.",
+          "task": "Nêu thông điệp chốt khép lại chương trình Năng lực AI lớp 10.",
+          "answer": "Hệ thống AI kết nối dữ liệu mục tiêu nghề, kết quả học tập và lịch trình để gợi ý lộ trình ôn luyện (10.D1.1); nhưng trước rủi ro thông tin tuyển sinh thay đổi, ảo giác dữ liệu hoặc sự ỷ lại khi vận hành (10.D2.1), chính trí tuệ, kỷ luật tự giác và ước mơ của mỗi học sinh mới là người quyết định tương lai!"
+        }
+      ],
+      "coreSummary": [
+        "Hoàn thành Bản kế hoạch học tập, rèn luyện theo định hướng nghề nghiệp là bước chuyển mình từ 'ước mơ cảm tính' sang 'hành động có lộ trình' cho chặng đường Lớp 11 – Lớp 12.",
+        "Hành trang trọn năm HĐTNHN 10 (phần GVBM): Hiểu mình tích cực (CĐ2) – Giao tiếp tự tin (CĐ4) – Trách nhiệm với gia đình (CĐ5) – Sống xanh vì môi trường (CĐ8) – Định hướng nghề vững vàng & làm chủ AI (CĐ9, CĐ10, CĐ11)."
+      ],
+      "homeMission": "Trình bày Bản kế hoạch học tập – rèn luyện hướng nghiệp của em với bố mẹ trong dịp tổng kết năm học để nhận lời khuyên và bắt đầu ngay Kế hoạch Mùa Hè Tuổi 16 rực rỡ!"
+    }
+  ]
+}

@@ -1,0 +1,620 @@
+﻿<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+  <meta charset="utf-8">
+  <title>CHỦ ĐỀ 8: BẢO VỆ MÔI TRƯỜNG TỰ NHIÊN (5 TIẾT GVBM — PPCT: 48, 51, 54, 57, 60)</title>
+  <style>
+    @page Section1 { size: 21cm 29.7cm; margin: 1.8cm 1.8cm 1.8cm 2.3cm; }
+    div.Section1 { page: Section1; }
+    body { font-family: 'Times New Roman', serif; font-size: 12.5pt; line-height: 1.38; color: #000000; }
+    table { border-collapse: collapse; width: 100%; }
+    td, th { border: 1px solid #000000; padding: 5pt 6pt; vertical-align: top; }
+    h1, h2, h3, p { margin: 3pt 0; }
+    .page-break { page-break-before: always; break-before: page; }
+  </style>
+</head>
+<body><div class="Section1">
+    <div style="text-align:center; margin-bottom:12pt;">
+      <p style="font-size:14pt; font-weight:bold;">CHỦ ĐỀ 8: BẢO VỆ MÔI TRƯỜNG TỰ NHIÊN (5 TIẾT GVBM — PPCT: 48, 51, 54, 57, 60)</p>
+      <p style="font-style:italic;">(Kế hoạch bài dạy dành riêng cho Giáo viên Bộ môn • Tổ chức dưới dạng Trò chơi trải nghiệm có sẵn)</p>
+    </div>
+  
+    <div class="">
+      <table style="border:none; margin-bottom:8pt;">
+        <tr>
+          <td style="border:none; width:52%; font-weight:bold;">
+            <div>TRƯỜNG THPT NGUYỄN HỮU CẢNH</div>
+            <div>PHÂN CÔNG: GIÁO VIÊN BỘ MÔN (GVBM)</div>
+          </td>
+          <td style="border:none; width:48%; text-align:right; font-weight:bold;">
+            <div>HOẠT ĐỘNG TRẢI NGHIỆM, HƯỚNG NGHIỆP 10 (KNTT)</div>
+            <div>Tuần 16 HKI • Tiết PPCT: 48</div>
+          </td>
+        </tr>
+      </table>
+
+      <div style="text-align:center; border-top:1.5px solid #000; border-bottom:1.5px solid #000; padding:6pt 0; margin-bottom:8pt;">
+        <p style="font-size:13.5pt; font-weight:bold; text-transform:uppercase;">CHỦ ĐỀ 8: BẢO VỆ MÔI TRƯỜNG TỰ NHIÊN</p>
+        <p style="font-size:12.5pt; font-weight:bold;">HĐ1. Phân tích, đánh giá thực trạng môi trường tự nhiên ở địa phương</p>
+        <p style="font-style:italic;">(Thời lượng: 01 tiết – 45 phút • Hình thức tổ chức: Dạy học trải nghiệm qua Trò chơi tương tác • GV: Thầy Vũ Tiến Lực)</p>
+      </div>
+
+      <p style="font-weight:bold; text-transform:uppercase;">I. MỤC TIÊU BÀI HỌC</p>
+      <p><strong>1. Yêu cầu cần đạt về Năng lực đặc thù HĐTNHN &amp; Năng lực chung:</strong></p>
+      <p>- Khảo sát, phân tích và đánh giá khách quan thực trạng môi trường đất, nước, không khí tại địa phương và chỉ rõ tác động của con người.</p><p>- Hiểu vai trò của chất lượng dữ liệu thực tế đối với độ chính xác khi dùng AI hỗ trợ phân tích môi trường.</p>
+      <p>- <em>Năng lực chung:</em> Tự chủ và tự học, giao tiếp và hợp tác nhóm, giải quyết vấn đề và sáng tạo thông qua thảo luận, phản biện trong các vòng trò chơi trải nghiệm.</p>
+      <p><strong>2. Yêu cầu tích hợp Khung Năng lực AI (Năm học 2026 – 2027):</strong></p>
+      <p>- <strong>10.C2.1: Xác định được vấn đề thực tế về môi trường địa phương có thể ứng dụng AI để hỗ trợ phân tích, đánh giá và đề xuất giải pháp.</strong></p><p>- <strong>10.C4.1: Phân tích được sự ảnh hưởng của chất lượng dữ liệu đến chất lượng AI khi hỗ trợ phân tích thực trạng môi trường địa phương.</strong></p>
+      <p><strong>3. Phẩm chất:</strong> Trách nhiệm, trung thực, chăm chỉ, nhân ái trong tham gia hoạt động tập thể và vận dụng vào thực tiễn đời sống.</p>
+
+      <p style="font-weight:bold; text-transform:uppercase; margin-top:8pt;">II. THIẾT BỊ DẠY HỌC VÀ HỌC LIỆU TRÒ CHƠI CÓ SẴN</p>
+      <p>- <strong>Đối với Giáo viên Bộ môn:</strong> Máy tính, máy chiếu kết nối ứng dụng <em>Sổ Tay Giáo Viên</em> (bật sẵn Công cụ Đứng lớp: Đồng hồ đếm ngược, Bảng điểm 4 Đội, Vòng quay bốc thăm số, Sân khấu Thẻ tình huống 16:9); học liệu trò chơi <strong>20 Câu Hỏi Yes/No: Truy Tìm Điểm Nóng Môi Trường (G06 — Polygraph Inquiry)</strong> và <strong>Trạm Điều Tra Thực Địa: Hồ Sơ Xanh Địa Phương &amp; Kiểm Chứng Dữ Liệu AI (G17)</strong>.</p>
+      <p>- <strong>Đối với Học sinh:</strong> SGK Hoạt động trải nghiệm, hướng nghiệp 10 (Kết nối tri thức), sổ tay trải nghiệm, thẻ xoay A/B/C/D của nhóm, bảng phụ/giấy A3 và bút dạ.</p>
+
+      <p style="font-weight:bold; text-transform:uppercase; margin-top:8pt;">III. TIẾN TRÌNH TỔ CHỨC HOẠT ĐỘNG TRẢI NGHIỆM (45 PHÚT)</p>
+
+      <p style="font-weight:bold; margin-top:6pt;">1. Hoạt động 1: Khám phá – Kích hoạt năng lượng qua trò chơi "20 Câu Hỏi Yes/No: Truy Tìm Điểm Nóng Môi Trường (G06 — Polygraph Inquiry)" (8 phút)</p>
+      <p>- <strong>a) Mục tiêu:</strong> Tạo bầu không khí sôi nổi, huy động kinh nghiệm sống thực tế của học sinh và dẫn dắt tự nhiên vào vấn đề trọng tâm của tiết học.</p>
+      <p>- <strong>b) Tổ chức thực hiện:</strong></p>
+      <table>
+        <tr style="background:#f1f5f9; font-weight:bold;">
+          <th style="width:58%;">Hoạt động của Giáo viên Bộ môn và Học sinh</th>
+          <th style="width:42%;">Sản phẩm &amp; Điểm thưởng mở màn</th>
+        </tr>
+        <tr>
+          <td>
+            <p><strong>• Bước 1 (Chuyển giao luật chơi):</strong> GV giấu 3 thẻ 'Điểm nóng ô nhiễm đô thị' (Kênh rạch bị xả rác sinh hoạt; Bụi mịn PM2.5 giờ cao điểm; Đốt rác tự phát). Các đội chỉ được đặt tối đa 10 câu hỏi Đúng/Sai để khoanh vùng và gọi tên chính xác nguyên nhân do con người gây ra!</p>
+            <p><strong>• Bước 2 (Trải nghiệm trò chơi):</strong> HS cả 4 tổ nhập cuộc nhanh theo hiệu lệnh Đồng hồ đếm ngược trên màn chiếu.</p>
+            <p><strong>• Bước 3 (Báo cáo &amp; Chia sẻ nhanh):</strong> GV mời 1–2 HS giải thích nhanh lý do lựa chọn của đội mình.</p>
+            <p><strong>• Bước 4 (Kết nối vào bài):</strong> GV ghi nhận điểm thưởng mở màn trên Bảng điểm 4 Đội và dẫn dắt vào hoạt động trọng tâm.</p>
+          </td>
+          <td>
+            <p>- Phản xạ nhanh và chia sẻ trải nghiệm ban đầu của 100% học sinh.</p>
+            <p>- Tâm thế hào hứng, sẵn sàng hợp tác nhóm bước vào thử thách chính.</p>
+          </td>
+        </tr>
+      </table>
+
+      <p style="font-weight:bold; margin-top:8pt;">2. Hoạt động 2 &amp; 3: Kết nối – Rèn luyện thực hành qua trò chơi "Trạm Điều Tra Thực Địa: Hồ Sơ Xanh Địa Phương &amp; Kiểm Chứng Dữ Liệu AI (G17)" (27 phút)</p>
+      <p>- <strong>a) Mục tiêu:</strong> Học sinh trực tiếp trải nghiệm, thảo luận, đóng vai xử lý trọn vẹn 4 gói tình huống thực tiễn của bài học và thực hành năng lực kiểm soát/ứng dụng AI.</p>
+      <p>- <strong>b) Luật chơi &amp; Điều hành trên máy chiếu:</strong> 4 Trạm Hồ Sơ Thực Địa quanh lớp: Trạm Đất &amp; Rác thải rắn • Trạm Nước &amp; Kênh rạch • Trạm Không khí &amp; Tiếng ồn • Trạm Kiểm toán Dữ liệu AI (10.C4.1). Các đội phân tích bảng số liệu/hình ảnh thực trạng địa phương, chỉ ra nguyên nhân từ thói quen sinh hoạt – sản xuất và đề xuất hướng khắc phục.</p>
+      <p>- <strong>c) Tích hợp Trạm Năng lực AI:</strong> Trạm Kiểm toán Dữ liệu AI (10.C4.1): So sánh 2 bộ dữ liệu đưa vào AI phân tích môi trường phường (Bộ 1: số liệu cũ 10 năm trước, chỉ chụp 1 góc đường sạch vs Bộ 2: khảo sát nhiều khung giờ, nhiều điểm dân cư, số liệu quan trắc mới). Rút ra quy luật 'Dữ liệu sai lệch → Kết luận AI sai lệch'!</p>
+      <p>- <strong>d) Bộ 4 Thẻ Tình Huống / Thử Thách Trò Chơi &amp; Định hướng Chốt Sư Phạm:</strong></p>
+      <table>
+        <tr style="background:#f1f5f9; font-weight:bold;">
+          <th style="width:54%;">Thẻ Thử Thách &amp; Nhiệm Vụ Giao Cho Các Đội</th>
+          <th style="width:46%;">Định Hướng Giải Quyết &amp; Kiến Thức Chốt</th>
+        </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Trạm Điều tra 1 • Môi trường Đất &amp; Rác thải sinh hoạt]</strong></p>
+              <p>• <em>Tình huống:</em> Tại nhiều khu dân cư, rác nhựa dùng một lần, pin cũ và rác hữu cơ vẫn bị bỏ chung vào một túi nilon để ngoài vỉa hè.</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Phân tích hậu quả đối với môi trường đất/mạch nước ngầm và chỉ ra thói quen cần thay đổi của người dân, học sinh.</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Pin chứa kim loại nặng gây độc đất và nước ngầm; nhựa mất hàng trăm năm phân hủy. Cần phân loại rác tại nguồn (hữu cơ – tái chế – nguy hại) và giảm nhựa dùng 1 lần.</p>
+            </td>
+          </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Trạm Điều tra 2 • Môi trường Nước đô thị]</strong></p>
+              <p>• <em>Tình huống:</em> Nhiều tuyến kênh rạch thoát nước bị ứ đọng dầu mỡ từ hàng quán và rác thải sinh hoạt làm tắc dòng chảy mùa mưa.</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Đánh giá tác động hai chiều: Con người tác động tới nguồn nước → Nguồn nước ô nhiễm tác động ngược lại sức khỏe cộng đồng ra sao?</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Gây ngập úng đô thị, phát sinh dịch bệnh sốt xuất huyết, ô nhiễm mùi và hủy hoại hệ thủy sinh ngay tại nơi người dân sinh sống.</p>
+            </td>
+          </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Trạm Điều tra 3 • Môi trường Không khí]</strong></p>
+              <p>• <em>Tình huống:</em> Khói bụi phương tiện giao thông cá nhân giờ cao điểm, bụi công trình không che chắn và việc đốt rác/vàng mã tự phát.</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Xếp hạng mức độ phổ biến tại địa phương em và đề xuất 2 hành động giảm phát thải thiết thực cho học sinh THPT.</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Ưu tiên đi xe buýt/xe đạp/đi bộ quãng gần, tắt máy xe khi chờ đèn đỏ lâu, trồng và chăm sóc cây xanh học đường, tuyên truyền không đốt rác tự phát.</p>
+            </td>
+          </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Trạm Điều tra 4 • Chất lượng Dữ liệu &amp; AI (10.C2.1 &amp; 10.C4.1)]</strong></p>
+              <p>• <em>Tình huống:</em> Một nhóm HS nhờ AI đánh giá chất lượng không khí khu phố nhưng chỉ nhập dữ liệu đo vào sáng Chủ nhật sau cơn mưa lớn rồi kết luận 'Không khí khu phố tuyệt đối trong lành quanh năm'.</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Phân tích lỗi chất lượng dữ liệu ở đây ảnh hưởng thế nào đến kết quả phân tích của AI (10.C4.1)?</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Dữ liệu mẫu bị thiên lệch thời điểm (thiếu giờ cao điểm ngày thường, mùa khô), không đại diện thực tế nên AI đưa ra đánh giá sai lệch và giải pháp thiếu hiệu quả. Muốn AI phân tích đúng, dữ liệu khảo sát phải trung thực, đa thời điểm và kiểm chứng được.</p>
+            </td>
+          </tr>
+        
+      </table>
+
+      <p style="font-weight:bold; margin-top:8pt;">3. Hoạt động 4: Đúc kết thông điệp cốt lõi &amp; Giao thử thách Vận dụng thực tiễn (10 phút)</p>
+      <p>- <strong>a) Tổng kết bảng điểm &amp; Chốt thông điệp trọng tâm vào sổ tay:</strong></p>
+      <p>  + Đánh giá thực trạng môi trường địa phương cần khảo sát đồng bộ 3 thành phần: Môi trường đất, Môi trường nước, Môi trường không khí và chỉ rõ tác động từ hoạt động của con người.</p><p>  + Có thể ứng dụng AI để tổng hợp số liệu khảo sát và gợi ý giải pháp môi trường (10.C2.1).</p><p>  + Chất lượng dữ liệu đầu vào (tính cập nhật, đầy đủ, khách quan) quyết định trực tiếp độ chính xác của kết quả phân tích từ AI (10.C4.1).</p>
+      <p>- <strong>b) Nhiệm vụ Vận dụng thực tế sau tiết học:</strong> Chụp 1–2 bức ảnh thực tế (điểm xanh đẹp hoặc điểm rác cần cải thiện tại khu phố) làm tư liệu cho bài Thuyết trình bảo vệ môi trường ở Tuần 17–18.</p>
+    </div>
+  
+
+    <div class="page-break">
+      <table style="border:none; margin-bottom:8pt;">
+        <tr>
+          <td style="border:none; width:52%; font-weight:bold;">
+            <div>TRƯỜNG THPT NGUYỄN HỮU CẢNH</div>
+            <div>PHÂN CÔNG: GIÁO VIÊN BỘ MÔN (GVBM)</div>
+          </td>
+          <td style="border:none; width:48%; text-align:right; font-weight:bold;">
+            <div>HOẠT ĐỘNG TRẢI NGHIỆM, HƯỚNG NGHIỆP 10 (KNTT)</div>
+            <div>Tuần 17 HKI • Tiết PPCT: 51</div>
+          </td>
+        </tr>
+      </table>
+
+      <div style="text-align:center; border-top:1.5px solid #000; border-bottom:1.5px solid #000; padding:6pt 0; margin-bottom:8pt;">
+        <p style="font-size:13.5pt; font-weight:bold; text-transform:uppercase;">CHỦ ĐỀ 8: BẢO VỆ MÔI TRƯỜNG TỰ NHIÊN</p>
+        <p style="font-size:12.5pt; font-weight:bold;">HĐ2. Thuyết trình về ý nghĩa của việc bảo vệ môi trường tự nhiên (Tiết 1 — Thiết kế thông điệp &amp; Prompt theo đối tượng)</p>
+        <p style="font-style:italic;">(Thời lượng: 01 tiết – 45 phút • Hình thức tổ chức: Dạy học trải nghiệm qua Trò chơi tương tác • GV: Thầy Vũ Tiến Lực)</p>
+      </div>
+
+      <p style="font-weight:bold; text-transform:uppercase;">I. MỤC TIÊU BÀI HỌC</p>
+      <p><strong>1. Yêu cầu cần đạt về Năng lực đặc thù HĐTNHN &amp; Năng lực chung:</strong></p>
+      <p>- Xác định đúng cách điều chỉnh nội dung, giọng điệu thuyết trình về ý nghĩa bảo vệ môi trường phù hợp với từng nhóm đối tượng khác nhau (học sinh, hộ gia đình, tiểu thương chợ, cán bộ khu phố).</p><p>- Thiết kế được câu lệnh (prompt) chuẩn xác để khai thác AI hỗ trợ chuẩn bị dàn ý thuyết trình.</p>
+      <p>- <em>Năng lực chung:</em> Tự chủ và tự học, giao tiếp và hợp tác nhóm, giải quyết vấn đề và sáng tạo thông qua thảo luận, phản biện trong các vòng trò chơi trải nghiệm.</p>
+      <p><strong>2. Yêu cầu tích hợp Khung Năng lực AI (Năm học 2026 – 2027):</strong></p>
+      <p>- <strong>10.C2.2: Nêu được ví dụ về trường hợp sử dụng AI hỗ trợ chuẩn bị nội dung và trình bày về bảo vệ môi trường.</strong></p><p>- <strong>10.C3.1: Mô tả được các yêu cầu để đặt prompt phù hợp khi dùng AI hỗ trợ chuẩn bị nội dung thuyết trình về bảo vệ môi trường.</strong></p>
+      <p><strong>3. Phẩm chất:</strong> Trách nhiệm, trung thực, chăm chỉ, nhân ái trong tham gia hoạt động tập thể và vận dụng vào thực tiễn đời sống.</p>
+
+      <p style="font-weight:bold; text-transform:uppercase; margin-top:8pt;">II. THIẾT BỊ DẠY HỌC VÀ HỌC LIỆU TRÒ CHƠI CÓ SẴN</p>
+      <p>- <strong>Đối với Giáo viên Bộ môn:</strong> Máy tính, máy chiếu kết nối ứng dụng <em>Sổ Tay Giáo Viên</em> (bật sẵn Công cụ Đứng lớp: Đồng hồ đếm ngược, Bảng điểm 4 Đội, Vòng quay bốc thăm số, Sân khấu Thẻ tình huống 16:9); học liệu trò chơi <strong>Ghế Nóng Từ Khóa Cấm: Từ Điển Hành Tinh Xanh (G09)</strong> và <strong>Đấu Nhóm Đối Kháng: Cùng Chủ Đề – Khác Khán Giả &amp; Đua Tài Viết Prompt Chuẩn (G20)</strong>.</p>
+      <p>- <strong>Đối với Học sinh:</strong> SGK Hoạt động trải nghiệm, hướng nghiệp 10 (Kết nối tri thức), sổ tay trải nghiệm, thẻ xoay A/B/C/D của nhóm, bảng phụ/giấy A3 và bút dạ.</p>
+
+      <p style="font-weight:bold; text-transform:uppercase; margin-top:8pt;">III. TIẾN TRÌNH TỔ CHỨC HOẠT ĐỘNG TRẢI NGHIỆM (45 PHÚT)</p>
+
+      <p style="font-weight:bold; margin-top:6pt;">1. Hoạt động 1: Khám phá – Kích hoạt năng lượng qua trò chơi "Ghế Nóng Từ Khóa Cấm: Từ Điển Hành Tinh Xanh (G09)" (8 phút)</p>
+      <p>- <strong>a) Mục tiêu:</strong> Tạo bầu không khí sôi nổi, huy động kinh nghiệm sống thực tế của học sinh và dẫn dắt tự nhiên vào vấn đề trọng tâm của tiết học.</p>
+      <p>- <strong>b) Tổ chức thực hiện:</strong></p>
+      <table>
+        <tr style="background:#f1f5f9; font-weight:bold;">
+          <th style="width:58%;">Hoạt động của Giáo viên Bộ môn và Học sinh</th>
+          <th style="width:42%;">Sản phẩm &amp; Điểm thưởng mở màn</th>
+        </tr>
+        <tr>
+          <td>
+            <p><strong>• Bước 1 (Chuyển giao luật chơi):</strong> Đoán nhanh 6 khái niệm cốt lõi (Phân loại rác tại nguồn, Bụi mịn PM2.5, Kinh tế tuần hoàn, Hiệu ứng nhà kính, Sống xanh 3R, Đa dạng sinh học) trong 60 giây không dùng từ cấm.</p>
+            <p><strong>• Bước 2 (Trải nghiệm trò chơi):</strong> HS cả 4 tổ nhập cuộc nhanh theo hiệu lệnh Đồng hồ đếm ngược trên màn chiếu.</p>
+            <p><strong>• Bước 3 (Báo cáo &amp; Chia sẻ nhanh):</strong> GV mời 1–2 HS giải thích nhanh lý do lựa chọn của đội mình.</p>
+            <p><strong>• Bước 4 (Kết nối vào bài):</strong> GV ghi nhận điểm thưởng mở màn trên Bảng điểm 4 Đội và dẫn dắt vào hoạt động trọng tâm.</p>
+          </td>
+          <td>
+            <p>- Phản xạ nhanh và chia sẻ trải nghiệm ban đầu của 100% học sinh.</p>
+            <p>- Tâm thế hào hứng, sẵn sàng hợp tác nhóm bước vào thử thách chính.</p>
+          </td>
+        </tr>
+      </table>
+
+      <p style="font-weight:bold; margin-top:8pt;">2. Hoạt động 2 &amp; 3: Kết nối – Rèn luyện thực hành qua trò chơi "Đấu Nhóm Đối Kháng: Cùng Chủ Đề – Khác Khán Giả &amp; Đua Tài Viết Prompt Chuẩn (G20)" (27 phút)</p>
+      <p>- <strong>a) Mục tiêu:</strong> Học sinh trực tiếp trải nghiệm, thảo luận, đóng vai xử lý trọn vẹn 4 gói tình huống thực tiễn của bài học và thực hành năng lực kiểm soát/ứng dụng AI.</p>
+      <p>- <strong>b) Luật chơi &amp; Điều hành trên máy chiếu:</strong> Cùng 1 thông điệp gốc 'Giảm rác thải nhựa &amp; giữ sạch kênh rạch khu phố', nhưng 4 đội bốc thăm 4 Đối Tượng Nghe khác nhau: Đội 1 nói trước Học sinh toàn trường • Đội 2 nói với Tiểu thương khu chợ • Đội 3 nói với Các bà nội trợ/Hộ gia đình • Đội 4 báo cáo trước Đoàn Phường. Trong 12 phút, mỗi đội thiết kế Prompt AI 4 thành phần + Bản khung thuyết trình 3 phần sắc gọn!</p>
+      <p>- <strong>c) Tích hợp Trạm Năng lực AI:</strong> Công thức Prompt 4 Thành phần (10.C3.1): [1. Vai trò] + [2. Thực trạng cụ thể địa phương] + [3. Đặc điểm đối tượng người nghe] + [4. Yêu cầu cấu trúc &amp; độ dài bài thuyết trình 3 phút].</p>
+      <p>- <strong>d) Bộ 4 Thẻ Tình Huống / Thử Thách Trò Chơi &amp; Định hướng Chốt Sư Phạm:</strong></p>
+      <table>
+        <tr style="background:#f1f5f9; font-weight:bold;">
+          <th style="width:54%;">Thẻ Thử Thách &amp; Nhiệm Vụ Giao Cho Các Đội</th>
+          <th style="width:46%;">Định Hướng Giải Quyết &amp; Kiến Thức Chốt</th>
+        </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Khán giả 1 • Học sinh THPT trong giờ sinh hoạt]</strong></p>
+              <p>• <em>Tình huống:</em> Thuyết trình cho các bạn học sinh lớp 10 vốn rất thích uống trà sữa ly nhựa và đồ ăn vặt cổng trường.</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Chọn cách mở đầu và giải pháp kêu gọi nào chạm trúng tâm lý giới trẻ thay vì đọc số liệu khô khan?</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Mở đầu bằng con số giật mình: '1 ly trà sữa uống 15 phút nhưng vỏ nhựa nằm lại Trái Đất 500 năm!'; phát động trào lưu mang bình nước cá nhân cực chất nhận điểm thưởng CLB.</p>
+            </td>
+          </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Khán giả 2 • Cô bác tiểu thương tại khu chợ dân sinh]</strong></p>
+              <p>• <em>Tình huống:</em> Thuyết trình vận động cô bác tiểu thương hạn chế phát 3–4 túi nilon cho một món hàng nhỏ.</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Điều chỉnh ngôn từ xưng hô, lợi ích kinh tế và lý lẽ thế nào để cô bác thấy gần gũi, dễ đồng thuận?</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Xưng hô lễ phép, mộc mạc; nhấn mạnh việc tiết kiệm chi phí mua túi nilon mỗi tháng cho sạp hàng, giữ chợ sạch không tắc cống mùi hôi để đông khách hơn.</p>
+            </td>
+          </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Khán giả 3 • Các hộ gia đình trong tổ dân phố]</strong></p>
+              <p>• <em>Tình huống:</em> Thuyết trình về ý nghĩa của việc phân loại rác sinh hoạt và không đổ dầu mỡ thừa xuống cống thoát nước.</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Nêu đủ 3 ý chuẩn SGK: Vai trò môi trường → Thực trạng khu phố → Ý nghĩa trực tiếp tới sức khỏe con cháu trong nhà.</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Gắn trực tiếp ý nghĩa bảo vệ môi trường với việc chống ngập nước trước cửa nhà, giảm muỗi sốt xuất huyết và bảo vệ lá phổi của ông bà, trẻ nhỏ.</p>
+            </td>
+          </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Thử thách Prompt Chuẩn • Mã 10.C3.1 &amp; 10.C2.2]</strong></p>
+              <p>• <em>Tình huống:</em> So sánh Prompt A: 'Viết bài thuyết trình bảo vệ môi trường' với Prompt B: 'Đóng vai tuyên truyền viên CLB Xanh THPT tại TP.HCM, gợi ý dàn ý thuyết trình 3 phút vận động tiểu thương chợ giảm túi nilon, ngôn từ lễ phép, gần gũi, nêu lợi ích tiết kiệm chi phí và giữ chợ sạch'.</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Giải thích vì sao Prompt B cho kết quả vượt trội và nêu 4 yêu cầu bắt buộc khi đặt prompt (10.C3.1).</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Prompt B xác định rõ: (1) Bối cảnh địa phương; (2) Đối tượng người nghe cụ thể; (3) Giọng điệu/ngôn từ phù hợp; (4) Giới hạn thời lượng &amp; cấu trúc 3 phần (Vai trò – Thực trạng – Ý nghĩa/Hành động).</p>
+            </td>
+          </tr>
+        
+      </table>
+
+      <p style="font-weight:bold; margin-top:8pt;">3. Hoạt động 4: Đúc kết thông điệp cốt lõi &amp; Giao thử thách Vận dụng thực tiễn (10 phút)</p>
+      <p>- <strong>a) Tổng kết bảng điểm &amp; Chốt thông điệp trọng tâm vào sổ tay:</strong></p>
+      <p>  + Bài thuyết trình về ý nghĩa bảo vệ môi trường luôn gồm 3 mạch cốt lõi: Vai trò của môi trường đối với đời sống → Thực trạng tại địa phương → Ý nghĩa cấp thiết &amp; Lời kêu gọi hành động.</p><p>  + Muốn thuyết phục phải 'đo ni đóng giày' ngôn từ và lợi ích sát với từng đối tượng người nghe.</p><p>  + Đặt prompt cho AI hỗ trợ thuyết trình cần mô tả rõ đối tượng nghe, bối cảnh địa phương, giọng điệu và thời lượng (10.C3.1).</p>
+      <p>- <strong>b) Nhiệm vụ Vận dụng thực tế sau tiết học:</strong> Các nhóm hoàn thiện poster/slide tối giản (tối đa 3 slide nhiều hình ảnh thực tế địa phương) và phân công luyện nói lưu loát cho Vòng Chung Kết Hùng Biện ở Tuần 18.</p>
+    </div>
+  
+
+    <div class="page-break">
+      <table style="border:none; margin-bottom:8pt;">
+        <tr>
+          <td style="border:none; width:52%; font-weight:bold;">
+            <div>TRƯỜNG THPT NGUYỄN HỮU CẢNH</div>
+            <div>PHÂN CÔNG: GIÁO VIÊN BỘ MÔN (GVBM)</div>
+          </td>
+          <td style="border:none; width:48%; text-align:right; font-weight:bold;">
+            <div>HOẠT ĐỘNG TRẢI NGHIỆM, HƯỚNG NGHIỆP 10 (KNTT)</div>
+            <div>Tuần 18 HKI (04/01 → 10/01) • Tiết PPCT: 54</div>
+          </td>
+        </tr>
+      </table>
+
+      <div style="text-align:center; border-top:1.5px solid #000; border-bottom:1.5px solid #000; padding:6pt 0; margin-bottom:8pt;">
+        <p style="font-size:13.5pt; font-weight:bold; text-transform:uppercase;">CHỦ ĐỀ 8: BẢO VỆ MÔI TRƯỜNG TỰ NHIÊN</p>
+        <p style="font-size:12.5pt; font-weight:bold;">HĐ2. Thuyết trình về ý nghĩa của việc bảo vệ môi trường tự nhiên (Tiết 2 — Tranh tài Hùng biện Tiếng Nói Xanh)</p>
+        <p style="font-style:italic;">(Thời lượng: 01 tiết – 45 phút • Hình thức tổ chức: Dạy học trải nghiệm qua Trò chơi tương tác • GV: Thầy Vũ Tiến Lực)</p>
+      </div>
+
+      <p style="font-weight:bold; text-transform:uppercase;">I. MỤC TIÊU BÀI HỌC</p>
+      <p><strong>1. Yêu cầu cần đạt về Năng lực đặc thù HĐTNHN &amp; Năng lực chung:</strong></p>
+      <p>- Trực tiếp thuyết trình tự tin, mạch lạc, giàu cảm xúc trước lớp với vai trò tuyên truyền viên hướng tới các nhóm đối tượng xã hội khác nhau.</p><p>- Biết đặt câu hỏi phản biện và đánh giá bài thuyết trình của nhóm bạn theo tiêu chí rõ ràng.</p>
+      <p>- <em>Năng lực chung:</em> Tự chủ và tự học, giao tiếp và hợp tác nhóm, giải quyết vấn đề và sáng tạo thông qua thảo luận, phản biện trong các vòng trò chơi trải nghiệm.</p>
+      <p><strong>2. Yêu cầu tích hợp Khung Năng lực AI (Năm học 2026 – 2027):</strong></p>
+      <p>- <strong>10.C2.2: Nêu được ví dụ về trường hợp sử dụng AI hỗ trợ chuẩn bị nội dung thuyết trình và truyền đạt thông tin về môi trường.</strong></p><p>- <strong>10.C3.1: Mô tả được các yêu cầu để đặt prompt phù hợp khi dùng AI hỗ trợ chuẩn bị nội dung thuyết trình về bảo vệ môi trường.</strong></p>
+      <p><strong>3. Phẩm chất:</strong> Trách nhiệm, trung thực, chăm chỉ, nhân ái trong tham gia hoạt động tập thể và vận dụng vào thực tiễn đời sống.</p>
+
+      <p style="font-weight:bold; text-transform:uppercase; margin-top:8pt;">II. THIẾT BỊ DẠY HỌC VÀ HỌC LIỆU TRÒ CHƠI CÓ SẴN</p>
+      <p>- <strong>Đối với Giáo viên Bộ môn:</strong> Máy tính, máy chiếu kết nối ứng dụng <em>Sổ Tay Giáo Viên</em> (bật sẵn Công cụ Đứng lớp: Đồng hồ đếm ngược, Bảng điểm 4 Đội, Vòng quay bốc thăm số, Bảng sinh tồn 10 Trái tim Grudgeball); học liệu trò chơi <strong>Khởi Động Khẩu Hình &amp; Năng Lượng Diễn Giả 60 Giây (G10)</strong> và <strong>Đấu Trường Hùng Biện &amp; Bóng Rổ 10 Trái Tim (Grudgeball): Tiếng Nói Xanh (G19)</strong>.</p>
+      <p>- <strong>Đối với Học sinh:</strong> SGK Hoạt động trải nghiệm, hướng nghiệp 10 (Kết nối tri thức), sổ tay trải nghiệm, thẻ xoay A/B/C/D của nhóm, bảng phụ/giấy A3 và bút dạ.</p>
+
+      <p style="font-weight:bold; text-transform:uppercase; margin-top:8pt;">III. TIẾN TRÌNH TỔ CHỨC HOẠT ĐỘNG TRẢI NGHIỆM (45 PHÚT)</p>
+
+      <p style="font-weight:bold; margin-top:6pt;">1. Hoạt động 1: Khám phá – Kích hoạt năng lượng qua trò chơi "Khởi Động Khẩu Hình &amp; Năng Lượng Diễn Giả 60 Giây (G10)" (5 phút)</p>
+      <p>- <strong>a) Mục tiêu:</strong> Tạo bầu không khí sôi nổi, huy động kinh nghiệm sống thực tế của học sinh và dẫn dắt tự nhiên vào vấn đề trọng tâm của tiết học.</p>
+      <p>- <strong>b) Tổ chức thực hiện:</strong></p>
+      <table>
+        <tr style="background:#f1f5f9; font-weight:bold;">
+          <th style="width:58%;">Hoạt động của Giáo viên Bộ môn và Học sinh</th>
+          <th style="width:42%;">Sản phẩm &amp; Điểm thưởng mở màn</th>
+        </tr>
+        <tr>
+          <td>
+            <p><strong>• Bước 1 (Chuyển giao luật chơi):</strong> Cả lớp đứng dậy thực hành bài vè nhịp vỗ tay 'Xanh trường – Sạch phố – Giảm nhựa – Trồng cây' tăng âm lượng và sự tự tin trước giờ lên sân khấu.</p>
+            <p><strong>• Bước 2 (Trải nghiệm trò chơi):</strong> HS cả 4 tổ nhập cuộc nhanh theo hiệu lệnh Đồng hồ đếm ngược trên màn chiếu.</p>
+            <p><strong>• Bước 3 (Báo cáo &amp; Chia sẻ nhanh):</strong> GV mời 1–2 HS giải thích nhanh lý do lựa chọn của đội mình.</p>
+            <p><strong>• Bước 4 (Kết nối vào bài):</strong> GV ghi nhận điểm thưởng mở màn trên Bảng điểm 4 Đội và dẫn dắt vào hoạt động trọng tâm.</p>
+          </td>
+          <td>
+            <p>- Phản xạ nhanh và chia sẻ trải nghiệm ban đầu của 100% học sinh.</p>
+            <p>- Tâm thế hào hứng, sẵn sàng hợp tác nhóm bước vào thử thách chính.</p>
+          </td>
+        </tr>
+      </table>
+
+      <p style="font-weight:bold; margin-top:8pt;">2. Hoạt động 2 &amp; 3: Kết nối – Rèn luyện thực hành qua trò chơi "Đấu Trường Hùng Biện &amp; Bóng Rổ 10 Trái Tim (Grudgeball): Tiếng Nói Xanh (G19)" (32 phút)</p>
+      <p>- <strong>a) Mục tiêu:</strong> Học sinh trực tiếp trải nghiệm, thảo luận, đóng vai xử lý trọn vẹn 4 gói tình huống thực tiễn của bài học và thực hành năng lực kiểm soát/ứng dụng AI.</p>
+      <p>- <strong>b) Luật chơi &amp; Điều hành trên máy chiếu:</strong> Bật Bảng Sinh Tồn Grudgeball 10 Trái Tim + Đồng hồ đếm ngược 3 phút/đội trên máy chiếu. Mỗi đội cử 1–2 Diễn giả thuyết trình đúng đối tượng khán giả đã bốc thăm, còn 3 đội kia đóng vai chính đối tượng khán giả đó đặt 1 câu hỏi chất vấn khó! Đội thuyết trình &amp; trả lời chất vấn thuyết phục giữ nguyên tim và được xóa 2 ❤️ của đội chất vấn chưa sắc bén!</p>
+      <p>- <strong>c) Tích hợp Trạm Năng lực AI:</strong> Phản biện Minh bạch AI (10.C2.2 &amp; 10.C3.1): Mỗi đội công bố ngắn gọn 20 giây: 'Nhóm đã dùng Prompt nào để tra cứu ý tưởng từ AI và nhóm đã tự bổ sung hình ảnh/số liệu thực tế địa phương nào của riêng nhóm?'.</p>
+      <p>- <strong>d) Bộ 4 Thẻ Tình Huống / Thử Thách Trò Chơi &amp; Định hướng Chốt Sư Phạm:</strong></p>
+      <table>
+        <tr style="background:#f1f5f9; font-weight:bold;">
+          <th style="width:54%;">Thẻ Thử Thách &amp; Nhiệm Vụ Giao Cho Các Đội</th>
+          <th style="width:46%;">Định Hướng Giải Quyết &amp; Kiến Thức Chốt</th>
+        </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Lượt Hùng biện 1 • Thuyết phục Cộng đồng Học sinh THPT]</strong></p>
+              <p>• <em>Tình huống:</em> Câu hỏi chất vấn từ 'Khán giả Học sinh': 'Mang bình nước cá nhân và hộp đựng đi học rất lỉnh kỉnh nặng cặp, làm sao duy trì được lâu dài mà không bỏ cuộc sau 3 ngày?'.</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Diễn giả phản hồi nhanh trong 45 giây bằng giải pháp thực tế, truyền cảm hứng.</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Chọn bình gọn nhẹ dùng chung cho cả ngày học, trường bố trí bình lọc nước miễn phí mỗi tầng (tiết kiệm 10.000đ–20.000đ mua nước đóng chai mỗi ngày!).</p>
+            </td>
+          </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Lượt Hùng biện 2 • Thuyết phục Hộ dân &amp; Tiểu thương]</strong></p>
+              <p>• <em>Tình huống:</em> Câu hỏi chất vấn từ 'Khán giả Người dân': 'Nhà tôi phân loại rác kỹ rồi nhưng xe thu gom lại đổ dồn chung vào một thùng thì phân loại có ích gì không?'.</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Diễn giả giải đáp thấu đáo, thực tế để người dân không nản lòng.</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Tách riêng rác tái chế (vỏ lon, chai nhựa sạch, giấy bìa) bán/tặng ve chai hoặc đổi cây xanh tại ngày hội Phường là đã giảm ngay 30% rác chôn lấp và tránh pin độc hại lẫn vào rác sinh hoạt.</p>
+            </td>
+          </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Lượt Hùng biện 3 • Thuyết phục Thanh niên Khu phố]</strong></p>
+              <p>• <em>Tình huống:</em> Câu hỏi chất vấn: 'Một nhóm học sinh lớp 10 nhỏ bé thì thay đổi được gì trước vấn đề ô nhiễm môi trường rộng lớn?'.</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Đáp trả bằng thông điệp bài hát mở đầu Chủ đề 8 ('Điều đó tùy thuộc hành động của bạn') kèm con số lan tỏa cấp số nhân.</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> 1 lớp 45 học sinh giảm 1 chai nhựa/ngày = hơn 13.000 chai nhựa/năm học; toàn khối 10 lan tỏa tới gia đình sẽ tạo thay đổi thực chất cho cả phường!</p>
+            </td>
+          </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Tiêu chí Chấm Hùng biện &amp; Minh bạch AI (10.C2.2 &amp; 10.C3.1)]</strong></p>
+              <p>• <em>Tình huống:</em> Rubric 4 tiêu chí bình chọn Diễn giả Xanh xuất sắc nhất tiết học:</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> 1. Đúng 3 phần nội dung (Vai trò – Thực trạng – Ý nghĩa) • 2. Ngôn từ trúng tâm lý đối tượng • 3. Phong thái tự tin, đúng 3 phút • 4. Dùng Prompt AI thông minh nhưng có dẫn chứng địa phương thật.</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Tôn vinh các đội biết biến gợi ý thô của AI thành câu chuyện người thật, việc thật tại mái trường THPT Nguyễn Hữu Cảnh và địa phương sinh sống.</p>
+            </td>
+          </tr>
+        
+      </table>
+
+      <p style="font-weight:bold; margin-top:8pt;">3. Hoạt động 4: Đúc kết thông điệp cốt lõi &amp; Giao thử thách Vận dụng thực tiễn (8 phút)</p>
+      <p>- <strong>a) Tổng kết bảng điểm &amp; Chốt thông điệp trọng tâm vào sổ tay:</strong></p>
+      <p>  + Thuyết trình bảo vệ môi trường thành công khi chạm được cả Lý trí (số liệu thực trạng xác thực) và Cảm xúc/Hành động cụ thể phù hợp từng đối tượng nghe.</p><p>  + Sử dụng AI với prompt rõ ràng giúp tiết kiệm thời gian chuẩn bị cấu trúc bài nói (10.C2.2, 10.C3.1), nhưng hình ảnh thực địa và nhiệt huyết truyền đạt của học sinh mới tạo sức thuyết phục thật sự.</p>
+      <p>- <strong>b) Nhiệm vụ Vận dụng thực tế sau tiết học:</strong> Trong kỳ nghỉ giữa hai học kỳ, mỗi nhóm lên ý tưởng 1 giải pháp hành động xanh thực tế tại trường hoặc khu phố để triển khai ở Tuần 1–2 Học kỳ II.</p>
+    </div>
+  
+
+    <div class="page-break">
+      <table style="border:none; margin-bottom:8pt;">
+        <tr>
+          <td style="border:none; width:52%; font-weight:bold;">
+            <div>TRƯỜNG THPT NGUYỄN HỮU CẢNH</div>
+            <div>PHÂN CÔNG: GIÁO VIÊN BỘ MÔN (GVBM)</div>
+          </td>
+          <td style="border:none; width:48%; text-align:right; font-weight:bold;">
+            <div>HOẠT ĐỘNG TRẢI NGHIỆM, HƯỚNG NGHIỆP 10 (KNTT)</div>
+            <div>Tuần 1 HKII • Tiết PPCT: 57</div>
+          </td>
+        </tr>
+      </table>
+
+      <div style="text-align:center; border-top:1.5px solid #000; border-bottom:1.5px solid #000; padding:6pt 0; margin-bottom:8pt;">
+        <p style="font-size:13.5pt; font-weight:bold; text-transform:uppercase;">CHỦ ĐỀ 8: BẢO VỆ MÔI TRƯỜNG TỰ NHIÊN</p>
+        <p style="font-size:12.5pt; font-weight:bold;">HĐ3. Thực hiện các giải pháp bảo vệ môi trường tự nhiên</p>
+        <p style="font-style:italic;">(Thời lượng: 01 tiết – 45 phút • Hình thức tổ chức: Dạy học trải nghiệm qua Trò chơi tương tác • GV: Thầy Vũ Tiến Lực)</p>
+      </div>
+
+      <p style="font-weight:bold; text-transform:uppercase;">I. MỤC TIÊU BÀI HỌC</p>
+      <p><strong>1. Yêu cầu cần đạt về Năng lực đặc thù HĐTNHN &amp; Năng lực chung:</strong></p>
+      <p>- Đề xuất được hệ thống giải pháp khả thi bảo vệ môi trường đất, nước, không khí phù hợp điều kiện học sinh THPT và phân công thực hiện.</p><p>- Phân tích được các rủi ro đối với con người, xã hội của một sản phẩm AI hỗ trợ bảo vệ môi trường và nêu biện pháp hạn chế rủi ro.</p>
+      <p>- <em>Năng lực chung:</em> Tự chủ và tự học, giao tiếp và hợp tác nhóm, giải quyết vấn đề và sáng tạo thông qua thảo luận, phản biện trong các vòng trò chơi trải nghiệm.</p>
+      <p><strong>2. Yêu cầu tích hợp Khung Năng lực AI (Năm học 2026 – 2027):</strong></p>
+      <p>- <strong>10.A2.1: Thực hành phân tích các rủi ro đối với con người, xã hội của một sản phẩm AI hỗ trợ bảo vệ môi trường và nêu biện pháp hạn chế rủi ro.</strong></p>
+      <p><strong>3. Phẩm chất:</strong> Trách nhiệm, trung thực, chăm chỉ, nhân ái trong tham gia hoạt động tập thể và vận dụng vào thực tiễn đời sống.</p>
+
+      <p style="font-weight:bold; text-transform:uppercase; margin-top:8pt;">II. THIẾT BỊ DẠY HỌC VÀ HỌC LIỆU TRÒ CHƠI CÓ SẴN</p>
+      <p>- <strong>Đối với Giáo viên Bộ môn:</strong> Máy tính, máy chiếu kết nối ứng dụng <em>Sổ Tay Giáo Viên</em> (bật sẵn Công cụ Đứng lớp: Đồng hồ đếm ngược, Bảng điểm 4 Đội, Vòng quay bốc thăm số, Sân khấu Thẻ tình huống 16:9); học liệu trò chơi <strong>Ghép Hình Đa Giác Tarsia: Nguyên Nhân – Hệ Quả – Giải Pháp Xanh (G01 — Tarsia Puzzle)</strong> và <strong>Hội Chẩn Kiểm Toán Giải Pháp Xanh &amp; Bắt Lỗi Rủi Ro Sản Phẩm AI Môi Trường (G14)</strong>.</p>
+      <p>- <strong>Đối với Học sinh:</strong> SGK Hoạt động trải nghiệm, hướng nghiệp 10 (Kết nối tri thức), sổ tay trải nghiệm, thẻ xoay A/B/C/D của nhóm, bảng phụ/giấy A3 và bút dạ.</p>
+
+      <p style="font-weight:bold; text-transform:uppercase; margin-top:8pt;">III. TIẾN TRÌNH TỔ CHỨC HOẠT ĐỘNG TRẢI NGHIỆM (45 PHÚT)</p>
+
+      <p style="font-weight:bold; margin-top:6pt;">1. Hoạt động 1: Khám phá – Kích hoạt năng lượng qua trò chơi "Ghép Hình Đa Giác Tarsia: Nguyên Nhân – Hệ Quả – Giải Pháp Xanh (G01 — Tarsia Puzzle)" (8 phút)</p>
+      <p>- <strong>a) Mục tiêu:</strong> Tạo bầu không khí sôi nổi, huy động kinh nghiệm sống thực tế của học sinh và dẫn dắt tự nhiên vào vấn đề trọng tâm của tiết học.</p>
+      <p>- <strong>b) Tổ chức thực hiện:</strong></p>
+      <table>
+        <tr style="background:#f1f5f9; font-weight:bold;">
+          <th style="width:58%;">Hoạt động của Giáo viên Bộ môn và Học sinh</th>
+          <th style="width:42%;">Sản phẩm &amp; Điểm thưởng mở màn</th>
+        </tr>
+        <tr>
+          <td>
+            <p><strong>• Bước 1 (Chuyển giao luật chơi):</strong> 4 đội đua ghép nhanh 9 mảnh tam giác Tarsia nối đúng cặp [Nguồn gây ô nhiễm] ↔ [Giải pháp xử lý tận gốc 3R: Tiết giảm – Tái sử dụng – Tái chế] trong 4 phút!</p>
+            <p><strong>• Bước 2 (Trải nghiệm trò chơi):</strong> HS cả 4 tổ nhập cuộc nhanh theo hiệu lệnh Đồng hồ đếm ngược trên màn chiếu.</p>
+            <p><strong>• Bước 3 (Báo cáo &amp; Chia sẻ nhanh):</strong> GV mời 1–2 HS giải thích nhanh lý do lựa chọn của đội mình.</p>
+            <p><strong>• Bước 4 (Kết nối vào bài):</strong> GV ghi nhận điểm thưởng mở màn trên Bảng điểm 4 Đội và dẫn dắt vào hoạt động trọng tâm.</p>
+          </td>
+          <td>
+            <p>- Phản xạ nhanh và chia sẻ trải nghiệm ban đầu của 100% học sinh.</p>
+            <p>- Tâm thế hào hứng, sẵn sàng hợp tác nhóm bước vào thử thách chính.</p>
+          </td>
+        </tr>
+      </table>
+
+      <p style="font-weight:bold; margin-top:8pt;">2. Hoạt động 2 &amp; 3: Kết nối – Rèn luyện thực hành qua trò chơi "Hội Chẩn Kiểm Toán Giải Pháp Xanh &amp; Bắt Lỗi Rủi Ro Sản Phẩm AI Môi Trường (G14)" (27 phút)</p>
+      <p>- <strong>a) Mục tiêu:</strong> Học sinh trực tiếp trải nghiệm, thảo luận, đóng vai xử lý trọn vẹn 4 gói tình huống thực tiễn của bài học và thực hành năng lực kiểm soát/ứng dụng AI.</p>
+      <p>- <strong>b) Luật chơi &amp; Điều hành trên máy chiếu:</strong> Mỗi đội đóng vai 'Ban Kiểm Toán Môi Trường' vừa lập Bản kế hoạch hành động xanh 5 mục tại địa phương (Tên giải pháp – Người thực hiện – Địa điểm – Thời gian – Minh chứng dự kiến) vừa mổ xẻ 4 ca rủi ro khi ứng dụng sản phẩm AI môi trường thiếu kiểm soát!</p>
+      <p>- <strong>c) Tích hợp Trạm Năng lực AI:</strong> Trọng tâm Năng lực AI (10.A2.1): Phân tích rủi ro của Camera AI bắt lỗi xả rác hoặc App AI nhận diện rác tái chế (nhận diện nhầm người vô tội gây bêu xấu trên mạng, lộ dữ liệu khuôn mặt/vị trí, tiêu tốn năng lượng máy chủ lớn) và đề xuất biện pháp con người kiểm duyệt.</p>
+      <p>- <strong>d) Bộ 4 Thẻ Tình Huống / Thử Thách Trò Chơi &amp; Định hướng Chốt Sư Phạm:</strong></p>
+      <table>
+        <tr style="background:#f1f5f9; font-weight:bold;">
+          <th style="width:54%;">Thẻ Thử Thách &amp; Nhiệm Vụ Giao Cho Các Đội</th>
+          <th style="width:46%;">Định Hướng Giải Quyết &amp; Kiến Thức Chốt</th>
+        </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Hồ sơ Giải pháp 1 • Lớp học không rác nhựa dùng 1 lần]</strong></p>
+              <p>• <em>Tình huống:</em> Đề xuất giải pháp giảm 80% chai/ly nhựa dùng một lần trong chính lớp học của mình mà không gây bất tiện cho các bạn.</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Nêu rõ cách tổ chức, phân công và cách đo lường kết quả sau 1 tuần thực hiện.</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Phát động 'Bình nước cá nhân – Góc thu gom vỏ lon sạch gây quỹ lớp', thống kê số túi rác nhựa giảm mỗi cuối buổi học.</p>
+            </td>
+          </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Hồ sơ Giải pháp 2 • Khu phố sạch &amp; Điểm thu hồi pin cũ]</strong></p>
+              <p>• <em>Tình huống:</em> Nhiều hộ gia đình không biết bỏ pin đồng hồ, điều khiển hỏng ở đâu nên vứt lẫn vào thùng rác bếp.</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Thiết kế mô hình 'Chiếc Hộp Nuốt Pin Độc Hại' đặt tại lớp hoặc bảng tin khu phố.</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Làm hộp thu gom từ can nhựa tái chế dán nhãn hướng dẫn rõ ràng, cuối tháng bàn giao cho điểm thu hồi rác nguy hại chính thức của Phường/Siêu thị.</p>
+            </td>
+          </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Kiểm toán AI 1 • Rủi ro Camera AI phạt xả rác (10.A2.1)]</strong></p>
+              <p>• <em>Tình huống:</em> Một khu dân cư lắp Camera AI tự động nhận diện khuôn mặt người xả rác và tự động đăng ảnh công khai lên fanpage để 'răn đe', nhưng AI nhận diện nhầm người đang cúi nhặt rác giúp khu phố.</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Phân tích rủi ro đối với danh dự, quyền riêng tư công dân và đề xuất quy trình hạn chế rủi ro.</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Rủi ro xâm phạm quyền riêng tư, xúc phạm danh dự người vô tội do AI nhận diện sai bối cảnh. Biện pháp: Cấm tự động đăng ảnh bêu tên công khai; bắt buộc có cán bộ con người kiểm tra chéo video trước khi xử lý theo quy định pháp luật (10.A2.1).</p>
+            </td>
+          </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Kiểm toán AI 2 • Nghịch lý tiêu thụ năng lượng của AI (10.A2.1)]</strong></p>
+              <p>• <em>Tình huống:</em> Huấn luyện và chạy các mô hình AI khổng lồ tiêu tốn lượng điện năng và nước làm mát trung tâm dữ liệu rất lớn.</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Nêu biện pháp sử dụng công nghệ AI có trách nhiệm, tiết kiệm tài nguyên.</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Chỉ dùng AI cho bài toán thực sự cần thiết (như tối ưu lộ trình xe gom rác, dự báo ngập), không lạm dụng tạo ảnh/video AI vô bổ gây lãng phí tài nguyên năng lượng.</p>
+            </td>
+          </tr>
+        
+      </table>
+
+      <p style="font-weight:bold; margin-top:8pt;">3. Hoạt động 4: Đúc kết thông điệp cốt lõi &amp; Giao thử thách Vận dụng thực tiễn (10 phút)</p>
+      <p>- <strong>a) Tổng kết bảng điểm &amp; Chốt thông điệp trọng tâm vào sổ tay:</strong></p>
+      <p>  + Giải pháp bảo vệ môi trường hiệu quả phải bắt đầu từ hành động nhỏ, dễ duy trì tại gia đình, trường học, khu phố theo nguyên tắc 3R (Tiết giảm – Tái sử dụng – Tái chế).</p><p>  + Mọi sản phẩm AI phục vụ môi trường đều tiềm ẩn rủi ro (sai số nhận diện, quyền riêng tư, tiêu hao năng lượng) nên bắt buộc có quy trình con người kiểm soát và bảo mật dữ liệu (10.A2.1).</p>
+      <p>- <strong>b) Nhiệm vụ Vận dụng thực tế sau tiết học:</strong> Các nhóm trực tiếp thực hiện giải pháp bảo vệ môi trường đã đăng ký tại khu phố/trường học, chụp ảnh minh chứng để báo cáo tổng kết Chủ đề 8 vào Tuần 2 HKII.</p>
+    </div>
+  
+
+    <div class="page-break">
+      <table style="border:none; margin-bottom:8pt;">
+        <tr>
+          <td style="border:none; width:52%; font-weight:bold;">
+            <div>TRƯỜNG THPT NGUYỄN HỮU CẢNH</div>
+            <div>PHÂN CÔNG: GIÁO VIÊN BỘ MÔN (GVBM)</div>
+          </td>
+          <td style="border:none; width:48%; text-align:right; font-weight:bold;">
+            <div>HOẠT ĐỘNG TRẢI NGHIỆM, HƯỚNG NGHIỆP 10 (KNTT)</div>
+            <div>Tuần 2 HKII • Tiết PPCT: 60</div>
+          </td>
+        </tr>
+      </table>
+
+      <div style="text-align:center; border-top:1.5px solid #000; border-bottom:1.5px solid #000; padding:6pt 0; margin-bottom:8pt;">
+        <p style="font-size:13.5pt; font-weight:bold; text-transform:uppercase;">CHỦ ĐỀ 8: BẢO VỆ MÔI TRƯỜNG TỰ NHIÊN</p>
+        <p style="font-size:12.5pt; font-weight:bold;">HĐ4. Thực hiện bảo vệ môi trường tự nhiên ở địa phương (Tổng kết Chủ đề 8)</p>
+        <p style="font-style:italic;">(Thời lượng: 01 tiết – 45 phút • Hình thức tổ chức: Dạy học trải nghiệm qua Trò chơi tương tác • GV: Thầy Vũ Tiến Lực)</p>
+      </div>
+
+      <p style="font-weight:bold; text-transform:uppercase;">I. MỤC TIÊU BÀI HỌC</p>
+      <p><strong>1. Yêu cầu cần đạt về Năng lực đặc thù HĐTNHN &amp; Năng lực chung:</strong></p>
+      <p>- Báo cáo được kết quả, minh chứng thực hiện các giải pháp bảo vệ môi trường tại địa phương và cách tháo gỡ khó khăn phát sinh.</p><p>- Củng cố kỹ năng đánh giá rủi ro và sử dụng an toàn các ứng dụng AI hỗ trợ môi trường.</p>
+      <p>- <em>Năng lực chung:</em> Tự chủ và tự học, giao tiếp và hợp tác nhóm, giải quyết vấn đề và sáng tạo thông qua thảo luận, phản biện trong các vòng trò chơi trải nghiệm.</p>
+      <p><strong>2. Yêu cầu tích hợp Khung Năng lực AI (Năm học 2026 – 2027):</strong></p>
+      <p>- <strong>10.A2.1: Thực hành phân tích rủi ro đối với con người, xã hội của một sản phẩm AI dùng trong bảo vệ môi trường và nêu biện pháp hạn chế rủi ro.</strong></p>
+      <p><strong>3. Phẩm chất:</strong> Trách nhiệm, trung thực, chăm chỉ, nhân ái trong tham gia hoạt động tập thể và vận dụng vào thực tiễn đời sống.</p>
+
+      <p style="font-weight:bold; text-transform:uppercase; margin-top:8pt;">II. THIẾT BỊ DẠY HỌC VÀ HỌC LIỆU TRÒ CHƠI CÓ SẴN</p>
+      <p>- <strong>Đối với Giáo viên Bộ môn:</strong> Máy tính, máy chiếu kết nối ứng dụng <em>Sổ Tay Giáo Viên</em> (bật sẵn Công cụ Đứng lớp: Đồng hồ đếm ngược, Bảng điểm 4 Đội, Vòng quay bốc thăm số, Bảng 20 ô điểm bí mật BAZINGA!); học liệu trò chơi <strong>Vòng Lặp Domino Toàn Lớp: Vòng Đời Tái Sinh Của Rác (G12)</strong> và <strong>Đại Chiến Lật Ô BAZINGA!: Báo Cáo Chiến Dịch Xanh Địa Phương (G24)</strong>.</p>
+      <p>- <strong>Đối với Học sinh:</strong> SGK Hoạt động trải nghiệm, hướng nghiệp 10 (Kết nối tri thức), sổ tay trải nghiệm, thẻ xoay A/B/C/D của nhóm, bảng phụ/giấy A3 và bút dạ.</p>
+
+      <p style="font-weight:bold; text-transform:uppercase; margin-top:8pt;">III. TIẾN TRÌNH TỔ CHỨC HOẠT ĐỘNG TRẢI NGHIỆM (45 PHÚT)</p>
+
+      <p style="font-weight:bold; margin-top:6pt;">1. Hoạt động 1: Khám phá – Kích hoạt năng lượng qua trò chơi "Vòng Lặp Domino Toàn Lớp: Vòng Đời Tái Sinh Của Rác (G12)" (7 phút)</p>
+      <p>- <strong>a) Mục tiêu:</strong> Tạo bầu không khí sôi nổi, huy động kinh nghiệm sống thực tế của học sinh và dẫn dắt tự nhiên vào vấn đề trọng tâm của tiết học.</p>
+      <p>- <strong>b) Tổ chức thực hiện:</strong></p>
+      <table>
+        <tr style="background:#f1f5f9; font-weight:bold;">
+          <th style="width:58%;">Hoạt động của Giáo viên Bộ môn và Học sinh</th>
+          <th style="width:42%;">Sản phẩm &amp; Điểm thưởng mở màn</th>
+        </tr>
+        <tr>
+          <td>
+            <p><strong>• Bước 1 (Chuyển giao luật chơi):</strong> Ghép chuỗi Domino nhanh từ Vỏ hộp sữa giấy / Chai PET / Vỏ rau củ / Pin cũ → đúng quy trình xử lý tái chế hoặc ủ phân compost an toàn.</p>
+            <p><strong>• Bước 2 (Trải nghiệm trò chơi):</strong> HS cả 4 tổ nhập cuộc nhanh theo hiệu lệnh Đồng hồ đếm ngược trên màn chiếu.</p>
+            <p><strong>• Bước 3 (Báo cáo &amp; Chia sẻ nhanh):</strong> GV mời 1–2 HS giải thích nhanh lý do lựa chọn của đội mình.</p>
+            <p><strong>• Bước 4 (Kết nối vào bài):</strong> GV ghi nhận điểm thưởng mở màn trên Bảng điểm 4 Đội và dẫn dắt vào hoạt động trọng tâm.</p>
+          </td>
+          <td>
+            <p>- Phản xạ nhanh và chia sẻ trải nghiệm ban đầu của 100% học sinh.</p>
+            <p>- Tâm thế hào hứng, sẵn sàng hợp tác nhóm bước vào thử thách chính.</p>
+          </td>
+        </tr>
+      </table>
+
+      <p style="font-weight:bold; margin-top:8pt;">2. Hoạt động 2 &amp; 3: Kết nối – Rèn luyện thực hành qua trò chơi "Đại Chiến Lật Ô BAZINGA!: Báo Cáo Chiến Dịch Xanh Địa Phương (G24)" (28 phút)</p>
+      <p>- <strong>a) Mục tiêu:</strong> Học sinh trực tiếp trải nghiệm, thảo luận, đóng vai xử lý trọn vẹn 4 gói tình huống thực tiễn của bài học và thực hành năng lực kiểm soát/ứng dụng AI.</p>
+      <p>- <strong>b) Luật chơi &amp; Điều hành trên máy chiếu:</strong> Bật Bảng 20 Ô BAZINGA! trên máy chiếu. Mỗi đội trình bày Báo cáo 5 mục (Người thực hiện – Địa điểm – Thời gian – Giải pháp đã làm – Đánh giá &amp; Khó khăn) trong 2 phút để nhận 2 lượt lật ô Bazinga, sau đó tranh tài giải 4 tình huống thực địa để mở các ô điểm kho báu còn lại!</p>
+      <p>- <strong>c) Tích hợp Trạm Năng lực AI:</strong> Tình huống AI Thực địa (10.A2.1): Khi dùng ứng dụng AI quét ảnh phân loại rác hoặc bản đồ báo điểm rác tự phát, làm sao bảo vệ an toàn thông tin vị trí GPS của học sinh và kiểm chứng hướng dẫn xử lý rác nguy hại?</p>
+      <p>- <strong>d) Bộ 4 Thẻ Tình Huống / Thử Thách Trò Chơi &amp; Định hướng Chốt Sư Phạm:</strong></p>
+      <table>
+        <tr style="background:#f1f5f9; font-weight:bold;">
+          <th style="width:54%;">Thẻ Thử Thách &amp; Nhiệm Vụ Giao Cho Các Đội</th>
+          <th style="width:46%;">Định Hướng Giải Quyết &amp; Kiến Thức Chốt</th>
+        </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Báo cáo Thực địa 1 • Tháo gỡ khó khăn khi thực hiện]</strong></p>
+              <p>• <em>Tình huống:</em> Khi nhóm thực hiện dọn vệ sinh/tuyên truyền phân loại rác ở hẻm phố, ban đầu một số người dân còn thờ ơ hoặc tiện tay vứt rác lại.</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Chia sẻ kinh nghiệm kiên trì thuyết phục bằng hành động gương mẫu thay vì nản lòng.</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Duy trì làm sạch đều đặn kết hợp đặt thùng phân loại có bảng hướng dẫn trực quan, lễ phép nhờ tổ trưởng dân phố/phụ huynh cùng đồng hành nhắc nhở.</p>
+            </td>
+          </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Ô Bazinga 2 • Xử lý rác điện tử &amp; hóa chất gia đình]</strong></p>
+              <p>• <em>Tình huống:</em> Bóng đèn huỳnh quang vỡ, nhiệt kế thủy ngân hoặc bình ắc quy cũ tuyệt đối không được xử lý như rác tái chế thông thường vì sao?</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Nêu quy trình đóng gói an toàn và nơi bàn giao đúng quy định.</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Chứa thủy ngân/chì cực độc nếu phát tán ra môi trường; cần bọc kín, dán nhãn cảnh báo rõ 'Rác nguy hại' và chuyển tới điểm thu gom chất thải nguy hại chuyên dụng.</p>
+            </td>
+          </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Ô Bazinga 3 • Duy trì thói quen sống xanh bền vững]</strong></p>
+              <p>• <em>Tình huống:</em> Làm thế nào để hoạt động bảo vệ môi trường không chỉ dừng lại ở 1 bài báo cáo lấy điểm mà trở thành thói quen suốt năm học?</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Đề xuất 1 cam kết 'Mỗi tuần 1 hành động xanh' gắn với sinh hoạt lớp học.</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Duy trì '5 phút sạch ngăn bàn cuối buổi học', góc đổi sách cũ/đồ dùng học tập và tắt toàn bộ quạt, đèn, máy chiếu khi rời phòng học.</p>
+            </td>
+          </tr>
+        
+          <tr>
+            <td>
+              <p><strong>[Ô Bazinga 4 • Rủi ro App AI Bản đồ Xanh (10.A2.1)]</strong></p>
+              <p>• <em>Tình huống:</em> Một ứng dụng AI cộng đồng cho phép học sinh chụp ảnh điểm ngập/điểm rác gửi lên mạng kèm tự động chia sẻ vị trí GPS thời gian thực của tài khoản cá nhân.</p>
+              <p>• <em>Nhiệm vụ đội chơi:</em> Phân tích rủi ro an toàn đối với học sinh và nêu 2 biện pháp hạn chế rủi ro (10.A2.1).</p>
+            </td>
+            <td>
+              <p><strong>✓ Gợi ý chốt sư phạm:</strong> Rủi ro lộ lịch trình di chuyển và địa chỉ nhà riêng của học sinh cho kẻ xấu. Biện pháp: Tắt chia sẻ vị trí trực tiếp liên tục, ẩn danh tài khoản và chỉ gắn tên tuyến đường/khu vực công cộng khi gửi báo cáo.</p>
+            </td>
+          </tr>
+        
+      </table>
+
+      <p style="font-weight:bold; margin-top:8pt;">3. Hoạt động 4: Đúc kết thông điệp cốt lõi &amp; Giao thử thách Vận dụng thực tiễn (10 phút)</p>
+      <p>- <strong>a) Tổng kết bảng điểm &amp; Chốt thông điệp trọng tâm vào sổ tay:</strong></p>
+      <p>  + Giá trị cốt lõi của Chủ đề 8 là biến nhận thức môi trường thành hành động thực tế có minh chứng và duy trì bền bỉ tại trường, lớp, địa phương.</p><p>  + Khi sử dụng ứng dụng AI hỗ trợ môi trường, luôn kiểm tra độ tin cậy chuyên môn và bảo vệ an toàn thông tin, vị trí cá nhân (10.A2.1).</p>
+      <p>- <strong>b) Nhiệm vụ Vận dụng thực tế sau tiết học:</strong> Tìm hiểu trước 3 hoạt động sản xuất, kinh doanh, dịch vụ nổi bật quanh nơi em sống ở TP.HCM để bước vào hành trình Hướng nghiệp — Chủ đề 9 ở Tuần 3 HKII!</p>
+    </div>
+  </div></body>
+</html>
