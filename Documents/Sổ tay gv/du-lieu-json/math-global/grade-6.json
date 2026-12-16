@@ -2,9 +2,9 @@
   "brand": "MATH GLOBAL – THƯ VIỆN VIDEO TOÁN QUỐC TẾ & TOÁN TƯ DUY | THẦY VŨ TIẾN LỰC – NHC",
   "grade": 6,
   "curriculum": "Toán 6 – Kết nối tri thức với cuộc sống",
-  "updatedAt": "2026-12-16T12:41:27.630Z",
+  "updatedAt": "2026-12-16T12:53:36.715Z",
   "lessonCount": 43,
-  "verifiedVideoCount": 164,
+  "verifiedVideoCount": 165,
   "lessons": [
     {
       "lessonId": "6-01",
@@ -5032,6 +5032,64 @@
           "grade": 6,
           "lessonTitleVi": "Phép chia hết. Ước và bội của một số nguyên",
           "topicEn": "Exact Division of Integers, Sign Rules for Quotients & Integer Factors/Multiples",
+          "videoId": "DR8LBKSdI20",
+          "url": "https://www.youtube.com/watch?v=DR8LBKSdI20",
+          "titleEn": "Dividing Integers | How to Divide Positive and Negative Integers",
+          "titleVi": "Thực hành tính nhanh thương hai số nguyên âm và dương (Math with Mr. J)",
+          "channelId": "math-with-mr-j",
+          "channelHandle": "@MathWithMrJ",
+          "channelName": "Math with Mr. J",
+          "channelUrl": "https://www.youtube.com/@MathwithMrJ",
+          "channelGroup": "pedagogy",
+          "isPriorityChannel": true,
+          "category": "worked_example",
+          "audience": [
+            "student"
+          ],
+          "level": "understanding",
+          "featured": false,
+          "order": 3,
+          "durationSeconds": null,
+          "viewCount": null,
+          "likeCount": null,
+          "summaryVi": "Chuỗi ví dụ mẫu tốc độ vừa phải giúp học sinh tự tin xử lí các phép chia số nguyên có dấu ngoặc và dấu âm.",
+          "curriculumAlignment": [
+            "Thực hành phép chia hết hai số nguyên",
+            "Tìm thừa số nguyên chưa biết $x$ trong phương trình $b \\cdot x = a$"
+          ],
+          "teacherFocusTags": [
+            "worked_examples",
+            "scaffolding"
+          ],
+          "studentFocusTags": [
+            "step_by_step",
+            "foundation"
+          ],
+          "captionStatus": "unknown",
+          "embeddable": true,
+          "thumbnailUrl": "https://i.ytimg.com/vi/DR8LBKSdI20/hqdefault.jpg",
+          "rubric": {
+            "sgkFit": 39,
+            "pedagogy": 18,
+            "visual": 14,
+            "studentFit": 10,
+            "popularity": null,
+            "captions": null,
+            "rawEarned": 81,
+            "rawMaxAvailable": 85,
+            "evidenceNote": "Chuẩn hóa thang 100 dựa trên 4 tiêu chí chuyên môn đã kiểm định (85đ gốc); lượt xem & phụ đề ghi nhận chưa có dữ liệu API."
+          },
+          "relevanceScore": 95,
+          "verifiedAt": "2026-12-16T12:53:36.687Z",
+          "status": "verified"
+        },
+        {
+          "id": "mg-6-17-04",
+          "lessonId": "6-17",
+          "alsoLessons": [],
+          "grade": 6,
+          "lessonTitleVi": "Phép chia hết. Ước và bội của một số nguyên",
+          "topicEn": "Exact Division of Integers, Sign Rules for Quotients & Integer Factors/Multiples",
           "videoId": "2CCyaCIudrc",
           "url": "https://www.youtube.com/watch?v=2CCyaCIudrc",
           "titleEn": "Multiplying and Dividing Integers | Lesson + Practice",
@@ -5049,7 +5107,7 @@
           ],
           "level": "application",
           "featured": false,
-          "order": 3,
+          "order": 4,
           "durationSeconds": null,
           "viewCount": null,
           "likeCount": null,

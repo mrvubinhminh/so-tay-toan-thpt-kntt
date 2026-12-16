@@ -2,7 +2,7 @@
 
 - **Thương hiệu:** **THẦY VŨ TIẾN LỰC – NHC** (*Trường THPT Nguyễn Hữu Cảnh – Tổ: Toán*)
 - **Chương trình:** GDPT 2018 – Bộ SGK **Kết nối tri thức với cuộc sống** (Toán 4, Toán 5, Toán 6, Toán 7, Toán 10, Toán 11, Toán 12)
-- **Thời điểm kiểm định dữ liệu:** `2026-12-16T12:41:44.649Z`
+- **Thời điểm kiểm định dữ liệu:** `2026-12-16T12:53:48.470Z`
 
 ---
 
@@ -13,9 +13,9 @@
 | **Tổng số khối lớp** | **07 khối** | Toán 4, 5 (Tiểu học) • Toán 6, 7 (THCS) • Toán 10, 11, 12 (THPT) |
 | **Tổng số chương / chủ đề SGK** | **68 chủ đề & chương** | K4: 13 • K5: 12 • K6: 9 • K7: 10 • K10: 9 • K11: 9 • K12: 6 |
 | **Tổng số bài học SGK** | **307 bài** | K4: 73 • K5: 75 • K6: 43 • K7: 37 • K10: 27 • K11: 33 • K12: 19 |
-| **Tổng số lượt video đã xác minh HTTP** | **1267 video** | K4: 282 • K5: 290 • K6: 164 • K7: 143 • K10: 145 • K11: 147 • K12: 96 |
-| **Số Video ID duy nhất (Unique IDs)** | **925 ID** | Xác minh 100% qua `https://www.youtube.com/oembed` |
-| **Video cho phép nhúng IFrame / Mở ngoài** | **1254 / 13** | Tự động chuyển sang mở trực tiếp YouTube nếu chủ kênh tắt nhúng |
+| **Tổng số lượt video đã xác minh HTTP** | **1268 video** | K4: 282 • K5: 290 • K6: 165 • K7: 143 • K10: 145 • K11: 147 • K12: 96 |
+| **Số Video ID duy nhất (Unique IDs)** | **926 ID** | Xác minh 100% qua `https://www.youtube.com/oembed` |
+| **Video cho phép nhúng IFrame / Mở ngoài** | **1255 / 13** | Tự động chuyển sang mở trực tiếp YouTube nếu chủ kênh tắt nhúng |
 | **Tổng số kênh YouTube ưu tiên & học thuật** | **16 kênh ưu tiên** (251 kênh xuất hiện) | 5 nhóm sư phạm quốc tế |
 | **Tổng số thuật ngữ Toán Anh – Việt** | **1131 thuật ngữ** | Từ điển song ngữ chuẩn quốc tế ánh xạ tới từng `lessonId` |
 | **Tổng số Website Toán Quốc tế tích hợp** | **10 nền tảng** | Kèm liên kết chuyên đề sâu theo từng bài học |
@@ -32,7 +32,7 @@
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Toán 4 – Toán Tư Duy (Tập 1 & Tập 2)** | 13 | 73 | **282** | 3.9 | 73/73 |
 | **Toán 5 – Toán Tư Duy (Tập 1 & Tập 2)** | 12 | 75 | **290** | 3.9 | 75/75 |
-| **Toán 6 – Toán Tư Duy THCS (Tập 1 & Tập 2)** | 09 | 43 | **164** | 3.8 | 43/43 |
+| **Toán 6 – Toán Tư Duy THCS (Tập 1 & Tập 2)** | 09 | 43 | **165** | 3.8 | 43/43 |
 | **Toán 7 – Toán Tư Duy THCS (Tập 1 & Tập 2)** | 10 | 37 | **143** | 3.9 | 37/37 |
 | **Toán 10 (Tập 1 & Tập 2)** | 09 | 27 | **145** | 5.4 | 27/27 |
 | **Toán 11 (Tập 1 & Tập 2)** | 09 | 33 | **147** | 4.5 | 33/33 |
