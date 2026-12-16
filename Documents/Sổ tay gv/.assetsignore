@@ -1,0 +1,5 @@
+.backups
+.git
+.github
+scripts
+wrangler.jsonc
