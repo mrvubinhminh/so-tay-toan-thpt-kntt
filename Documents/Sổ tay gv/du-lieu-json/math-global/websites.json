@@ -1,0 +1,139 @@
+{
+  "brand": "MATH GLOBAL – HỆ SINH THÁI WEBSITE TOÁN QUỐC TẾ | THẦY VŨ TIẾN LỰC – NHC",
+  "updatedAt": "2026-12-16",
+  "websites": [
+    {
+      "id": "geogebra",
+      "name": "GeoGebra",
+      "url": "https://www.geogebra.org/",
+      "calculator2d": "https://www.geogebra.org/graphing",
+      "calculator3d": "https://www.geogebra.org/3d",
+      "geometryUrl": "https://www.geogebra.org/geometry",
+      "probabilityUrl": "https://www.geogebra.org/classic#probability",
+      "badge": "Đồ thị 2D/3D & Hình học động",
+      "summaryVi": "Hệ sinh thái hình học phẳng, không gian 3D, đại số và xác suất tương tác chuẩn mực nhất thế giới cho Toán 10, 11, 12.",
+      "bestGrades": [10, 11, 12],
+      "deepTopics": [
+        { "label": "GeoGebra 3D Calculator (Hình không gian 11 & Oxyz 12)", "url": "https://www.geogebra.org/3d" },
+        { "label": "GeoGebra Graphing (Hàm số 10, Lượng giác – Mũ Log 11, Khảo sát 12)", "url": "https://www.geogebra.org/graphing" },
+        { "label": "GeoGebra Geometry (Hệ thức lượng, Vectơ & Conic 10)", "url": "https://www.geogebra.org/geometry" }
+      ]
+    },
+    {
+      "id": "desmos",
+      "name": "Desmos Studio",
+      "url": "https://www.desmos.com/",
+      "calculator2d": "https://www.desmos.com/calculator",
+      "calculator3d": "https://www.desmos.com/3d",
+      "geometryUrl": "https://www.desmos.com/geometry",
+      "badge": "Khảo sát đồ thị & Thanh trượt tham số",
+      "summaryVi": "Máy tính đồ thị 2D/3D siêu mượt để dạy miền nghiệm bất phương trình, parabol, ba đường conic, tiếp tuyến đạo hàm và diện tích tích phân.",
+      "bestGrades": [10, 11, 12],
+      "deepTopics": [
+        { "label": "Desmos Graphing Calculator (Đồ thị 2D & Miền nghiệm BPT)", "url": "https://www.desmos.com/calculator" },
+        { "label": "Desmos 3D (Mặt phẳng, Đường thẳng & Mặt cầu Oxyz)", "url": "https://www.desmos.com/3d" },
+        { "label": "Desmos Geometry (Dựng hình & Phép biến hình)", "url": "https://www.desmos.com/geometry" }
+      ]
+    },
+    {
+      "id": "khan-academy-web",
+      "name": "Khan Academy Mathematics",
+      "url": "https://www.khanacademy.org/math",
+      "badge": "Lộ trình tự học & Luyện tập quốc tế",
+      "summaryVi": "Hệ thống bài giảng video kết hợp bài tập tương tác tự chấm điểm theo chuẩn Algebra, High School Geometry, Precalculus, AP Calculus và AP Statistics.",
+      "bestGrades": [10, 11, 12],
+      "deepTopics": [
+        { "label": "Precalculus (Vectơ, Conic, Lượng giác, Tổ hợp, Dãy số)", "url": "https://www.khanacademy.org/math/precalculus" },
+        { "label": "AP/College Calculus AB (Giới hạn, Liên tục, Đạo hàm, Tích phân)", "url": "https://www.khanacademy.org/math/ap-calculus-ab" },
+        { "label": "AP/College Statistics (Thống kê mô tả, Quy tắc xác suất, Bayes)", "url": "https://www.khanacademy.org/math/ap-statistics" }
+      ]
+    },
+    {
+      "id": "mathigon",
+      "name": "Mathigon (Amplify Polypad)",
+      "url": "https://mathigon.org/",
+      "badge": "Sách giáo khoa tương tác & Học cụ ảo",
+      "summaryVi": "Nền tảng học cụ số Polypad và các khóa học trực quan tuyệt đẹp về Tổ hợp, Xác suất, Tam giác Pascal, Hình cầu – Khối đa diện và Lôgarit.",
+      "bestGrades": [10, 11, 12],
+      "deepTopics": [
+        { "label": "Mathigon Courses (Tổ hợp, Xác suất, Conic, Dãy số)", "url": "https://mathigon.org/courses" },
+        { "label": "Polypad Virtual Manipulatives (Xúc xắc, Thẻ xác suất, Đa diện 3D)", "url": "https://mathigon.org/polypad" }
+      ]
+    },
+    {
+      "id": "3blue1brown-web",
+      "name": "3Blue1Brown Interactive Lessons",
+      "url": "https://www.3blue1brown.com/",
+      "badge": "Bài đọc trực quan hóa bản chất Toán",
+      "summaryVi": "Phiên bản bài học văn bản tương tác đi kèm hoạt họa Manim của Grant Sanderson cho Đại số tuyến tính (Vectơ), Giải tích và Xác suất.",
+      "bestGrades": [10, 11, 12],
+      "deepTopics": [
+        { "label": "Essence of Calculus (Giới hạn, Đạo hàm, Nguyên hàm – Tích phân)", "url": "https://www.3blue1brown.com/topics/calculus" },
+        { "label": "Essence of Linear Algebra (Vectơ, Tích vô hướng, Không gian 3D)", "url": "https://www.3blue1brown.com/topics/linear-algebra" },
+        { "label": "Probability & Bayes (Xác suất có điều kiện, Công thức Bayes)", "url": "https://www.3blue1brown.com/topics/probability" }
+      ]
+    },
+    {
+      "id": "nrich",
+      "name": "NRICH Mathematics (University of Cambridge)",
+      "url": "https://nrich.maths.org/",
+      "badge": "Bài toán mở & Tư duy giàu tính khám phá",
+      "summaryVi": "Kho bài toán phát triển tư duy phản biện, hoạt động mở đầu tiết học và nhiệm vụ nhóm bậc THPT của Đại học Cambridge (Vương quốc Anh).",
+      "bestGrades": [10, 11, 12],
+      "deepTopics": [
+        { "label": "NRICH Secondary Students (Bài toán khám phá THCS – THPT)", "url": "https://nrich.maths.org/secondary" },
+        { "label": "NRICH Post-16 / A-Level (Giải tích, Thống kê, Tổ hợp THPT)", "url": "https://nrich.maths.org/post-16" }
+      ]
+    },
+    {
+      "id": "mit-ocw",
+      "name": "MIT OpenCourseWare (Mathematics)",
+      "url": "https://ocw.mit.edu/",
+      "badge": "Học liệu mở Đại học MIT",
+      "summaryVi": "Tài liệu bài giảng, phiếu bài tập và ứng dụng thực tiễn chuẩn hàn lâm cho Giải tích một biến (18.01), Đa biến/Vectơ Oxyz (18.02) và Xác suất (18.05).",
+      "bestGrades": [11, 12],
+      "deepTopics": [
+        { "label": "MIT 18.01 Single Variable Calculus (Giới hạn, Đạo hàm, Tích phân)", "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/" },
+        { "label": "MIT Highlights for High School (Toán & STEM bậc THPT)", "url": "https://ocw.mit.edu/high-school/" }
+      ]
+    },
+    {
+      "id": "ixl",
+      "name": "IXL Mathematics",
+      "url": "https://www.ixl.com/math",
+      "badge": "Ngân hàng kỹ năng phân bậc chi tiết",
+      "summaryVi": "Cây kỹ năng luyện tập chi tiết theo từng tiểu mục (Algebra 1, Geometry, Algebra 2, Precalculus, Calculus) giúp rèn thuật ngữ Toán tiếng Anh.",
+      "bestGrades": [10, 11, 12],
+      "deepTopics": [
+        { "label": "IXL Algebra 2 (Hàm bậc hai, Conic, Lượng giác, Mũ – Logarit)", "url": "https://www.ixl.com/math/algebra-2" },
+        { "label": "IXL Precalculus (Vectơ, Tổ hợp, Nhị thức Newton, Giới hạn)", "url": "https://www.ixl.com/math/precalculus" },
+        { "label": "IXL Calculus (Đạo hàm, Cực trị, Tiệm cận, Tích phân)", "url": "https://www.ixl.com/math/calculus" }
+      ]
+    },
+    {
+      "id": "deltamath",
+      "name": "DeltaMath",
+      "url": "https://www.deltamath.com/",
+      "badge": "Giao bài tập & Chấm đồ thị tự động",
+      "summaryVi": "Nền tảng luyện tập kỹ năng Đại số, Hình học tọa độ, Lượng giác và Giải tích được giáo viên THPT quốc tế ưa chuộng với lời giải từng bước.",
+      "bestGrades": [10, 11, 12],
+      "deepTopics": [
+        { "label": "DeltaMath Platform (Khám phá danh mục kỹ năng Toán THPT)", "url": "https://www.deltamath.com/" }
+      ]
+    },
+    {
+      "id": "wolfram-mathworld",
+      "name": "Wolfram MathWorld",
+      "url": "https://mathworld.wolfram.com/",
+      "badge": "Bách khoa toàn thư Toán học chuẩn quốc tế",
+      "summaryVi": "Từ điển bách khoa Toán học chính xác tuyệt đối để tra cứu định nghĩa, ký hiệu quốc tế, chứng minh định lý và hình minh họa chuyên sâu.",
+      "bestGrades": [10, 11, 12],
+      "deepTopics": [
+        { "label": "MathWorld Algebra (Đại số, Tổ hợp, Đa thức)", "url": "https://mathworld.wolfram.com/topics/Algebra.html" },
+        { "label": "MathWorld Geometry (Hình học phẳng, Conic, Không gian 3D)", "url": "https://mathworld.wolfram.com/topics/Geometry.html" },
+        { "label": "MathWorld Calculus & Analysis (Giới hạn, Đạo hàm, Tích phân)", "url": "https://mathworld.wolfram.com/topics/CalculusandAnalysis.html" },
+        { "label": "MathWorld Probability & Statistics (Thống kê & Xác suất)", "url": "https://mathworld.wolfram.com/topics/ProbabilityandStatistics.html" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "brand": "MATH GLOBAL – THƯ VIỆN VIDEO TOÁN QUỐC TẾ | THẦY VŨ TIẾN LỰC – NHC",
+  "updatedAt": "2026-12-16",
+  "groups": [
+    {
+      "id": "pedagogy",
+      "name": "Nhóm 1. Phương pháp giảng dạy",
+      "description": "Dẫn dắt bài học tự nhiên, đặt câu hỏi gợi mở trên lớp thực tế và giảng giải từng bước mạch lạc."
+    },
+    {
+      "id": "visualization",
+      "name": "Nhóm 2. Trực quan hóa kiến thức",
+      "description": "Hoạt họa hình học động, trực giác bản chất sâu sắc đằng sau công thức và định lý Toán học."
+    },
+    {
+      "id": "practice",
+      "name": "Nhóm 3. Luyện tập và giải bài tập",
+      "description": "Hệ thống hóa các dạng bài từ cơ bản đến nâng cao, phân tích lỗi sai và kỹ thuật biến đổi nhanh."
+    },
+    {
+      "id": "creative",
+      "name": "Nhóm 4. Tư duy và bài toán sáng tạo",
+      "description": "Câu đố tư duy, nghịch lý lịch sử Toán học và bài toán mở kích thích hứng thú khám phá."
+    },
+    {
+      "id": "stem",
+      "name": "Nhóm 5. Toán thực tế và STEM",
+      "description": "Kết nối Toán học với khoa học dữ liệu, kỹ thuật, vật lý và các hiện tượng thực tiễn thú vị."
+    }
+  ],
+  "channels": [
+    {
+      "id": "eddie-woo",
+      "name": "Eddie Woo",
+      "handle": "@misterwootube",
+      "url": "https://www.youtube.com/@misterwootube",
+      "searchUrlTemplate": "https://www.youtube.com/@misterwootube/search?query={QUERY}",
+      "group": "pedagogy",
+      "country": "Australia",
+      "specialty": "Ghi hình tiết dạy thực tế trên lớp trung học, đặt câu hỏi gợi mở xuất sắc."
+    },
+    {
+      "id": "khan-academy",
+      "name": "Khan Academy",
+      "handle": "@khanacademy",
+      "url": "https://www.youtube.com/@khanacademy",
+      "searchUrlTemplate": "https://www.youtube.com/@khanacademy/search?query={QUERY}",
+      "group": "pedagogy",
+      "country": "USA",
+      "specialty": "Chuẩn mực chương trình phổ thông quốc tế (Algebra, Geometry, Precalculus, AP Calculus, Statistics)."
+    },
+    {
+      "id": "brian-mclogan",
+      "name": "Brian McLogan",
+      "handle": "@BrianMcLogan",
+      "url": "https://www.youtube.com/@BrianMcLogan",
+      "searchUrlTemplate": "https://www.youtube.com/@BrianMcLogan/search?query={QUERY}",
+      "group": "pedagogy",
+      "country": "USA",
+      "specialty": "Giáo viên Toán THPT Mỹ, video ngắn gọn xử lý đúng từng vướng mắc trên bảng lớp."
+    },
+    {
+      "id": "professor-leonard",
+      "name": "Professor Leonard",
+      "handle": "@ProfessorLeonard",
+      "url": "https://www.youtube.com/@ProfessorLeonard",
+      "searchUrlTemplate": "https://www.youtube.com/@ProfessorLeonard/search?query={QUERY}",
+      "group": "pedagogy",
+      "country": "USA",
+      "specialty": "Bài giảng bảng phấn đầy đủ, cực kỳ chi tiết về Hàm số, Lượng giác, Giải tích và Thống kê."
+    },
+    {
+      "id": "3blue1brown",
+      "name": "3Blue1Brown",
+      "handle": "@3blue1brown",
+      "url": "https://www.youtube.com/@3blue1brown",
+      "searchUrlTemplate": "https://www.youtube.com/@3blue1brown/search?query={QUERY}",
+      "group": "visualization",
+      "country": "USA",
+      "specialty": "Đỉnh cao trực quan hóa Toán học thế giới bằng Manim (Vectơ, Đạo hàm, Tích phân, Xác suất Bayes)."
+    },
+    {
+      "id": "mathologer",
+      "name": "Mathologer",
+      "handle": "@Mathologer",
+      "url": "https://www.youtube.com/@Mathologer",
+      "searchUrlTemplate": "https://www.youtube.com/@Mathologer/search?query={QUERY}",
+      "group": "visualization",
+      "country": "Australia",
+      "specialty": "Chứng minh trực quan đẹp mắt về hình học, lượng giác, dãy số và nhị thức."
+    },
+    {
+      "id": "organic-chemistry-tutor",
+      "name": "The Organic Chemistry Tutor",
+      "handle": "@TheOrganicChemistryTutor",
+      "url": "https://www.youtube.com/@TheOrganicChemistryTutor",
+      "searchUrlTemplate": "https://www.youtube.com/@TheOrganicChemistryTutor/search?query={QUERY}",
+      "group": "practice",
+      "country": "USA",
+      "specialty": "Kho bài tập thực hành có cấu trúc rõ nhất từ cơ bản đến nâng cao cho mọi bài Toán 10, 11, 12."
+    },
+    {
+      "id": "patrickjmt",
+      "name": "PatrickJMT",
+      "handle": "@patrickjmt",
+      "url": "https://www.youtube.com/@patrickjmt",
+      "searchUrlTemplate": "https://www.youtube.com/@patrickjmt/search?query={QUERY}",
+      "group": "practice",
+      "country": "USA",
+      "specialty": "Ví dụ giải nhanh từng dạng bài chuẩn xác trong 5–10 phút."
+    },
+    {
+      "id": "blackpenredpen",
+      "name": "blackpenredpen",
+      "handle": "@blackpenredpen",
+      "url": "https://www.youtube.com/@blackpenredpen",
+      "searchUrlTemplate": "https://www.youtube.com/@blackpenredpen/search?query={QUERY}",
+      "group": "practice",
+      "country": "USA",
+      "specialty": "Kỹ thuật biến đổi đại số, lượng giác, giới hạn, đạo hàm và tích phân sáng tạo."
+    },
+    {
+      "id": "mindyourdecisions",
+      "name": "MindYourDecisions",
+      "handle": "@MindYourDecisions",
+      "url": "https://www.youtube.com/@MindYourDecisions",
+      "searchUrlTemplate": "https://www.youtube.com/@MindYourDecisions/search?query={QUERY}",
+      "group": "creative",
+      "country": "USA",
+      "specialty": "Bài toán tư duy logic, hình học phẳng, tổ hợp – xác suất và câu hỏi mở đầu tiết học."
+    },
+    {
+      "id": "numberphile",
+      "name": "Numberphile",
+      "handle": "@numberphile",
+      "url": "https://www.youtube.com/@numberphile",
+      "searchUrlTemplate": "https://www.youtube.com/@numberphile/search?query={QUERY}",
+      "group": "creative",
+      "country": "UK",
+      "specialty": "Câu chuyện lịch sử và vẻ đẹp bất ngờ của Toán học từ các giáo sư hàng đầu."
+    },
+    {
+      "id": "standupmaths",
+      "name": "Stand-up Maths",
+      "handle": "@standupmaths",
+      "url": "https://www.youtube.com/@standupmaths",
+      "searchUrlTemplate": "https://www.youtube.com/@standupmaths/search?query={QUERY}",
+      "group": "stem",
+      "country": "UK",
+      "specialty": "Toán học thực nghiệm, sai số đo đạc, thống kê dữ liệu đời thực và mô hình STEM."
+    }
+  ]
+}

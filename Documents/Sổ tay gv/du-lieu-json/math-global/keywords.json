@@ -1,0 +1,2766 @@
+{
+  "brand": "MATH GLOBAL – BẢN ĐỒ TỪ KHÓA TOÁN HỌC SONG NGỮ ANH – VIỆT | THẦY VŨ TIẾN LỰC – NHC",
+  "updatedAt": "2026-12-16T03:23:34.456Z",
+  "totalTerms": 392,
+  "terms": [
+    {
+      "vi": "Mệnh đề",
+      "en": "Mathematical propositions",
+      "lessonIds": [
+        "10-01"
+      ]
+    },
+    {
+      "vi": "Tập hợp",
+      "en": "Sets and set operations",
+      "lessonIds": [
+        "10-02"
+      ]
+    },
+    {
+      "vi": "Bất phương trình bậc nhất hai ẩn",
+      "en": "Linear inequalities in two variables",
+      "lessonIds": [
+        "10-03"
+      ]
+    },
+    {
+      "vi": "Hệ bất phương trình hai ẩn",
+      "en": "Systems of linear inequalities",
+      "lessonIds": [
+        "10-04"
+      ]
+    },
+    {
+      "vi": "Bài toán tối ưu",
+      "en": "Linear programming",
+      "lessonIds": [
+        "10-04"
+      ]
+    },
+    {
+      "vi": "Định lí cosin",
+      "en": "Law of cosines",
+      "lessonIds": [
+        "10-06"
+      ]
+    },
+    {
+      "vi": "Định lí sin",
+      "en": "Law of sines",
+      "lessonIds": [
+        "10-06"
+      ]
+    },
+    {
+      "vi": "Vectơ",
+      "en": "Introduction to vectors",
+      "lessonIds": [
+        "10-07"
+      ]
+    },
+    {
+      "vi": "Tổng và hiệu hai vectơ",
+      "en": "Vector addition and subtraction",
+      "lessonIds": [
+        "10-08"
+      ]
+    },
+    {
+      "vi": "Tích của vectơ với một số",
+      "en": "Scalar multiplication of vectors",
+      "lessonIds": [
+        "10-09"
+      ]
+    },
+    {
+      "vi": "Tích vô hướng",
+      "en": "Dot product",
+      "lessonIds": [
+        "10-11",
+        "12-08"
+      ]
+    },
+    {
+      "vi": "Mẫu số liệu ghép nhóm",
+      "en": "Grouped data statistics",
+      "lessonIds": [
+        "11-08",
+        "11-09",
+        "12-09",
+        "12-10"
+      ]
+    },
+    {
+      "vi": "Hoán vị",
+      "en": "Permutations",
+      "lessonIds": [
+        "10-24"
+      ]
+    },
+    {
+      "vi": "Chỉnh hợp",
+      "en": "Ordered selections, permutations of r objects",
+      "lessonIds": [
+        "10-24"
+      ]
+    },
+    {
+      "vi": "Tổ hợp",
+      "en": "Combinations",
+      "lessonIds": [
+        "10-24"
+      ]
+    },
+    {
+      "vi": "Nhị thức Newton",
+      "en": "Binomial theorem",
+      "lessonIds": [
+        "10-25"
+      ]
+    },
+    {
+      "vi": "Phương trình đường thẳng",
+      "en": "Equations of lines",
+      "lessonIds": [
+        "10-19",
+        "12-15"
+      ]
+    },
+    {
+      "vi": "Phương trình đường tròn",
+      "en": "Equation of a circle",
+      "lessonIds": [
+        "10-21"
+      ]
+    },
+    {
+      "vi": "Ba đường conic",
+      "en": "Conic sections",
+      "lessonIds": [
+        "10-22"
+      ]
+    },
+    {
+      "vi": "Hàm số lượng giác",
+      "en": "Trigonometric functions",
+      "lessonIds": [
+        "11-03"
+      ]
+    },
+    {
+      "vi": "Phương trình lượng giác",
+      "en": "Trigonometric equations",
+      "lessonIds": [
+        "11-04"
+      ]
+    },
+    {
+      "vi": "Dãy số",
+      "en": "Sequences",
+      "lessonIds": [
+        "11-05"
+      ]
+    },
+    {
+      "vi": "Cấp số cộng",
+      "en": "Arithmetic sequences",
+      "lessonIds": [
+        "11-06"
+      ]
+    },
+    {
+      "vi": "Cấp số nhân",
+      "en": "Geometric sequences",
+      "lessonIds": [
+        "11-07"
+      ]
+    },
+    {
+      "vi": "Giới hạn",
+      "en": "Limits",
+      "lessonIds": [
+        "11-15",
+        "11-16"
+      ]
+    },
+    {
+      "vi": "Hàm số liên tục",
+      "en": "Continuous functions",
+      "lessonIds": [
+        "11-17"
+      ]
+    },
+    {
+      "vi": "Hàm số mũ",
+      "en": "Exponential functions",
+      "lessonIds": [
+        "11-20"
+      ]
+    },
+    {
+      "vi": "Hàm số logarit",
+      "en": "Logarithmic functions",
+      "lessonIds": [
+        "11-19",
+        "11-20"
+      ]
+    },
+    {
+      "vi": "Đạo hàm",
+      "en": "Derivatives",
+      "lessonIds": [
+        "11-31",
+        "11-32",
+        "11-33"
+      ]
+    },
+    {
+      "vi": "Đường thẳng và mặt phẳng trong không gian",
+      "en": "Lines and planes in 3D geometry",
+      "lessonIds": [
+        "11-10"
+      ]
+    },
+    {
+      "vi": "Quan hệ song song",
+      "en": "Parallel lines and planes",
+      "lessonIds": [
+        "11-11",
+        "11-12",
+        "11-13"
+      ]
+    },
+    {
+      "vi": "Quan hệ vuông góc",
+      "en": "Perpendicular lines and planes",
+      "lessonIds": [
+        "11-22",
+        "11-23",
+        "11-25"
+      ]
+    },
+    {
+      "vi": "Góc giữa đường thẳng và mặt phẳng",
+      "en": "Angle between a line and a plane",
+      "lessonIds": [
+        "11-24",
+        "12-16"
+      ]
+    },
+    {
+      "vi": "Khoảng cách trong không gian",
+      "en": "Distance in three-dimensional geometry",
+      "lessonIds": [
+        "11-26"
+      ]
+    },
+    {
+      "vi": "Tính đơn điệu",
+      "en": "Increasing and decreasing functions",
+      "lessonIds": [
+        "12-01"
+      ]
+    },
+    {
+      "vi": "Cực trị hàm số",
+      "en": "Local maxima and minima",
+      "lessonIds": [
+        "12-01"
+      ]
+    },
+    {
+      "vi": "Đường tiệm cận",
+      "en": "Asymptotes",
+      "lessonIds": [
+        "12-03"
+      ]
+    },
+    {
+      "vi": "Khảo sát hàm số",
+      "en": "Curve sketching",
+      "lessonIds": [
+        "12-04"
+      ]
+    },
+    {
+      "vi": "Nguyên hàm",
+      "en": "Antiderivatives",
+      "lessonIds": [
+        "12-11"
+      ]
+    },
+    {
+      "vi": "Tích phân",
+      "en": "Definite integrals",
+      "lessonIds": [
+        "12-12"
+      ]
+    },
+    {
+      "vi": "Ứng dụng tích phân",
+      "en": "Applications of integration",
+      "lessonIds": [
+        "12-13"
+      ]
+    },
+    {
+      "vi": "Hệ tọa độ Oxyz",
+      "en": "Three-dimensional coordinate geometry",
+      "lessonIds": [
+        "12-07",
+        "12-08"
+      ]
+    },
+    {
+      "vi": "Phương trình mặt phẳng",
+      "en": "Equation of a plane",
+      "lessonIds": [
+        "12-14"
+      ]
+    },
+    {
+      "vi": "Phương trình mặt cầu",
+      "en": "Equation of a sphere",
+      "lessonIds": [
+        "12-17"
+      ]
+    },
+    {
+      "vi": "Xác suất có điều kiện",
+      "en": "Conditional probability",
+      "lessonIds": [
+        "12-18"
+      ]
+    },
+    {
+      "vi": "Công thức xác suất toàn phần",
+      "en": "Law of total probability",
+      "lessonIds": [
+        "12-19"
+      ]
+    },
+    {
+      "vi": "Công thức Bayes",
+      "en": "Bayes' theorem",
+      "lessonIds": [
+        "12-19"
+      ]
+    },
+    {
+      "vi": "Mệnh đề toán học",
+      "en": "Mathematical proposition / Logical statement",
+      "lessonIds": [
+        "10-01"
+      ]
+    },
+    {
+      "vi": "Mệnh đề phủ định",
+      "en": "Negation",
+      "lessonIds": [
+        "10-01"
+      ]
+    },
+    {
+      "vi": "Mệnh đề kéo theo",
+      "en": "Conditional statement (Implication)",
+      "lessonIds": [
+        "10-01"
+      ]
+    },
+    {
+      "vi": "Mệnh đề đảo",
+      "en": "Converse statement",
+      "lessonIds": [
+        "10-01"
+      ]
+    },
+    {
+      "vi": "Điều kiện cần và đủ (Mệnh đề tương đương)",
+      "en": "Necessary and sufficient condition (Biconditional)",
+      "lessonIds": [
+        "10-01"
+      ]
+    },
+    {
+      "vi": "Lượng từ với mọi / tồn tại",
+      "en": "Universal quantifier (∀) / Existential quantifier (∃)",
+      "lessonIds": [
+        "10-01"
+      ]
+    },
+    {
+      "vi": "Tập hợp con",
+      "en": "Subset",
+      "lessonIds": [
+        "10-02"
+      ]
+    },
+    {
+      "vi": "Giao của hai tập hợp",
+      "en": "Intersection of sets (A ∩ B)",
+      "lessonIds": [
+        "10-02"
+      ]
+    },
+    {
+      "vi": "Hợp của hai tập hợp",
+      "en": "Union of sets (A ∪ B)",
+      "lessonIds": [
+        "10-02"
+      ]
+    },
+    {
+      "vi": "Hiệu của hai tập hợp / Phần bù",
+      "en": "Set difference (A \\ B) / Complement",
+      "lessonIds": [
+        "10-02"
+      ]
+    },
+    {
+      "vi": "Biểu đồ Ven",
+      "en": "Venn diagram",
+      "lessonIds": [
+        "10-02"
+      ]
+    },
+    {
+      "vi": "Khoảng, đoạn, nửa khoảng",
+      "en": "Open interval, closed interval, half-open interval",
+      "lessonIds": [
+        "10-02"
+      ]
+    },
+    {
+      "vi": "Bất phương trình bậc nhất hai ẩn",
+      "en": "Linear inequality in two variables",
+      "lessonIds": [
+        "10-03"
+      ]
+    },
+    {
+      "vi": "Cặp số nghiệm (x₀; y₀)",
+      "en": "Ordered pair solution (x₀, y₀)",
+      "lessonIds": [
+        "10-03"
+      ]
+    },
+    {
+      "vi": "Miền nghiệm",
+      "en": "Solution region / Feasible half-plane",
+      "lessonIds": [
+        "10-03"
+      ]
+    },
+    {
+      "vi": "Đường thẳng bờ",
+      "en": "Boundary line",
+      "lessonIds": [
+        "10-03"
+      ]
+    },
+    {
+      "vi": "Điểm thử (thường chọn gốc tọa độ O)",
+      "en": "Test point (often the origin)",
+      "lessonIds": [
+        "10-03"
+      ]
+    },
+    {
+      "vi": "Hệ bất phương trình bậc nhất hai ẩn",
+      "en": "System of linear inequalities in two variables",
+      "lessonIds": [
+        "10-04"
+      ]
+    },
+    {
+      "vi": "Miền nghiệm của hệ (Miền chấp nhận được)",
+      "en": "Feasible region / Overlapping solution region",
+      "lessonIds": [
+        "10-04"
+      ]
+    },
+    {
+      "vi": "Miền đa giác",
+      "en": "Polygonal region",
+      "lessonIds": [
+        "10-04"
+      ]
+    },
+    {
+      "vi": "Đỉnh của miền đa giác",
+      "en": "Corner point / Vertex",
+      "lessonIds": [
+        "10-04"
+      ]
+    },
+    {
+      "vi": "Biểu thức tối ưu F = ax + by (Hàm mục tiêu)",
+      "en": "Objective function",
+      "lessonIds": [
+        "10-04"
+      ]
+    },
+    {
+      "vi": "Quy hoạch tuyến tính",
+      "en": "Linear programming",
+      "lessonIds": [
+        "10-04"
+      ]
+    },
+    {
+      "vi": "Nửa đường tròn đơn vị",
+      "en": "Upper unit semicircle",
+      "lessonIds": [
+        "10-05"
+      ]
+    },
+    {
+      "vi": "Giá trị lượng giác của một góc",
+      "en": "Trigonometric values of an angle",
+      "lessonIds": [
+        "10-05"
+      ]
+    },
+    {
+      "vi": "Góc nhọn / Góc tù",
+      "en": "Acute angle / Obtuse angle",
+      "lessonIds": [
+        "10-05"
+      ]
+    },
+    {
+      "vi": "Hai góc bù nhau (α và 180° − α)",
+      "en": "Supplementary angles",
+      "lessonIds": [
+        "10-05"
+      ]
+    },
+    {
+      "vi": "Hai góc phụ nhau (α và 90° − α)",
+      "en": "Complementary angles",
+      "lessonIds": [
+        "10-05"
+      ]
+    },
+    {
+      "vi": "Định lí Côsin",
+      "en": "Law of Cosines / Cosine Rule",
+      "lessonIds": [
+        "10-06"
+      ]
+    },
+    {
+      "vi": "Định lí Sin",
+      "en": "Law of Sines / Sine Rule",
+      "lessonIds": [
+        "10-06"
+      ]
+    },
+    {
+      "vi": "Giải tam giác",
+      "en": "Solving a triangle",
+      "lessonIds": [
+        "10-06"
+      ]
+    },
+    {
+      "vi": "Công thức Heron",
+      "en": "Heron's formula",
+      "lessonIds": [
+        "10-06"
+      ]
+    },
+    {
+      "vi": "Bán kính đường tròn ngoại tiếp / nội tiếp",
+      "en": "Circumradius (R) / Inradius (r)",
+      "lessonIds": [
+        "10-06"
+      ]
+    },
+    {
+      "vi": "Vectơ (Đoạn thẳng có hướng)",
+      "en": "Vector (Directed line segment)",
+      "lessonIds": [
+        "10-07"
+      ]
+    },
+    {
+      "vi": "Điểm đầu / Điểm cuối",
+      "en": "Initial point (Tail) / Terminal point (Head)",
+      "lessonIds": [
+        "10-07"
+      ]
+    },
+    {
+      "vi": "Giá của vectơ",
+      "en": "Line of action / Carrier line",
+      "lessonIds": [
+        "10-07"
+      ]
+    },
+    {
+      "vi": "Độ dài của vectơ",
+      "en": "Magnitude / Length of a vector",
+      "lessonIds": [
+        "10-07"
+      ]
+    },
+    {
+      "vi": "Hai vectơ cùng phương / cùng hướng",
+      "en": "Parallel (Collinear) vectors / Same-direction vectors",
+      "lessonIds": [
+        "10-07"
+      ]
+    },
+    {
+      "vi": "Hai vectơ bằng nhau / Vectơ-không",
+      "en": "Equal vectors / Zero vector",
+      "lessonIds": [
+        "10-07"
+      ]
+    },
+    {
+      "vi": "Tổng của hai vectơ",
+      "en": "Sum of two vectors / Resultant vector",
+      "lessonIds": [
+        "10-08"
+      ]
+    },
+    {
+      "vi": "Quy tắc ba điểm (Quy tắc tam giác)",
+      "en": "Triangle rule / Head-to-tail method",
+      "lessonIds": [
+        "10-08"
+      ]
+    },
+    {
+      "vi": "Quy tắc hình bình hành",
+      "en": "Parallelogram rule / Parallelogram law",
+      "lessonIds": [
+        "10-08"
+      ]
+    },
+    {
+      "vi": "Vectơ đối",
+      "en": "Opposite vector (−a⃗)",
+      "lessonIds": [
+        "10-08"
+      ]
+    },
+    {
+      "vi": "Hiệu của hai vectơ",
+      "en": "Difference of two vectors (Vector subtraction)",
+      "lessonIds": [
+        "10-08"
+      ]
+    },
+    {
+      "vi": "Hợp lực",
+      "en": "Resultant force",
+      "lessonIds": [
+        "10-08"
+      ]
+    },
+    {
+      "vi": "Tích của một vectơ với một số (Nhân vô hướng)",
+      "en": "Scalar multiplication of a vector (k·a⃗)",
+      "lessonIds": [
+        "10-09"
+      ]
+    },
+    {
+      "vi": "Số vô hướng k",
+      "en": "Scalar k",
+      "lessonIds": [
+        "10-09"
+      ]
+    },
+    {
+      "vi": "Biểu thị (phân tích) một vectơ theo hai vectơ không cùng phương",
+      "en": "Expressing a vector as a linear combination of two non-parallel vectors",
+      "lessonIds": [
+        "10-09"
+      ]
+    },
+    {
+      "vi": "Trung điểm đoạn thẳng",
+      "en": "Midpoint of a line segment",
+      "lessonIds": [
+        "10-09"
+      ]
+    },
+    {
+      "vi": "Trọng tâm tam giác",
+      "en": "Centroid of a triangle",
+      "lessonIds": [
+        "10-09"
+      ]
+    },
+    {
+      "vi": "Trục và hệ trục tọa độ Oxy",
+      "en": "Cartesian coordinate axes and coordinate plane",
+      "lessonIds": [
+        "10-10"
+      ]
+    },
+    {
+      "vi": "Vectơ đơn vị i⃗, j⃗",
+      "en": "Standard basis unit vectors i, j",
+      "lessonIds": [
+        "10-10"
+      ]
+    },
+    {
+      "vi": "Tọa độ của vectơ u⃗ = (x; y)",
+      "en": "Component form of a vector ⟨x, y⟩",
+      "lessonIds": [
+        "10-10"
+      ]
+    },
+    {
+      "vi": "Vectơ vị trí OM⃗",
+      "en": "Position vector OM⃗",
+      "lessonIds": [
+        "10-10"
+      ]
+    },
+    {
+      "vi": "Độ dài vectơ theo tọa độ",
+      "en": "Magnitude formula √(x² + y²)",
+      "lessonIds": [
+        "10-10"
+      ]
+    },
+    {
+      "vi": "Góc giữa hai vectơ (u⃗, v⃗)",
+      "en": "Angle between two vectors",
+      "lessonIds": [
+        "10-11"
+      ]
+    },
+    {
+      "vi": "Tích vô hướng của hai vectơ",
+      "en": "Dot product / Scalar product (u⃗ · v⃗)",
+      "lessonIds": [
+        "10-11"
+      ]
+    },
+    {
+      "vi": "Hai vectơ vuông góc",
+      "en": "Orthogonal / Perpendicular vectors",
+      "lessonIds": [
+        "10-11"
+      ]
+    },
+    {
+      "vi": "Biểu thức tọa độ của tích vô hướng",
+      "en": "Component formula (x₁x₂ + y₁y₂)",
+      "lessonIds": [
+        "10-11"
+      ]
+    },
+    {
+      "vi": "Công của lực F⃗",
+      "en": "Mechanical work done by a force (A = F⃗ · d⃗)",
+      "lessonIds": [
+        "10-11"
+      ]
+    },
+    {
+      "vi": "Số đúng / Số gần đúng",
+      "en": "Exact value / Approximate value",
+      "lessonIds": [
+        "10-12"
+      ]
+    },
+    {
+      "vi": "Sai số tuyệt đối (Δ_a)",
+      "en": "Absolute error",
+      "lessonIds": [
+        "10-12"
+      ]
+    },
+    {
+      "vi": "Độ chính xác d (ā = a ± d)",
+      "en": "Accuracy / Margin of uncertainty (±d)",
+      "lessonIds": [
+        "10-12"
+      ]
+    },
+    {
+      "vi": "Sai số tương đối (δ_a)",
+      "en": "Relative error (often expressed as percentage error)",
+      "lessonIds": [
+        "10-12"
+      ]
+    },
+    {
+      "vi": "Quy tròn số gần đúng",
+      "en": "Rounding approximate numbers",
+      "lessonIds": [
+        "10-12"
+      ]
+    },
+    {
+      "vi": "Số trung bình (Số trung bình cộng x̄)",
+      "en": "Arithmetic mean / Sample mean (x̄)",
+      "lessonIds": [
+        "10-13"
+      ]
+    },
+    {
+      "vi": "Trung vị (M_e)",
+      "en": "Median",
+      "lessonIds": [
+        "10-13"
+      ]
+    },
+    {
+      "vi": "Tứ phân vị (Q₁, Q₂, Q₃)",
+      "en": "Quartiles (Lower quartile Q₁, Median Q₂, Upper quartile Q₃)",
+      "lessonIds": [
+        "10-13"
+      ]
+    },
+    {
+      "vi": "Mốt (M_o)",
+      "en": "Mode",
+      "lessonIds": [
+        "10-13"
+      ]
+    },
+    {
+      "vi": "Mẫu số liệu không ghép nhóm",
+      "en": "Ungrouped data set",
+      "lessonIds": [
+        "10-13"
+      ]
+    },
+    {
+      "vi": "Độ phân tán (Độ biến thiên)",
+      "en": "Dispersion / Spread / Variability",
+      "lessonIds": [
+        "10-14"
+      ]
+    },
+    {
+      "vi": "Khoảng biến thiên (R)",
+      "en": "Range (max − min)",
+      "lessonIds": [
+        "10-14"
+      ]
+    },
+    {
+      "vi": "Khoảng tứ phân vị (Δ_Q)",
+      "en": "Interquartile range (IQR = Q₃ − Q₁)",
+      "lessonIds": [
+        "10-14"
+      ]
+    },
+    {
+      "vi": "Phương sai (s²)",
+      "en": "Variance",
+      "lessonIds": [
+        "10-14"
+      ]
+    },
+    {
+      "vi": "Độ lệch chuẩn (s)",
+      "en": "Standard deviation",
+      "lessonIds": [
+        "10-14"
+      ]
+    },
+    {
+      "vi": "Giá trị bất thường (Giá trị ngoại lai)",
+      "en": "Outlier",
+      "lessonIds": [
+        "10-14"
+      ]
+    },
+    {
+      "vi": "Hàm số",
+      "en": "Function",
+      "lessonIds": [
+        "10-15"
+      ]
+    },
+    {
+      "vi": "Tập xác định",
+      "en": "Domain",
+      "lessonIds": [
+        "10-15"
+      ]
+    },
+    {
+      "vi": "Tập giá trị",
+      "en": "Range",
+      "lessonIds": [
+        "10-15"
+      ]
+    },
+    {
+      "vi": "Hàm số đồng biến (tăng)",
+      "en": "Increasing function",
+      "lessonIds": [
+        "10-15"
+      ]
+    },
+    {
+      "vi": "Hàm số nghịch biến (giảm)",
+      "en": "Decreasing function",
+      "lessonIds": [
+        "10-15"
+      ]
+    },
+    {
+      "vi": "Hàm số bậc hai",
+      "en": "Quadratic function",
+      "lessonIds": [
+        "10-16"
+      ]
+    },
+    {
+      "vi": "Đường parabol",
+      "en": "Parabola",
+      "lessonIds": [
+        "10-16"
+      ]
+    },
+    {
+      "vi": "Đỉnh của parabol",
+      "en": "Vertex of a parabola",
+      "lessonIds": [
+        "10-16"
+      ]
+    },
+    {
+      "vi": "Trục đối xứng",
+      "en": "Axis of symmetry",
+      "lessonIds": [
+        "10-16"
+      ]
+    },
+    {
+      "vi": "Giá trị lớn nhất / nhỏ nhất",
+      "en": "Maximum / Minimum value",
+      "lessonIds": [
+        "10-16"
+      ]
+    },
+    {
+      "vi": "Tam thức bậc hai",
+      "en": "Quadratic trinomial / expression",
+      "lessonIds": [
+        "10-17"
+      ]
+    },
+    {
+      "vi": "Biệt thức Delta",
+      "en": "Discriminant",
+      "lessonIds": [
+        "10-17"
+      ]
+    },
+    {
+      "vi": "Bảng xét dấu",
+      "en": "Sign chart / Sign table",
+      "lessonIds": [
+        "10-17"
+      ]
+    },
+    {
+      "vi": "Bất phương trình bậc hai",
+      "en": "Quadratic inequality",
+      "lessonIds": [
+        "10-17"
+      ]
+    },
+    {
+      "vi": "Nghiệm (không điểm)",
+      "en": "Roots / Zeros",
+      "lessonIds": [
+        "10-17"
+      ]
+    },
+    {
+      "vi": "Phương trình chứa căn thức",
+      "en": "Radical equation",
+      "lessonIds": [
+        "10-18"
+      ]
+    },
+    {
+      "vi": "Bình phương hai vế",
+      "en": "Squaring both sides",
+      "lessonIds": [
+        "10-18"
+      ]
+    },
+    {
+      "vi": "Nghiệm ngoại lai",
+      "en": "Extraneous solution",
+      "lessonIds": [
+        "10-18"
+      ]
+    },
+    {
+      "vi": "Phương trình hệ quả",
+      "en": "Consequence / Non-equivalent equation",
+      "lessonIds": [
+        "10-18"
+      ]
+    },
+    {
+      "vi": "Thử lại nghiệm",
+      "en": "Checking solutions",
+      "lessonIds": [
+        "10-18"
+      ]
+    },
+    {
+      "vi": "Vectơ chỉ phương",
+      "en": "Direction vector",
+      "lessonIds": [
+        "10-19"
+      ]
+    },
+    {
+      "vi": "Vectơ pháp tuyến",
+      "en": "Normal vector",
+      "lessonIds": [
+        "10-19"
+      ]
+    },
+    {
+      "vi": "Phương trình tham số",
+      "en": "Parametric equations",
+      "lessonIds": [
+        "10-19"
+      ]
+    },
+    {
+      "vi": "Phương trình tổng quát",
+      "en": "General / Standard Cartesian equation",
+      "lessonIds": [
+        "10-19"
+      ]
+    },
+    {
+      "vi": "Hệ số góc",
+      "en": "Slope / Gradient",
+      "lessonIds": [
+        "10-19"
+      ]
+    },
+    {
+      "vi": "Vị trí tương đối",
+      "en": "Relative position",
+      "lessonIds": [
+        "10-20"
+      ]
+    },
+    {
+      "vi": "Hai đường thẳng song song / cắt nhau / trùng nhau",
+      "en": "Parallel / Intersecting / Coincident lines",
+      "lessonIds": [
+        "10-20"
+      ]
+    },
+    {
+      "vi": "Hai đường thẳng vuông góc",
+      "en": "Perpendicular lines",
+      "lessonIds": [
+        "10-20"
+      ]
+    },
+    {
+      "vi": "Góc giữa hai đường thẳng",
+      "en": "Angle between two lines",
+      "lessonIds": [
+        "10-20"
+      ]
+    },
+    {
+      "vi": "Khoảng cách từ một điểm đến một đường thẳng",
+      "en": "Distance from a point to a line",
+      "lessonIds": [
+        "10-20"
+      ]
+    },
+    {
+      "vi": "Tâm và bán kính",
+      "en": "Center and radius",
+      "lessonIds": [
+        "10-21"
+      ]
+    },
+    {
+      "vi": "Phương trình tiếp tuyến",
+      "en": "Equation of a tangent line",
+      "lessonIds": [
+        "10-21"
+      ]
+    },
+    {
+      "vi": "Tiếp điểm",
+      "en": "Point of tangency",
+      "lessonIds": [
+        "10-21"
+      ]
+    },
+    {
+      "vi": "Phần bù bình phương",
+      "en": "Completing the square",
+      "lessonIds": [
+        "10-21"
+      ]
+    },
+    {
+      "vi": "Ba đường conic (Thiết diện nón)",
+      "en": "Conic sections",
+      "lessonIds": [
+        "10-22"
+      ]
+    },
+    {
+      "vi": "Đường elip / Hypebol / Parabol",
+      "en": "Ellipse / Hyperbola / Parabola",
+      "lessonIds": [
+        "10-22"
+      ]
+    },
+    {
+      "vi": "Tiêu điểm và tiêu cự",
+      "en": "Foci (Focus) and focal distance",
+      "lessonIds": [
+        "10-22"
+      ]
+    },
+    {
+      "vi": "Đường chuẩn",
+      "en": "Directrix",
+      "lessonIds": [
+        "10-22"
+      ]
+    },
+    {
+      "vi": "Phương trình chính tắc",
+      "en": "Canonical / Standard equation",
+      "lessonIds": [
+        "10-22"
+      ]
+    },
+    {
+      "vi": "Quy tắc cộng",
+      "en": "Addition rule / Rule of sum",
+      "lessonIds": [
+        "10-23"
+      ]
+    },
+    {
+      "vi": "Quy tắc nhân",
+      "en": "Multiplication rule / Fundamental counting principle",
+      "lessonIds": [
+        "10-23"
+      ]
+    },
+    {
+      "vi": "Sơ đồ hình cây",
+      "en": "Tree diagram",
+      "lessonIds": [
+        "10-23"
+      ]
+    },
+    {
+      "vi": "Phương án (trường hợp rời nhau)",
+      "en": "Mutually exclusive cases",
+      "lessonIds": [
+        "10-23"
+      ]
+    },
+    {
+      "vi": "Công đoạn liên tiếp",
+      "en": "Sequential stages / steps",
+      "lessonIds": [
+        "10-23"
+      ]
+    },
+    {
+      "vi": "Giai thừa (n!)",
+      "en": "Factorial (n!)",
+      "lessonIds": [
+        "10-24"
+      ]
+    },
+    {
+      "vi": "Hoán vị",
+      "en": "Permutation (of all n elements)",
+      "lessonIds": [
+        "10-24"
+      ]
+    },
+    {
+      "vi": "Chỉnh hợp chập k của n",
+      "en": "k-Permutation of n (nPk / P(n, k))",
+      "lessonIds": [
+        "10-24"
+      ]
+    },
+    {
+      "vi": "Tổ hợp chập k của n",
+      "en": "k-Combination of n (nCk / C(n, k))",
+      "lessonIds": [
+        "10-24"
+      ]
+    },
+    {
+      "vi": "Có phân biệt thứ tự / Không kể thứ tự",
+      "en": "Order matters / Order does not matter",
+      "lessonIds": [
+        "10-24"
+      ]
+    },
+    {
+      "vi": "Nhị thức Newton",
+      "en": "Binomial theorem / Newton's binomial",
+      "lessonIds": [
+        "10-25"
+      ]
+    },
+    {
+      "vi": "Khai triển nhị thức",
+      "en": "Binomial expansion",
+      "lessonIds": [
+        "10-25"
+      ]
+    },
+    {
+      "vi": "Hệ số nhị thức",
+      "en": "Binomial coefficient",
+      "lessonIds": [
+        "10-25"
+      ]
+    },
+    {
+      "vi": "Tam giác Pascal",
+      "en": "Pascal's triangle",
+      "lessonIds": [
+        "10-25"
+      ]
+    },
+    {
+      "vi": "Số hạng chứa x^k",
+      "en": "Term containing x^k",
+      "lessonIds": [
+        "10-25"
+      ]
+    },
+    {
+      "vi": "Phép thử ngẫu nhiên",
+      "en": "Random experiment / Trial",
+      "lessonIds": [
+        "10-26"
+      ]
+    },
+    {
+      "vi": "Không gian mẫu (Omega)",
+      "en": "Sample space (S or Omega)",
+      "lessonIds": [
+        "10-26"
+      ]
+    },
+    {
+      "vi": "Biến cố",
+      "en": "Event",
+      "lessonIds": [
+        "10-26"
+      ]
+    },
+    {
+      "vi": "Biến cố đối",
+      "en": "Complementary event / Complement",
+      "lessonIds": [
+        "10-26"
+      ]
+    },
+    {
+      "vi": "Kết quả đồng khả năng",
+      "en": "Equally likely outcomes",
+      "lessonIds": [
+        "10-26"
+      ]
+    },
+    {
+      "vi": "Chọn ngẫu nhiên đồng thời",
+      "en": "Random simultaneous selection (without replacement)",
+      "lessonIds": [
+        "10-27"
+      ]
+    },
+    {
+      "vi": "Số phần tử không gian mẫu n(Omega)",
+      "en": "Size / Cardinality of sample space n(S)",
+      "lessonIds": [
+        "10-27"
+      ]
+    },
+    {
+      "vi": "Số kết quả thuận lợi n(A)",
+      "en": "Number of favorable outcomes n(A)",
+      "lessonIds": [
+        "10-27"
+      ]
+    },
+    {
+      "vi": "Ít nhất một (dùng biến cố đối)",
+      "en": "At least one (using the complement)",
+      "lessonIds": [
+        "10-27"
+      ]
+    },
+    {
+      "vi": "Sơ đồ hình cây trong xác suất",
+      "en": "Probability tree diagram",
+      "lessonIds": [
+        "10-27"
+      ]
+    },
+    {
+      "vi": "Góc lượng giác",
+      "en": "Directed angle / Angle in standard position",
+      "lessonIds": [
+        "11-01"
+      ]
+    },
+    {
+      "vi": "Đơn vị rađian",
+      "en": "Radian measure",
+      "lessonIds": [
+        "11-01"
+      ]
+    },
+    {
+      "vi": "Đường tròn lượng giác",
+      "en": "Unit circle",
+      "lessonIds": [
+        "11-01"
+      ]
+    },
+    {
+      "vi": "Góc có cùng tia cuối",
+      "en": "Coterminal angles",
+      "lessonIds": [
+        "11-01"
+      ]
+    },
+    {
+      "vi": "Công thức cộng",
+      "en": "Sum and difference identities (Compound angle formulas)",
+      "lessonIds": [
+        "11-02"
+      ]
+    },
+    {
+      "vi": "Công thức nhân đôi",
+      "en": "Double-angle formulas",
+      "lessonIds": [
+        "11-02"
+      ]
+    },
+    {
+      "vi": "Công thức hạ bậc",
+      "en": "Power-reducing formulas",
+      "lessonIds": [
+        "11-02"
+      ]
+    },
+    {
+      "vi": "Công thức biến đổi tích thành tổng / tổng thành tích",
+      "en": "Product-to-sum and Sum-to-product formulas",
+      "lessonIds": [
+        "11-02"
+      ]
+    },
+    {
+      "vi": "Hàm số tuần hoàn và chu kì",
+      "en": "Periodic function and Period",
+      "lessonIds": [
+        "11-03"
+      ]
+    },
+    {
+      "vi": "Hàm số chẵn, hàm số lẻ",
+      "en": "Even and odd functions",
+      "lessonIds": [
+        "11-03"
+      ]
+    },
+    {
+      "vi": "Biên độ dao động",
+      "en": "Amplitude",
+      "lessonIds": [
+        "11-03"
+      ]
+    },
+    {
+      "vi": "Đường tiệm cận đứng (của đồ thị tan, cot)",
+      "en": "Vertical asymptote",
+      "lessonIds": [
+        "11-03"
+      ]
+    },
+    {
+      "vi": "Phương trình lượng giác cơ bản",
+      "en": "Basic trigonometric equation",
+      "lessonIds": [
+        "11-04"
+      ]
+    },
+    {
+      "vi": "Họ nghiệm tổng quát",
+      "en": "General solution",
+      "lessonIds": [
+        "11-04"
+      ]
+    },
+    {
+      "vi": "Phương trình tương đương",
+      "en": "Equivalent equations",
+      "lessonIds": [
+        "11-04"
+      ]
+    },
+    {
+      "vi": "Nghiệm thuộc khoảng / đoạn cho trước",
+      "en": "Solutions within a given interval",
+      "lessonIds": [
+        "11-04"
+      ]
+    },
+    {
+      "vi": "Số hạng tổng quát",
+      "en": "General term / Explicit formula",
+      "lessonIds": [
+        "11-05"
+      ]
+    },
+    {
+      "vi": "Hệ thức truy hồi",
+      "en": "Recurrence relation / Recursive formula",
+      "lessonIds": [
+        "11-05"
+      ]
+    },
+    {
+      "vi": "Dãy số tăng, dãy số giảm (đơn điệu)",
+      "en": "Increasing, decreasing (monotonic) sequence",
+      "lessonIds": [
+        "11-05"
+      ]
+    },
+    {
+      "vi": "Dãy số bị chặn (trên, dưới)",
+      "en": "Bounded sequence (bounded above, bounded below)",
+      "lessonIds": [
+        "11-05"
+      ]
+    },
+    {
+      "vi": "Cấp số cộng",
+      "en": "Arithmetic sequence / Arithmetic progression (AP)",
+      "lessonIds": [
+        "11-06"
+      ]
+    },
+    {
+      "vi": "Công sai (d)",
+      "en": "Common difference (d)",
+      "lessonIds": [
+        "11-06"
+      ]
+    },
+    {
+      "vi": "Số hạng tổng quát u_n",
+      "en": "n-th term (a_n or T_n)",
+      "lessonIds": [
+        "11-06"
+      ]
+    },
+    {
+      "vi": "Tổng n số hạng đầu S_n",
+      "en": "Partial sum of an arithmetic series (S_n)",
+      "lessonIds": [
+        "11-06"
+      ]
+    },
+    {
+      "vi": "Cấp số nhân",
+      "en": "Geometric sequence / Geometric progression (GP)",
+      "lessonIds": [
+        "11-07"
+      ]
+    },
+    {
+      "vi": "Công bội (q)",
+      "en": "Common ratio (r)",
+      "lessonIds": [
+        "11-07"
+      ]
+    },
+    {
+      "vi": "Trung bình nhân",
+      "en": "Geometric mean",
+      "lessonIds": [
+        "11-07"
+      ]
+    },
+    {
+      "vi": "Tổng n số hạng đầu của cấp số nhân",
+      "en": "Finite geometric series sum",
+      "lessonIds": [
+        "11-07"
+      ]
+    },
+    {
+      "vi": "Mẫu số liệu ghép nhóm",
+      "en": "Grouped data",
+      "lessonIds": [
+        "11-08"
+      ]
+    },
+    {
+      "vi": "Bảng tần số ghép nhóm",
+      "en": "Grouped frequency distribution table",
+      "lessonIds": [
+        "11-08"
+      ]
+    },
+    {
+      "vi": "Độ dài nhóm (b - a)",
+      "en": "Class width / Class size",
+      "lessonIds": [
+        "11-08"
+      ]
+    },
+    {
+      "vi": "Giá trị đại diện của nhóm c_i = (a_i + b_i)/2",
+      "en": "Class midpoint / Class mark",
+      "lessonIds": [
+        "11-08"
+      ]
+    },
+    {
+      "vi": "Số trung bình của mẫu số liệu ghép nhóm (x̄)",
+      "en": "Estimated mean of grouped data",
+      "lessonIds": [
+        "11-09"
+      ]
+    },
+    {
+      "vi": "Trung vị (M_e) và nhóm chứa trung vị",
+      "en": "Median and Median class",
+      "lessonIds": [
+        "11-09"
+      ]
+    },
+    {
+      "vi": "Tứ phân vị (Q_1, Q_2, Q_3)",
+      "en": "Quartiles (Lower quartile Q1, Median Q2, Upper quartile Q3)",
+      "lessonIds": [
+        "11-09"
+      ]
+    },
+    {
+      "vi": "Mốt (M_o) và nhóm chứa mốt",
+      "en": "Mode and Modal class",
+      "lessonIds": [
+        "11-09"
+      ]
+    },
+    {
+      "vi": "Các điểm đồng phẳng / không đồng phẳng",
+      "en": "Coplanar / Non-coplanar points",
+      "lessonIds": [
+        "11-10"
+      ]
+    },
+    {
+      "vi": "Giao tuyến của hai mặt phẳng",
+      "en": "Line of intersection of two planes",
+      "lessonIds": [
+        "11-10"
+      ]
+    },
+    {
+      "vi": "Hình chóp và hình tứ diện",
+      "en": "Pyramid and Tetrahedron",
+      "lessonIds": [
+        "11-10"
+      ]
+    },
+    {
+      "vi": "Thiết diện (mặt cắt phẳng)",
+      "en": "Planar cross-section",
+      "lessonIds": [
+        "11-10"
+      ]
+    },
+    {
+      "vi": "Hai đường thẳng song song trong không gian",
+      "en": "Parallel lines in 3D space (coplanar and non-intersecting)",
+      "lessonIds": [
+        "11-11"
+      ]
+    },
+    {
+      "vi": "Hai đường thẳng chéo nhau",
+      "en": "Skew lines (non-coplanar lines)",
+      "lessonIds": [
+        "11-11"
+      ]
+    },
+    {
+      "vi": "Hai đường thẳng đồng phẳng",
+      "en": "Coplanar lines",
+      "lessonIds": [
+        "11-11"
+      ]
+    },
+    {
+      "vi": "Đường trung bình của tam giác (dùng chứng minh song song)",
+      "en": "Triangle midsegment",
+      "lessonIds": [
+        "11-11"
+      ]
+    },
+    {
+      "vi": "Đường thẳng song song với mặt phẳng",
+      "en": "Line parallel to a plane",
+      "lessonIds": [
+        "11-12"
+      ]
+    },
+    {
+      "vi": "Đường thẳng nằm trong mặt phẳng",
+      "en": "Line contained in a plane",
+      "lessonIds": [
+        "11-12"
+      ]
+    },
+    {
+      "vi": "Đường thẳng cắt mặt phẳng",
+      "en": "Line intersecting a plane",
+      "lessonIds": [
+        "11-12"
+      ]
+    },
+    {
+      "vi": "Vị trí tương đối giữa đường thẳng và mặt phẳng",
+      "en": "Relative positions of a line and a plane",
+      "lessonIds": [
+        "11-12"
+      ]
+    },
+    {
+      "vi": "Hai mặt phẳng song song",
+      "en": "Parallel planes",
+      "lessonIds": [
+        "11-13"
+      ]
+    },
+    {
+      "vi": "Định lí Thalès trong không gian",
+      "en": "Thales' intercept theorem in 3D space",
+      "lessonIds": [
+        "11-13"
+      ]
+    },
+    {
+      "vi": "Hình lăng trụ và hình hộp",
+      "en": "Prism and Parallelepiped",
+      "lessonIds": [
+        "11-13"
+      ]
+    },
+    {
+      "vi": "Hình chóp cụt",
+      "en": "Frustum of a pyramid",
+      "lessonIds": [
+        "11-13"
+      ]
+    },
+    {
+      "vi": "Phép chiếu song song",
+      "en": "Parallel projection",
+      "lessonIds": [
+        "11-14"
+      ]
+    },
+    {
+      "vi": "Mặt phẳng chiếu và phương chiếu",
+      "en": "Projection plane and Direction of projection",
+      "lessonIds": [
+        "11-14"
+      ]
+    },
+    {
+      "vi": "Hình biểu diễn của một hình không gian",
+      "en": "2D planar representation of a 3D figure",
+      "lessonIds": [
+        "11-14"
+      ]
+    },
+    {
+      "vi": "Phép chiếu phối cảnh (đối lập với chiếu song song)",
+      "en": "Perspective projection",
+      "lessonIds": [
+        "11-14"
+      ]
+    },
+    {
+      "vi": "Giới hạn hữu hạn của dãy số",
+      "en": "Finite limit of a sequence (Convergent sequence)",
+      "lessonIds": [
+        "11-15"
+      ]
+    },
+    {
+      "vi": "Cấp số nhân lùi vô hạn",
+      "en": "Convergent infinite geometric series (|r| < 1)",
+      "lessonIds": [
+        "11-15"
+      ]
+    },
+    {
+      "vi": "Số thập phân vô hạn tuần hoàn",
+      "en": "Repeating (recurring) decimal",
+      "lessonIds": [
+        "11-15"
+      ]
+    },
+    {
+      "vi": "Giới hạn vô cực (lim u_n = +∞ hoặc -∞)",
+      "en": "Infinite limit / Divergence to ±∞",
+      "lessonIds": [
+        "11-15"
+      ]
+    },
+    {
+      "vi": "Giới hạn hữu hạn của hàm số tại một điểm",
+      "en": "Limit of a function at a point",
+      "lessonIds": [
+        "11-16"
+      ]
+    },
+    {
+      "vi": "Giới hạn một bên (giới hạn trái, giới hạn phải)",
+      "en": "One-sided limits (left-hand and right-hand limits)",
+      "lessonIds": [
+        "11-16"
+      ]
+    },
+    {
+      "vi": "Giới hạn hữu hạn tại vô cực (x → ±∞)",
+      "en": "Limit at infinity",
+      "lessonIds": [
+        "11-16"
+      ]
+    },
+    {
+      "vi": "Dạng vô định 0/0 và nhân lượng liên hợp",
+      "en": "Indeterminate form 0/0 and Multiplying by the conjugate",
+      "lessonIds": [
+        "11-16"
+      ]
+    },
+    {
+      "vi": "Hàm số liên tục tại một điểm",
+      "en": "Continuity at a point",
+      "lessonIds": [
+        "11-17"
+      ]
+    },
+    {
+      "vi": "Hàm số gián đoạn tại x_0",
+      "en": "Discontinuous at x_0 (Point of discontinuity)",
+      "lessonIds": [
+        "11-17"
+      ]
+    },
+    {
+      "vi": "Hàm số liên tục trên một khoảng / một đoạn",
+      "en": "Continuity on an open / closed interval",
+      "lessonIds": [
+        "11-17"
+      ]
+    },
+    {
+      "vi": "Định lí giá trị trung gian (chứng minh phương trình có nghiệm)",
+      "en": "Intermediate Value Theorem (IVT) / Bolzano's theorem",
+      "lessonIds": [
+        "11-17"
+      ]
+    },
+    {
+      "vi": "Lũy thừa với số mũ hữu tỉ",
+      "en": "Rational (fractional) exponent",
+      "lessonIds": [
+        "11-18"
+      ]
+    },
+    {
+      "vi": "Căn bậc n",
+      "en": "nth root / Radical",
+      "lessonIds": [
+        "11-18"
+      ]
+    },
+    {
+      "vi": "Cơ số và số mũ",
+      "en": "Base and exponent (index)",
+      "lessonIds": [
+        "11-18"
+      ]
+    },
+    {
+      "vi": "Quy tắc tính lũy thừa",
+      "en": "Laws of exponents (Index laws)",
+      "lessonIds": [
+        "11-18"
+      ]
+    },
+    {
+      "vi": "Lôgarit cơ số a của b",
+      "en": "Logarithm base a of b",
+      "lessonIds": [
+        "11-19"
+      ]
+    },
+    {
+      "vi": "Lôgarit thập phân (log)",
+      "en": "Common logarithm (base 10)",
+      "lessonIds": [
+        "11-19"
+      ]
+    },
+    {
+      "vi": "Lôgarit tự nhiên (ln)",
+      "en": "Natural logarithm (base e)",
+      "lessonIds": [
+        "11-19"
+      ]
+    },
+    {
+      "vi": "Công thức đổi cơ số",
+      "en": "Change of base formula",
+      "lessonIds": [
+        "11-19"
+      ]
+    },
+    {
+      "vi": "Hàm số mũ và hàm số lôgarit",
+      "en": "Exponential and logarithmic functions",
+      "lessonIds": [
+        "11-20"
+      ]
+    },
+    {
+      "vi": "Tập xác định và tập giá trị",
+      "en": "Domain and range",
+      "lessonIds": [
+        "11-20"
+      ]
+    },
+    {
+      "vi": "Đường tiệm cận ngang / đứng",
+      "en": "Horizontal / vertical asymptote",
+      "lessonIds": [
+        "11-20"
+      ]
+    },
+    {
+      "vi": "Tăng trưởng và phân rã mũ",
+      "en": "Exponential growth and decay",
+      "lessonIds": [
+        "11-20"
+      ]
+    },
+    {
+      "vi": "Phương trình mũ và lôgarit",
+      "en": "Exponential and logarithmic equations",
+      "lessonIds": [
+        "11-21"
+      ]
+    },
+    {
+      "vi": "Bất phương trình mũ và lôgarit",
+      "en": "Exponential and logarithmic inequalities",
+      "lessonIds": [
+        "11-21"
+      ]
+    },
+    {
+      "vi": "Đưa về cùng cơ số",
+      "en": "Matching bases (One-to-one property)",
+      "lessonIds": [
+        "11-21"
+      ]
+    },
+    {
+      "vi": "Nghiệm ngoại lai (vi phạm ĐKXĐ)",
+      "en": "Extraneous solution",
+      "lessonIds": [
+        "11-21"
+      ]
+    },
+    {
+      "vi": "Hai đường thẳng chéo nhau",
+      "en": "Skew lines",
+      "lessonIds": [
+        "11-22"
+      ]
+    },
+    {
+      "vi": "Góc giữa hai đường thẳng trong không gian",
+      "en": "Angle between two lines in 3D space",
+      "lessonIds": [
+        "11-22"
+      ]
+    },
+    {
+      "vi": "Hai đường thẳng vuông góc",
+      "en": "Perpendicular (orthogonal) lines",
+      "lessonIds": [
+        "11-22"
+      ]
+    },
+    {
+      "vi": "Tịnh tiến song song về điểm chung",
+      "en": "Parallel translation to a common point",
+      "lessonIds": [
+        "11-22"
+      ]
+    },
+    {
+      "vi": "Đường thẳng vuông góc với mặt phẳng",
+      "en": "Line perpendicular (normal) to a plane",
+      "lessonIds": [
+        "11-23"
+      ]
+    },
+    {
+      "vi": "Hai đường thẳng cắt nhau trong mặt phẳng",
+      "en": "Two intersecting lines in the plane",
+      "lessonIds": [
+        "11-23"
+      ]
+    },
+    {
+      "vi": "Mặt phẳng trung trực của đoạn thẳng",
+      "en": "Perpendicular bisector plane of a segment",
+      "lessonIds": [
+        "11-23"
+      ]
+    },
+    {
+      "vi": "Trục của đường tròn ngoại tiếp đáy",
+      "en": "Axis of the circumscribed circle",
+      "lessonIds": [
+        "11-23"
+      ]
+    },
+    {
+      "vi": "Phép chiếu vuông góc",
+      "en": "Orthogonal projection",
+      "lessonIds": [
+        "11-24"
+      ]
+    },
+    {
+      "vi": "Hình chiếu vuông góc của đường thẳng",
+      "en": "Orthogonal projection (shadow) of a line",
+      "lessonIds": [
+        "11-24"
+      ]
+    },
+    {
+      "vi": "Định lý ba đường vuông góc",
+      "en": "Theorem of three perpendiculars",
+      "lessonIds": [
+        "11-24"
+      ]
+    },
+    {
+      "vi": "Góc nhị diện và góc phẳng nhị diện",
+      "en": "Dihedral angle and its plane angle",
+      "lessonIds": [
+        "11-25"
+      ]
+    },
+    {
+      "vi": "Hai mặt phẳng vuông góc",
+      "en": "Perpendicular planes",
+      "lessonIds": [
+        "11-25"
+      ]
+    },
+    {
+      "vi": "Hình lăng trụ đứng, lăng trụ đều",
+      "en": "Right prism, regular prism",
+      "lessonIds": [
+        "11-25"
+      ]
+    },
+    {
+      "vi": "Hình chóp đều và hình chóp cụt đều",
+      "en": "Regular pyramid and regular pyramidal frustum",
+      "lessonIds": [
+        "11-25"
+      ]
+    },
+    {
+      "vi": "Khoảng cách từ một điểm đến một mặt phẳng",
+      "en": "Perpendicular distance from a point to a plane",
+      "lessonIds": [
+        "11-26"
+      ]
+    },
+    {
+      "vi": "Đường vuông góc chung và đoạn vuông góc chung",
+      "en": "Common perpendicular line and segment",
+      "lessonIds": [
+        "11-26"
+      ]
+    },
+    {
+      "vi": "Khoảng cách giữa hai đường thẳng chéo nhau",
+      "en": "Shortest distance between two skew lines",
+      "lessonIds": [
+        "11-26"
+      ]
+    },
+    {
+      "vi": "Mặt phẳng song song chứa đường thẳng",
+      "en": "Parallel plane containing one skew line",
+      "lessonIds": [
+        "11-26"
+      ]
+    },
+    {
+      "vi": "Thể tích khối chóp (V = 1/3 Sh)",
+      "en": "Volume of a pyramid (V = 1/3 Bh)",
+      "lessonIds": [
+        "11-27"
+      ]
+    },
+    {
+      "vi": "Thể tích khối lăng trụ (V = Sh)",
+      "en": "Volume of a prism (V = Bh)",
+      "lessonIds": [
+        "11-27"
+      ]
+    },
+    {
+      "vi": "Khối chóp cụt đều",
+      "en": "Regular pyramidal frustum (truncated pyramid)",
+      "lessonIds": [
+        "11-27"
+      ]
+    },
+    {
+      "vi": "Diện tích đáy và chiều cao",
+      "en": "Base area and perpendicular height (altitude)",
+      "lessonIds": [
+        "11-27"
+      ]
+    },
+    {
+      "vi": "Biến cố hợp (A U B)",
+      "en": "Union of events (A or B)",
+      "lessonIds": [
+        "11-28"
+      ]
+    },
+    {
+      "vi": "Biến cố giao (AB hoặc A ∩ B)",
+      "en": "Intersection of events (A and B)",
+      "lessonIds": [
+        "11-28"
+      ]
+    },
+    {
+      "vi": "Hai biến cố xung khắc",
+      "en": "Mutually exclusive (disjoint) events",
+      "lessonIds": [
+        "11-28"
+      ]
+    },
+    {
+      "vi": "Hai biến cố độc lập",
+      "en": "Independent events",
+      "lessonIds": [
+        "11-28"
+      ]
+    },
+    {
+      "vi": "Công thức cộng xác suất",
+      "en": "Addition rule of probability",
+      "lessonIds": [
+        "11-29"
+      ]
+    },
+    {
+      "vi": "Công thức cộng cho hai biến cố xung khắc",
+      "en": "Addition rule for mutually exclusive events",
+      "lessonIds": [
+        "11-29"
+      ]
+    },
+    {
+      "vi": "Công thức cộng tổng quát",
+      "en": "General addition rule: P(A U B) = P(A) + P(B) - P(AB)",
+      "lessonIds": [
+        "11-29"
+      ]
+    },
+    {
+      "vi": "Bảng tần số ghép cặp (bảng 2x2)",
+      "en": "Two-way contingency table",
+      "lessonIds": [
+        "11-29"
+      ]
+    },
+    {
+      "vi": "Công thức nhân xác suất cho biến cố độc lập",
+      "en": "Multiplication rule for independent events",
+      "lessonIds": [
+        "11-30"
+      ]
+    },
+    {
+      "vi": "Sơ đồ hình cây",
+      "en": "Probability tree diagram",
+      "lessonIds": [
+        "11-30"
+      ]
+    },
+    {
+      "vi": "Biến cố 'ít nhất một lần thành công'",
+      "en": "'At least one' event (1 - P(none))",
+      "lessonIds": [
+        "11-30"
+      ]
+    },
+    {
+      "vi": "Kiểm tra tính độc lập bằng đẳng thức xác suất",
+      "en": "Testing independence via P(AB) = P(A)P(B)",
+      "lessonIds": [
+        "11-30"
+      ]
+    },
+    {
+      "vi": "Đạo hàm tại một điểm",
+      "en": "Derivative at a point",
+      "lessonIds": [
+        "11-31"
+      ]
+    },
+    {
+      "vi": "Tốc độ thay đổi tức thời (vận tốc tức thời)",
+      "en": "Instantaneous rate of change (instantaneous velocity)",
+      "lessonIds": [
+        "11-31"
+      ]
+    },
+    {
+      "vi": "Hệ số góc của tiếp tuyến",
+      "en": "Slope of the tangent line",
+      "lessonIds": [
+        "11-31"
+      ]
+    },
+    {
+      "vi": "Số gia của đối số và số gia của hàm số",
+      "en": "Increment of argument (Δx / h) and function (Δy)",
+      "lessonIds": [
+        "11-31"
+      ]
+    },
+    {
+      "vi": "Quy tắc đạo hàm tích và thương",
+      "en": "Product rule and Quotient rule",
+      "lessonIds": [
+        "11-32"
+      ]
+    },
+    {
+      "vi": "Đạo hàm của hàm số hợp (quy tắc dây chuyền)",
+      "en": "Chain rule for composite functions",
+      "lessonIds": [
+        "11-32"
+      ]
+    },
+    {
+      "vi": "Đạo hàm hàm số lượng giác",
+      "en": "Derivatives of trigonometric functions",
+      "lessonIds": [
+        "11-32"
+      ]
+    },
+    {
+      "vi": "Đạo hàm hàm số mũ và lôgarit",
+      "en": "Derivatives of exponential and logarithmic functions",
+      "lessonIds": [
+        "11-32"
+      ]
+    },
+    {
+      "vi": "Đạo hàm cấp hai f''(x)",
+      "en": "Second derivative f''(x) or d²y/dx²",
+      "lessonIds": [
+        "11-33"
+      ]
+    },
+    {
+      "vi": "Phương trình chuyển động s(t)",
+      "en": "Position (displacement) function s(t)",
+      "lessonIds": [
+        "11-33"
+      ]
+    },
+    {
+      "vi": "Vận tốc tức thời v(t) = s'(t)",
+      "en": "Instantaneous velocity v(t) = s'(t)",
+      "lessonIds": [
+        "11-33"
+      ]
+    },
+    {
+      "vi": "Gia tốc tức thời a(t) = v'(t) = s''(t)",
+      "en": "Instantaneous acceleration a(t) = v'(t) = s''(t)",
+      "lessonIds": [
+        "11-33"
+      ]
+    },
+    {
+      "vi": "Hàm số đồng biến / nghịch biến",
+      "en": "Increasing / Decreasing function",
+      "lessonIds": [
+        "12-01"
+      ]
+    },
+    {
+      "vi": "Điểm cực trị địa phương",
+      "en": "Local extremum point (Critical point with sign change)",
+      "lessonIds": [
+        "12-01"
+      ]
+    },
+    {
+      "vi": "Cực đại / Cực tiểu",
+      "en": "Local (Relative) maximum / minimum",
+      "lessonIds": [
+        "12-01"
+      ]
+    },
+    {
+      "vi": "Dấu hiệu đạo hàm cấp một",
+      "en": "First Derivative Test",
+      "lessonIds": [
+        "12-01"
+      ]
+    },
+    {
+      "vi": "Giá trị lớn nhất (GTLN)",
+      "en": "Absolute (Global) maximum value",
+      "lessonIds": [
+        "12-02"
+      ]
+    },
+    {
+      "vi": "Giá trị nhỏ nhất (GTNN)",
+      "en": "Absolute (Global) minimum value",
+      "lessonIds": [
+        "12-02"
+      ]
+    },
+    {
+      "vi": "Định lý giá trị cực trị (Weierstrass)",
+      "en": "Extreme Value Theorem (EVT)",
+      "lessonIds": [
+        "12-02"
+      ]
+    },
+    {
+      "vi": "Quy tắc tìm GTLN, GTNN trên đoạn đóng",
+      "en": "Closed Interval Method",
+      "lessonIds": [
+        "12-02"
+      ]
+    },
+    {
+      "vi": "Đường tiệm cận ngang",
+      "en": "Horizontal asymptote",
+      "lessonIds": [
+        "12-03"
+      ]
+    },
+    {
+      "vi": "Đường tiệm cận đứng",
+      "en": "Vertical asymptote",
+      "lessonIds": [
+        "12-03"
+      ]
+    },
+    {
+      "vi": "Đường tiệm cận xiên",
+      "en": "Slant (Oblique) asymptote",
+      "lessonIds": [
+        "12-03"
+      ]
+    },
+    {
+      "vi": "Hàm phân thức hữu tỉ",
+      "en": "Rational function",
+      "lessonIds": [
+        "12-03"
+      ]
+    },
+    {
+      "vi": "Khảo sát và vẽ đồ thị hàm số",
+      "en": "Curve sketching / Function analysis and graphing",
+      "lessonIds": [
+        "12-04"
+      ]
+    },
+    {
+      "vi": "Bảng biến thiên",
+      "en": "Variation table (Monotonicity & Extrema summary chart)",
+      "lessonIds": [
+        "12-04"
+      ]
+    },
+    {
+      "vi": "Tâm đối xứng của đồ thị",
+      "en": "Center of symmetry (Inflection point of cubic / Intersection of asymptotes)",
+      "lessonIds": [
+        "12-04"
+      ]
+    },
+    {
+      "vi": "Giao điểm với các trục tọa độ",
+      "en": "x-intercepts and y-intercept",
+      "lessonIds": [
+        "12-04"
+      ]
+    },
+    {
+      "vi": "Bài toán tối ưu hóa",
+      "en": "Optimization problem",
+      "lessonIds": [
+        "12-05"
+      ]
+    },
+    {
+      "vi": "Tốc độ thay đổi tức thời",
+      "en": "Instantaneous rate of change",
+      "lessonIds": [
+        "12-05"
+      ]
+    },
+    {
+      "vi": "Chi phí biên / Doanh thu biên / Lợi nhuận biên",
+      "en": "Marginal cost / Marginal revenue / Marginal profit",
+      "lessonIds": [
+        "12-05"
+      ]
+    },
+    {
+      "vi": "Hàm cầu (quan hệ giá - lượng bán)",
+      "en": "Demand / Price-demand function",
+      "lessonIds": [
+        "12-05"
+      ]
+    },
+    {
+      "vi": "Vectơ trong không gian",
+      "en": "Vector in 3D space (Spatial vector)",
+      "lessonIds": [
+        "12-06"
+      ]
+    },
+    {
+      "vi": "Quy tắc hình hộp",
+      "en": "Parallelepiped rule for 3D vector addition",
+      "lessonIds": [
+        "12-06"
+      ]
+    },
+    {
+      "vi": "Tích vô hướng của hai vectơ",
+      "en": "Dot product (Scalar product) of two vectors",
+      "lessonIds": [
+        "12-06"
+      ]
+    },
+    {
+      "vi": "Góc giữa hai vectơ trong không gian",
+      "en": "Angle between two vectors in 3D space",
+      "lessonIds": [
+        "12-06"
+      ]
+    },
+    {
+      "vi": "Hệ trục tọa độ trong không gian $Oxyz$",
+      "en": "3D Rectangular (Cartesian) coordinate system",
+      "lessonIds": [
+        "12-07"
+      ]
+    },
+    {
+      "vi": "Các vectơ đơn vị $\\vec{i}, \\vec{j}, \\vec{k}$",
+      "en": "Standard basis unit vectors $\\mathbf{i}, \\mathbf{j}, \\mathbf{k}$",
+      "lessonIds": [
+        "12-07"
+      ]
+    },
+    {
+      "vi": "Trục hoành $Ox$, trục tung $Oy$, trục cao $Oz$",
+      "en": "x-axis, y-axis, z-axis (applicata / elevation axis)",
+      "lessonIds": [
+        "12-07"
+      ]
+    },
+    {
+      "vi": "Các mặt phẳng tọa độ $(Oxy), (Oyz), (Ozx)$",
+      "en": "Coordinate planes ($xy$-plane, $yz$-plane, $xz$-plane)",
+      "lessonIds": [
+        "12-07"
+      ]
+    },
+    {
+      "vi": "Biểu thức tọa độ của tích vô hướng",
+      "en": "Algebraic (Component) formula for the dot product",
+      "lessonIds": [
+        "12-08"
+      ]
+    },
+    {
+      "vi": "Độ dài của vectơ / Khoảng cách hai điểm",
+      "en": "Vector magnitude (norm) / Euclidean distance in 3D",
+      "lessonIds": [
+        "12-08"
+      ]
+    },
+    {
+      "vi": "Côsin góc giữa hai vectơ",
+      "en": "Cosine of the angle between two vectors",
+      "lessonIds": [
+        "12-08"
+      ]
+    },
+    {
+      "vi": "Tọa độ trung điểm và trọng tâm",
+      "en": "Midpoint and triangle centroid coordinates in 3-space",
+      "lessonIds": [
+        "12-08"
+      ]
+    },
+    {
+      "vi": "Mẫu số liệu ghép nhóm",
+      "en": "Grouped data (Grouped frequency distribution)",
+      "lessonIds": [
+        "12-09"
+      ]
+    },
+    {
+      "vi": "Khoảng biến thiên ($R$)",
+      "en": "Range",
+      "lessonIds": [
+        "12-09"
+      ]
+    },
+    {
+      "vi": "Khoảng tứ phân vị ($\\Delta_Q$)",
+      "en": "Interquartile Range (IQR)",
+      "lessonIds": [
+        "12-09"
+      ]
+    },
+    {
+      "vi": "Tần số tích lũy",
+      "en": "Cumulative frequency",
+      "lessonIds": [
+        "12-09"
+      ]
+    },
+    {
+      "vi": "Giá trị đại diện của nhóm ($c_i$)",
+      "en": "Class midpoint (Class mark)",
+      "lessonIds": [
+        "12-10"
+      ]
+    },
+    {
+      "vi": "Số trung bình của mẫu ghép nhóm ($\\bar{x}$)",
+      "en": "Grouped sample mean",
+      "lessonIds": [
+        "12-10"
+      ]
+    },
+    {
+      "vi": "Phương sai ($s^2$)",
+      "en": "Variance",
+      "lessonIds": [
+        "12-10"
+      ]
+    },
+    {
+      "vi": "Độ lệch chuẩn ($s$)",
+      "en": "Standard deviation",
+      "lessonIds": [
+        "12-10"
+      ]
+    },
+    {
+      "vi": "Nguyên hàm của hàm số",
+      "en": "Antiderivative (Primitive function)",
+      "lessonIds": [
+        "12-11"
+      ]
+    },
+    {
+      "vi": "Họ các nguyên hàm $\\int f(x)\\,dx = F(x) + C$",
+      "en": "Indefinite integral",
+      "lessonIds": [
+        "12-11"
+      ]
+    },
+    {
+      "vi": "Hằng số nguyên hàm $C$",
+      "en": "Constant of integration $C$",
+      "lessonIds": [
+        "12-11"
+      ]
+    },
+    {
+      "vi": "Bài toán tìm nguyên hàm thỏa mãn điều kiện đầu $F(x_0)=y_0$",
+      "en": "Initial Value Problem (IVP)",
+      "lessonIds": [
+        "12-11"
+      ]
+    },
+    {
+      "vi": "Tích phân (xác định) $\\int_a^b f(x)\\,dx$",
+      "en": "Definite integral",
+      "lessonIds": [
+        "12-12"
+      ]
+    },
+    {
+      "vi": "Hình thang cong / Diện tích đại số (có dấu)",
+      "en": "Curvilinear trapezoid / Signed area",
+      "lessonIds": [
+        "12-12"
+      ]
+    },
+    {
+      "vi": "Công thức Newton - Leibniz ($F(b) - F(a)$)",
+      "en": "Fundamental Theorem of Calculus (Part 2 / Evaluation Theorem)",
+      "lessonIds": [
+        "12-12"
+      ]
+    },
+    {
+      "vi": "Cận dưới $a$, cận trên $b$",
+      "en": "Lower limit $a$, upper limit $b$ of integration",
+      "lessonIds": [
+        "12-12"
+      ]
+    },
+    {
+      "vi": "Diện tích hình phẳng giới hạn bởi hai đồ thị",
+      "en": "Area of a region between two curves",
+      "lessonIds": [
+        "12-13"
+      ]
+    },
+    {
+      "vi": "Thể tích vật thể theo diện tích mặt cắt $S(x)$",
+      "en": "Volume of a solid by slicing (known cross-sections)",
+      "lessonIds": [
+        "12-13"
+      ]
+    },
+    {
+      "vi": "Khối tròn xoay (quay quanh trục $Ox$)",
+      "en": "Solid of revolution (revolved around the $x$-axis)",
+      "lessonIds": [
+        "12-13"
+      ]
+    },
+    {
+      "vi": "Phương pháp lát cắt tròn",
+      "en": "Disk method ($V = \\pi \\int_a^b [f(x)]^2\\,dx$)",
+      "lessonIds": [
+        "12-13"
+      ]
+    },
+    {
+      "vi": "Vectơ pháp tuyến của mặt phẳng ($\\vec{n}$)",
+      "en": "Normal vector to a plane",
+      "lessonIds": [
+        "12-14"
+      ]
+    },
+    {
+      "vi": "Cặp vectơ chỉ phương và tích có hướng $[\\vec{u}, \\vec{v}]$",
+      "en": "Spanning direction vectors and Cross product $\\mathbf{u} \\times \\mathbf{v}$",
+      "lessonIds": [
+        "12-14"
+      ]
+    },
+    {
+      "vi": "Phương trình tổng quát của mặt phẳng $Ax+By+Cz+D=0$",
+      "en": "General (Scalar / Cartesian) equation of a plane",
+      "lessonIds": [
+        "12-14"
+      ]
+    },
+    {
+      "vi": "Khoảng cách từ một điểm đến một mặt phẳng",
+      "en": "Distance between a point and a plane",
+      "lessonIds": [
+        "12-14"
+      ]
+    },
+    {
+      "vi": "Vectơ chỉ phương của đường thẳng ($\\vec{u}$)",
+      "en": "Direction vector of a line",
+      "lessonIds": [
+        "12-15"
+      ]
+    },
+    {
+      "vi": "Phương trình tham số của đường thẳng",
+      "en": "Parametric equations of a line",
+      "lessonIds": [
+        "12-15"
+      ]
+    },
+    {
+      "vi": "Phương trình chính tắc $\\frac{x-x_0}{a}=\\frac{y-y_0}{b}=\\frac{z-z_0}{c}$",
+      "en": "Symmetric (Canonical / Cartesian) equations of a line",
+      "lessonIds": [
+        "12-15"
+      ]
+    },
+    {
+      "vi": "Góc giữa hai đường thẳng",
+      "en": "Acute/Right angle between two lines ($0^\\circ \\le \\varphi \\le 90^\\circ$)",
+      "lessonIds": [
+        "12-16"
+      ]
+    },
+    {
+      "vi": "Góc giữa đường thẳng và mặt phẳng",
+      "en": "Angle between a line and a plane ($\\sin\\varphi = |\\cos(\\vec{u}, \\vec{n})|$)",
+      "lessonIds": [
+        "12-16"
+      ]
+    },
+    {
+      "vi": "Góc giữa hai mặt phẳng",
+      "en": "Angle between two intersecting planes ($\\cos\\varphi = |\\cos(\\vec{n}_1, \\vec{n}_2)|$)",
+      "lessonIds": [
+        "12-16"
+      ]
+    },
+    {
+      "vi": "Góc nhị diện (lưu ý phân biệt)",
+      "en": "Dihedral angle ($0^\\circ \\le \\alpha \\le 180^\\circ$)",
+      "lessonIds": [
+        "12-16"
+      ]
+    },
+    {
+      "vi": "Phương trình mặt cầu tâm $I(a;b;c)$ bán kính $R$",
+      "en": "Standard (Center-Radius) equation of a sphere",
+      "lessonIds": [
+        "12-17"
+      ]
+    },
+    {
+      "vi": "Phương trình dạng khai triển $x^2+y^2+z^2-2ax-2by-2cz+d=0$",
+      "en": "General form of the equation of a sphere",
+      "lessonIds": [
+        "12-17"
+      ]
+    },
+    {
+      "vi": "Điểm nằm trong / nằm trên / nằm ngoài mặt cầu",
+      "en": "Interior / On / Exterior point of a sphere",
+      "lessonIds": [
+        "12-17"
+      ]
+    },
+    {
+      "vi": "Định vị ba mặt cầu (GPS / Radar phủ sóng)",
+      "en": "3D Trilateration (GPS / Radar coverage sphere)",
+      "lessonIds": [
+        "12-17"
+      ]
+    },
+    {
+      "vi": "Xác suất có điều kiện $P(A \\mid B)$",
+      "en": "Conditional probability of $A$ given $B$",
+      "lessonIds": [
+        "12-18"
+      ]
+    },
+    {
+      "vi": "Công thức nhân xác suất $P(AB) = P(B)P(A \\mid B)$",
+      "en": "General Multiplication Rule (Product Rule)",
+      "lessonIds": [
+        "12-18"
+      ]
+    },
+    {
+      "vi": "Bảng dữ liệu thống kê $2 \\times 2$",
+      "en": "Two-way contingency table",
+      "lessonIds": [
+        "12-18"
+      ]
+    },
+    {
+      "vi": "Công thức xác suất toàn phần",
+      "en": "Law (Theorem) of Total Probability",
+      "lessonIds": [
+        "12-19"
+      ]
+    },
+    {
+      "vi": "Công thức Bayes",
+      "en": "Bayes' Theorem (Bayes' Rule)",
+      "lessonIds": [
+        "12-19"
+      ]
+    },
+    {
+      "vi": "Dương tính giả / Âm tính giả",
+      "en": "False positive / False negative",
+      "lessonIds": [
+        "12-19"
+      ]
+    },
+    {
+      "vi": "Xác suất tiên nghiệm $P(A)$ và hậu nghiệm $P(A \\mid B)$",
+      "en": "Prior probability and Posterior probability",
+      "lessonIds": [
+        "12-19"
+      ]
+    }
+  ]
+}

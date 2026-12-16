@@ -1,10 +1,16 @@
-const CACHE_NAME = "kntt-math-handbook-pwa-v21";
+const CACHE_NAME = "kntt-math-handbook-pwa-v22";
 const CORE_ASSETS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./icon-192.svg",
   "./icon-512.svg",
+  "./du-lieu-json/math-global/channels.json",
+  "./du-lieu-json/math-global/keywords.json",
+  "./du-lieu-json/math-global/websites.json",
+  "./du-lieu-json/math-global/grade-10.json",
+  "./du-lieu-json/math-global/grade-11.json",
+  "./du-lieu-json/math-global/grade-12.json",
   "https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css",
   "https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js",
   "https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js",
