@@ -1,8 +1,8 @@
 # 📊 BÁO CÁO NGHIỆM THU: MATH GLOBAL – THƯ VIỆN VIDEO TOÁN QUỐC TẾ
 
 - **Thương hiệu:** **THẦY VŨ TIẾN LỰC – NHC** (*Trường THPT Nguyễn Hữu Cảnh – Tổ: Toán*)
-- **Chương trình:** GDPT 2018 – Bộ SGK **Kết nối tri thức với cuộc sống** (Toán 4, Toán 5, Toán 6, Toán 7, Toán 10, Toán 11, Toán 12)
-- **Thời điểm kiểm định dữ liệu:** `2026-12-16T12:53:48.470Z`
+- **Chương trình:** GDPT 2018 – Trọn bộ 9 khối lớp SGK **Kết nối tri thức với cuộc sống** (Toán 4 → Toán 12)
+- **Thời điểm kiểm định dữ liệu:** `2026-12-16T14:45:03.400Z`
 
 ---
 
@@ -10,19 +10,19 @@
 
 | Chỉ số nghiệm thu | Kết quả thực tế | Ghi chú kiểm định |
 | :--- | :---: | :--- |
-| **Tổng số khối lớp** | **07 khối** | Toán 4, 5 (Tiểu học) • Toán 6, 7 (THCS) • Toán 10, 11, 12 (THPT) |
-| **Tổng số chương / chủ đề SGK** | **68 chủ đề & chương** | K4: 13 • K5: 12 • K6: 9 • K7: 10 • K10: 9 • K11: 9 • K12: 6 |
-| **Tổng số bài học SGK** | **307 bài** | K4: 73 • K5: 75 • K6: 43 • K7: 37 • K10: 27 • K11: 33 • K12: 19 |
-| **Tổng số lượt video đã xác minh HTTP** | **1268 video** | K4: 282 • K5: 290 • K6: 165 • K7: 143 • K10: 145 • K11: 147 • K12: 96 |
-| **Số Video ID duy nhất (Unique IDs)** | **926 ID** | Xác minh 100% qua `https://www.youtube.com/oembed` |
-| **Video cho phép nhúng IFrame / Mở ngoài** | **1255 / 13** | Tự động chuyển sang mở trực tiếp YouTube nếu chủ kênh tắt nhúng |
-| **Tổng số kênh YouTube ưu tiên & học thuật** | **16 kênh ưu tiên** (251 kênh xuất hiện) | 5 nhóm sư phạm quốc tế |
-| **Tổng số thuật ngữ Toán Anh – Việt** | **1131 thuật ngữ** | Từ điển song ngữ chuẩn quốc tế ánh xạ tới từng `lessonId` |
+| **Tổng số khối lớp** | **09 khối liên thông** | Tiểu học (4, 5) • THCS (6, 7, 8, 9) • THPT (10, 11, 12) |
+| **Tổng số chương / chủ đề SGK** | **88 chủ đề & chương** | K4: 13 • K5: 12 • K6: 9 • K7: 10 • K8: 10 • K9: 10 • K10: 9 • K11: 9 • K12: 6 |
+| **Tổng số bài học SGK** | **378 bài** | K4: 73 • K5: 75 • K6: 43 • K7: 37 • K8: 39 • K9: 32 • K10: 27 • K11: 33 • K12: 19 |
+| **Tổng số lượt video đã xác minh HTTP** | **1541 video** | K4: 282 • K5: 290 • K6: 165 • K7: 143 • K8: 149 • K9: 124 • K10: 145 • K11: 147 • K12: 96 |
+| **Số Video ID duy nhất (Unique IDs)** | **1158 ID** | Xác minh 100% qua `https://www.youtube.com/oembed` |
+| **Video cho phép nhúng IFrame / Mở ngoài** | **1526 / 15** | Tự động chuyển sang mở trực tiếp YouTube nếu chủ kênh tắt nhúng |
+| **Tổng số kênh YouTube ưu tiên & học thuật** | **16 kênh ưu tiên** (321 kênh xuất hiện) | 5 nhóm sư phạm quốc tế |
+| **Tổng số thuật ngữ Toán Anh – Việt** | **1363 thuật ngữ** | Từ điển song ngữ chuẩn quốc tế ánh xạ tới từng `lessonId` |
 | **Tổng số Website Toán Quốc tế tích hợp** | **10 nền tảng** | Kèm liên kết chuyên đề sâu theo từng bài học |
-| **Số bài đạt chuẩn ≥ 3 video kiểm định** | **307 / 307 bài** | Đạt tỉ lệ **100.0%** |
+| **Số bài đạt chuẩn ≥ 3 video kiểm định** | **378 / 378 bài** | Đạt tỉ lệ **100.0%** |
 | **Số bài có 1–2 video kiểm định** | **0 bài** | Đều đi kèm liên kết tìm kiếm dự phòng theo kênh ưu tiên |
 | **Số bài chưa có video kiểm định (0 video)** | **0 bài** | Không bịa đặt ID; dùng liên kết tìm kiếm có gắn nhãn rõ ràng |
-| **Tổng số liên kết tìm kiếm dự phòng** | **680 liên kết** | Hiển thị nhãn tách biệt **"Tìm video theo chủ đề"** |
+| **Tổng số liên kết tìm kiếm dự phòng** | **822 liên kết** | Hiển thị nhãn tách biệt **"Tìm video theo chủ đề"** |
 
 ---
 
@@ -34,6 +34,8 @@
 | **Toán 5 – Toán Tư Duy (Tập 1 & Tập 2)** | 12 | 75 | **290** | 3.9 | 75/75 |
 | **Toán 6 – Toán Tư Duy THCS (Tập 1 & Tập 2)** | 09 | 43 | **165** | 3.8 | 43/43 |
 | **Toán 7 – Toán Tư Duy THCS (Tập 1 & Tập 2)** | 10 | 37 | **143** | 3.9 | 37/37 |
+| **Toán 8 – Toán Tư Duy THCS (Tập 1 & Tập 2)** | 10 | 39 | **149** | 3.8 | 39/39 |
+| **Toán 9 – Toán Tư Duy & Thi Vào 10 (Tập 1 & Tập 2)** | 10 | 32 | **124** | 3.9 | 32/32 |
 | **Toán 10 (Tập 1 & Tập 2)** | 09 | 27 | **145** | 5.4 | 27/27 |
 | **Toán 11 (Tập 1 & Tập 2)** | 09 | 33 | **147** | 4.5 | 33/33 |
 | **Toán 12 (Tập 1 & Tập 2)** | 06 | 19 | **96** | 5.1 | 19/19 |
@@ -44,7 +46,7 @@
 
 - **Danh sách bài chưa có video nào (0 video):** Không có (0 bài — 100% bài học đều có video đã kiểm định).
 - **Danh sách bài mới có 1–2 video (< 3 video):** Không có (0 bài — toàn bộ 79/79 bài học đều đạt từ 3 đến 8 video đã kiểm định HTTP!).
-- **Cơ chế Liên kết tìm kiếm dự phòng (`fallbackSearches`):** Tất cả 307 bài học đều được trang bị 2–3 liên kết tìm kiếm chuyên sâu định hướng trực tiếp vào các kênh ưu tiên (`@TheOrganicChemistryTutor`, `@khanacademy`, `@misterwootube`, `@3blue1brown`, `@BrianMcLogan`, `@ProfessorLeonard`, v.v.) kèm nhãn hiển thị tách biệt **"🔎 Tìm video theo chủ đề"** để giáo viên mở rộng kho học liệu bất kỳ lúc nào mà không bao giờ nhầm với video đã kiểm định.
+- **Cơ chế Liên kết tìm kiếm dự phòng (`fallbackSearches`):** Tất cả 378 bài học đều được trang bị 2–3 liên kết tìm kiếm chuyên sâu định hướng trực tiếp vào các kênh ưu tiên (`@TheOrganicChemistryTutor`, `@khanacademy`, `@misterwootube`, `@3blue1brown`, `@BrianMcLogan`, `@ProfessorLeonard`, v.v.) kèm nhãn hiển thị tách biệt **"🔎 Tìm video theo chủ đề"** để giáo viên mở rộng kho học liệu bất kỳ lúc nào mà không bao giờ nhầm với video đã kiểm định.
 
 ---
 
@@ -55,7 +57,7 @@
    - `.backups/sw.js.pre-math-global.bak`
 2. **Module dữ liệu độc lập `du-lieu-json/math-global/`:**
    - `du-lieu-json/math-global/channels.json` (Danh mục 12 kênh YouTube ưu tiên chia theo 5 nhóm sư phạm)
-   - `du-lieu-json/math-global/keywords.json` (1131 thuật ngữ Toán học song ngữ Anh – Việt chuẩn quốc tế)
+   - `du-lieu-json/math-global/keywords.json` (1363 thuật ngữ Toán học song ngữ Anh – Việt chuẩn quốc tế)
    - `du-lieu-json/math-global/websites.json` (10 nền tảng Toán quốc tế kèm liên kết chuyên đề sâu)
    - `du-lieu-json/math-global/grade-10.json` (Bản đồ kiến thức & video kiểm định cho 27 bài Toán 10 KNTT)
    - `du-lieu-json/math-global/grade-11.json` (Bản đồ kiến thức & video kiểm định cho 33 bài Toán 11 KNTT)

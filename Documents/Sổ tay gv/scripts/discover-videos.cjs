@@ -141,7 +141,9 @@ async function buildFromSlices() {
   const cur45 = fs.existsSync(g45Fp) ? JSON.parse(fs.readFileSync(g45Fp, "utf8")) : [];
   const g67Fp = path.join(SCRATCH, "curriculum_g6_g7_flat.json");
   const cur67 = fs.existsSync(g67Fp) ? JSON.parse(fs.readFileSync(g67Fp, "utf8")) : [];
-  const curriculum = [...cur45, ...cur67, ...cur1012];
+  const g89Fp = path.join(SCRATCH, "curriculum_g8_g9_flat.json");
+  const cur89 = fs.existsSync(g89Fp) ? JSON.parse(fs.readFileSync(g89Fp, "utf8")) : [];
+  const curriculum = [...cur45, ...cur67, ...cur89, ...cur1012];
   const channelsDoc = JSON.parse(fs.readFileSync(path.join(MG_DIR, "channels.json"), "utf8"));
   const channelsList = channelsDoc.channels || [];
 
@@ -157,6 +159,11 @@ async function buildFromSlices() {
     "mg_raw_g6_slice_2.json",
     "mg_raw_g7_slice_1.json",
     "mg_raw_g7_slice_2.json",
+    "mg_raw_g8_slice_1a.json",
+    "mg_raw_g8_slice_1b.json",
+    "mg_raw_g8_slice_2.json",
+    "mg_raw_g9_slice_1.json",
+    "mg_raw_g9_slice_2.json",
     "mg_raw_slice_1.json",
     "mg_raw_slice_2.json",
     "mg_raw_slice_3.json",
@@ -253,8 +260,8 @@ async function buildFromSlices() {
     "utf8"
   );
 
-  // 3. Assemble grade-{4,5,6,7,10,11,12}.json, keywords.json & g4_g7_thinking_suites.json
-  const byGrade = { 4: [], 5: [], 6: [], 7: [], 10: [], 11: [], 12: [] };
+  // 3. Assemble grade-{4..12}.json, keywords.json & g4_g9_thinking_suites.json
+  const byGrade = { 4: [], 5: [], 6: [], 7: [], 8: [], 9: [], 10: [], 11: [], 12: [] };
   const thinkingSuitesG4G5 = { scripts: {}, cards: {}, exitTickets: {} };
   const keywordDict = [...MANDATORY_SEED_KEYWORDS.map((x) => ({ ...x }))];
   const kwSeen = new Set(keywordDict.map((k) => `${k.vi.toLowerCase()}|${k.en.toLowerCase()}`));
@@ -398,7 +405,7 @@ async function buildFromSlices() {
       fallbackSearches
     });
 
-    if ([4, 5, 6, 7].includes(meta.grade) && raw.thinkingSuite) {
+    if ([4, 5, 6, 7, 8, 9].includes(meta.grade) && raw.thinkingSuite) {
       const ts = raw.thinkingSuite;
       if (ts.hook) thinkingSuitesG4G5.scripts[meta.lessonId] = Array.isArray(ts.hook) ? ts.hook : [ts.hook];
       if (ts.card) thinkingSuitesG4G5.cards[meta.lessonId] = ts.card;
@@ -406,8 +413,8 @@ async function buildFromSlices() {
     }
   }
 
-  // Same-chapter verified sibling backfill ONLY if any G4..G7 lesson had broken redirect/404 leaving < 3 videos
-  for (const g of [4, 5, 6, 7]) {
+  // Same-chapter verified sibling backfill ONLY if any G4..G9 lesson had broken redirect/404 leaving < 3 videos
+  for (const g of [4, 5, 6, 7, 8, 9]) {
     const chapterPool = new Map();
     const gradePool = [];
     for (const l of byGrade[g]) {
@@ -440,7 +447,7 @@ async function buildFromSlices() {
   }
   // Recompute under3 accurately after same-chapter verified backfill
   under3.length = 0;
-  for (const g of [4, 5, 6, 7, 10, 11, 12]) {
+  for (const g of [4, 5, 6, 7, 8, 9, 10, 11, 12]) {
     for (const l of byGrade[g]) {
       if (l.videos.length < 3) {
         under3.push({ lessonId: l.lessonId, title: l.lessonTitleVi, count: l.videos.length });
@@ -449,7 +456,7 @@ async function buildFromSlices() {
   }
 
   fs.mkdirSync(MG_DIR, { recursive: true });
-  for (const g of [4, 5, 6, 7, 10, 11, 12]) {
+  for (const g of [4, 5, 6, 7, 8, 9, 10, 11, 12]) {
     if (!byGrade[g] || byGrade[g].length === 0) continue;
     fs.writeFileSync(
       path.join(MG_DIR, `grade-${g}.json`),
@@ -468,7 +475,7 @@ async function buildFromSlices() {
 
   if (Object.keys(thinkingSuitesG4G5.cards).length > 0) {
     fs.writeFileSync(
-      path.join(SCRATCH, "g4_g7_thinking_suites.json"),
+      path.join(SCRATCH, "g4_g9_thinking_suites.json"),
       JSON.stringify(thinkingSuitesG4G5, null, 2),
       "utf8"
     );
