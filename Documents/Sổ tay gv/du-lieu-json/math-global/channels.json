@@ -148,6 +148,46 @@
       "group": "stem",
       "country": "UK",
       "specialty": "Toán học thực nghiệm, sai số đo đạc, thống kê dữ liệu đời thực và mô hình STEM."
+    },
+    {
+      "id": "math-antics",
+      "name": "Math Antics",
+      "handle": "@mathantics",
+      "url": "https://www.youtube.com/@mathantics",
+      "searchUrlTemplate": "https://www.youtube.com/@mathantics/search?query={QUERY}",
+      "group": "visualization",
+      "country": "USA",
+      "specialty": "Kênh hoạt họa Toán tư duy Tiểu học & THCS số 1 thế giới: giải thích bản chất Phân số, Số thập phân, Tỉ số %, Góc, Diện tích và Thể tích cực kỳ trực quan, hài hước, dễ hiểu."
+    },
+    {
+      "id": "math-with-mr-j",
+      "name": "Math with Mr. J",
+      "handle": "@MathWithMrJ",
+      "url": "https://www.youtube.com/@MathWithMrJ",
+      "searchUrlTemplate": "https://www.youtube.com/@MathWithMrJ/search?query={QUERY}",
+      "group": "pedagogy",
+      "country": "USA",
+      "specialty": "Bài giảng bảng phấn 4–6 phút cực ngắn gọn, rõ từng bước cho mọi bài Toán lớp 4 & lớp 5."
+    },
+    {
+      "id": "numberock",
+      "name": "Numberock",
+      "handle": "@Numberock",
+      "url": "https://www.youtube.com/@Numberock",
+      "searchUrlTemplate": "https://www.youtube.com/@Numberock/search?query={QUERY}",
+      "group": "visualization",
+      "country": "USA",
+      "specialty": "Hoạt hình 3D & bài hát ghi nhớ Toán tư duy Lớp 4–5 (Góc nhọn/tù/bẹt, Vuông góc/Song song, Đơn vị đo, Phân số, Số thập phân, Thể tích)."
+    },
+    {
+      "id": "mashup-math",
+      "name": "Mashup Math",
+      "handle": "@MashupMath",
+      "url": "https://www.youtube.com/@MashupMath",
+      "searchUrlTemplate": "https://www.youtube.com/@MashupMath/search?query={QUERY}",
+      "group": "creative",
+      "country": "USA",
+      "specialty": "Câu đố hình ảnh Toán tư duy, sơ đồ đoạn thẳng Singapore Bar Model và phát triển tư duy giải toán có lời văn."
     }
   ]
 }

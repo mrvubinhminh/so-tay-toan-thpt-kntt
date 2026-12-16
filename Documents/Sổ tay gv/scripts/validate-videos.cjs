@@ -92,7 +92,7 @@ async function verifyVideoViaOembed(videoId) {
 }
 
 async function validateGradeJsonFiles(mathGlobalDir) {
-  const files = ["grade-10.json", "grade-11.json", "grade-12.json"];
+  const files = ["grade-4.json", "grade-5.json", "grade-10.json", "grade-11.json", "grade-12.json"];
   const cache = new Map();
   const summary = {
     checkedAt: new Date().toISOString(),

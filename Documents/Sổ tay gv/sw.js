@@ -1,4 +1,4 @@
-const CACHE_NAME = "kntt-math-handbook-pwa-v22";
+const CACHE_NAME = "kntt-math-handbook-pwa-v23";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -8,6 +8,8 @@ const CORE_ASSETS = [
   "./du-lieu-json/math-global/channels.json",
   "./du-lieu-json/math-global/keywords.json",
   "./du-lieu-json/math-global/websites.json",
+  "./du-lieu-json/math-global/grade-4.json",
+  "./du-lieu-json/math-global/grade-5.json",
   "./du-lieu-json/math-global/grade-10.json",
   "./du-lieu-json/math-global/grade-11.json",
   "./du-lieu-json/math-global/grade-12.json",

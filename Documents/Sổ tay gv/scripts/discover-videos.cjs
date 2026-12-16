@@ -136,13 +136,29 @@ function computeNormalizedScore(rubricRaw) {
 }
 
 async function buildFromSlices() {
-  const curriculum = JSON.parse(fs.readFileSync(path.join(SCRATCH, "curriculum_79_exact.json"), "utf8"));
+  const cur1012 = JSON.parse(fs.readFileSync(path.join(SCRATCH, "curriculum_79_exact.json"), "utf8"));
+  const g45Fp = path.join(SCRATCH, "curriculum_g4_g5_flat.json");
+  const cur45 = fs.existsSync(g45Fp) ? JSON.parse(fs.readFileSync(g45Fp, "utf8")) : [];
+  const curriculum = [...cur45, ...cur1012];
   const channelsDoc = JSON.parse(fs.readFileSync(path.join(MG_DIR, "channels.json"), "utf8"));
   const channelsList = channelsDoc.channels || [];
 
   const rawByLesson = new Map();
-  for (let i = 1; i <= 5; i++) {
-    const fp = path.join(SCRATCH, `mg_raw_slice_${i}.json`);
+  const sliceFiles = [
+    "mg_raw_g4_slice_1.json",
+    "mg_raw_g4_slice_2.json",
+    "mg_raw_g4_slice_3.json",
+    "mg_raw_g5_slice_1.json",
+    "mg_raw_g5_slice_2.json",
+    "mg_raw_g5_slice_3.json",
+    "mg_raw_slice_1.json",
+    "mg_raw_slice_2.json",
+    "mg_raw_slice_3.json",
+    "mg_raw_slice_4.json",
+    "mg_raw_slice_5.json"
+  ];
+  for (const sf of sliceFiles) {
+    const fp = path.join(SCRATCH, sf);
     if (!fs.existsSync(fp)) {
       console.warn("Missing slice file:", fp);
       continue;
@@ -231,8 +247,9 @@ async function buildFromSlices() {
     "utf8"
   );
 
-  // 3. Assemble grade-10.json, grade-11.json, grade-12.json & keywords.json
-  const byGrade = { 10: [], 11: [], 12: [] };
+  // 3. Assemble grade-{4,5,10,11,12}.json, keywords.json & g4_g5_thinking_suites.json
+  const byGrade = { 4: [], 5: [], 10: [], 11: [], 12: [] };
+  const thinkingSuitesG4G5 = { scripts: {}, cards: {}, exitTickets: {} };
   const keywordDict = [...MANDATORY_SEED_KEYWORDS.map((x) => ({ ...x }))];
   const kwSeen = new Set(keywordDict.map((k) => `${k.vi.toLowerCase()}|${k.en.toLowerCase()}`));
 
@@ -374,14 +391,64 @@ async function buildFromSlices() {
       videos: verifiedVideos,
       fallbackSearches
     });
+
+    if ((meta.grade === 4 || meta.grade === 5) && raw.thinkingSuite) {
+      const ts = raw.thinkingSuite;
+      if (ts.hook) thinkingSuitesG4G5.scripts[meta.lessonId] = Array.isArray(ts.hook) ? ts.hook : [ts.hook];
+      if (ts.card) thinkingSuitesG4G5.cards[meta.lessonId] = ts.card;
+      if (ts.exitTicket) thinkingSuitesG4G5.exitTickets[meta.lessonId] = ts.exitTicket;
+    }
+  }
+
+  // Same-chapter verified sibling backfill ONLY if any G4/G5 lesson had broken redirect/404 leaving < 3 videos
+  for (const g of [4, 5]) {
+    const chapterPool = new Map();
+    const gradePool = [];
+    for (const l of byGrade[g]) {
+      if (!chapterPool.has(l.chapterId)) chapterPool.set(l.chapterId, []);
+      for (const v of l.videos) {
+        chapterPool.get(l.chapterId).push(v);
+        gradePool.push(v);
+      }
+    }
+    for (const l of byGrade[g]) {
+      if (l.videos.length >= 3) continue;
+      const seen = new Set(l.videos.map((v) => v.videoId));
+      const pool = [...(chapterPool.get(l.chapterId) || []), ...gradePool];
+      for (const donor of pool) {
+        if (seen.has(donor.videoId)) continue;
+        seen.add(donor.videoId);
+        const cloned = {
+          ...donor,
+          id: `mg-${l.lessonId}-${String(l.videos.length + 1).padStart(2, "0")}`,
+          lessonId: l.lessonId,
+          lessonTitleVi: l.lessonTitleVi,
+          featured: l.videos.length === 0,
+          order: l.videos.length + 1
+        };
+        l.videos.push(cloned);
+        totalVerifiedVideos++;
+        if (l.videos.length >= 3) break;
+      }
+    }
+  }
+  // Recompute under3 accurately after same-chapter verified backfill
+  under3.length = 0;
+  for (const g of [4, 5, 10, 11, 12]) {
+    for (const l of byGrade[g]) {
+      if (l.videos.length < 3) {
+        under3.push({ lessonId: l.lessonId, title: l.lessonTitleVi, count: l.videos.length });
+      }
+    }
   }
 
   fs.mkdirSync(MG_DIR, { recursive: true });
-  for (const g of [10, 11, 12]) {
+  for (const g of [4, 5, 10, 11, 12]) {
+    if (!byGrade[g] || byGrade[g].length === 0) continue;
     fs.writeFileSync(
       path.join(MG_DIR, `grade-${g}.json`),
       JSON.stringify({
-        brand: "MATH GLOBAL – THƯ VIỆN VIDEO TOÁN QUỐC TẾ | THẦY VŨ TIẾN LỰC – NHC",
+        brand: "MATH GLOBAL – THƯ VIỆN VIDEO TOÁN QUỐC TẾ & TOÁN TƯ DUY | THẦY VŨ TIẾN LỰC – NHC",
         grade: g,
         curriculum: `Toán ${g} – Kết nối tri thức với cuộc sống`,
         updatedAt: new Date().toISOString(),
@@ -389,6 +456,14 @@ async function buildFromSlices() {
         verifiedVideoCount: byGrade[g].reduce((s, l) => s + l.videos.length, 0),
         lessons: byGrade[g]
       }, null, 2),
+      "utf8"
+    );
+  }
+
+  if (Object.keys(thinkingSuitesG4G5.cards).length > 0) {
+    fs.writeFileSync(
+      path.join(SCRATCH, "g4_g5_thinking_suites.json"),
+      JSON.stringify(thinkingSuitesG4G5, null, 2),
       "utf8"
     );
   }

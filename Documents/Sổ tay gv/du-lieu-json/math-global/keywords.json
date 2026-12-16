@@ -1,7 +1,7 @@
 {
   "brand": "MATH GLOBAL – BẢN ĐỒ TỪ KHÓA TOÁN HỌC SONG NGỮ ANH – VIỆT | THẦY VŨ TIẾN LỰC – NHC",
-  "updatedAt": "2026-12-16T03:23:34.456Z",
-  "totalTerms": 392,
+  "updatedAt": "2026-12-16T11:38:42.710Z",
+  "totalTerms": 838,
   "terms": [
     {
       "vi": "Mệnh đề",
@@ -345,6 +345,3135 @@
       "en": "Bayes' theorem",
       "lessonIds": [
         "12-19"
+      ]
+    },
+    {
+      "vi": "Giá trị theo vị trí (Hàng)",
+      "en": "Place value",
+      "lessonIds": [
+        "4-01"
+      ]
+    },
+    {
+      "vi": "Hàng chục nghìn",
+      "en": "Ten thousands place",
+      "lessonIds": [
+        "4-01"
+      ]
+    },
+    {
+      "vi": "Dạng khai triển thành tổng",
+      "en": "Expanded form",
+      "lessonIds": [
+        "4-01"
+      ]
+    },
+    {
+      "vi": "Nhớ / Gộp sang hàng bên trái",
+      "en": "Regrouping / Carrying",
+      "lessonIds": [
+        "4-02"
+      ]
+    },
+    {
+      "vi": "Đặt tính theo cột dọc",
+      "en": "Standard vertical algorithm",
+      "lessonIds": [
+        "4-02"
+      ]
+    },
+    {
+      "vi": "Tính nhẩm số tròn nghìn",
+      "en": "Mental math with thousands",
+      "lessonIds": [
+        "4-02"
+      ]
+    },
+    {
+      "vi": "Số chẵn",
+      "en": "Even number",
+      "lessonIds": [
+        "4-03"
+      ]
+    },
+    {
+      "vi": "Số lẻ",
+      "en": "Odd number",
+      "lessonIds": [
+        "4-03"
+      ]
+    },
+    {
+      "vi": "Ghép đôi vừa khít",
+      "en": "Pairing evenly (divisible by 2)",
+      "lessonIds": [
+        "4-03"
+      ]
+    },
+    {
+      "vi": "Biểu thức chứa chữ",
+      "en": "Algebraic expression",
+      "lessonIds": [
+        "4-04"
+      ]
+    },
+    {
+      "vi": "Chữ (đại diện cho số)",
+      "en": "Variable",
+      "lessonIds": [
+        "4-04"
+      ]
+    },
+    {
+      "vi": "Giá trị của biểu thức",
+      "en": "Value of the expression",
+      "lessonIds": [
+        "4-04"
+      ]
+    },
+    {
+      "vi": "Bài toán nhiều bước tính",
+      "en": "Multi-step word problem",
+      "lessonIds": [
+        "4-05"
+      ]
+    },
+    {
+      "vi": "Sơ đồ đoạn thẳng / Sơ đồ thanh",
+      "en": "Bar model / Tape diagram",
+      "lessonIds": [
+        "4-05"
+      ]
+    },
+    {
+      "vi": "Bước trung gian ẩn",
+      "en": "Hidden intermediate question",
+      "lessonIds": [
+        "4-05"
+      ]
+    },
+    {
+      "vi": "Tổng hợp & kết nối kiến thức",
+      "en": "Unit synthesis & review",
+      "lessonIds": [
+        "4-06"
+      ]
+    },
+    {
+      "vi": "Lập số theo điều kiện chẵn/lẻ",
+      "en": "Forming numbers with parity constraints",
+      "lessonIds": [
+        "4-06"
+      ]
+    },
+    {
+      "vi": "Thước đo góc",
+      "en": "Protractor",
+      "lessonIds": [
+        "4-07"
+      ]
+    },
+    {
+      "vi": "Độ (đơn vị đo góc)",
+      "en": "Degree (°)",
+      "lessonIds": [
+        "4-07"
+      ]
+    },
+    {
+      "vi": "Đỉnh và cạnh của góc",
+      "en": "Vertex and sides (rays) of an angle",
+      "lessonIds": [
+        "4-07"
+      ]
+    },
+    {
+      "vi": "Góc nhọn (< 90°)",
+      "en": "Acute angle",
+      "lessonIds": [
+        "4-08"
+      ]
+    },
+    {
+      "vi": "Góc vuông (= 90°)",
+      "en": "Right angle",
+      "lessonIds": [
+        "4-08"
+      ]
+    },
+    {
+      "vi": "Góc tù (> 90° và < 180°)",
+      "en": "Obtuse angle",
+      "lessonIds": [
+        "4-08"
+      ]
+    },
+    {
+      "vi": "Góc bẹt (= 180°)",
+      "en": "Straight angle",
+      "lessonIds": [
+        "4-08"
+      ]
+    },
+    {
+      "vi": "Ước lượng và kiểm chứng số đo góc",
+      "en": "Angle estimation & verification",
+      "lessonIds": [
+        "4-09"
+      ]
+    },
+    {
+      "vi": "Đếm và phân loại góc trong hình",
+      "en": "Identifying angles within geometric figures",
+      "lessonIds": [
+        "4-09"
+      ]
+    },
+    {
+      "vi": "Hàng trăm nghìn",
+      "en": "Hundred thousands place",
+      "lessonIds": [
+        "4-10"
+      ]
+    },
+    {
+      "vi": "Một triệu (1 000 000)",
+      "en": "One million (1,000,000)",
+      "lessonIds": [
+        "4-10"
+      ]
+    },
+    {
+      "vi": "Số có sáu chữ số",
+      "en": "Six-digit number",
+      "lessonIds": [
+        "4-10"
+      ]
+    },
+    {
+      "vi": "Hàng",
+      "en": "Place",
+      "lessonIds": [
+        "4-11"
+      ]
+    },
+    {
+      "vi": "Lớp (nhóm 3 hàng)",
+      "en": "Period",
+      "lessonIds": [
+        "4-11"
+      ]
+    },
+    {
+      "vi": "Lớp đơn vị & Lớp nghìn",
+      "en": "Ones period & Thousands period",
+      "lessonIds": [
+        "4-11"
+      ]
+    },
+    {
+      "vi": "Lớp triệu",
+      "en": "Millions period",
+      "lessonIds": [
+        "4-12"
+      ]
+    },
+    {
+      "vi": "Hàng chục triệu, hàng trăm triệu",
+      "en": "Ten millions, hundred millions place",
+      "lessonIds": [
+        "4-12"
+      ]
+    },
+    {
+      "vi": "Một tỉ (1 000 000 000)",
+      "en": "One billion (1,000,000,000)",
+      "lessonIds": [
+        "4-12"
+      ]
+    },
+    {
+      "vi": "Làm tròn số đến hàng trăm nghìn",
+      "en": "Rounding to the nearest hundred thousand",
+      "lessonIds": [
+        "4-13"
+      ]
+    },
+    {
+      "vi": "Làm tròn xuống / Làm tròn lên",
+      "en": "Round down / Round up",
+      "lessonIds": [
+        "4-13"
+      ]
+    },
+    {
+      "vi": "Điểm chính giữa trên tia số",
+      "en": "Midpoint on a number line",
+      "lessonIds": [
+        "4-13"
+      ]
+    },
+    {
+      "vi": "So sánh hai số nhiều chữ số",
+      "en": "Comparing multi-digit numbers",
+      "lessonIds": [
+        "4-14"
+      ]
+    },
+    {
+      "vi": "Sắp xếp theo thứ tự từ bé đến lớn",
+      "en": "Ordering from least to greatest (ascending)",
+      "lessonIds": [
+        "4-14"
+      ]
+    },
+    {
+      "vi": "Hàng cao nhất (bên trái nhất)",
+      "en": "Greatest place value (leftmost digit)",
+      "lessonIds": [
+        "4-14"
+      ]
+    },
+    {
+      "vi": "Số tự nhiên & Dãy số tự nhiên",
+      "en": "Whole numbers (0, 1, 2, 3...)",
+      "lessonIds": [
+        "4-15"
+      ]
+    },
+    {
+      "vi": "Tia số",
+      "en": "Number ray / Number line starting at 0",
+      "lessonIds": [
+        "4-15"
+      ]
+    },
+    {
+      "vi": "Hai số tự nhiên liên tiếp",
+      "en": "Two consecutive whole numbers",
+      "lessonIds": [
+        "4-15"
+      ]
+    },
+    {
+      "vi": "Tổng ôn Số có nhiều chữ số",
+      "en": "Multi-digit number sense review",
+      "lessonIds": [
+        "4-16"
+      ]
+    },
+    {
+      "vi": "Số liệu thống kê thực tế",
+      "en": "Real-world statistical data",
+      "lessonIds": [
+        "4-16"
+      ]
+    },
+    {
+      "vi": "Khối lượng (cân nặng)",
+      "en": "Mass",
+      "lessonIds": [
+        "4-17"
+      ]
+    },
+    {
+      "vi": "Ki-lô-gam (kg)",
+      "en": "Kilogram (kg)",
+      "lessonIds": [
+        "4-17"
+      ]
+    },
+    {
+      "vi": "Tấn (1 000 kg)",
+      "en": "Metric ton / Tonne (1,000 kg)",
+      "lessonIds": [
+        "4-17"
+      ]
+    },
+    {
+      "vi": "Mét vuông (m²)",
+      "en": "Square meter (m²)",
+      "lessonIds": [
+        "4-18"
+      ]
+    },
+    {
+      "vi": "Đề-xi-mét vuông (dm²)",
+      "en": "Square decimeter (dm²)",
+      "lessonIds": [
+        "4-18"
+      ]
+    },
+    {
+      "vi": "Mi-li-mét vuông (mm²)",
+      "en": "Square millimeter (mm²)",
+      "lessonIds": [
+        "4-18"
+      ]
+    },
+    {
+      "vi": "Giây (1 phút = 60 giây)",
+      "en": "Second (1 minute = 60 seconds)",
+      "lessonIds": [
+        "4-19"
+      ]
+    },
+    {
+      "vi": "Thế kỉ (1 thế kỉ = 100 năm)",
+      "en": "Century (1 century = 100 years)",
+      "lessonIds": [
+        "4-19"
+      ]
+    },
+    {
+      "vi": "Chữ số La Mã ghi thế kỉ",
+      "en": "Roman numerals for centuries",
+      "lessonIds": [
+        "4-19"
+      ]
+    },
+    {
+      "vi": "Ước lượng trước khi đo",
+      "en": "Estimate before measuring",
+      "lessonIds": [
+        "4-20"
+      ]
+    },
+    {
+      "vi": "Dụng cụ đo thực tế",
+      "en": "Measurement tools (scale, tape measure, stopwatch)",
+      "lessonIds": [
+        "4-20"
+      ]
+    },
+    {
+      "vi": "Vật chuẩn so sánh",
+      "en": "Measurement benchmark",
+      "lessonIds": [
+        "4-20"
+      ]
+    },
+    {
+      "vi": "Hệ số quy đổi (x10, x100, x60)",
+      "en": "Conversion factor (x10, x100, x60)",
+      "lessonIds": [
+        "4-21"
+      ]
+    },
+    {
+      "vi": "Bài toán thực tế có đổi đơn vị",
+      "en": "Multi-step measurement word problem",
+      "lessonIds": [
+        "4-21"
+      ]
+    },
+    {
+      "vi": "Số hạng & Tổng",
+      "en": "Addends & Sum",
+      "lessonIds": [
+        "4-22"
+      ]
+    },
+    {
+      "vi": "Cộng có nhớ liên tiếp",
+      "en": "Addition with multiple regroupings",
+      "lessonIds": [
+        "4-22"
+      ]
+    },
+    {
+      "vi": "Đặt tính thẳng hàng",
+      "en": "Lining up place values vertically",
+      "lessonIds": [
+        "4-22"
+      ]
+    },
+    {
+      "vi": "Số bị trừ - Số trừ = Hiệu",
+      "en": "Minuend - Subtrahend = Difference",
+      "lessonIds": [
+        "4-23"
+      ]
+    },
+    {
+      "vi": "Trừ có nhớ (mượn từ hàng lớn hơn)",
+      "en": "Subtraction with regrouping / borrowing",
+      "lessonIds": [
+        "4-23"
+      ]
+    },
+    {
+      "vi": "Trừ qua nhiều chữ số 0",
+      "en": "Subtracting across zeros",
+      "lessonIds": [
+        "4-23"
+      ]
+    },
+    {
+      "vi": "Tính chất giao hoán (`a + b = b + a`)",
+      "en": "Commutative property of addition",
+      "lessonIds": [
+        "4-24"
+      ]
+    },
+    {
+      "vi": "Tính chất kết hợp (`(a + b) + c = a + (b + c)`)",
+      "en": "Associative property of addition",
+      "lessonIds": [
+        "4-24"
+      ]
+    },
+    {
+      "vi": "Tính bằng cách thuận tiện",
+      "en": "Mental math by grouping friendly numbers",
+      "lessonIds": [
+        "4-24"
+      ]
+    },
+    {
+      "vi": "Bài toán Tổng - Hiệu",
+      "en": "Sum and Difference word problem",
+      "lessonIds": [
+        "4-25"
+      ]
+    },
+    {
+      "vi": "Số bé & Số lớn",
+      "en": "Smaller number & Larger number",
+      "lessonIds": [
+        "4-25"
+      ]
+    },
+    {
+      "vi": "Sơ đồ thanh so sánh (Toán Singapore)",
+      "en": "Singapore Comparison Bar Model",
+      "lessonIds": [
+        "4-25"
+      ]
+    },
+    {
+      "vi": "Tổng ôn Phép cộng & Phép trừ",
+      "en": "Addition and subtraction mastery",
+      "lessonIds": [
+        "4-26"
+      ]
+    },
+    {
+      "vi": "Tính bằng cách thuận tiện",
+      "en": "Strategic grouping for mental math",
+      "lessonIds": [
+        "4-26"
+      ]
+    },
+    {
+      "vi": "Bài toán Tổng - Hiệu mở rộng",
+      "en": "Extended Sum-and-Difference problems",
+      "lessonIds": [
+        "4-26"
+      ]
+    },
+    {
+      "vi": "Hai đường thẳng vuông góc",
+      "en": "Perpendicular lines",
+      "lessonIds": [
+        "4-27"
+      ]
+    },
+    {
+      "vi": "Góc vuông",
+      "en": "Right angle (90°)",
+      "lessonIds": [
+        "4-27"
+      ]
+    },
+    {
+      "vi": "Hai đường thẳng cắt nhau",
+      "en": "Intersecting lines",
+      "lessonIds": [
+        "4-27"
+      ]
+    },
+    {
+      "vi": "Thước ê ke",
+      "en": "Set square / Right-angle triangle ruler",
+      "lessonIds": [
+        "4-27"
+      ]
+    },
+    {
+      "vi": "Vẽ đường thẳng vuông góc",
+      "en": "Draw a perpendicular line",
+      "lessonIds": [
+        "4-28"
+      ]
+    },
+    {
+      "vi": "Điểm nằm trên đường thẳng",
+      "en": "Point on the line",
+      "lessonIds": [
+        "4-28"
+      ]
+    },
+    {
+      "vi": "Điểm nằm ngoài đường thẳng",
+      "en": "Point off / outside the line",
+      "lessonIds": [
+        "4-28"
+      ]
+    },
+    {
+      "vi": "Hai cạnh góc vuông của ê ke",
+      "en": "Two perpendicular legs of a set square",
+      "lessonIds": [
+        "4-28"
+      ]
+    },
+    {
+      "vi": "Hai đường thẳng song song",
+      "en": "Parallel lines",
+      "lessonIds": [
+        "4-29"
+      ]
+    },
+    {
+      "vi": "Không bao giờ cắt nhau",
+      "en": "Never intersect / Never meet",
+      "lessonIds": [
+        "4-29"
+      ]
+    },
+    {
+      "vi": "Hai cạnh đối diện",
+      "en": "Opposite sides",
+      "lessonIds": [
+        "4-29"
+      ]
+    },
+    {
+      "vi": "Cùng vuông góc với một đường thẳng",
+      "en": "Both perpendicular to a third line",
+      "lessonIds": [
+        "4-29"
+      ]
+    },
+    {
+      "vi": "Vẽ đường thẳng song song",
+      "en": "Draw a parallel line",
+      "lessonIds": [
+        "4-30"
+      ]
+    },
+    {
+      "vi": "Đường thẳng phụ vuông góc",
+      "en": "Auxiliary perpendicular line",
+      "lessonIds": [
+        "4-30"
+      ]
+    },
+    {
+      "vi": "Trượt ê ke dọc thước thẳng",
+      "en": "Slide the set square along a straight ruler",
+      "lessonIds": [
+        "4-30"
+      ]
+    },
+    {
+      "vi": "Hình bình hành",
+      "en": "Parallelogram",
+      "lessonIds": [
+        "4-31"
+      ]
+    },
+    {
+      "vi": "Hình thoi",
+      "en": "Rhombus",
+      "lessonIds": [
+        "4-31"
+      ]
+    },
+    {
+      "vi": "Hình tứ giác",
+      "en": "Quadrilateral",
+      "lessonIds": [
+        "4-31"
+      ]
+    },
+    {
+      "vi": "Hai đường chéo vuông góc",
+      "en": "Perpendicular diagonals",
+      "lessonIds": [
+        "4-31"
+      ]
+    },
+    {
+      "vi": "Cặp cạnh vuông góc",
+      "en": "Pair of perpendicular sides",
+      "lessonIds": [
+        "4-32"
+      ]
+    },
+    {
+      "vi": "Cặp cạnh song song",
+      "en": "Pair of parallel sides",
+      "lessonIds": [
+        "4-32"
+      ]
+    },
+    {
+      "vi": "Chu vi hình bình hành / hình thoi",
+      "en": "Perimeter of a parallelogram / rhombus",
+      "lessonIds": [
+        "4-32"
+      ]
+    },
+    {
+      "vi": "Lớp đơn vị, lớp nghìn, lớp triệu",
+      "en": "Ones period, Thousands period, Millions period",
+      "lessonIds": [
+        "4-33"
+      ]
+    },
+    {
+      "vi": "Hàng và lớp",
+      "en": "Place value and Period",
+      "lessonIds": [
+        "4-33"
+      ]
+    },
+    {
+      "vi": "Viết số thành tổng các giá trị theo hàng",
+      "en": "Expanded form",
+      "lessonIds": [
+        "4-33"
+      ]
+    },
+    {
+      "vi": "Phép cộng có nhớ",
+      "en": "Addition with regrouping / carrying",
+      "lessonIds": [
+        "4-34"
+      ]
+    },
+    {
+      "vi": "Phép trừ có nhớ",
+      "en": "Subtraction with regrouping / borrowing",
+      "lessonIds": [
+        "4-34"
+      ]
+    },
+    {
+      "vi": "Tính chất giao hoán, kết hợp của phép cộng",
+      "en": "Commutative & Associative properties of addition",
+      "lessonIds": [
+        "4-34"
+      ]
+    },
+    {
+      "vi": "Tìm hai số khi biết tổng và hiệu",
+      "en": "Sum and difference word problems (Bar Model)",
+      "lessonIds": [
+        "4-34"
+      ]
+    },
+    {
+      "vi": "Góc nhọn, góc vuông, góc tù, góc bẹt",
+      "en": "Acute, right, obtuse, straight angle",
+      "lessonIds": [
+        "4-35"
+      ]
+    },
+    {
+      "vi": "Yến, tạ, tấn",
+      "en": "10 kg, 100 kg (quintal), 1,000 kg (metric ton)",
+      "lessonIds": [
+        "4-35"
+      ]
+    },
+    {
+      "vi": "Đề-xi-mét vuông, mét vuông, mi-li-mét vuông",
+      "en": "Square decimeter (dm²), square meter (m²), square millimeter (mm²)",
+      "lessonIds": [
+        "4-35"
+      ]
+    },
+    {
+      "vi": "Giây, thế kỉ",
+      "en": "Second, century (100 years)",
+      "lessonIds": [
+        "4-35"
+      ]
+    },
+    {
+      "vi": "Dãy số liệu thống kê",
+      "en": "Statistical data sequence / Data set",
+      "lessonIds": [
+        "4-36"
+      ]
+    },
+    {
+      "vi": "Biểu đồ tranh, biểu đồ cột",
+      "en": "Pictograph / Picture graph, Bar graph",
+      "lessonIds": [
+        "4-36"
+      ]
+    },
+    {
+      "vi": "Chắc chắn, có thể, không thể",
+      "en": "Certain, Possible, Impossible",
+      "lessonIds": [
+        "4-36"
+      ]
+    },
+    {
+      "vi": "Số lần xuất hiện của một sự kiện",
+      "en": "Frequency of an event",
+      "lessonIds": [
+        "4-36"
+      ]
+    },
+    {
+      "vi": "Ôn tập học kì 1",
+      "en": "Semester 1 comprehensive review",
+      "lessonIds": [
+        "4-37"
+      ]
+    },
+    {
+      "vi": "Nửa chu vi hình chữ nhật",
+      "en": "Semi-perimeter (Length + Width)",
+      "lessonIds": [
+        "4-37"
+      ]
+    },
+    {
+      "vi": "Giá trị của biểu thức chứa chữ",
+      "en": "Evaluating algebraic / variable expressions",
+      "lessonIds": [
+        "4-37"
+      ]
+    },
+    {
+      "vi": "Thừa số, tích",
+      "en": "Factor / Multiplier, Product",
+      "lessonIds": [
+        "4-38"
+      ]
+    },
+    {
+      "vi": "Mô hình diện tích / Phương pháp chia ô",
+      "en": "Area Model / Box Method",
+      "lessonIds": [
+        "4-38"
+      ]
+    },
+    {
+      "vi": "Tích thành phần",
+      "en": "Partial products",
+      "lessonIds": [
+        "4-38"
+      ]
+    },
+    {
+      "vi": "Đặt tính nhân có nhớ",
+      "en": "Standard multiplication algorithm with carrying",
+      "lessonIds": [
+        "4-38"
+      ]
+    },
+    {
+      "vi": "Số bị chia, số chia",
+      "en": "Dividend, Divisor",
+      "lessonIds": [
+        "4-39"
+      ]
+    },
+    {
+      "vi": "Thương, số dư",
+      "en": "Quotient, Remainder",
+      "lessonIds": [
+        "4-39"
+      ]
+    },
+    {
+      "vi": "Phép chia hết, phép chia có dư",
+      "en": "Exact division, Division with remainder",
+      "lessonIds": [
+        "4-39"
+      ]
+    },
+    {
+      "vi": "Chia - Nhân - Trừ - Hạ",
+      "en": "Divide - Multiply - Subtract - Bring down",
+      "lessonIds": [
+        "4-39"
+      ]
+    },
+    {
+      "vi": "Tính chất giao hoán của phép nhân",
+      "en": "Commutative property of multiplication (a × b = b × a)",
+      "lessonIds": [
+        "4-40"
+      ]
+    },
+    {
+      "vi": "Tính chất kết hợp của phép nhân",
+      "en": "Associative property of multiplication ((a × b) × c = a × (b × c))",
+      "lessonIds": [
+        "4-40"
+      ]
+    },
+    {
+      "vi": "Tính bằng cách thuận tiện",
+      "en": "Mental math using friendly factor pairs",
+      "lessonIds": [
+        "4-40"
+      ]
+    },
+    {
+      "vi": "Nhân với 10, 100, 1 000",
+      "en": "Multiply by 10, 100, 1,000",
+      "lessonIds": [
+        "4-41"
+      ]
+    },
+    {
+      "vi": "Chia số tròn chục, tròn trăm, tròn nghìn cho 10, 100, 1 000",
+      "en": "Divide multiples of 10, 100, 1,000 by 10, 100, 1,000",
+      "lessonIds": [
+        "4-41"
+      ]
+    },
+    {
+      "vi": "Dịch chuyển hàng giá trị",
+      "en": "Place value shift",
+      "lessonIds": [
+        "4-41"
+      ]
+    },
+    {
+      "vi": "Tính chất phân phối của phép nhân đối với phép cộng",
+      "en": "Distributive property of multiplication over addition",
+      "lessonIds": [
+        "4-42"
+      ]
+    },
+    {
+      "vi": "Nhân một số với một tổng",
+      "en": "Multiplying a number by a sum: a × (b + c) = a × b + a × c",
+      "lessonIds": [
+        "4-42"
+      ]
+    },
+    {
+      "vi": "Nhân một số với một hiệu",
+      "en": "Multiplying a number by a difference: a × (b - c) = a × b - a × c",
+      "lessonIds": [
+        "4-42"
+      ]
+    },
+    {
+      "vi": "Đặt thừa số chung ra ngoài",
+      "en": "Factoring out the common factor: a × b + a × c = a × (b + c)",
+      "lessonIds": [
+        "4-42"
+      ]
+    },
+    {
+      "vi": "Nhân với số có hai chữ số",
+      "en": "Multiplying by a 2-digit number",
+      "lessonIds": [
+        "4-43"
+      ]
+    },
+    {
+      "vi": "Tích riêng thứ nhất, tích riêng thứ hai",
+      "en": "First partial product, Second partial product",
+      "lessonIds": [
+        "4-43"
+      ]
+    },
+    {
+      "vi": "Viết lùi sang bên trái một cột",
+      "en": "Shift one place to the left (tens place)",
+      "lessonIds": [
+        "4-43"
+      ]
+    },
+    {
+      "vi": "Mô hình diện tích 4 ô (2×2)",
+      "en": "2×2 Area Model / Box Method",
+      "lessonIds": [
+        "4-43"
+      ]
+    },
+    {
+      "vi": "Chia cho số có hai chữ số",
+      "en": "Dividing by a 2-digit divisor",
+      "lessonIds": [
+        "4-44"
+      ]
+    },
+    {
+      "vi": "Ước lượng thương (thương thử)",
+      "en": "Estimating a trial quotient",
+      "lessonIds": [
+        "4-44"
+      ]
+    },
+    {
+      "vi": "Điều chỉnh thương (tăng/giảm 1 đơn vị)",
+      "en": "Adjusting the trial quotient up or down",
+      "lessonIds": [
+        "4-44"
+      ]
+    },
+    {
+      "vi": "Ước lượng tích",
+      "en": "Estimating products",
+      "lessonIds": [
+        "4-45"
+      ]
+    },
+    {
+      "vi": "Ước lượng thương",
+      "en": "Estimating quotients",
+      "lessonIds": [
+        "4-45"
+      ]
+    },
+    {
+      "vi": "Số tròn chục, tròn trăm tương thích (dễ chia nhẩm)",
+      "en": "Compatible numbers",
+      "lessonIds": [
+        "4-45"
+      ]
+    },
+    {
+      "vi": "Kiểm tra tính hợp lý của kết quả",
+      "en": "Checking reasonableness of answers",
+      "lessonIds": [
+        "4-45"
+      ]
+    },
+    {
+      "vi": "Số trung bình cộng",
+      "en": "Arithmetic mean / Average",
+      "lessonIds": [
+        "4-46"
+      ]
+    },
+    {
+      "vi": "Tổng của các số",
+      "en": "Sum of the numbers",
+      "lessonIds": [
+        "4-46"
+      ]
+    },
+    {
+      "vi": "Số các số hạng",
+      "en": "Count / Number of values (items)",
+      "lessonIds": [
+        "4-46"
+      ]
+    },
+    {
+      "vi": "San đều cho bằng nhau",
+      "en": "Leveling out / Fair sharing",
+      "lessonIds": [
+        "4-46"
+      ]
+    },
+    {
+      "vi": "Bài toán rút về đơn vị",
+      "en": "Unitary method word problem",
+      "lessonIds": [
+        "4-47"
+      ]
+    },
+    {
+      "vi": "Giá trị của một đơn vị (1 phần)",
+      "en": "Value of 1 unit / Unit rate",
+      "lessonIds": [
+        "4-47"
+      ]
+    },
+    {
+      "vi": "Sơ đồ thanh đơn vị",
+      "en": "Unitary Singapore Bar Model",
+      "lessonIds": [
+        "4-47"
+      ]
+    },
+    {
+      "vi": "Tính bằng cách thuận tiện",
+      "en": "Evaluate conveniently using properties",
+      "lessonIds": [
+        "4-48"
+      ]
+    },
+    {
+      "vi": "Trung bình cộng có trọng số (nhiều nhóm)",
+      "en": "Weighted average across multiple groups",
+      "lessonIds": [
+        "4-48"
+      ]
+    },
+    {
+      "vi": "Dãy số liệu thống kê",
+      "en": "Statistical data sequence / Data list",
+      "lessonIds": [
+        "4-49"
+      ]
+    },
+    {
+      "vi": "Số liệu / Kiểm đếm",
+      "en": "Data value / Tally marks",
+      "lessonIds": [
+        "4-49"
+      ]
+    },
+    {
+      "vi": "Sắp xếp dãy số liệu",
+      "en": "Ordering data (ascending / descending)",
+      "lessonIds": [
+        "4-49"
+      ]
+    },
+    {
+      "vi": "Biểu đồ cột",
+      "en": "Bar graph / Bar chart",
+      "lessonIds": [
+        "4-50"
+      ]
+    },
+    {
+      "vi": "Trục ngang / Trục dọc",
+      "en": "Horizontal axis / Vertical axis",
+      "lessonIds": [
+        "4-50"
+      ]
+    },
+    {
+      "vi": "Vạch chia (tỉ lệ)",
+      "en": "Scale / Interval",
+      "lessonIds": [
+        "4-50"
+      ]
+    },
+    {
+      "vi": "Sự kiện",
+      "en": "Event / Outcome",
+      "lessonIds": [
+        "4-51"
+      ]
+    },
+    {
+      "vi": "Số lần xuất hiện",
+      "en": "Frequency of occurrence / Count of outcomes",
+      "lessonIds": [
+        "4-51"
+      ]
+    },
+    {
+      "vi": "Phép thử ngẫu nhiên (tung đồng xu, xúc xắc)",
+      "en": "Chance experiment (coin flip, dice roll)",
+      "lessonIds": [
+        "4-51"
+      ]
+    },
+    {
+      "vi": "Bảng kiểm đếm",
+      "en": "Tally chart",
+      "lessonIds": [
+        "4-52"
+      ]
+    },
+    {
+      "vi": "Biểu đồ cột",
+      "en": "Bar graph",
+      "lessonIds": [
+        "4-52"
+      ]
+    },
+    {
+      "vi": "Tổng hợp thống kê & sự kiện",
+      "en": "Data & event frequency synthesis",
+      "lessonIds": [
+        "4-52"
+      ]
+    },
+    {
+      "vi": "Phân số",
+      "en": "Fraction",
+      "lessonIds": [
+        "4-53"
+      ]
+    },
+    {
+      "vi": "Tử số (số phần lấy đi / tô màu)",
+      "en": "Numerator",
+      "lessonIds": [
+        "4-53"
+      ]
+    },
+    {
+      "vi": "Mẫu số (tổng số phần bằng nhau)",
+      "en": "Denominator",
+      "lessonIds": [
+        "4-53"
+      ]
+    },
+    {
+      "vi": "Thương của phép chia",
+      "en": "Quotient of division",
+      "lessonIds": [
+        "4-54"
+      ]
+    },
+    {
+      "vi": "Số bị chia -> Tử số",
+      "en": "Dividend -> Numerator",
+      "lessonIds": [
+        "4-54"
+      ]
+    },
+    {
+      "vi": "Số chia -> Mẫu số",
+      "en": "Divisor -> Denominator",
+      "lessonIds": [
+        "4-54"
+      ]
+    },
+    {
+      "vi": "Hai phân số bằng nhau",
+      "en": "Equivalent fractions",
+      "lessonIds": [
+        "4-55"
+      ]
+    },
+    {
+      "vi": "Tính chất cơ bản của phân số",
+      "en": "Fundamental property of fractions",
+      "lessonIds": [
+        "4-55"
+      ]
+    },
+    {
+      "vi": "Băng giấy phân số",
+      "en": "Fraction strip / Fraction bar",
+      "lessonIds": [
+        "4-55"
+      ]
+    },
+    {
+      "vi": "Rút gọn phân số",
+      "en": "Simplifying / Reducing a fraction",
+      "lessonIds": [
+        "4-56"
+      ]
+    },
+    {
+      "vi": "Phân số tối giản",
+      "en": "Fraction in simplest form / Lowest terms",
+      "lessonIds": [
+        "4-56"
+      ]
+    },
+    {
+      "vi": "Chia hết cho cùng một số lớn hơn 1",
+      "en": "Divisible by a common factor > 1",
+      "lessonIds": [
+        "4-56"
+      ]
+    },
+    {
+      "vi": "Quy đồng mẫu số",
+      "en": "Finding a common denominator",
+      "lessonIds": [
+        "4-57"
+      ]
+    },
+    {
+      "vi": "Mẫu số chung (MSC)",
+      "en": "Common denominator (CD / LCD)",
+      "lessonIds": [
+        "4-57"
+      ]
+    },
+    {
+      "vi": "Giữ nguyên phân số có mẫu lớn",
+      "en": "Keep the fraction with the larger multiple denominator",
+      "lessonIds": [
+        "4-57"
+      ]
+    },
+    {
+      "vi": "So sánh hai phân số cùng mẫu số",
+      "en": "Comparing fractions with like denominators",
+      "lessonIds": [
+        "4-58"
+      ]
+    },
+    {
+      "vi": "So sánh hai phân số khác mẫu số",
+      "en": "Comparing fractions with unlike denominators",
+      "lessonIds": [
+        "4-58"
+      ]
+    },
+    {
+      "vi": "So sánh hai phân số cùng tử số",
+      "en": "Comparing fractions with the same numerator",
+      "lessonIds": [
+        "4-58"
+      ]
+    },
+    {
+      "vi": "Phân số tối giản",
+      "en": "Simplest form fraction",
+      "lessonIds": [
+        "4-59"
+      ]
+    },
+    {
+      "vi": "Quy đồng mẫu số",
+      "en": "Common denominator",
+      "lessonIds": [
+        "4-59"
+      ]
+    },
+    {
+      "vi": "Biểu diễn phân số trên tia số",
+      "en": "Fractions on a number line",
+      "lessonIds": [
+        "4-59"
+      ]
+    },
+    {
+      "vi": "Cộng hai phân số cùng mẫu số",
+      "en": "Adding fractions with like denominators",
+      "lessonIds": [
+        "4-60"
+      ]
+    },
+    {
+      "vi": "Cộng hai phân số khác mẫu số",
+      "en": "Adding fractions with unlike denominators",
+      "lessonIds": [
+        "4-60"
+      ]
+    },
+    {
+      "vi": "Giữ nguyên mẫu số",
+      "en": "Keep the denominator the same",
+      "lessonIds": [
+        "4-60"
+      ]
+    },
+    {
+      "vi": "Trừ hai phân số cùng mẫu số",
+      "en": "Subtracting fractions with like denominators",
+      "lessonIds": [
+        "4-61"
+      ]
+    },
+    {
+      "vi": "Trừ hai phân số khác mẫu số",
+      "en": "Subtracting fractions with unlike denominators",
+      "lessonIds": [
+        "4-61"
+      ]
+    },
+    {
+      "vi": "Số tự nhiên trừ đi phân số (1 - a/b)",
+      "en": "Subtracting a fraction from a whole number",
+      "lessonIds": [
+        "4-61"
+      ]
+    },
+    {
+      "vi": "Tính bằng cách thuận tiện",
+      "en": "Mental math using commutative & associative properties",
+      "lessonIds": [
+        "4-62"
+      ]
+    },
+    {
+      "vi": "Bài toán tìm phần còn lại (1 - tổng)",
+      "en": "Part-whole remaining fraction word problem",
+      "lessonIds": [
+        "4-62"
+      ]
+    },
+    {
+      "vi": "Phép nhân phân số",
+      "en": "Multiplying fractions",
+      "lessonIds": [
+        "4-63"
+      ]
+    },
+    {
+      "vi": "Mô hình diện tích lưới giao nhau",
+      "en": "Area overlap grid model",
+      "lessonIds": [
+        "4-63"
+      ]
+    },
+    {
+      "vi": "Tử nhân tử, mẫu nhân mẫu",
+      "en": "Multiply numerators, multiply denominators",
+      "lessonIds": [
+        "4-63"
+      ]
+    },
+    {
+      "vi": "Phân số đảo ngược",
+      "en": "Reciprocal fraction",
+      "lessonIds": [
+        "4-64"
+      ]
+    },
+    {
+      "vi": "Giữ đầu - Đổi dấu - Lộn ngược sau",
+      "en": "Keep - Change - Flip (KCF)",
+      "lessonIds": [
+        "4-64"
+      ]
+    },
+    {
+      "vi": "Chia phân số cho số tự nhiên",
+      "en": "Dividing a fraction by a whole number",
+      "lessonIds": [
+        "4-64"
+      ]
+    },
+    {
+      "vi": "Tìm phân số của một số",
+      "en": "Finding a fraction of a number / set",
+      "lessonIds": [
+        "4-65"
+      ]
+    },
+    {
+      "vi": "Chia số đó thành b phần rồi lấy a phần",
+      "en": "Divide by denominator, multiply by numerator",
+      "lessonIds": [
+        "4-65"
+      ]
+    },
+    {
+      "vi": "Nhân số đó với phân số",
+      "en": "Multiply the number by the fraction",
+      "lessonIds": [
+        "4-65"
+      ]
+    },
+    {
+      "vi": "Tính bằng cách thuận tiện (đặt thừa số chung)",
+      "en": "Distributive property mental math",
+      "lessonIds": [
+        "4-66"
+      ]
+    },
+    {
+      "vi": "Biểu thức bốn phép tính phân số",
+      "en": "Order of operations with fractions",
+      "lessonIds": [
+        "4-66"
+      ]
+    },
+    {
+      "vi": "Hàng và Lớp (lớp đơn vị, lớp nghìn, lớp triệu)",
+      "en": "Place value & Periods (ones, thousands, millions)",
+      "lessonIds": [
+        "4-67"
+      ]
+    },
+    {
+      "vi": "Viết số thành tổng",
+      "en": "Expanded form",
+      "lessonIds": [
+        "4-67"
+      ]
+    },
+    {
+      "vi": "Nhân với số có hai, ba chữ số",
+      "en": "Multi-digit multiplication",
+      "lessonIds": [
+        "4-68"
+      ]
+    },
+    {
+      "vi": "Chia cho số có hai chữ số",
+      "en": "Two-digit divisor long division",
+      "lessonIds": [
+        "4-68"
+      ]
+    },
+    {
+      "vi": "Tìm hai số khi biết Tổng và Hiệu",
+      "en": "Sum and Difference Singapore Bar Model",
+      "lessonIds": [
+        "4-68"
+      ]
+    },
+    {
+      "vi": "Tính chất cơ bản của phân số",
+      "en": "Equivalent fraction property",
+      "lessonIds": [
+        "4-69"
+      ]
+    },
+    {
+      "vi": "Rút gọn phân số tối giản",
+      "en": "Simplifying to lowest terms",
+      "lessonIds": [
+        "4-69"
+      ]
+    },
+    {
+      "vi": "So sánh và sắp xếp phân số",
+      "en": "Comparing & ordering fractions",
+      "lessonIds": [
+        "4-69"
+      ]
+    },
+    {
+      "vi": "Bốn phép tính với phân số",
+      "en": "Four operations with fractions (+, -, x, :)",
+      "lessonIds": [
+        "4-70"
+      ]
+    },
+    {
+      "vi": "Tính giá trị biểu thức phân số",
+      "en": "Evaluating fraction expressions",
+      "lessonIds": [
+        "4-70"
+      ]
+    },
+    {
+      "vi": "Tìm phân số của một số",
+      "en": "Finding a fraction of a whole number",
+      "lessonIds": [
+        "4-70"
+      ]
+    },
+    {
+      "vi": "Góc nhọn, góc vuông, góc tù, góc bẹt",
+      "en": "Acute, right, obtuse, straight angles",
+      "lessonIds": [
+        "4-71"
+      ]
+    },
+    {
+      "vi": "Hai đường thẳng vuông góc / song song",
+      "en": "Perpendicular / Parallel lines",
+      "lessonIds": [
+        "4-71"
+      ]
+    },
+    {
+      "vi": "Hình bình hành / Hình thoi",
+      "en": "Parallelogram / Rhombus",
+      "lessonIds": [
+        "4-71"
+      ]
+    },
+    {
+      "vi": "Chu vi và Diện tích",
+      "en": "Perimeter and Area",
+      "lessonIds": [
+        "4-71"
+      ]
+    },
+    {
+      "vi": "Dãy số liệu & Biểu đồ cột",
+      "en": "Data sequence & Bar graph",
+      "lessonIds": [
+        "4-72"
+      ]
+    },
+    {
+      "vi": "Trung bình cộng từ biểu đồ",
+      "en": "Mean / Average from a bar graph",
+      "lessonIds": [
+        "4-72"
+      ]
+    },
+    {
+      "vi": "Số lần xuất hiện của sự kiện",
+      "en": "Frequency of an event",
+      "lessonIds": [
+        "4-72"
+      ]
+    },
+    {
+      "vi": "Tổng kết Toán Lớp 4",
+      "en": "4th Grade Math Comprehensive Synthesis",
+      "lessonIds": [
+        "4-73"
+      ]
+    },
+    {
+      "vi": "Sơ đồ đoạn thẳng (Thanh Singapore)",
+      "en": "Singapore Bar Model",
+      "lessonIds": [
+        "4-73"
+      ]
+    },
+    {
+      "vi": "Giải toán nhiều bước tính",
+      "en": "Multi-step word problem solving",
+      "lessonIds": [
+        "4-73"
+      ]
+    },
+    {
+      "vi": "Số tự nhiên nhiều chữ số",
+      "en": "Multi-digit whole number",
+      "lessonIds": [
+        "5-01"
+      ]
+    },
+    {
+      "vi": "Hàng và lớp (Giá trị theo vị trí)",
+      "en": "Place value & Periods",
+      "lessonIds": [
+        "5-01"
+      ]
+    },
+    {
+      "vi": "Viết số thành tổng theo hàng",
+      "en": "Expanded form",
+      "lessonIds": [
+        "5-01"
+      ]
+    },
+    {
+      "vi": "Tính chất giao hoán và kết hợp",
+      "en": "Commutative and associative properties",
+      "lessonIds": [
+        "5-02"
+      ]
+    },
+    {
+      "vi": "Tính chất phân phối của phép nhân đối với phép cộng",
+      "en": "Distributive property",
+      "lessonIds": [
+        "5-02"
+      ]
+    },
+    {
+      "vi": "Thứ tự thực hiện phép tính",
+      "en": "Order of operations",
+      "lessonIds": [
+        "5-02"
+      ]
+    },
+    {
+      "vi": "Tử số / Mẫu số",
+      "en": "Numerator / Denominator",
+      "lessonIds": [
+        "5-03"
+      ]
+    },
+    {
+      "vi": "Rút gọn phân số tối giản",
+      "en": "Simplifying fractions (Lowest terms)",
+      "lessonIds": [
+        "5-03"
+      ]
+    },
+    {
+      "vi": "Phân số thập phân",
+      "en": "Decimal fraction / Base-10 fraction",
+      "lessonIds": [
+        "5-04"
+      ]
+    },
+    {
+      "vi": "Phần mười (mẫu số là 10)",
+      "en": "Tenths (/10)",
+      "lessonIds": [
+        "5-04"
+      ]
+    },
+    {
+      "vi": "Phần trăm (mẫu số là 100)",
+      "en": "Hundredths (/100)",
+      "lessonIds": [
+        "5-04"
+      ]
+    },
+    {
+      "vi": "Phần nghìn (mẫu số là 1 000)",
+      "en": "Thousandths (/1000)",
+      "lessonIds": [
+        "5-04"
+      ]
+    },
+    {
+      "vi": "Phép nhân hai phân số",
+      "en": "Multiplying fractions",
+      "lessonIds": [
+        "5-05"
+      ]
+    },
+    {
+      "vi": "Phép chia phân số",
+      "en": "Dividing fractions",
+      "lessonIds": [
+        "5-05"
+      ]
+    },
+    {
+      "vi": "Tìm phân số của một số",
+      "en": "Finding a fraction of a number",
+      "lessonIds": [
+        "5-05"
+      ]
+    },
+    {
+      "vi": "Hai phân số khác mẫu số",
+      "en": "Fractions with unlike denominators",
+      "lessonIds": [
+        "5-06"
+      ]
+    },
+    {
+      "vi": "Mẫu số chung",
+      "en": "Common denominator",
+      "lessonIds": [
+        "5-06"
+      ]
+    },
+    {
+      "vi": "Mẫu số chung nhỏ nhất",
+      "en": "Least common denominator (LCD)",
+      "lessonIds": [
+        "5-06"
+      ]
+    },
+    {
+      "vi": "Hỗn số",
+      "en": "Mixed number",
+      "lessonIds": [
+        "5-07"
+      ]
+    },
+    {
+      "vi": "Phần nguyên",
+      "en": "Whole number part",
+      "lessonIds": [
+        "5-07"
+      ]
+    },
+    {
+      "vi": "Phần phân số (luôn bé hơn 1)",
+      "en": "Fractional part (proper fraction < 1)",
+      "lessonIds": [
+        "5-07"
+      ]
+    },
+    {
+      "vi": "Phân số lớn hơn 1",
+      "en": "Improper fraction",
+      "lessonIds": [
+        "5-07"
+      ]
+    },
+    {
+      "vi": "Góc nhọn / Góc vuông / Góc tù / Góc bẹt",
+      "en": "Acute / Right / Obtuse / Straight angle",
+      "lessonIds": [
+        "5-08"
+      ]
+    },
+    {
+      "vi": "Sơ đồ đoạn thẳng",
+      "en": "Bar model / Tape diagram",
+      "lessonIds": [
+        "5-09"
+      ]
+    },
+    {
+      "vi": "Bài toán có lời văn nhiều bước",
+      "en": "Multi-step word problem",
+      "lessonIds": [
+        "5-09"
+      ]
+    },
+    {
+      "vi": "Phân số của một lượng",
+      "en": "Fraction of a quantity",
+      "lessonIds": [
+        "5-09"
+      ]
+    },
+    {
+      "vi": "Số thập phân",
+      "en": "Decimal number",
+      "lessonIds": [
+        "5-10"
+      ]
+    },
+    {
+      "vi": "Dấu phẩy thập phân (VN) / Dấu chấm thập phân (QT)",
+      "en": "Decimal comma / Decimal point",
+      "lessonIds": [
+        "5-10"
+      ]
+    },
+    {
+      "vi": "Phần nguyên / Phần thập phân",
+      "en": "Whole number part / Decimal part",
+      "lessonIds": [
+        "5-10"
+      ]
+    },
+    {
+      "vi": "Hàng phần mười / phần trăm / phần nghìn",
+      "en": "Tenths / Hundredths / Thousandths",
+      "lessonIds": [
+        "5-10"
+      ]
+    },
+    {
+      "vi": "Hai số thập phân bằng nhau",
+      "en": "Equivalent decimals",
+      "lessonIds": [
+        "5-11"
+      ]
+    },
+    {
+      "vi": "Chữ số 0 ở tận cùng bên phải phần thập phân",
+      "en": "Trailing zeros in a decimal",
+      "lessonIds": [
+        "5-11"
+      ]
+    },
+    {
+      "vi": "So sánh và sắp xếp số thập phân",
+      "en": "Comparing and ordering decimals",
+      "lessonIds": [
+        "5-11"
+      ]
+    },
+    {
+      "vi": "Đơn vị đo hệ Mét (Độ dài, Khối lượng, Dung tích, Diện tích)",
+      "en": "Metric units (Length, Mass, Capacity, Area)",
+      "lessonIds": [
+        "5-12"
+      ]
+    },
+    {
+      "vi": "Số đo có hai tên đơn vị (số đo phức)",
+      "en": "Compound measurement (e.g., 3 m 45 cm)",
+      "lessonIds": [
+        "5-12"
+      ]
+    },
+    {
+      "vi": "Viết dưới dạng số thập phân",
+      "en": "Expressing measurements in decimal form",
+      "lessonIds": [
+        "5-12"
+      ]
+    },
+    {
+      "vi": "Làm tròn số thập phân",
+      "en": "Rounding decimals",
+      "lessonIds": [
+        "5-13"
+      ]
+    },
+    {
+      "vi": "Làm tròn đến số tự nhiên gần nhất",
+      "en": "Round to the nearest whole number (ones)",
+      "lessonIds": [
+        "5-13"
+      ]
+    },
+    {
+      "vi": "Làm tròn đến hàng phần mười / hàng phần trăm",
+      "en": "Round to the nearest tenth / hundredth",
+      "lessonIds": [
+        "5-13"
+      ]
+    },
+    {
+      "vi": "Cấu tạo hàng của số thập phân",
+      "en": "Decimal place value structure",
+      "lessonIds": [
+        "5-14"
+      ]
+    },
+    {
+      "vi": "Số thập phân bằng nhau",
+      "en": "Equivalent decimals",
+      "lessonIds": [
+        "5-14"
+      ]
+    },
+    {
+      "vi": "Ước lượng và làm tròn số đo",
+      "en": "Estimating and rounding measurements",
+      "lessonIds": [
+        "5-14"
+      ]
+    },
+    {
+      "vi": "Ki-lô-mét vuông (km²)",
+      "en": "Square kilometer (km²)",
+      "lessonIds": [
+        "5-15"
+      ]
+    },
+    {
+      "vi": "Héc-ta (ha)",
+      "en": "Hectare (ha)",
+      "lessonIds": [
+        "5-15"
+      ]
+    },
+    {
+      "vi": "Bảng đơn vị đo diện tích",
+      "en": "Metric area units table",
+      "lessonIds": [
+        "5-16"
+      ]
+    },
+    {
+      "vi": "Gấp / kém nhau 100 lần",
+      "en": "Scale factor of 100 between adjacent units",
+      "lessonIds": [
+        "5-16"
+      ]
+    },
+    {
+      "vi": "Mi-li-mét vuông / Xăng-ti-mét vuông / Đề-xi-mét vuông",
+      "en": "Square millimeter (mm²) / Square centimeter (cm²) / Square decimeter (dm²)",
+      "lessonIds": [
+        "5-16"
+      ]
+    },
+    {
+      "vi": "Ước lượng số đo thực tế",
+      "en": "Measurement estimation",
+      "lessonIds": [
+        "5-17"
+      ]
+    },
+    {
+      "vi": "Diện tích hình ghép (mặt bằng phòng học, sân trường)",
+      "en": "Area of composite shapes / Floor plan",
+      "lessonIds": [
+        "5-17"
+      ]
+    },
+    {
+      "vi": "Dự toán chi phí lát gạch / mua vật liệu",
+      "en": "Tiling and material cost calculation",
+      "lessonIds": [
+        "5-17"
+      ]
+    },
+    {
+      "vi": "Đổi đơn vị đo diện tích sang số thập phân",
+      "en": "Decimal area unit conversion",
+      "lessonIds": [
+        "5-18"
+      ]
+    },
+    {
+      "vi": "Bài toán diện tích đất đai / nông trường",
+      "en": "Land area word problem",
+      "lessonIds": [
+        "5-18"
+      ]
+    },
+    {
+      "vi": "Tỉ lệ diện tích",
+      "en": "Area ratio / Fraction of land area",
+      "lessonIds": [
+        "5-18"
+      ]
+    },
+    {
+      "vi": "Phép cộng số thập phân",
+      "en": "Adding decimals",
+      "lessonIds": [
+        "5-19"
+      ]
+    },
+    {
+      "vi": "Đặt dấu phẩy thẳng cột",
+      "en": "Line up the decimal points",
+      "lessonIds": [
+        "5-19"
+      ]
+    },
+    {
+      "vi": "Điền chữ số 0 giữ chỗ",
+      "en": "Annexing placeholder zeros",
+      "lessonIds": [
+        "5-19"
+      ]
+    },
+    {
+      "vi": "Phép trừ số thập phân",
+      "en": "Subtracting decimals",
+      "lessonIds": [
+        "5-20"
+      ]
+    },
+    {
+      "vi": "Số bị trừ / Số trừ / Hiệu",
+      "en": "Minuend / Subtrahend / Difference",
+      "lessonIds": [
+        "5-20"
+      ]
+    },
+    {
+      "vi": "Trừ có mượn (có nhớ) qua dấu phẩy",
+      "en": "Regrouping / Borrowing across the decimal point",
+      "lessonIds": [
+        "5-20"
+      ]
+    },
+    {
+      "vi": "Phép nhân số thập phân",
+      "en": "Multiplying decimals",
+      "lessonIds": [
+        "5-21"
+      ]
+    },
+    {
+      "vi": "Thừa số / Tích",
+      "en": "Factor / Product",
+      "lessonIds": [
+        "5-21"
+      ]
+    },
+    {
+      "vi": "Đếm tổng số chữ số ở phần thập phân",
+      "en": "Count the total number of decimal places",
+      "lessonIds": [
+        "5-21"
+      ]
+    },
+    {
+      "vi": "Chia một số thập phân cho một số tự nhiên",
+      "en": "Dividing a decimal by a whole number",
+      "lessonIds": [
+        "5-22"
+      ]
+    },
+    {
+      "vi": "Chia một số cho một số thập phân",
+      "en": "Dividing by a decimal divisor",
+      "lessonIds": [
+        "5-22"
+      ]
+    },
+    {
+      "vi": "Biến số chia thành số tự nhiên (dịch dấu phẩy)",
+      "en": "Shift decimal point to make divisor a whole number",
+      "lessonIds": [
+        "5-22"
+      ]
+    },
+    {
+      "vi": "Tính nhẩm dịch chuyển dấu phẩy",
+      "en": "Mental math decimal point shift",
+      "lessonIds": [
+        "5-23"
+      ]
+    },
+    {
+      "vi": "Lũy thừa cơ số 10 (10; 100; 1 000)",
+      "en": "Powers of 10 (10, 100, 1,000)",
+      "lessonIds": [
+        "5-23"
+      ]
+    },
+    {
+      "vi": "Nhân/chia với 0,1; 0,01; 0,001",
+      "en": "Multiplying/dividing by tenths, hundredths, thousandths",
+      "lessonIds": [
+        "5-23"
+      ]
+    },
+    {
+      "vi": "Bốn phép tính với số thập phân",
+      "en": "Four operations with decimals",
+      "lessonIds": [
+        "5-24"
+      ]
+    },
+    {
+      "vi": "Tính bằng cách thuận tiện nhất",
+      "en": "Mental math & properties shortcuts",
+      "lessonIds": [
+        "5-24"
+      ]
+    },
+    {
+      "vi": "Bài toán thực tế nhiều bước (trung bình cộng, rút về đơn vị)",
+      "en": "Multi-step real-world decimal word problem",
+      "lessonIds": [
+        "5-24"
+      ]
+    },
+    {
+      "vi": "Cạnh đáy và Chiều cao",
+      "en": "Base and Height",
+      "lessonIds": [
+        "5-25"
+      ]
+    },
+    {
+      "vi": "Diện tích hình tam giác",
+      "en": "Area of a triangle",
+      "lessonIds": [
+        "5-25"
+      ]
+    },
+    {
+      "vi": "Tam giác nhọn, vuông, tù",
+      "en": "Acute, Right, Obtuse triangle",
+      "lessonIds": [
+        "5-25"
+      ]
+    },
+    {
+      "vi": "Hình thang",
+      "en": "Trapezoid (US) / Trapezium (UK/AU)",
+      "lessonIds": [
+        "5-26"
+      ]
+    },
+    {
+      "vi": "Đáy lớn và Đáy bé",
+      "en": "Longer base and Shorter base (Parallel bases)",
+      "lessonIds": [
+        "5-26"
+      ]
+    },
+    {
+      "vi": "Hình thang vuông",
+      "en": "Right trapezoid",
+      "lessonIds": [
+        "5-26"
+      ]
+    },
+    {
+      "vi": "Đường tròn và Hình tròn",
+      "en": "Circle (boundary vs. disc)",
+      "lessonIds": [
+        "5-27"
+      ]
+    },
+    {
+      "vi": "Bán kính (r) và Đường kính (d)",
+      "en": "Radius (r) and Diameter (d)",
+      "lessonIds": [
+        "5-27"
+      ]
+    },
+    {
+      "vi": "Chu vi hình tròn",
+      "en": "Circumference (C = d × 3.14 = 2 × r × 3.14)",
+      "lessonIds": [
+        "5-27"
+      ]
+    },
+    {
+      "vi": "Diện tích hình tròn",
+      "en": "Area of a circle (A = r × r × 3.14)",
+      "lessonIds": [
+        "5-27"
+      ]
+    },
+    {
+      "vi": "Lắp ghép và tạo hình",
+      "en": "Composing and creating shapes",
+      "lessonIds": [
+        "5-28"
+      ]
+    },
+    {
+      "vi": "Hình ghép (hình phức hợp)",
+      "en": "Composite shape / Composite figure",
+      "lessonIds": [
+        "5-28"
+      ]
+    },
+    {
+      "vi": "Bộ xếp hình Tangram",
+      "en": "Tangram puzzle",
+      "lessonIds": [
+        "5-28"
+      ]
+    },
+    {
+      "vi": "Phần tô màu (phần còn lại)",
+      "en": "Shaded region",
+      "lessonIds": [
+        "5-29"
+      ]
+    },
+    {
+      "vi": "Tìm chiều cao khi biết diện tích",
+      "en": "Finding missing height given area",
+      "lessonIds": [
+        "5-29"
+      ]
+    },
+    {
+      "vi": "Nửa hình tròn",
+      "en": "Semicircle",
+      "lessonIds": [
+        "5-29"
+      ]
+    },
+    {
+      "vi": "Hàng phần mười, phần trăm, phần nghìn",
+      "en": "Tenths, Hundredths, Thousandths",
+      "lessonIds": [
+        "5-30"
+      ]
+    },
+    {
+      "vi": "Đặt tính thẳng cột dấu phẩy (Cộng, trừ)",
+      "en": "Line up the decimal points",
+      "lessonIds": [
+        "5-31"
+      ]
+    },
+    {
+      "vi": "Đếm chữ số phần thập phân (Nhân)",
+      "en": "Count total decimal places",
+      "lessonIds": [
+        "5-31"
+      ]
+    },
+    {
+      "vi": "Dịch chuyển dấu phẩy",
+      "en": "Shift/Move the decimal point",
+      "lessonIds": [
+        "5-31"
+      ]
+    },
+    {
+      "vi": "Phân loại tam giác theo góc",
+      "en": "Classifying triangles by angles (Acute, Right, Obtuse)",
+      "lessonIds": [
+        "5-32"
+      ]
+    },
+    {
+      "vi": "Hình bình hành và Hình thoi",
+      "en": "Parallelogram and Rhombus",
+      "lessonIds": [
+        "5-32"
+      ]
+    },
+    {
+      "vi": "Hình thang và Hình thang vuông",
+      "en": "Trapezoid and Right trapezoid",
+      "lessonIds": [
+        "5-32"
+      ]
+    },
+    {
+      "vi": "Chu vi (đường bao quanh)",
+      "en": "Perimeter / Circumference",
+      "lessonIds": [
+        "5-33"
+      ]
+    },
+    {
+      "vi": "Diện tích (bề mặt bên trong)",
+      "en": "Area",
+      "lessonIds": [
+        "5-33"
+      ]
+    },
+    {
+      "vi": "Quãng đường bánh xe lăn 1 vòng",
+      "en": "Distance traveled in one wheel revolution",
+      "lessonIds": [
+        "5-33"
+      ]
+    },
+    {
+      "vi": "Đơn vị đo độ dài và khối lượng",
+      "en": "Metric units of length and mass",
+      "lessonIds": [
+        "5-34"
+      ]
+    },
+    {
+      "vi": "Héc-ta (ha) và Ki-lô-mét vuông (km²)",
+      "en": "Hectare (ha) and Square kilometer (km²)",
+      "lessonIds": [
+        "5-34"
+      ]
+    },
+    {
+      "vi": "Viết số đo dưới dạng số thập phân",
+      "en": "Expressing measurements as decimals",
+      "lessonIds": [
+        "5-34"
+      ]
+    },
+    {
+      "vi": "Giá trị của biểu thức số thập phân",
+      "en": "Order of operations with decimals",
+      "lessonIds": [
+        "5-35"
+      ]
+    },
+    {
+      "vi": "Bài toán rút về đơn vị / tỉ lệ gấp",
+      "en": "Unitary method / Multiplicative comparison",
+      "lessonIds": [
+        "5-35"
+      ]
+    },
+    {
+      "vi": "Tổng hợp Số học – Đo lường – Hình học",
+      "en": "Arithmetic, Measurement & Geometry synthesis",
+      "lessonIds": [
+        "5-35"
+      ]
+    },
+    {
+      "vi": "Tỉ số của a và b",
+      "en": "Ratio of a to b (a : b or a/b)",
+      "lessonIds": [
+        "5-36"
+      ]
+    },
+    {
+      "vi": "Tỉ số phần trăm (%)",
+      "en": "Percentage / Percent (per hundred)",
+      "lessonIds": [
+        "5-36"
+      ]
+    },
+    {
+      "vi": "Lưới 100 ô vuông",
+      "en": "100-square grid (Hundredths grid)",
+      "lessonIds": [
+        "5-36"
+      ]
+    },
+    {
+      "vi": "Tỉ lệ bản đồ (1 : n)",
+      "en": "Map scale (1 : n)",
+      "lessonIds": [
+        "5-37"
+      ]
+    },
+    {
+      "vi": "Độ dài thu nhỏ (trên bản đồ)",
+      "en": "Map distance / Scale drawing length",
+      "lessonIds": [
+        "5-37"
+      ]
+    },
+    {
+      "vi": "Độ dài thật (ngoài thực tế)",
+      "en": "Actual distance / Real-life length",
+      "lessonIds": [
+        "5-37"
+      ]
+    },
+    {
+      "vi": "Sơ đồ đoạn thẳng (Mô hình thanh)",
+      "en": "Singapore Bar Model / Tape Diagram",
+      "lessonIds": [
+        "5-38"
+      ]
+    },
+    {
+      "vi": "Tổng số phần bằng nhau",
+      "en": "Total number of equal parts (units)",
+      "lessonIds": [
+        "5-38"
+      ]
+    },
+    {
+      "vi": "Giá trị của một phần",
+      "en": "Value of 1 unit",
+      "lessonIds": [
+        "5-38"
+      ]
+    },
+    {
+      "vi": "Sơ đồ so sánh (Hiệu – Tỉ)",
+      "en": "Comparison Bar Model",
+      "lessonIds": [
+        "5-39"
+      ]
+    },
+    {
+      "vi": "Hiệu số phần bằng nhau",
+      "en": "Difference in equal parts (units)",
+      "lessonIds": [
+        "5-39"
+      ]
+    },
+    {
+      "vi": "Phần hơn (chênh lệch)",
+      "en": "Difference / Excess part",
+      "lessonIds": [
+        "5-39"
+      ]
+    },
+    {
+      "vi": "Tìm tỉ số phần trăm của hai số a và b",
+      "en": "Find what percent a is of b",
+      "lessonIds": [
+        "5-40"
+      ]
+    },
+    {
+      "vi": "Thương thập phân",
+      "en": "Decimal quotient",
+      "lessonIds": [
+        "5-40"
+      ]
+    },
+    {
+      "vi": "Nhân nhẩm với 100 rồi viết kí hiệu %",
+      "en": "Multiply by 100 and add the % sign",
+      "lessonIds": [
+        "5-40"
+      ]
+    },
+    {
+      "vi": "Tìm a% của số b",
+      "en": "Find a% of b",
+      "lessonIds": [
+        "5-41"
+      ]
+    },
+    {
+      "vi": "Giảm giá / Chiết khấu (%)",
+      "en": "Percent discount (% off)",
+      "lessonIds": [
+        "5-41"
+      ]
+    },
+    {
+      "vi": "Lãi suất tiết kiệm (%)",
+      "en": "Interest rate (%)",
+      "lessonIds": [
+        "5-41"
+      ]
+    },
+    {
+      "vi": "Máy tính cầm tay",
+      "en": "Handheld calculator / Basic calculator",
+      "lessonIds": [
+        "5-42"
+      ]
+    },
+    {
+      "vi": "Phím xóa toàn bộ (AC) và xóa số vừa nhập (CE/DEL)",
+      "en": "All Clear (AC) and Clear Entry (CE)",
+      "lessonIds": [
+        "5-42"
+      ]
+    },
+    {
+      "vi": "Phím dấu chấm thập phân (.) và phím phần trăm (%)",
+      "en": "Decimal point key (.) and Percent key (%)",
+      "lessonIds": [
+        "5-42"
+      ]
+    },
+    {
+      "vi": "Hóa đơn mua hàng",
+      "en": "Shopping receipt / Invoice",
+      "lessonIds": [
+        "5-43"
+      ]
+    },
+    {
+      "vi": "Thuế giá trị gia tăng (VAT)",
+      "en": "Value Added Tax (VAT) / Sales tax",
+      "lessonIds": [
+        "5-43"
+      ]
+    },
+    {
+      "vi": "Ước lượng để kiểm tra kết quả",
+      "en": "Estimation for reasonableness check",
+      "lessonIds": [
+        "5-43"
+      ]
+    },
+    {
+      "vi": "Tổng – Tỉ và Hiệu – Tỉ",
+      "en": "Given Total & Ratio vs. Given Difference & Ratio",
+      "lessonIds": [
+        "5-44"
+      ]
+    },
+    {
+      "vi": "Hai bài toán cơ bản về phần trăm",
+      "en": "Two core types of percentage problems",
+      "lessonIds": [
+        "5-44"
+      ]
+    },
+    {
+      "vi": "Tỉ lệ bản đồ",
+      "en": "Map scale",
+      "lessonIds": [
+        "5-44"
+      ]
+    },
+    {
+      "vi": "Thể tích của một hình",
+      "en": "Volume of a 3D shape (solid)",
+      "lessonIds": [
+        "5-45"
+      ]
+    },
+    {
+      "vi": "Hình lập phương đơn vị (nhỏ bằng nhau)",
+      "en": "Unit cube",
+      "lessonIds": [
+        "5-45"
+      ]
+    },
+    {
+      "vi": "Đếm theo từng lớp",
+      "en": "Counting by layers",
+      "lessonIds": [
+        "5-45"
+      ]
+    },
+    {
+      "vi": "Xăng-ti-mét khối (cm³)",
+      "en": "Cubic centimeter (cm³ = 1 mL)",
+      "lessonIds": [
+        "5-46"
+      ]
+    },
+    {
+      "vi": "Đề-xi-mét khối (dm³)",
+      "en": "Cubic decimeter (dm³ = 1 Liter)",
+      "lessonIds": [
+        "5-46"
+      ]
+    },
+    {
+      "vi": "Dung tích (Lít, Mi-li-lít)",
+      "en": "Capacity (Liter, Milliliter)",
+      "lessonIds": [
+        "5-46"
+      ]
+    },
+    {
+      "vi": "Mét khối (m³)",
+      "en": "Cubic meter (m³)",
+      "lessonIds": [
+        "5-47"
+      ]
+    },
+    {
+      "vi": "Ba đơn vị đo thể tích liền kề (m³, dm³, cm³)",
+      "en": "Metric volume units (m³, dm³, cm³)",
+      "lessonIds": [
+        "5-47"
+      ]
+    },
+    {
+      "vi": "Đồng hồ đo nước sinh hoạt (m³)",
+      "en": "Household water meter (m³)",
+      "lessonIds": [
+        "5-47"
+      ]
+    },
+    {
+      "vi": "Đổi và so sánh số đo thể tích",
+      "en": "Converting and comparing volume measurements",
+      "lessonIds": [
+        "5-48"
+      ]
+    },
+    {
+      "vi": "Ghép và tách hình khối",
+      "en": "Composing and decomposing 3D solids",
+      "lessonIds": [
+        "5-48"
+      ]
+    },
+    {
+      "vi": "Tiền nước sinh hoạt theo m³",
+      "en": "Water consumption bill per cubic meter",
+      "lessonIds": [
+        "5-48"
+      ]
+    },
+    {
+      "vi": "Hình khai triển",
+      "en": "3D Net",
+      "lessonIds": [
+        "5-49"
+      ]
+    },
+    {
+      "vi": "Hình lập phương / Hình hộp chữ nhật",
+      "en": "Cube / Rectangular prism (Cuboid)",
+      "lessonIds": [
+        "5-49"
+      ]
+    },
+    {
+      "vi": "Hình trụ",
+      "en": "Cylinder",
+      "lessonIds": [
+        "5-49"
+      ]
+    },
+    {
+      "vi": "Diện tích xung quanh",
+      "en": "Lateral surface area",
+      "lessonIds": [
+        "5-50"
+      ]
+    },
+    {
+      "vi": "Diện tích toàn phần",
+      "en": "Total surface area",
+      "lessonIds": [
+        "5-50"
+      ]
+    },
+    {
+      "vi": "Chu vi mặt đáy",
+      "en": "Perimeter of the base",
+      "lessonIds": [
+        "5-50"
+      ]
+    },
+    {
+      "vi": "Cạnh của hình lập phương",
+      "en": "Edge / Side length of a cube (a)",
+      "lessonIds": [
+        "5-51"
+      ]
+    },
+    {
+      "vi": "Diện tích một mặt",
+      "en": "Area of one square face (a × a)",
+      "lessonIds": [
+        "5-51"
+      ]
+    },
+    {
+      "vi": "Diện tích xung quanh / toàn phần",
+      "en": "Lateral surface area (4a²) / Total surface area (6a²)",
+      "lessonIds": [
+        "5-51"
+      ]
+    },
+    {
+      "vi": "Thể tích",
+      "en": "Volume (V)",
+      "lessonIds": [
+        "5-52"
+      ]
+    },
+    {
+      "vi": "Hình lập phương đơn vị (1 cm³)",
+      "en": "Unit cube (1 cubic centimeter)",
+      "lessonIds": [
+        "5-52"
+      ]
+    },
+    {
+      "vi": "Chiều dài × Chiều rộng × Chiều cao",
+      "en": "Length × Width × Height (l × w × h)",
+      "lessonIds": [
+        "5-52"
+      ]
+    },
+    {
+      "vi": "Thể tích hình lập phương",
+      "en": "Volume of a cube",
+      "lessonIds": [
+        "5-53"
+      ]
+    },
+    {
+      "vi": "Cạnh nhân cạnh nhân cạnh",
+      "en": "Side × Side × Side (a × a × a)",
+      "lessonIds": [
+        "5-53"
+      ]
+    },
+    {
+      "vi": "Khối lập phương lớn ghép từ khối nhỏ",
+      "en": "Composite cube of unit cubes",
+      "lessonIds": [
+        "5-53"
+      ]
+    },
+    {
+      "vi": "Ước lượng thể tích",
+      "en": "Volume estimation",
+      "lessonIds": [
+        "5-54"
+      ]
+    },
+    {
+      "vi": "Vật chuẩn so sánh",
+      "en": "Benchmark object (1 cm³, 1 dm³, 1 m³)",
+      "lessonIds": [
+        "5-54"
+      ]
+    },
+    {
+      "vi": "Hình khối ghép",
+      "en": "Composite 3D solid",
+      "lessonIds": [
+        "5-54"
+      ]
+    },
+    {
+      "vi": "Diện tích bề mặt (vỏ bọc)",
+      "en": "Surface area (2D square units)",
+      "lessonIds": [
+        "5-55"
+      ]
+    },
+    {
+      "vi": "Thể tích (sức chứa bên trong)",
+      "en": "Volume / Capacity (3D cubic units)",
+      "lessonIds": [
+        "5-55"
+      ]
+    },
+    {
+      "vi": "Bài toán thực tế tổng hợp",
+      "en": "Multi-step 3D geometry word problems",
+      "lessonIds": [
+        "5-55"
+      ]
+    },
+    {
+      "vi": "Thế kỉ / Năm nhuận",
+      "en": "Century (100 years) / Leap year (366 days)",
+      "lessonIds": [
+        "5-56"
+      ]
+    },
+    {
+      "vi": "Giờ / Phút / Giây",
+      "en": "Hour (h) / Minute (min) / Second (s)",
+      "lessonIds": [
+        "5-56"
+      ]
+    },
+    {
+      "vi": "Đổi số đo thời gian ra số thập phân",
+      "en": "Converting time to decimal hours/minutes",
+      "lessonIds": [
+        "5-56"
+      ]
+    },
+    {
+      "vi": "Cộng, trừ số đo thời gian",
+      "en": "Adding & subtracting time",
+      "lessonIds": [
+        "5-57"
+      ]
+    },
+    {
+      "vi": "Đổi / Vay 1 giờ = 60 phút",
+      "en": "Regrouping / Borrowing 1 hour = 60 minutes",
+      "lessonIds": [
+        "5-57"
+      ]
+    },
+    {
+      "vi": "Khoảng thời gian trôi qua",
+      "en": "Elapsed time",
+      "lessonIds": [
+        "5-57"
+      ]
+    },
+    {
+      "vi": "Nhân số đo thời gian với một số",
+      "en": "Multiplying compound time by a number",
+      "lessonIds": [
+        "5-58"
+      ]
+    },
+    {
+      "vi": "Chia số đo thời gian cho một số",
+      "en": "Dividing compound time by a number",
+      "lessonIds": [
+        "5-58"
+      ]
+    },
+    {
+      "vi": "Đổi số dư sang đơn vị bé hơn",
+      "en": "Converting remainder to smaller time unit (×60)",
+      "lessonIds": [
+        "5-58"
+      ]
+    },
+    {
+      "vi": "Chuyển động đều",
+      "en": "Uniform motion (Constant speed)",
+      "lessonIds": [
+        "5-59"
+      ]
+    },
+    {
+      "vi": "Vận tốc (v)",
+      "en": "Speed / Rate (s or r)",
+      "lessonIds": [
+        "5-59"
+      ]
+    },
+    {
+      "vi": "Ki-lô-mét trên giờ (km/h) / Mét trên giây (m/s)",
+      "en": "Kilometers per hour (km/h) / Meters per second (m/s)",
+      "lessonIds": [
+        "5-59"
+      ]
+    },
+    {
+      "vi": "Quãng đường (s)",
+      "en": "Distance (d)",
+      "lessonIds": [
+        "5-60"
+      ]
+    },
+    {
+      "vi": "Thời gian đi (t)",
+      "en": "Travel time (t)",
+      "lessonIds": [
+        "5-60"
+      ]
+    },
+    {
+      "vi": "Tam giác công thức s - v - t",
+      "en": "Speed-Distance-Time Magic Triangle",
+      "lessonIds": [
+        "5-60"
+      ]
+    },
+    {
+      "vi": "Ước lượng vận tốc thực tế",
+      "en": "Benchmark speed estimation",
+      "lessonIds": [
+        "5-61"
+      ]
+    },
+    {
+      "vi": "Độ dài bước chân",
+      "en": "Stride / Pace length",
+      "lessonIds": [
+        "5-61"
+      ]
+    },
+    {
+      "vi": "Đồng hồ bấm giờ",
+      "en": "Stopwatch",
+      "lessonIds": [
+        "5-61"
+      ]
+    },
+    {
+      "vi": "Tổng vận tốc / Hiệu vận tốc",
+      "en": "Combined speed / Relative speed",
+      "lessonIds": [
+        "5-62"
+      ]
+    },
+    {
+      "vi": "Chuyển động ngược chiều gặp nhau",
+      "en": "Moving toward each other (Meeting problem)",
+      "lessonIds": [
+        "5-62"
+      ]
+    },
+    {
+      "vi": "Chuyển động cùng chiều đuổi kịp nhau",
+      "en": "Moving in the same direction (Catch-up problem)",
+      "lessonIds": [
+        "5-62"
+      ]
+    },
+    {
+      "vi": "Thu thập và phân loại số liệu",
+      "en": "Data collection & classification",
+      "lessonIds": [
+        "5-63"
+      ]
+    },
+    {
+      "vi": "Kiểm đếm (vạch chữ Chính / vạch 5)",
+      "en": "Tally marks",
+      "lessonIds": [
+        "5-63"
+      ]
+    },
+    {
+      "vi": "Bảng số liệu thống kê (bảng tần số)",
+      "en": "Frequency table",
+      "lessonIds": [
+        "5-63"
+      ]
+    },
+    {
+      "vi": "Biểu đồ hình quạt tròn",
+      "en": "Pie chart / Circle graph",
+      "lessonIds": [
+        "5-64"
+      ]
+    },
+    {
+      "vi": "Hình quạt biểu diễn tỉ số phần trăm",
+      "en": "Sector representing a percentage",
+      "lessonIds": [
+        "5-64"
+      ]
+    },
+    {
+      "vi": "Tổng thể 100%",
+      "en": "Whole circle = 100%",
+      "lessonIds": [
+        "5-64"
+      ]
+    },
+    {
+      "vi": "Số lần lặp lại sự kiện / Tổng số lần thực hiện",
+      "en": "Number of times event occurs / Total number of trials",
+      "lessonIds": [
+        "5-65"
+      ]
+    },
+    {
+      "vi": "Tỉ số thực nghiệm (Tần suất tương đối)",
+      "en": "Relative frequency / Experimental probability",
+      "lessonIds": [
+        "5-65"
+      ]
+    },
+    {
+      "vi": "Dự án điều tra thống kê",
+      "en": "Statistical survey project",
+      "lessonIds": [
+        "5-66"
+      ]
+    },
+    {
+      "vi": "Biểu diễn số liệu (bảng, biểu đồ cột, hình quạt)",
+      "en": "Data representation (table, bar graph, pie chart)",
+      "lessonIds": [
+        "5-66"
+      ]
+    },
+    {
+      "vi": "Phân tích và đưa ra quyết định",
+      "en": "Data analysis & data-driven decision",
+      "lessonIds": [
+        "5-66"
+      ]
+    },
+    {
+      "vi": "Bảng số liệu & Biểu đồ hình quạt tròn",
+      "en": "Frequency table & Pie chart",
+      "lessonIds": [
+        "5-67"
+      ]
+    },
+    {
+      "vi": "Tỉ số phần trăm thành phần",
+      "en": "Component percentage (%)",
+      "lessonIds": [
+        "5-67"
+      ]
+    },
+    {
+      "vi": "Tỉ số lặp lại của sự kiện",
+      "en": "Relative frequency ratio (k/n)",
+      "lessonIds": [
+        "5-67"
+      ]
+    },
+    {
+      "vi": "Số tự nhiên / Phân số / Số thập phân",
+      "en": "Whole number / Fraction / Decimal",
+      "lessonIds": [
+        "5-68"
+      ]
+    },
+    {
+      "vi": "Hàng và lớp (Giá trị theo vị trí)",
+      "en": "Place value (Tenths, Hundredths, Thousandths)",
+      "lessonIds": [
+        "5-68"
+      ]
+    },
+    {
+      "vi": "Phân số thập phân & Quy đổi tương đương",
+      "en": "Decimal fraction & Equivalent conversion",
+      "lessonIds": [
+        "5-68"
+      ]
+    },
+    {
+      "vi": "Bốn phép tính (Cộng, Trừ, Nhân, Chia)",
+      "en": "Four arithmetic operations (+, −, ×, ÷)",
+      "lessonIds": [
+        "5-69"
+      ]
+    },
+    {
+      "vi": "Tính chất giao hoán, kết hợp, phân phối",
+      "en": "Commutative, Associative & Distributive properties",
+      "lessonIds": [
+        "5-69"
+      ]
+    },
+    {
+      "vi": "Tỉ số / Tìm hai số khi biết Tổng (hoặc Hiệu) và Tỉ số",
+      "en": "Ratio / Sum-Ratio & Difference-Ratio Bar Model problems",
+      "lessonIds": [
+        "5-70"
+      ]
+    },
+    {
+      "vi": "Tỉ số phần trăm (%)",
+      "en": "Percentage (%)",
+      "lessonIds": [
+        "5-70"
+      ]
+    },
+    {
+      "vi": "Giảm giá / Lãi suất tiết kiệm",
+      "en": "Discount / Savings interest rate",
+      "lessonIds": [
+        "5-70"
+      ]
+    },
+    {
+      "vi": "Hình tam giác / Hình thang / Hình tròn",
+      "en": "Triangle / Trapezoid (Trapezium) / Circle",
+      "lessonIds": [
+        "5-71"
+      ]
+    },
+    {
+      "vi": "Chu vi và Diện tích hình phẳng",
+      "en": "Perimeter (Circumference) & Area of 2D shapes",
+      "lessonIds": [
+        "5-71"
+      ]
+    },
+    {
+      "vi": "Diện tích bề mặt & Thể tích hình khối",
+      "en": "Surface area & Volume of 3D solids",
+      "lessonIds": [
+        "5-71"
+      ]
+    },
+    {
+      "vi": "Độ dài (m) / Khối lượng (kg, yến, tạ, tấn)",
+      "en": "Length / Mass (metric ton = 1,000 kg)",
+      "lessonIds": [
+        "5-72"
+      ]
+    },
+    {
+      "vi": "Diện tích (m², ha, km²) / Thể tích (cm³, dm³ = lít, m³)",
+      "en": "Area (hectare = 10,000 m²) / Volume & Capacity",
+      "lessonIds": [
+        "5-72"
+      ]
+    },
+    {
+      "vi": "Bước nhảy mũ 1 (×10), mũ 2 (×100), mũ 3 (×1000) và Hệ 60",
+      "en": "1D (×10), 2D (×100), 3D (×1000) & Base-60 Time steps",
+      "lessonIds": [
+        "5-72"
+      ]
+    },
+    {
+      "vi": "Vận tốc (v) / Quãng đường (s) / Thời gian (t)",
+      "en": "Speed (s/r) / Distance (d) / Time (t)",
+      "lessonIds": [
+        "5-73"
+      ]
+    },
+    {
+      "vi": "Thời gian thực đi (trừ thời gian nghỉ)",
+      "en": "Actual travel time (excluding rest stops)",
+      "lessonIds": [
+        "5-73"
+      ]
+    },
+    {
+      "vi": "Bài toán chuyển động tổng hợp",
+      "en": "Multi-step uniform motion word problems",
+      "lessonIds": [
+        "5-73"
+      ]
+    },
+    {
+      "vi": "Biểu đồ cột & Biểu đồ hình quạt tròn",
+      "en": "Bar graph & Pie chart (Circle graph)",
+      "lessonIds": [
+        "5-74"
+      ]
+    },
+    {
+      "vi": "Số trung bình cộng",
+      "en": "Arithmetic mean (Average)",
+      "lessonIds": [
+        "5-74"
+      ]
+    },
+    {
+      "vi": "Tỉ số lặp lại của sự kiện (k/n)",
+      "en": "Relative frequency / Experimental probability ratio",
+      "lessonIds": [
+        "5-74"
+      ]
+    },
+    {
+      "vi": "Tổng ôn hoàn thành chương trình Tiểu học",
+      "en": "Elementary Math Graduation Mastery Review",
+      "lessonIds": [
+        "5-75"
+      ]
+    },
+    {
+      "vi": "Đề kiểm tra tổng hợp cuối năm",
+      "en": "Comprehensive end-of-year assessment",
+      "lessonIds": [
+        "5-75"
+      ]
+    },
+    {
+      "vi": "Giải toán tích hợp nhiều mạch kiến thức",
+      "en": "Integrated multi-strand problem solving",
+      "lessonIds": [
+        "5-75"
       ]
     },
     {
@@ -1064,13 +4193,6 @@
     {
       "vi": "Hai đường thẳng song song / cắt nhau / trùng nhau",
       "en": "Parallel / Intersecting / Coincident lines",
-      "lessonIds": [
-        "10-20"
-      ]
-    },
-    {
-      "vi": "Hai đường thẳng vuông góc",
-      "en": "Perpendicular lines",
       "lessonIds": [
         "10-20"
       ]

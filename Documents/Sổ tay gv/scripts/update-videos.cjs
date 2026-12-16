@@ -19,11 +19,15 @@ function generateReportMarkdown(validationResult = null) {
   const channelsDoc = JSON.parse(fs.readFileSync(path.join(MG_DIR, "channels.json"), "utf8"));
   const keywordsDoc = JSON.parse(fs.readFileSync(path.join(MG_DIR, "keywords.json"), "utf8"));
   const websitesDoc = JSON.parse(fs.readFileSync(path.join(MG_DIR, "websites.json"), "utf8"));
+  const g4Fp = path.join(MG_DIR, "grade-4.json");
+  const g5Fp = path.join(MG_DIR, "grade-5.json");
+  const g4 = fs.existsSync(g4Fp) ? JSON.parse(fs.readFileSync(g4Fp, "utf8")) : { lessons: [], verifiedVideoCount: 0 };
+  const g5 = fs.existsSync(g5Fp) ? JSON.parse(fs.readFileSync(g5Fp, "utf8")) : { lessons: [], verifiedVideoCount: 0 };
   const g10 = JSON.parse(fs.readFileSync(path.join(MG_DIR, "grade-10.json"), "utf8"));
   const g11 = JSON.parse(fs.readFileSync(path.join(MG_DIR, "grade-11.json"), "utf8"));
   const g12 = JSON.parse(fs.readFileSync(path.join(MG_DIR, "grade-12.json"), "utf8"));
 
-  const allLessons = [...g10.lessons, ...g11.lessons, ...g12.lessons];
+  const allLessons = [...g4.lessons, ...g5.lessons, ...g10.lessons, ...g11.lessons, ...g12.lessons];
   const chapterSet = new Set(allLessons.map((l) => `${l.grade}-${l.chapterId}`));
   const uniqueChannelsUsed = new Set();
   const uniqueVideoIds = new Set();
@@ -53,7 +57,7 @@ function generateReportMarkdown(validationResult = null) {
   const md = `# 📊 BÁO CÁO NGHIỆM THU: MATH GLOBAL – THƯ VIỆN VIDEO TOÁN QUỐC TẾ
 
 - **Thương hiệu:** **THẦY VŨ TIẾN LỰC – NHC** (*Trường THPT Nguyễn Hữu Cảnh – Tổ: Toán*)
-- **Chương trình:** GDPT 2018 – Bộ SGK **Kết nối tri thức với cuộc sống** (Toán 10, Toán 11, Toán 12)
+- **Chương trình:** GDPT 2018 – Bộ SGK **Kết nối tri thức với cuộc sống** (Toán 4, Toán 5, Toán 10, Toán 11, Toán 12)
 - **Thời điểm kiểm định dữ liệu:** \`${new Date().toISOString()}\`
 
 ---
@@ -62,10 +66,10 @@ function generateReportMarkdown(validationResult = null) {
 
 | Chỉ số nghiệm thu | Kết quả thực tế | Ghi chú kiểm định |
 | :--- | :---: | :--- |
-| **Tổng số khối lớp** | **03 khối** | Toán 10, Toán 11, Toán 12 (100% mục lục hiện có của dự án) |
-| **Tổng số chương SGK** | **${chapterSet.size} chương** | K10: 9 chương • K11: 9 chương • K12: 6 chương |
-| **Tổng số bài học SGK** | **${allLessons.length} bài** | K10: ${g10.lessons.length} bài • K11: ${g11.lessons.length} bài • K12: ${g12.lessons.length} bài |
-| **Tổng số lượt video đã xác minh HTTP** | **${totalVideoEntries} video** | K10: ${g10.verifiedVideoCount} • K11: ${g11.verifiedVideoCount} • K12: ${g12.verifiedVideoCount} |
+| **Tổng số khối lớp** | **05 khối** | Toán 4, Toán 5 (Toán tư duy Tiểu học) & Toán 10, Toán 11, Toán 12 (THPT) |
+| **Tổng số chương / chủ đề SGK** | **${chapterSet.size} chủ đề & chương** | K4: 13 • K5: 12 • K10: 9 • K11: 9 • K12: 6 |
+| **Tổng số bài học SGK** | **${allLessons.length} bài** | K4: ${g4.lessons.length} • K5: ${g5.lessons.length} • K10: ${g10.lessons.length} • K11: ${g11.lessons.length} • K12: ${g12.lessons.length} |
+| **Tổng số lượt video đã xác minh HTTP** | **${totalVideoEntries} video** | K4: ${g4.verifiedVideoCount} • K5: ${g5.verifiedVideoCount} • K10: ${g10.verifiedVideoCount} • K11: ${g11.verifiedVideoCount} • K12: ${g12.verifiedVideoCount} |
 | **Số Video ID duy nhất (Unique IDs)** | **${uniqueVideoIds.size} ID** | Xác minh 100% qua \`https://www.youtube.com/oembed\` |
 | **Video cho phép nhúng IFrame / Mở ngoài** | **${totalEmbeddable} / ${totalNonEmbeddable}** | Tự động chuyển sang mở trực tiếp YouTube nếu chủ kênh tắt nhúng |
 | **Tổng số kênh YouTube ưu tiên & học thuật** | **${channelsDoc.channels.length} kênh ưu tiên** (${uniqueChannelsUsed.size} kênh xuất hiện) | 5 nhóm sư phạm quốc tế |
@@ -80,8 +84,10 @@ function generateReportMarkdown(validationResult = null) {
 
 ## 2. Thống Kê Chi Tiết Theo Từng Khối Lớp
 
-| Khối lớp | Số chương | Số bài học | Tổng video xác minh | Trung bình video / bài | Số bài đủ ≥ 3 video |
+| Khối lớp | Số chủ đề / chương | Số bài học | Tổng video xác minh | Trung bình video / bài | Số bài đủ ≥ 3 video |
 | :--- | :---: | :---: | :---: | :---: | :---: |
+| **Toán 4 – Toán Tư Duy (Tập 1 & Tập 2)** | 13 | ${g4.lessons.length} | **${g4.verifiedVideoCount}** | ${g4.lessons.length ? (g4.verifiedVideoCount / g4.lessons.length).toFixed(1) : "0.0"} | ${g4.lessons.filter((l) => l.videos.length >= 3).length}/${g4.lessons.length} |
+| **Toán 5 – Toán Tư Duy (Tập 1 & Tập 2)** | 12 | ${g5.lessons.length} | **${g5.verifiedVideoCount}** | ${g5.lessons.length ? (g5.verifiedVideoCount / g5.lessons.length).toFixed(1) : "0.0"} | ${g5.lessons.filter((l) => l.videos.length >= 3).length}/${g5.lessons.length} |
 | **Toán 10 (Tập 1 & Tập 2)** | 09 | ${g10.lessons.length} | **${g10.verifiedVideoCount}** | ${(g10.verifiedVideoCount / g10.lessons.length).toFixed(1)} | ${g10.lessons.filter((l) => l.videos.length >= 3).length}/${g10.lessons.length} |
 | **Toán 11 (Tập 1 & Tập 2)** | 09 | ${g11.lessons.length} | **${g11.verifiedVideoCount}** | ${(g11.verifiedVideoCount / g11.lessons.length).toFixed(1)} | ${g11.lessons.filter((l) => l.videos.length >= 3).length}/${g11.lessons.length} |
 | **Toán 12 (Tập 1 & Tập 2)** | 06 | ${g12.lessons.length} | **${g12.verifiedVideoCount}** | ${(g12.verifiedVideoCount / g12.lessons.length).toFixed(1)} | ${g12.lessons.filter((l) => l.videos.length >= 3).length}/${g12.lessons.length} |
