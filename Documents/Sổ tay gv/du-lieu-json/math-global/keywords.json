@@ -1,7 +1,7 @@
 {
   "brand": "MATH GLOBAL – BẢN ĐỒ TỪ KHÓA TOÁN HỌC SONG NGỮ ANH – VIỆT | THẦY VŨ TIẾN LỰC – NHC",
-  "updatedAt": "2026-12-16T11:38:42.710Z",
-  "totalTerms": 838,
+  "updatedAt": "2026-12-16T12:41:27.650Z",
+  "totalTerms": 1131,
   "terms": [
     {
       "vi": "Mệnh đề",
@@ -3477,6 +3477,2064 @@
       ]
     },
     {
+      "vi": "Tập hợp / Phần tử",
+      "en": "Set / Element",
+      "lessonIds": [
+        "6-01"
+      ]
+    },
+    {
+      "vi": "Thuộc (∈) / Không thuộc (∉)",
+      "en": "Belongs to (∈) / Does not belong to (∉)",
+      "lessonIds": [
+        "6-01"
+      ]
+    },
+    {
+      "vi": "Liệt kê các phần tử",
+      "en": "Roster form (Tabular form)",
+      "lessonIds": [
+        "6-01"
+      ]
+    },
+    {
+      "vi": "Chỉ ra tính chất đặc trưng",
+      "en": "Set-builder notation",
+      "lessonIds": [
+        "6-01"
+      ]
+    },
+    {
+      "vi": "Hệ thập phân",
+      "en": "Base-10 (Decimal) system",
+      "lessonIds": [
+        "6-02"
+      ]
+    },
+    {
+      "vi": "Giá trị theo vị trí (Hàng và lớp)",
+      "en": "Place value",
+      "lessonIds": [
+        "6-02"
+      ]
+    },
+    {
+      "vi": "Chữ số / Số",
+      "en": "Digit / Number",
+      "lessonIds": [
+        "6-02"
+      ]
+    },
+    {
+      "vi": "Số La Mã",
+      "en": "Roman numerals",
+      "lessonIds": [
+        "6-02"
+      ]
+    },
+    {
+      "vi": "Tia số",
+      "en": "Number ray / Whole-number line",
+      "lessonIds": [
+        "6-03"
+      ]
+    },
+    {
+      "vi": "Số liền trước / Số liền sau",
+      "en": "Predecessor / Successor",
+      "lessonIds": [
+        "6-03"
+      ]
+    },
+    {
+      "vi": "Nhỏ hơn hoặc bằng (≤)",
+      "en": "Less than or equal to (≤)",
+      "lessonIds": [
+        "6-03"
+      ]
+    },
+    {
+      "vi": "Tính chất bắc cầu",
+      "en": "Transitive property",
+      "lessonIds": [
+        "6-03"
+      ]
+    },
+    {
+      "vi": "Số hạng / Tổng",
+      "en": "Addend / Sum",
+      "lessonIds": [
+        "6-04"
+      ]
+    },
+    {
+      "vi": "Tính chất giao hoán",
+      "en": "Commutative property",
+      "lessonIds": [
+        "6-04"
+      ]
+    },
+    {
+      "vi": "Tính chất kết hợp",
+      "en": "Associative property",
+      "lessonIds": [
+        "6-04"
+      ]
+    },
+    {
+      "vi": "Số bị chia / Số chia / Thương",
+      "en": "Dividend / Divisor / Quotient",
+      "lessonIds": [
+        "6-05"
+      ]
+    },
+    {
+      "vi": "Số dư",
+      "en": "Remainder",
+      "lessonIds": [
+        "6-05"
+      ]
+    },
+    {
+      "vi": "Lũy thừa",
+      "en": "Power",
+      "lessonIds": [
+        "6-06"
+      ]
+    },
+    {
+      "vi": "Cơ số / Số mũ",
+      "en": "Base / Exponent (Index)",
+      "lessonIds": [
+        "6-06"
+      ]
+    },
+    {
+      "vi": "Bình phương ($a^2$)",
+      "en": "Square ($a$ squared)",
+      "lessonIds": [
+        "6-06"
+      ]
+    },
+    {
+      "vi": "Lập phương ($a^3$)",
+      "en": "Cube ($a$ cubed)",
+      "lessonIds": [
+        "6-06"
+      ]
+    },
+    {
+      "vi": "Thứ tự thực hiện phép tính",
+      "en": "Order of operations (PEMDAS / BODMAS)",
+      "lessonIds": [
+        "6-07"
+      ]
+    },
+    {
+      "vi": "Biểu thức",
+      "en": "Mathematical expression",
+      "lessonIds": [
+        "6-07"
+      ]
+    },
+    {
+      "vi": "Ngoặc tròn ( ) / Ngoặc vuông [ ] / Ngoặc nhọn { }",
+      "en": "Parentheses ( ) / Brackets [ ] / Braces { }",
+      "lessonIds": [
+        "6-07"
+      ]
+    },
+    {
+      "vi": "Tính giá trị biểu thức",
+      "en": "Evaluate an expression",
+      "lessonIds": [
+        "6-07"
+      ]
+    },
+    {
+      "vi": "Chia hết cho (⋮) / Không chia hết cho (∤)",
+      "en": "Is divisible by / Is not divisible by",
+      "lessonIds": [
+        "6-08"
+      ]
+    },
+    {
+      "vi": "Ước",
+      "en": "Factor (Divisor)",
+      "lessonIds": [
+        "6-08"
+      ]
+    },
+    {
+      "vi": "Bội",
+      "en": "Multiple",
+      "lessonIds": [
+        "6-08"
+      ]
+    },
+    {
+      "vi": "Tính chất chia hết của một tổng",
+      "en": "Divisibility property of a sum",
+      "lessonIds": [
+        "6-08"
+      ]
+    },
+    {
+      "vi": "Dấu hiệu chia hết",
+      "en": "Divisibility rule (Divisibility test)",
+      "lessonIds": [
+        "6-09"
+      ]
+    },
+    {
+      "vi": "Chữ số tận cùng",
+      "en": "Last digit (Ones digit)",
+      "lessonIds": [
+        "6-09"
+      ]
+    },
+    {
+      "vi": "Tổng các chữ số",
+      "en": "Sum of the digits",
+      "lessonIds": [
+        "6-09"
+      ]
+    },
+    {
+      "vi": "Chia hết cho cả 2 và 5",
+      "en": "Divisible by both 2 and 5 (Divisible by 10)",
+      "lessonIds": [
+        "6-09"
+      ]
+    },
+    {
+      "vi": "Số nguyên tố",
+      "en": "Prime number",
+      "lessonIds": [
+        "6-10"
+      ]
+    },
+    {
+      "vi": "Hợp số",
+      "en": "Composite number",
+      "lessonIds": [
+        "6-10"
+      ]
+    },
+    {
+      "vi": "Phân tích một số ra thừa số nguyên tố",
+      "en": "Prime factorization",
+      "lessonIds": [
+        "6-10"
+      ]
+    },
+    {
+      "vi": "Sơ đồ cây / Sơ đồ cột",
+      "en": "Factor tree / Division ladder",
+      "lessonIds": [
+        "6-10"
+      ]
+    },
+    {
+      "vi": "Ước chung (ƯC)",
+      "en": "Common factor (Common divisor)",
+      "lessonIds": [
+        "6-11"
+      ]
+    },
+    {
+      "vi": "Ước chung lớn nhất (ƯCLN)",
+      "en": "Greatest Common Factor (GCF) / Greatest Common Divisor (GCD)",
+      "lessonIds": [
+        "6-11"
+      ]
+    },
+    {
+      "vi": "Hai số nguyên tố cùng nhau",
+      "en": "Coprime (Relatively prime) numbers",
+      "lessonIds": [
+        "6-11"
+      ]
+    },
+    {
+      "vi": "Phân số tối giản",
+      "en": "Irreducible fraction (Simplest form)",
+      "lessonIds": [
+        "6-11"
+      ]
+    },
+    {
+      "vi": "Bội chung (BC)",
+      "en": "Common multiple",
+      "lessonIds": [
+        "6-12"
+      ]
+    },
+    {
+      "vi": "Bội chung nhỏ nhất (BCNN)",
+      "en": "Least Common Multiple (LCM)",
+      "lessonIds": [
+        "6-12"
+      ]
+    },
+    {
+      "vi": "Quy đồng mẫu các phân số",
+      "en": "Finding common denominators",
+      "lessonIds": [
+        "6-12"
+      ]
+    },
+    {
+      "vi": "Số nguyên (ℤ)",
+      "en": "Integer (ℤ)",
+      "lessonIds": [
+        "6-13"
+      ]
+    },
+    {
+      "vi": "Số nguyên dương / Số nguyên âm",
+      "en": "Positive integer / Negative integer",
+      "lessonIds": [
+        "6-13"
+      ]
+    },
+    {
+      "vi": "Trục số / Điểm gốc 0",
+      "en": "Number line / Origin (0)",
+      "lessonIds": [
+        "6-13"
+      ]
+    },
+    {
+      "vi": "Hai số đối nhau",
+      "en": "Opposite numbers (Additive inverses)",
+      "lessonIds": [
+        "6-13"
+      ]
+    },
+    {
+      "vi": "Cộng hai số nguyên cùng dấu",
+      "en": "Adding integers with the same sign",
+      "lessonIds": [
+        "6-14"
+      ]
+    },
+    {
+      "vi": "Cộng hai số nguyên khác dấu",
+      "en": "Adding integers with different signs",
+      "lessonIds": [
+        "6-14"
+      ]
+    },
+    {
+      "vi": "Cặp triệt tiêu (+1 và -1)",
+      "en": "Zero pair (+1 and -1 counters)",
+      "lessonIds": [
+        "6-14"
+      ]
+    },
+    {
+      "vi": "Trừ đi một số bằng cộng với số đối",
+      "en": "Subtracting is adding the opposite",
+      "lessonIds": [
+        "6-14"
+      ]
+    },
+    {
+      "vi": "Quy tắc dấu ngoặc",
+      "en": "Rule for removing parentheses (Grouping symbols rule)",
+      "lessonIds": [
+        "6-15"
+      ]
+    },
+    {
+      "vi": "Bỏ dấu ngoặc",
+      "en": "Removing parentheses",
+      "lessonIds": [
+        "6-15"
+      ]
+    },
+    {
+      "vi": "Đặt dấu ngoặc để nhóm các số hạng",
+      "en": "Grouping terms with parentheses",
+      "lessonIds": [
+        "6-15"
+      ]
+    },
+    {
+      "vi": "Đổi dấu các số hạng trong ngoặc",
+      "en": "Flipping / Changing signs of all terms inside",
+      "lessonIds": [
+        "6-15"
+      ]
+    },
+    {
+      "vi": "Nhân hai số nguyên khác dấu",
+      "en": "Multiplying integers with different signs",
+      "lessonIds": [
+        "6-16"
+      ]
+    },
+    {
+      "vi": "Nhân hai số nguyên cùng dấu",
+      "en": "Multiplying integers with the same sign",
+      "lessonIds": [
+        "6-16"
+      ]
+    },
+    {
+      "vi": "Quy tắc dấu của tích",
+      "en": "Sign rules for multiplication",
+      "lessonIds": [
+        "6-16"
+      ]
+    },
+    {
+      "vi": "Đếm số thừa số nguyên âm",
+      "en": "Counting negative factors (even vs. odd)",
+      "lessonIds": [
+        "6-16"
+      ]
+    },
+    {
+      "vi": "Phép chia hết trong tập số nguyên",
+      "en": "Exact division of integers",
+      "lessonIds": [
+        "6-17"
+      ]
+    },
+    {
+      "vi": "Thương của hai số nguyên",
+      "en": "Quotient of two integers",
+      "lessonIds": [
+        "6-17"
+      ]
+    },
+    {
+      "vi": "Ước nguyên (cả âm và dương)",
+      "en": "Integer divisor / Integer factor (positive and negative)",
+      "lessonIds": [
+        "6-17"
+      ]
+    },
+    {
+      "vi": "Bội nguyên",
+      "en": "Integer multiple",
+      "lessonIds": [
+        "6-17"
+      ]
+    },
+    {
+      "vi": "Đa giác đều",
+      "en": "Regular polygon",
+      "lessonIds": [
+        "6-18"
+      ]
+    },
+    {
+      "vi": "Hình tam giác đều",
+      "en": "Equilateral triangle",
+      "lessonIds": [
+        "6-18"
+      ]
+    },
+    {
+      "vi": "Hình vuông / Đường chéo",
+      "en": "Square / Diagonal",
+      "lessonIds": [
+        "6-18"
+      ]
+    },
+    {
+      "vi": "Hình lục giác đều",
+      "en": "Regular hexagon",
+      "lessonIds": [
+        "6-18"
+      ]
+    },
+    {
+      "vi": "Hình chữ nhật",
+      "en": "Rectangle",
+      "lessonIds": [
+        "6-19"
+      ]
+    },
+    {
+      "vi": "Hình thang cân",
+      "en": "Isosceles trapezoid (Isosceles trapezium)",
+      "lessonIds": [
+        "6-19"
+      ]
+    },
+    {
+      "vi": "Chu vi (P)",
+      "en": "Perimeter (P)",
+      "lessonIds": [
+        "6-20"
+      ]
+    },
+    {
+      "vi": "Diện tích (S / A)",
+      "en": "Area (A)",
+      "lessonIds": [
+        "6-20"
+      ]
+    },
+    {
+      "vi": "Độ dài đáy / Chiều cao",
+      "en": "Base / Height (Altitude)",
+      "lessonIds": [
+        "6-20"
+      ]
+    },
+    {
+      "vi": "Chia cắt – ghép hình",
+      "en": "Decomposing & rearranging composite shapes",
+      "lessonIds": [
+        "6-20"
+      ]
+    },
+    {
+      "vi": "Hình có trục đối xứng",
+      "en": "Figure with line symmetry (Reflectional symmetry)",
+      "lessonIds": [
+        "6-21"
+      ]
+    },
+    {
+      "vi": "Trục đối xứng",
+      "en": "Line of symmetry (Axis of symmetry)",
+      "lessonIds": [
+        "6-21"
+      ]
+    },
+    {
+      "vi": "Gấp đôi chồng khít lên nhau",
+      "en": "Fold along the line so both halves match exactly",
+      "lessonIds": [
+        "6-21"
+      ]
+    },
+    {
+      "vi": "Đối xứng gương",
+      "en": "Mirror reflection",
+      "lessonIds": [
+        "6-21"
+      ]
+    },
+    {
+      "vi": "Hình có tâm đối xứng",
+      "en": "Figure with point symmetry (180° rotational symmetry)",
+      "lessonIds": [
+        "6-22"
+      ]
+    },
+    {
+      "vi": "Tâm đối xứng",
+      "en": "Center of symmetry",
+      "lessonIds": [
+        "6-22"
+      ]
+    },
+    {
+      "vi": "Quay nửa vòng ($180^\\circ$) quanh điểm O",
+      "en": "Half-turn ($180^\\circ$ rotation) around point O",
+      "lessonIds": [
+        "6-22"
+      ]
+    },
+    {
+      "vi": "Thu được hình chồng khít với chính nó",
+      "en": "Maps onto itself / Looks identical upside-down",
+      "lessonIds": [
+        "6-22"
+      ]
+    },
+    {
+      "vi": "Phân số với tử và mẫu là số nguyên",
+      "en": "Fraction with integer numerator and denominator",
+      "lessonIds": [
+        "6-23"
+      ]
+    },
+    {
+      "vi": "Hai phân số bằng nhau",
+      "en": "Equivalent fractions (a/b = c/d ⇔ ad = bc)",
+      "lessonIds": [
+        "6-23"
+      ]
+    },
+    {
+      "vi": "Phân số tối giản",
+      "en": "Simplest form / Irreducible fraction",
+      "lessonIds": [
+        "6-23"
+      ]
+    },
+    {
+      "vi": "Quy đồng mẫu nhiều phân số",
+      "en": "Finding a common denominator (LCD)",
+      "lessonIds": [
+        "6-24"
+      ]
+    },
+    {
+      "vi": "Hỗn số dương",
+      "en": "Positive mixed number",
+      "lessonIds": [
+        "6-24"
+      ]
+    },
+    {
+      "vi": "Phần nguyên và phần phân số",
+      "en": "Whole number part and fractional part",
+      "lessonIds": [
+        "6-24"
+      ]
+    },
+    {
+      "vi": "Phân số lớn hơn 1",
+      "en": "Improper fraction (numerator > denominator > 0)",
+      "lessonIds": [
+        "6-24"
+      ]
+    },
+    {
+      "vi": "Số đối của một phân số",
+      "en": "Additive inverse / Opposite of a fraction",
+      "lessonIds": [
+        "6-25"
+      ]
+    },
+    {
+      "vi": "Cộng hai phân số khác mẫu",
+      "en": "Adding fractions with unlike denominators",
+      "lessonIds": [
+        "6-25"
+      ]
+    },
+    {
+      "vi": "Quy tắc dấu ngoặc",
+      "en": "Parentheses sign rule",
+      "lessonIds": [
+        "6-25"
+      ]
+    },
+    {
+      "vi": "Phân số nghịch đảo",
+      "en": "Reciprocal / Multiplicative inverse",
+      "lessonIds": [
+        "6-26"
+      ]
+    },
+    {
+      "vi": "Nhân hai phân số",
+      "en": "Multiplying fractions (numerator × numerator / denominator × denominator)",
+      "lessonIds": [
+        "6-26"
+      ]
+    },
+    {
+      "vi": "Chia hai phân số",
+      "en": "Dividing fractions (multiply by the reciprocal)",
+      "lessonIds": [
+        "6-26"
+      ]
+    },
+    {
+      "vi": "Tìm giá trị phân số của một số cho trước",
+      "en": "Finding a fractional part of a given number",
+      "lessonIds": [
+        "6-27"
+      ]
+    },
+    {
+      "vi": "Tìm một số biết giá trị một phân số của nó",
+      "en": "Finding the whole given a fractional part",
+      "lessonIds": [
+        "6-27"
+      ]
+    },
+    {
+      "vi": "Sơ đồ đoạn thẳng (Sơ đồ thanh Singapore)",
+      "en": "Singapore Bar Model / Tape Diagram",
+      "lessonIds": [
+        "6-27"
+      ]
+    },
+    {
+      "vi": "Lượng tổng thể (Cái toàn thể)",
+      "en": "The Whole",
+      "lessonIds": [
+        "6-27"
+      ]
+    },
+    {
+      "vi": "Phân số thập phân",
+      "en": "Decimal fraction (denominator 10, 100, 1000, ...)",
+      "lessonIds": [
+        "6-28"
+      ]
+    },
+    {
+      "vi": "Số thập phân âm",
+      "en": "Negative decimal",
+      "lessonIds": [
+        "6-28"
+      ]
+    },
+    {
+      "vi": "Phần số nguyên và phần thập phân",
+      "en": "Integer part and decimal part",
+      "lessonIds": [
+        "6-28"
+      ]
+    },
+    {
+      "vi": "Hai số thập phân đối nhau",
+      "en": "Opposite decimals",
+      "lessonIds": [
+        "6-28"
+      ]
+    },
+    {
+      "vi": "Cộng, trừ hai số thập phân âm/dương",
+      "en": "Adding and subtracting signed decimals",
+      "lessonIds": [
+        "6-29"
+      ]
+    },
+    {
+      "vi": "Nhân hai số thập phân",
+      "en": "Multiplying decimals (count total decimal places)",
+      "lessonIds": [
+        "6-29"
+      ]
+    },
+    {
+      "vi": "Chia hai số thập phân",
+      "en": "Dividing decimals (shift decimal point in divisor)",
+      "lessonIds": [
+        "6-29"
+      ]
+    },
+    {
+      "vi": "Dịch chuyển dấu phẩy",
+      "en": "Shifting the decimal point",
+      "lessonIds": [
+        "6-29"
+      ]
+    },
+    {
+      "vi": "Làm tròn số",
+      "en": "Rounding numbers",
+      "lessonIds": [
+        "6-30"
+      ]
+    },
+    {
+      "vi": "Hàng làm tròn",
+      "en": "Rounding place value",
+      "lessonIds": [
+        "6-30"
+      ]
+    },
+    {
+      "vi": "Hàng phần mười / Hàng phần trăm",
+      "en": "Tenths / Hundredths place",
+      "lessonIds": [
+        "6-30"
+      ]
+    },
+    {
+      "vi": "Ước lượng kết quả phép tính",
+      "en": "Estimating calculation results",
+      "lessonIds": [
+        "6-30"
+      ]
+    },
+    {
+      "vi": "Tỉ số của hai số (hai đại lượng cùng đơn vị)",
+      "en": "Ratio of two quantities (same unit)",
+      "lessonIds": [
+        "6-31"
+      ]
+    },
+    {
+      "vi": "Tỉ số phần trăm",
+      "en": "Percentage (%)",
+      "lessonIds": [
+        "6-31"
+      ]
+    },
+    {
+      "vi": "Giảm giá (Chiết khấu) và Lãi suất",
+      "en": "Discount and Interest rate",
+      "lessonIds": [
+        "6-31"
+      ]
+    },
+    {
+      "vi": "Phần trăm tăng / giảm",
+      "en": "Percent increase / Percent decrease",
+      "lessonIds": [
+        "6-31"
+      ]
+    },
+    {
+      "vi": "Điểm thuộc / không thuộc đường thẳng",
+      "en": "Point lies on / does not lie on a line (∈ / ∉)",
+      "lessonIds": [
+        "6-32"
+      ]
+    },
+    {
+      "vi": "Ba điểm thẳng hàng",
+      "en": "Three collinear points",
+      "lessonIds": [
+        "6-32"
+      ]
+    },
+    {
+      "vi": "Hai đường thẳng cắt nhau (Giao điểm)",
+      "en": "Intersecting lines (Point of intersection)",
+      "lessonIds": [
+        "6-32"
+      ]
+    },
+    {
+      "vi": "Hai đường thẳng song song / trùng nhau",
+      "en": "Parallel lines / Coincident lines",
+      "lessonIds": [
+        "6-32"
+      ]
+    },
+    {
+      "vi": "Điểm nằm giữa hai điểm",
+      "en": "Point between two collinear points",
+      "lessonIds": [
+        "6-33"
+      ]
+    },
+    {
+      "vi": "Hai điểm nằm cùng phía / khác phía đối với một điểm",
+      "en": "Points on the same side / opposite sides of a point",
+      "lessonIds": [
+        "6-33"
+      ]
+    },
+    {
+      "vi": "Tia (Gốc của tia)",
+      "en": "Ray (Endpoint / Origin of a ray)",
+      "lessonIds": [
+        "6-33"
+      ]
+    },
+    {
+      "vi": "Hai tia đối nhau / Hai tia trùng nhau",
+      "en": "Opposite rays / Coincident rays",
+      "lessonIds": [
+        "6-33"
+      ]
+    },
+    {
+      "vi": "Đoạn thẳng AB (Hai đầu mút)",
+      "en": "Line segment AB (Two endpoints)",
+      "lessonIds": [
+        "6-34"
+      ]
+    },
+    {
+      "vi": "Độ dài đoạn thẳng (Khoảng cách giữa hai điểm)",
+      "en": "Length of a segment (Distance between two points)",
+      "lessonIds": [
+        "6-34"
+      ]
+    },
+    {
+      "vi": "So sánh hai đoạn thẳng",
+      "en": "Comparing two line segments",
+      "lessonIds": [
+        "6-34"
+      ]
+    },
+    {
+      "vi": "Tính chất cộng độ dài đoạn thẳng",
+      "en": "Segment Addition Postulate (AM + MB = AB)",
+      "lessonIds": [
+        "6-34"
+      ]
+    },
+    {
+      "vi": "Trung điểm của đoạn thẳng",
+      "en": "Midpoint of a line segment",
+      "lessonIds": [
+        "6-35"
+      ]
+    },
+    {
+      "vi": "Điểm cách đều hai đầu mút",
+      "en": "Point equidistant from two endpoints",
+      "lessonIds": [
+        "6-35"
+      ]
+    },
+    {
+      "vi": "Kí hiệu đánh dấu hai đoạn bằng nhau",
+      "en": "Congruence tick marks",
+      "lessonIds": [
+        "6-35"
+      ]
+    },
+    {
+      "vi": "Góc (Đỉnh và hai cạnh của góc)",
+      "en": "Angle (Vertex and two sides / rays)",
+      "lessonIds": [
+        "6-36"
+      ]
+    },
+    {
+      "vi": "Góc bẹt (Hai cạnh là hai tia đối nhau)",
+      "en": "Straight angle (Sides are opposite rays)",
+      "lessonIds": [
+        "6-36"
+      ]
+    },
+    {
+      "vi": "Điểm nằm trong góc",
+      "en": "Point in the interior of an angle",
+      "lessonIds": [
+        "6-36"
+      ]
+    },
+    {
+      "vi": "Đơn vị đo góc: Độ (°)",
+      "en": "Unit of angle measure: Degree (°)",
+      "lessonIds": [
+        "6-37"
+      ]
+    },
+    {
+      "vi": "Góc nhọn / Góc vuông / Góc tù / Góc bẹt",
+      "en": "Acute angle / Right angle / Obtuse angle / Straight angle",
+      "lessonIds": [
+        "6-37"
+      ]
+    },
+    {
+      "vi": "Vòng chia độ trong và ngoài",
+      "en": "Inner scale and outer scale",
+      "lessonIds": [
+        "6-37"
+      ]
+    },
+    {
+      "vi": "Dữ liệu số (Số liệu)",
+      "en": "Numerical / Quantitative data",
+      "lessonIds": [
+        "6-38"
+      ]
+    },
+    {
+      "vi": "Dữ liệu không phải là số",
+      "en": "Categorical / Qualitative data",
+      "lessonIds": [
+        "6-38"
+      ]
+    },
+    {
+      "vi": "Thu thập dữ liệu (Quan sát, làm thí nghiệm, lập phiếu hỏi...)",
+      "en": "Data collection (Observation, experiment, survey, secondary sources)",
+      "lessonIds": [
+        "6-38"
+      ]
+    },
+    {
+      "vi": "Tính hợp lí của dữ liệu",
+      "en": "Validity / Reasonableness of data",
+      "lessonIds": [
+        "6-38"
+      ]
+    },
+    {
+      "vi": "Bảng kiểm đếm / Vạch kiểm đếm",
+      "en": "Tally table / Tally marks",
+      "lessonIds": [
+        "6-39"
+      ]
+    },
+    {
+      "vi": "Bảng thống kê",
+      "en": "Statistical table / Frequency table",
+      "lessonIds": [
+        "6-39"
+      ]
+    },
+    {
+      "vi": "Biểu đồ tranh",
+      "en": "Pictograph / Picture graph",
+      "lessonIds": [
+        "6-39"
+      ]
+    },
+    {
+      "vi": "Chú giải biểu tượng (1 hình = k đơn vị)",
+      "en": "Key / Legend (1 symbol = k units)",
+      "lessonIds": [
+        "6-39"
+      ]
+    },
+    {
+      "vi": "Trục ngang (Danh mục đối tượng) và Trục đứng (Số liệu)",
+      "en": "Horizontal axis (Categories) and Vertical axis (Scale / Frequency)",
+      "lessonIds": [
+        "6-40"
+      ]
+    },
+    {
+      "vi": "Khoảng chia đều trên trục số liệu",
+      "en": "Uniform scale interval",
+      "lessonIds": [
+        "6-40"
+      ]
+    },
+    {
+      "vi": "Tên biểu đồ",
+      "en": "Title of the bar graph",
+      "lessonIds": [
+        "6-40"
+      ]
+    },
+    {
+      "vi": "Biểu đồ cột kép",
+      "en": "Double bar graph / Grouped bar chart",
+      "lessonIds": [
+        "6-41"
+      ]
+    },
+    {
+      "vi": "Hai bộ dữ liệu cùng loại",
+      "en": "Two related data sets",
+      "lessonIds": [
+        "6-41"
+      ]
+    },
+    {
+      "vi": "Chú giải màu sắc / kí hiệu hai cột",
+      "en": "Legend / Color key",
+      "lessonIds": [
+        "6-41"
+      ]
+    },
+    {
+      "vi": "So sánh trực diện từng cặp cột",
+      "en": "Side-by-side comparison",
+      "lessonIds": [
+        "6-41"
+      ]
+    },
+    {
+      "vi": "Kết quả có thể",
+      "en": "Possible outcomes",
+      "lessonIds": [
+        "6-42"
+      ]
+    },
+    {
+      "vi": "Sự kiện (Biến cố)",
+      "en": "Event",
+      "lessonIds": [
+        "6-42"
+      ]
+    },
+    {
+      "vi": "Sự kiện chắc chắn / Sự kiện không thể / Sự kiện có thể",
+      "en": "Certain event / Impossible event / Possible (random) event",
+      "lessonIds": [
+        "6-42"
+      ]
+    },
+    {
+      "vi": "Phép thử / Trò chơi, thí nghiệm ngẫu nhiên",
+      "en": "Trial / Random experiment",
+      "lessonIds": [
+        "6-42"
+      ]
+    },
+    {
+      "vi": "Xác suất thực nghiệm của sự kiện E",
+      "en": "Experimental probability / Relative frequency of event E",
+      "lessonIds": [
+        "6-43"
+      ]
+    },
+    {
+      "vi": "Số lần sự kiện E xảy ra (k)",
+      "en": "Number of times event E occurred (k)",
+      "lessonIds": [
+        "6-43"
+      ]
+    },
+    {
+      "vi": "Tổng số lần thực hiện trò chơi, thí nghiệm (n)",
+      "en": "Total number of trials performed (n)",
+      "lessonIds": [
+        "6-43"
+      ]
+    },
+    {
+      "vi": "Số hữu tỉ (ℚ)",
+      "en": "Rational number (ℚ)",
+      "lessonIds": [
+        "7-01"
+      ]
+    },
+    {
+      "vi": "Số đối",
+      "en": "Opposite / Additive inverse",
+      "lessonIds": [
+        "7-01"
+      ]
+    },
+    {
+      "vi": "Trục số",
+      "en": "Number line",
+      "lessonIds": [
+        "7-01"
+      ]
+    },
+    {
+      "vi": "Cộng, trừ số hữu tỉ",
+      "en": "Adding and subtracting rational numbers",
+      "lessonIds": [
+        "7-02"
+      ]
+    },
+    {
+      "vi": "Số nghịch đảo",
+      "en": "Reciprocal / Multiplicative inverse",
+      "lessonIds": [
+        "7-02"
+      ]
+    },
+    {
+      "vi": "Tính chất phân phối",
+      "en": "Distributive property",
+      "lessonIds": [
+        "7-02"
+      ]
+    },
+    {
+      "vi": "Lũy thừa",
+      "en": "Power / Exponent",
+      "lessonIds": [
+        "7-03"
+      ]
+    },
+    {
+      "vi": "Cơ số",
+      "en": "Base",
+      "lessonIds": [
+        "7-03"
+      ]
+    },
+    {
+      "vi": "Số mũ",
+      "en": "Exponent / Index",
+      "lessonIds": [
+        "7-03"
+      ]
+    },
+    {
+      "vi": "Lũy thừa của lũy thừa",
+      "en": "Power of a power",
+      "lessonIds": [
+        "7-03"
+      ]
+    },
+    {
+      "vi": "Quy tắc chuyển vế",
+      "en": "Transposition rule",
+      "lessonIds": [
+        "7-04"
+      ]
+    },
+    {
+      "vi": "Đẳng thức",
+      "en": "Equality / Equation",
+      "lessonIds": [
+        "7-04"
+      ]
+    },
+    {
+      "vi": "Phép toán ngược",
+      "en": "Inverse operation",
+      "lessonIds": [
+        "7-04"
+      ]
+    },
+    {
+      "vi": "Số thập phân hữu hạn",
+      "en": "Terminating decimal",
+      "lessonIds": [
+        "7-05"
+      ]
+    },
+    {
+      "vi": "Số thập phân vô hạn tuần hoàn",
+      "en": "Repeating / Recurring decimal",
+      "lessonIds": [
+        "7-05"
+      ]
+    },
+    {
+      "vi": "Chu kì",
+      "en": "Repeating block / Period (Repetend)",
+      "lessonIds": [
+        "7-05"
+      ]
+    },
+    {
+      "vi": "Làm tròn số với độ chính xác cho trước",
+      "en": "Rounding to a given precision",
+      "lessonIds": [
+        "7-05"
+      ]
+    },
+    {
+      "vi": "Số vô tỉ",
+      "en": "Irrational number",
+      "lessonIds": [
+        "7-06"
+      ]
+    },
+    {
+      "vi": "Số thập phân vô hạn không tuần hoàn",
+      "en": "Non-terminating, non-repeating decimal",
+      "lessonIds": [
+        "7-06"
+      ]
+    },
+    {
+      "vi": "Căn bậc hai số học",
+      "en": "Principal square root (√a ≥ 0)",
+      "lessonIds": [
+        "7-06"
+      ]
+    },
+    {
+      "vi": "Số chính phương",
+      "en": "Perfect square",
+      "lessonIds": [
+        "7-06"
+      ]
+    },
+    {
+      "vi": "Số thực (ℝ)",
+      "en": "Real number (ℝ)",
+      "lessonIds": [
+        "7-07"
+      ]
+    },
+    {
+      "vi": "Trục số thực",
+      "en": "Real number line",
+      "lessonIds": [
+        "7-07"
+      ]
+    },
+    {
+      "vi": "Giá trị tuyệt đối (|x|)",
+      "en": "Absolute value (|x|)",
+      "lessonIds": [
+        "7-07"
+      ]
+    },
+    {
+      "vi": "Khoảng cách đến điểm 0",
+      "en": "Distance from zero",
+      "lessonIds": [
+        "7-07"
+      ]
+    },
+    {
+      "vi": "Hai góc kề nhau",
+      "en": "Adjacent angles",
+      "lessonIds": [
+        "7-08"
+      ]
+    },
+    {
+      "vi": "Hai góc kề bù",
+      "en": "Linear pair / Adjacent supplementary angles",
+      "lessonIds": [
+        "7-08"
+      ]
+    },
+    {
+      "vi": "Hai góc đối đỉnh",
+      "en": "Vertical angles / Vertically opposite angles",
+      "lessonIds": [
+        "7-08"
+      ]
+    },
+    {
+      "vi": "Tia phân giác của một góc",
+      "en": "Angle bisector",
+      "lessonIds": [
+        "7-08"
+      ]
+    },
+    {
+      "vi": "Cát tuyến (đường thẳng cắt hai đường thẳng)",
+      "en": "Transversal",
+      "lessonIds": [
+        "7-09"
+      ]
+    },
+    {
+      "vi": "Hai góc so le trong",
+      "en": "Alternate interior angles",
+      "lessonIds": [
+        "7-09"
+      ]
+    },
+    {
+      "vi": "Hai góc đồng vị",
+      "en": "Corresponding angles",
+      "lessonIds": [
+        "7-09"
+      ]
+    },
+    {
+      "vi": "Dấu hiệu nhận biết hai đường thẳng song song",
+      "en": "Criteria for parallel lines",
+      "lessonIds": [
+        "7-09"
+      ]
+    },
+    {
+      "vi": "Tiên đề Euclid",
+      "en": "Euclid's Parallel Postulate (Playfair's Axiom)",
+      "lessonIds": [
+        "7-10"
+      ]
+    },
+    {
+      "vi": "Tính chất của hai đường thẳng song song",
+      "en": "Properties of parallel lines",
+      "lessonIds": [
+        "7-10"
+      ]
+    },
+    {
+      "vi": "Duy nhất một đường thẳng",
+      "en": "Exactly one / A unique line",
+      "lessonIds": [
+        "7-10"
+      ]
+    },
+    {
+      "vi": "Bắc cầu song song",
+      "en": "Transitivity of parallel lines",
+      "lessonIds": [
+        "7-10"
+      ]
+    },
+    {
+      "vi": "Định lí",
+      "en": "Theorem",
+      "lessonIds": [
+        "7-11"
+      ]
+    },
+    {
+      "vi": "Giả thiết (GT)",
+      "en": "Hypothesis / Given",
+      "lessonIds": [
+        "7-11"
+      ]
+    },
+    {
+      "vi": "Kết luận (KL)",
+      "en": "Conclusion / Prove",
+      "lessonIds": [
+        "7-11"
+      ]
+    },
+    {
+      "vi": "Chứng minh định lí",
+      "en": "Proving a theorem (Deductive proof)",
+      "lessonIds": [
+        "7-11"
+      ]
+    },
+    {
+      "vi": "Tổng ba góc của một tam giác",
+      "en": "Triangle Angle Sum (180°)",
+      "lessonIds": [
+        "7-12"
+      ]
+    },
+    {
+      "vi": "Góc ngoài của tam giác",
+      "en": "Exterior angle of a triangle",
+      "lessonIds": [
+        "7-12"
+      ]
+    },
+    {
+      "vi": "Tam giác nhọn / vuông / tù",
+      "en": "Acute / Right / Obtuse triangle",
+      "lessonIds": [
+        "7-12"
+      ]
+    },
+    {
+      "vi": "Hai góc phụ nhau (trong tam giác vuông)",
+      "en": "Complementary acute angles (sum to 90°)",
+      "lessonIds": [
+        "7-12"
+      ]
+    },
+    {
+      "vi": "Hai tam giác bằng nhau (ΔABC = ΔA'B'C')",
+      "en": "Congruent triangles (ΔABC ≅ ΔA'B'C')",
+      "lessonIds": [
+        "7-13"
+      ]
+    },
+    {
+      "vi": "Đỉnh / Cạnh / Góc tương ứng",
+      "en": "Corresponding vertices / sides / angles",
+      "lessonIds": [
+        "7-13"
+      ]
+    },
+    {
+      "vi": "Trường hợp cạnh - cạnh - cạnh (c.c.c)",
+      "en": "Side-Side-Side (SSS) congruence",
+      "lessonIds": [
+        "7-13"
+      ]
+    },
+    {
+      "vi": "Cạnh chung",
+      "en": "Shared / Common side (Reflexive property)",
+      "lessonIds": [
+        "7-13"
+      ]
+    },
+    {
+      "vi": "Trường hợp cạnh - góc - cạnh (c.g.c)",
+      "en": "Side-Angle-Side (SAS) congruence",
+      "lessonIds": [
+        "7-14"
+      ]
+    },
+    {
+      "vi": "Góc xen giữa hai cạnh",
+      "en": "Included angle",
+      "lessonIds": [
+        "7-14"
+      ]
+    },
+    {
+      "vi": "Trường hợp góc - cạnh - góc (g.c.g)",
+      "en": "Angle-Side-Angle (ASA) congruence",
+      "lessonIds": [
+        "7-14"
+      ]
+    },
+    {
+      "vi": "Cạnh kề hai góc",
+      "en": "Included side",
+      "lessonIds": [
+        "7-14"
+      ]
+    },
+    {
+      "vi": "Cạnh huyền",
+      "en": "Hypotenuse (side opposite the 90° angle)",
+      "lessonIds": [
+        "7-15"
+      ]
+    },
+    {
+      "vi": "Cạnh góc vuông",
+      "en": "Leg (Cathetus)",
+      "lessonIds": [
+        "7-15"
+      ]
+    },
+    {
+      "vi": "Trường hợp cạnh huyền - cạnh góc vuông",
+      "en": "Hypotenuse-Leg (HL / RHS) Theorem",
+      "lessonIds": [
+        "7-15"
+      ]
+    },
+    {
+      "vi": "Trường hợp cạnh huyền - góc nhọn",
+      "en": "Hypotenuse-Angle (HA / AAS for right triangles)",
+      "lessonIds": [
+        "7-15"
+      ]
+    },
+    {
+      "vi": "Tam giác cân (cạnh bên, cạnh đáy, góc ở đáy, góc ở đỉnh)",
+      "en": "Isosceles triangle (legs, base, base angles, vertex angle)",
+      "lessonIds": [
+        "7-16"
+      ]
+    },
+    {
+      "vi": "Tam giác đều",
+      "en": "Equilateral triangle",
+      "lessonIds": [
+        "7-16"
+      ]
+    },
+    {
+      "vi": "Tam giác vuông cân",
+      "en": "Isosceles right triangle (45°-45°-90°)",
+      "lessonIds": [
+        "7-16"
+      ]
+    },
+    {
+      "vi": "Đường trung trực của đoạn thẳng",
+      "en": "Perpendicular bisector of a line segment",
+      "lessonIds": [
+        "7-16"
+      ]
+    },
+    {
+      "vi": "Dữ liệu là số (số liệu / dữ liệu định lượng)",
+      "en": "Quantitative / Numerical data",
+      "lessonIds": [
+        "7-17"
+      ]
+    },
+    {
+      "vi": "Dữ liệu không là số (dữ liệu định tính)",
+      "en": "Qualitative / Categorical data",
+      "lessonIds": [
+        "7-17"
+      ]
+    },
+    {
+      "vi": "Tính đại diện của dữ liệu",
+      "en": "Representativeness of a sample (Unbiased sample)",
+      "lessonIds": [
+        "7-17"
+      ]
+    },
+    {
+      "vi": "Tính hợp lí của dữ liệu",
+      "en": "Data validity / Plausibility",
+      "lessonIds": [
+        "7-17"
+      ]
+    },
+    {
+      "vi": "Hình quạt tròn (phần biểu diễn)",
+      "en": "Sector / Slice of the pie",
+      "lessonIds": [
+        "7-18"
+      ]
+    },
+    {
+      "vi": "Tỉ lệ phần trăm của từng thành phần",
+      "en": "Percentage of a whole (sums to 100%)",
+      "lessonIds": [
+        "7-18"
+      ]
+    },
+    {
+      "vi": "Góc ở tâm (tổng 360°)",
+      "en": "Central angle (sums to 360°)",
+      "lessonIds": [
+        "7-18"
+      ]
+    },
+    {
+      "vi": "Biểu đồ đoạn thẳng",
+      "en": "Line graph",
+      "lessonIds": [
+        "7-19"
+      ]
+    },
+    {
+      "vi": "Trục ngang (thường biểu diễn thời gian)",
+      "en": "Horizontal axis / x-axis (Time)",
+      "lessonIds": [
+        "7-19"
+      ]
+    },
+    {
+      "vi": "Trục đứng (biểu diễn đại lượng số liệu)",
+      "en": "Vertical axis / y-axis (Value / Quantity)",
+      "lessonIds": [
+        "7-19"
+      ]
+    },
+    {
+      "vi": "Xu thế tăng / giảm theo thời gian",
+      "en": "Upward / Downward trend over time",
+      "lessonIds": [
+        "7-19"
+      ]
+    },
+    {
+      "vi": "Tỉ lệ thức (a/b = c/d)",
+      "en": "Proportion (a/b = c/d)",
+      "lessonIds": [
+        "7-20"
+      ]
+    },
+    {
+      "vi": "Ngoại tỉ / Trung tỉ",
+      "en": "Extremes / Means",
+      "lessonIds": [
+        "7-20"
+      ]
+    },
+    {
+      "vi": "Nhân chéo (ad = bc)",
+      "en": "Cross-multiplication (ad = bc)",
+      "lessonIds": [
+        "7-20"
+      ]
+    },
+    {
+      "vi": "Tỉ số tương đương",
+      "en": "Equivalent ratios",
+      "lessonIds": [
+        "7-20"
+      ]
+    },
+    {
+      "vi": "Dãy tỉ số bằng nhau",
+      "en": "Series of equal ratios (a/b = c/d = e/f)",
+      "lessonIds": [
+        "7-21"
+      ]
+    },
+    {
+      "vi": "Các số x, y, z tỉ lệ với a, b, c",
+      "en": "x, y, z are in the ratio a : b : c",
+      "lessonIds": [
+        "7-21"
+      ]
+    },
+    {
+      "vi": "Hệ số tỉ lệ chung k",
+      "en": "Common multiplier / Constant k",
+      "lessonIds": [
+        "7-21"
+      ]
+    },
+    {
+      "vi": "Chia một tổng theo tỉ lệ cho trước",
+      "en": "Dividing / Sharing a quantity in a given ratio",
+      "lessonIds": [
+        "7-21"
+      ]
+    },
+    {
+      "vi": "Đại lượng tỉ lệ thuận",
+      "en": "Direct variation / Directly proportional quantities",
+      "lessonIds": [
+        "7-22"
+      ]
+    },
+    {
+      "vi": "Hệ số tỉ lệ k (y = kx)",
+      "en": "Constant of proportionality k (y = kx)",
+      "lessonIds": [
+        "7-22"
+      ]
+    },
+    {
+      "vi": "Tỉ số không đổi y/x = k",
+      "en": "Constant ratio y/x = k",
+      "lessonIds": [
+        "7-22"
+      ]
+    },
+    {
+      "vi": "Đại lượng tỉ lệ nghịch",
+      "en": "Inverse variation / Inversely proportional quantities",
+      "lessonIds": [
+        "7-23"
+      ]
+    },
+    {
+      "vi": "Hệ số tỉ lệ a (y = a/x hay xy = a)",
+      "en": "Constant of variation a (xy = a)",
+      "lessonIds": [
+        "7-23"
+      ]
+    },
+    {
+      "vi": "Năng suất - Thời gian hoàn thành",
+      "en": "Work rate / Number of workers vs. Time",
+      "lessonIds": [
+        "7-23"
+      ]
+    },
+    {
+      "vi": "Biểu thức số",
+      "en": "Numerical expression",
+      "lessonIds": [
+        "7-24"
+      ]
+    },
+    {
+      "vi": "Biểu thức đại số",
+      "en": "Algebraic expression",
+      "lessonIds": [
+        "7-24"
+      ]
+    },
+    {
+      "vi": "Biến số (biến)",
+      "en": "Variable",
+      "lessonIds": [
+        "7-24"
+      ]
+    },
+    {
+      "vi": "Tính giá trị của biểu thức đại số",
+      "en": "Evaluating an algebraic expression",
+      "lessonIds": [
+        "7-24"
+      ]
+    },
+    {
+      "vi": "Đơn thức một biến / Đa thức một biến",
+      "en": "Monomial / Polynomial in one variable",
+      "lessonIds": [
+        "7-25"
+      ]
+    },
+    {
+      "vi": "Bậc của đa thức",
+      "en": "Degree of a polynomial",
+      "lessonIds": [
+        "7-25"
+      ]
+    },
+    {
+      "vi": "Hệ số cao nhất / Hệ số tự do",
+      "en": "Leading coefficient / Constant term",
+      "lessonIds": [
+        "7-25"
+      ]
+    },
+    {
+      "vi": "Nghiệm của đa thức một biến",
+      "en": "Root / Zero of a polynomial",
+      "lessonIds": [
+        "7-25"
+      ]
+    },
+    {
+      "vi": "Cộng / Trừ hai đa thức",
+      "en": "Adding / Subtracting polynomials",
+      "lessonIds": [
+        "7-26"
+      ]
+    },
+    {
+      "vi": "Các hạng tử cùng bậc (đồng dạng)",
+      "en": "Like terms",
+      "lessonIds": [
+        "7-26"
+      ]
+    },
+    {
+      "vi": "Đặt tính theo cột dọc",
+      "en": "Vertical alignment method",
+      "lessonIds": [
+        "7-26"
+      ]
+    },
+    {
+      "vi": "Quy tắc bỏ dấu ngoặc",
+      "en": "Distributing the negative sign / Removing parentheses",
+      "lessonIds": [
+        "7-26"
+      ]
+    },
+    {
+      "vi": "Nhân đơn thức với đa thức",
+      "en": "Multiplying a monomial by a polynomial",
+      "lessonIds": [
+        "7-27"
+      ]
+    },
+    {
+      "vi": "Nhân đa thức với đa thức",
+      "en": "Multiplying a polynomial by a polynomial",
+      "lessonIds": [
+        "7-27"
+      ]
+    },
+    {
+      "vi": "Mô hình diện tích hình chữ nhật (Bảng ô)",
+      "en": "Area model / Box method",
+      "lessonIds": [
+        "7-27"
+      ]
+    },
+    {
+      "vi": "Đa thức bị chia / Đa thức chia",
+      "en": "Dividend / Divisor",
+      "lessonIds": [
+        "7-28"
+      ]
+    },
+    {
+      "vi": "Đa thức thương / Đa thức dư",
+      "en": "Quotient Q(x) / Remainder R(x)",
+      "lessonIds": [
+        "7-28"
+      ]
+    },
+    {
+      "vi": "Phép chia hết (R = 0) / Phép chia có dư",
+      "en": "Exact division / Division with remainder",
+      "lessonIds": [
+        "7-28"
+      ]
+    },
+    {
+      "vi": "Đặt tính chia đa thức",
+      "en": "Polynomial long division",
+      "lessonIds": [
+        "7-28"
+      ]
+    },
+    {
+      "vi": "Biến cố (Sự kiện)",
+      "en": "Event",
+      "lessonIds": [
+        "7-29"
+      ]
+    },
+    {
+      "vi": "Biến cố chắc chắn",
+      "en": "Certain / Sure event",
+      "lessonIds": [
+        "7-29"
+      ]
+    },
+    {
+      "vi": "Biến cố không thể",
+      "en": "Impossible event",
+      "lessonIds": [
+        "7-29"
+      ]
+    },
+    {
+      "vi": "Biến cố ngẫu nhiên",
+      "en": "Random / Uncertain event",
+      "lessonIds": [
+        "7-29"
+      ]
+    },
+    {
+      "vi": "Xác suất của biến cố",
+      "en": "Probability of an event P(E)",
+      "lessonIds": [
+        "7-30"
+      ]
+    },
+    {
+      "vi": "Các biến cố đồng khả năng",
+      "en": "Equally likely events / outcomes",
+      "lessonIds": [
+        "7-30"
+      ]
+    },
+    {
+      "vi": "Biến cố chắc chắn (P = 1) / Không thể (P = 0)",
+      "en": "Certain event (P = 1) / Impossible event (P = 0)",
+      "lessonIds": [
+        "7-30"
+      ]
+    },
+    {
+      "vi": "Cạnh đối diện với góc",
+      "en": "Side opposite an angle",
+      "lessonIds": [
+        "7-31"
+      ]
+    },
+    {
+      "vi": "Góc đối diện với cạnh",
+      "en": "Angle opposite a side",
+      "lessonIds": [
+        "7-31"
+      ]
+    },
+    {
+      "vi": "Cạnh lớn nhất (cạnh huyền trong tam giác vuông)",
+      "en": "Longest side (hypotenuse in a right triangle)",
+      "lessonIds": [
+        "7-31"
+      ]
+    },
+    {
+      "vi": "Đường vuông góc / Chân đường vuông góc",
+      "en": "Perpendicular segment / Foot of the perpendicular",
+      "lessonIds": [
+        "7-32"
+      ]
+    },
+    {
+      "vi": "Đường xiên",
+      "en": "Oblique segment",
+      "lessonIds": [
+        "7-32"
+      ]
+    },
+    {
+      "vi": "Khoảng cách từ một điểm đến một đường thẳng",
+      "en": "Distance from a point to a line",
+      "lessonIds": [
+        "7-32"
+      ]
+    },
+    {
+      "vi": "Bất đẳng thức tam giác",
+      "en": "Triangle Inequality Theorem",
+      "lessonIds": [
+        "7-33"
+      ]
+    },
+    {
+      "vi": "Tổng hai cạnh lớn hơn cạnh thứ ba",
+      "en": "Sum of any two sides is greater than the third side",
+      "lessonIds": [
+        "7-33"
+      ]
+    },
+    {
+      "vi": "Hiệu hai cạnh nhỏ hơn cạnh thứ ba",
+      "en": "Difference of two sides is less than the third side",
+      "lessonIds": [
+        "7-33"
+      ]
+    },
+    {
+      "vi": "Đường trung tuyến / Trọng tâm G",
+      "en": "Median / Centroid (Center of mass)",
+      "lessonIds": [
+        "7-34"
+      ]
+    },
+    {
+      "vi": "Đường phân giác / Giao điểm I của ba phân giác",
+      "en": "Angle bisector / Incenter",
+      "lessonIds": [
+        "7-34"
+      ]
+    },
+    {
+      "vi": "Sự đồng quy (cùng đi qua một điểm)",
+      "en": "Concurrency (Point of concurrency)",
+      "lessonIds": [
+        "7-34"
+      ]
+    },
+    {
+      "vi": "Cách đều ba cạnh (Tâm đường tròn nội tiếp)",
+      "en": "Equidistant from all three sides (Incircle center)",
+      "lessonIds": [
+        "7-34"
+      ]
+    },
+    {
+      "vi": "Đường trung trực / Giao điểm O của ba trung trực",
+      "en": "Perpendicular bisector / Circumcenter",
+      "lessonIds": [
+        "7-35"
+      ]
+    },
+    {
+      "vi": "Đường cao / Trực tâm H",
+      "en": "Altitude / Orthocenter",
+      "lessonIds": [
+        "7-35"
+      ]
+    },
+    {
+      "vi": "Cách đều ba đỉnh (Tâm đường tròn ngoại tiếp)",
+      "en": "Equidistant from all three vertices (Circumcircle center)",
+      "lessonIds": [
+        "7-35"
+      ]
+    },
+    {
+      "vi": "Hình hộp chữ nhật / Hình lập phương",
+      "en": "Rectangular prism (Cuboid) / Cube",
+      "lessonIds": [
+        "7-36"
+      ]
+    },
+    {
+      "vi": "Đỉnh - Cạnh - Mặt - Đường chéo",
+      "en": "Vertices (8) - Edges (12) - Faces (6) - Space diagonals (4)",
+      "lessonIds": [
+        "7-36"
+      ]
+    },
+    {
+      "vi": "Diện tích xung quanh (S_xq)",
+      "en": "Lateral surface area",
+      "lessonIds": [
+        "7-36"
+      ]
+    },
+    {
+      "vi": "Diện tích toàn phần / Thể tích",
+      "en": "Total surface area / Volume",
+      "lessonIds": [
+        "7-36"
+      ]
+    },
+    {
+      "vi": "Hình lăng trụ đứng tam giác",
+      "en": "Right triangular prism",
+      "lessonIds": [
+        "7-37"
+      ]
+    },
+    {
+      "vi": "Hình lăng trụ đứng tứ giác",
+      "en": "Right quadrangular prism (e.g., trapezoidal prism)",
+      "lessonIds": [
+        "7-37"
+      ]
+    },
+    {
+      "vi": "Mặt đáy / Mặt bên / Cạnh bên (Chiều cao h)",
+      "en": "Bases (2 congruent polygons) / Lateral faces (rectangles) / Lateral edges (Prism height h)",
+      "lessonIds": [
+        "7-37"
+      ]
+    },
+    {
+      "vi": "Diện tích xung quanh (C_đáy · h) / Thể tích (S_đáy · h)",
+      "en": "Lateral Area (LA = P · h) / Volume (V = B · h)",
+      "lessonIds": [
+        "7-37"
+      ]
+    },
+    {
       "vi": "Mệnh đề toán học",
       "en": "Mathematical proposition / Logical statement",
       "lessonIds": [
@@ -4200,13 +6258,6 @@
     {
       "vi": "Góc giữa hai đường thẳng",
       "en": "Angle between two lines",
-      "lessonIds": [
-        "10-20"
-      ]
-    },
-    {
-      "vi": "Khoảng cách từ một điểm đến một đường thẳng",
-      "en": "Distance from a point to a line",
       "lessonIds": [
         "10-20"
       ]
